@@ -1,0 +1,65 @@
+{
+  "id": "event_candidate_df52930cffbff3f5660451d3",
+  "type": "Event",
+  "title": "Murder of the Branklau family",
+  "summary": "Four family members were shot during the liquidation of Camp G.",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 106,
+  "printedPage": null,
+  "reviewStatus": "MACHINE_ADJUDICATED",
+  "kind": "event",
+  "subtype": "Murder",
+  "uncertaintyNote": "The OCR date format has ambiguous ordering.",
+  "dateStart": "1943-06-29",
+  "dateEnd": "1943-06-30",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d5b2e7d9dd32997139330a36",
+      "pageId": "page_nybc313937_0106",
+      "scanIndex": 106,
+      "leafNumber": 105,
+      "printedPage": null,
+      "passageCharStart": 62,
+      "passageCharEnd": 130,
+      "normalizedPassageCharStart": 62,
+      "normalizedPassageCharEnd": 130,
+      "pageCharStart": 62,
+      "pageCharEnd": 130,
+      "quote": "נרצח ו ביריו ת\nבע ת חיסו ל מחנ ה ג ׳ בפודוולוצ׳יסק ה ב־ 30.6.43 ־ 29",
+      "normalizedQuote": "נרצח ו ביריו ת\nבע ת חיסו ל מחנ ה ג ׳ בפודוולוצ׳יסק ה ב־ 30.6.43 ־ 29",
+      "modelQuote": "נרצחו ביריות\nבעת חיסול מחנה ג׳ בפודוולוצ׳יסקה ב־30.6.43־29",
+      "bbox": {
+        "left": 564,
+        "top": 712,
+        "right": 3066,
+        "bottom": 876
+      },
+      "scanUrl": "https://archive.org/details/nybc313937/page/n105/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313937/nybc313937.pdf",
+      "passageChecksum": "2d8669d8a251161e2e05c60c2ff454c9eecd1b7c6a45c5e6c09c52697568d8c8",
+      "normalizedPassageChecksum": "3aadf1bf0ef4d3983572e24020ce66690902b7abfcc90ba8ed6e41fc1cee7e3e",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_c39f4a3c7ed490dc1deccdb0",
+      "type": "Place",
+      "title": "Camp G in Podwoloczyska",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_742cdc17e44910d23c9df644",
+      "type": "Family",
+      "title": "Yaakov Branklau family",
+      "relation": "Participant",
+      "role": "Victim"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

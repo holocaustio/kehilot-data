@@ -1,0 +1,166 @@
+{
+  "id": "mention_ad1956fdc3009a2ba0743dd1",
+  "type": "Institution",
+  "title": "Synagogue founded by Grandfather",
+  "summary": "A synagogue founded and operated at the grandfather's expense.",
+  "originalName": "בית כנסת",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 32,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "synagogue",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_670e128d9cce240b40945784",
+      "pageId": "page_nybc313937_0032",
+      "scanIndex": 32,
+      "leafNumber": 31,
+      "printedPage": null,
+      "passageCharStart": 233,
+      "passageCharEnd": 267,
+      "normalizedPassageCharStart": 233,
+      "normalizedPassageCharEnd": 267,
+      "pageCharStart": 1475,
+      "pageCharEnd": 1509,
+      "quote": "יס ד בי ת כנסת , שנוה ל ע ל חשבונו",
+      "normalizedQuote": "יס ד בי ת כנסת , שנוה ל ע ל חשבונו",
+      "modelQuote": "יסד בית כנסת, שנוהל על חשבונו",
+      "bbox": {
+        "left": 1991,
+        "top": 2556,
+        "right": 3051,
+        "bottom": 2628
+      },
+      "scanUrl": "https://archive.org/details/nybc313937/page/n31/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313937/nybc313937.pdf",
+      "passageChecksum": "68d54b94d5f1fa7f97c24cfb183ad06cb257fe1456033a9553f4b69dd26fb79a",
+      "normalizedPassageChecksum": "65310f11f512be5352524a494d306bcc2c7cdb3754e81458eff8a6f405aa55e0",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_e45738bd20e3feca8b2059fe",
+      "predicate": "Founded By",
+      "subjectTitle": "Grandfather",
+      "objectTitle": "Synagogue founded by Grandfather",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_670e128d9cce240b40945784",
+        "pageId": "page_nybc313937_0032",
+        "scanIndex": 32,
+        "leafNumber": 31,
+        "printedPage": null,
+        "passageCharStart": 233,
+        "passageCharEnd": 247,
+        "normalizedPassageCharStart": 233,
+        "normalizedPassageCharEnd": 247,
+        "pageCharStart": 1475,
+        "pageCharEnd": 1489,
+        "quote": "יס ד בי ת כנסת",
+        "normalizedQuote": "יס ד בי ת כנסת",
+        "modelQuote": "יסד בית כנסת",
+        "bbox": {
+          "left": 2595,
+          "top": 2566,
+          "right": 3051,
+          "bottom": 2616
+        },
+        "scanUrl": "https://archive.org/details/nybc313937/page/n31/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313937/nybc313937.pdf",
+        "passageChecksum": "68d54b94d5f1fa7f97c24cfb183ad06cb257fe1456033a9553f4b69dd26fb79a",
+        "normalizedPassageChecksum": "65310f11f512be5352524a494d306bcc2c7cdb3754e81458eff8a6f405aa55e0",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    },
+    {
+      "id": "claim_candidate_7de933054c63fba64c96de9c",
+      "predicate": "Worships At",
+      "subjectTitle": "The ill borrower",
+      "objectTitle": "Synagogue founded by Grandfather",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The text says he worships there, not explicitly that he is a member.",
+      "evidence": {
+        "passageId": "passage_670e128d9cce240b40945784",
+        "pageId": "page_nybc313937_0032",
+        "scanIndex": 32,
+        "leafNumber": 31,
+        "printedPage": null,
+        "passageCharStart": 754,
+        "passageCharEnd": 776,
+        "normalizedPassageCharStart": 754,
+        "normalizedPassageCharEnd": 776,
+        "pageCharStart": 1996,
+        "pageCharEnd": 2018,
+        "quote": "ומתפל ל בבי ת כנס ת זה",
+        "normalizedQuote": "ומתפל ל בבי ת כנס ת זה",
+        "modelQuote": "ומתפלל בבית כנסת זה",
+        "bbox": {
+          "left": 1653,
+          "top": 3140,
+          "right": 2387,
+          "bottom": 3200
+        },
+        "scanUrl": "https://archive.org/details/nybc313937/page/n31/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313937/nybc313937.pdf",
+        "passageChecksum": "68d54b94d5f1fa7f97c24cfb183ad06cb257fe1456033a9553f4b69dd26fb79a",
+        "normalizedPassageChecksum": "65310f11f512be5352524a494d306bcc2c7cdb3754e81458eff8a6f405aa55e0",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_caf03b1d75310585522d4c52",
+      "type": "Person",
+      "title": "Grandfather",
+      "relation": "Founded By"
+    },
+    {
+      "id": "mention_412e435a75a93bfbc4ba531e",
+      "type": "Person",
+      "title": "The ill borrower",
+      "relation": "Worships At"
+    },
+    {
+      "id": "mention_caf03b1d75310585522d4c52",
+      "type": "Person",
+      "title": "Grandfather",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2f617a0260bd5cedbbf6415f",
+      "type": "Community",
+      "title": "The community",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_bf354f924902cd0029da747c",
+      "type": "Person",
+      "title": "Reb Yankel",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_5b484510638a3b74adf0022b",
+      "type": "Person",
+      "title": "The storyteller",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_412e435a75a93bfbc4ba531e",
+      "type": "Person",
+      "title": "The ill borrower",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

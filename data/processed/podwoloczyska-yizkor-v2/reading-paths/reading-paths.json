@@ -1,0 +1,1740 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-03T10:52:38.346Z",
+  "community": {
+    "id": "community_podwoloczyska",
+    "displayName": "podwoloczyska",
+    "canonicalName": "podwoloczyska",
+    "country": "Ukraine"
+  },
+  "book": {
+    "id": "book_nybc313937",
+    "title": "Sefer Podṿolots'isḳah ṿeha-sevivah"
+  },
+  "source": {
+    "selectedVersion": "podwoloczyska-yizkor-v2",
+    "graphPath": "data/processed/podwoloczyska-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "bbf96eea93793c3ba8da6cdf955444bc6249bfbed32449d80b6b994531da18d0",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Podwołoczyska through its memorial book",
+    "summary": "Podwołoczyska was a Jewish border town whose community developed religious institutions, schools, cultural activity, political movements, families, and varied trades. The memorial book follows this life through wartime occupation, forced labor, deportation, murder, hiding, escape, and the difficult survival of individuals and families. It also records postwar migration, return, testimony, trials, and remembrance. By exploring the paths below, readers can see both the richness of the community that was destroyed and the many ways its survivors preserved its history."
+  },
+  "paths": [
+    {
+      "id": "community-world",
+      "theme": "COMMUNITY_LIFE",
+      "title": "What kind of Jewish community was Podwołoczyska?",
+      "description": "This path reconstructs the town as a lived community: a border and commercial center with families, businesses, religious institutions, and shared public spaces. By the end, readers will understand what was destroyed—not only a population, but an interconnected communal world.",
+      "question": "How did Jewish people live, work, worship, and organize in Podwołoczyska?",
+      "steps": [
+        {
+          "title": "A substantial Jewish presence",
+          "summary": "The memorial-book accounts describe Podwołoczyska as a border town and report that Jewish residents numbered about 4,200, approximately 60 percent of the population. This scale helps explain why Jewish institutions and social networks were central to the town’s public life.",
+          "recordIds": [
+            "mention_a39ee3d7ccb2be3bf3eb17bd",
+            "mention_c98c2f19809f6746d0b2c049"
+          ],
+          "records": [
+            {
+              "recordId": "mention_a39ee3d7ccb2be3bf3eb17bd",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Podwoloczyska",
+              "summary": "Town described as a border town before World War I.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 99,
+              "printedPage": null,
+              "passageId": "passage_8020b064bca40e385d40b786",
+              "quote": "פודוולוצ׳יסק ה עייר ת גבו ל"
+            },
+            {
+              "recordId": "mention_c98c2f19809f6746d0b2c049",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Podvolochysk",
+              "summary": "Jewish residents comprised approximately 60 percent of the town population.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 82,
+              "printedPage": null,
+              "passageId": "passage_a896a2db58b930dd5361489b",
+              "quote": "יהוד י העיירה , שמנ ו כ־ 4200 נפש , 60% ש ל האוכלוסיה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Work, trade, and enterprise",
+          "summary": "Accounts recall flour milling, soda-water and soap production, craft workshops, cafés, and the large Tirhoyz seed-trading firm. Families such as the Katzes and Handels are remembered through wood, grain, egg, and other commerce, showing the economic range of Jewish life in the town.",
+          "recordIds": [
+            "mention_d03b812b2aa1ca2aa45a46b1",
+            "mention_0efc2d33377ceddbc0c40668",
+            "mention_d431c5543d4150be9b548133",
+            "mention_2f6eb212cad092154d7acda8"
+          ],
+          "records": [
+            {
+              "recordId": "mention_d03b812b2aa1ca2aa45a46b1",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Flour mill",
+              "summary": "A flour mill was owned by the Grinhaut-Pohorils partnership.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 82,
+              "printedPage": null,
+              "passageId": "passage_a896a2db58b930dd5361489b",
+              "quote": "טחנ ת קמ ח"
+            },
+            {
+              "recordId": "mention_0efc2d33377ceddbc0c40668",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Soda-water factory",
+              "summary": "A factory producing soda water.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 82,
+              "printedPage": null,
+              "passageId": "passage_a896a2db58b930dd5361489b",
+              "quote": "בי ת חרוש ת למי־סוד ה"
+            },
+            {
+              "recordId": "mention_d431c5543d4150be9b548133",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Soap-products factory",
+              "summary": "A factory producing soap products.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 82,
+              "printedPage": null,
+              "passageId": "passage_a896a2db58b930dd5361489b",
+              "quote": "בי ת חרוש ת למוצר י סבו ן"
+            },
+            {
+              "recordId": "mention_2f6eb212cad092154d7acda8",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Craft workshops",
+              "summary": "Workshops for various crafts were established.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 19,
+              "printedPage": null,
+              "passageId": "passage_78a28344e071673111c7a87f",
+              "quote": "נוסד ו סדנאו ת לבעל י מלאכ ה"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Families and neighborhood life",
+          "summary": "The book preserves memories of families living near one another, including the Weissnicht household on Trepolska Street and the Katz family nearby. Such testimony turns the community from an abstract population into households with occupations, streets, relationships, and shared daily life.",
+          "recordIds": [
+            "mention_b78aee1bb969a95a5bfdedaf",
+            "mention_54eb4f7cbf459fd83b4e9ac6",
+            "mention_f6d3fb31eb44ea92efb693f9"
+          ],
+          "records": [
+            {
+              "recordId": "mention_b78aee1bb969a95a5bfdedaf",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Weissnicht family",
+              "summary": "A father, five sons, and a daughter lived in a house on Trepolska Street; only Shlomo survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 100,
+              "printedPage": null,
+              "passageId": "passage_572c5925f721fbecda3cecf8",
+              "quote": "בי ת משפח ת וייסניכט"
+            },
+            {
+              "recordId": "mention_54eb4f7cbf459fd83b4e9ac6",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Benjamin Katz family",
+              "summary": "The family traded in wood and grain and lived near the Weissnicht family.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 100,
+              "printedPage": null,
+              "passageId": "passage_572c5925f721fbecda3cecf8",
+              "quote": "משפח ת בנימי ן כץ"
+            },
+            {
+              "recordId": "mention_f6d3fb31eb44ea92efb693f9",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Rottenberg family",
+              "summary": "A Jewish family living among Polish neighbors; one brother traded timber near the railway station.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 101,
+              "printedPage": null,
+              "passageId": "passage_01a940a0e023d1af01bed84c",
+              "quote": "משפח ת רוטנבר ג"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Public and religious institutions",
+          "summary": "Podwołoczyska had a Great Synagogue, a Central Synagogue, a Mizrahi synagogue, a Talmud Torah, and other prayer houses associated with families and Hasidic groups. The records also describe a town hall that later housed a boys’ elementary school, linking civic, religious, and educational spaces.",
+          "recordIds": [
+            "mention_53e7e447a518e0c16328cd7c",
+            "mention_deddd0dd8aaea9a4ce360930",
+            "mention_66c98d59fda874728bdc748d4",
+            "mention_86c9a923d19914082774a456"
+          ],
+          "records": [
+            {
+              "recordId": "mention_53e7e447a518e0c16328cd7c",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "Rabbi Babad's prayer was awaited before services began on Rosh Hashanah and Yom Kippur.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 105,
+              "printedPage": null,
+              "passageId": "passage_c9fc1a62328872cb456ed307",
+              "quote": "בבי ת הכנס ת הגדו ל"
+            },
+            {
+              "recordId": "mention_deddd0dd8aaea9a4ce360930",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Central Synagogue",
+              "summary": "Synagogue established near the road to Tarnopol.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 99,
+              "printedPage": null,
+              "passageId": "passage_8020b064bca40e385d40b786",
+              "quote": "בי ת הכנס ת המרכזי"
+            },
+            {
+              "recordId": "mention_86c9a923d19914082774a456",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Talmud Torah",
+              "summary": "Traditional religious school attended by children in town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 22,
+              "printedPage": null,
+              "passageId": "passage_833b3291813103fe8041024a",
+              "quote": "ל י ד בי ת הכנס ת \"תלמו ד תורה"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "ideas-and-education",
+      "theme": "EDUCATION_CULTURE",
+      "title": "How did education, religion, culture, and politics shape the town?",
+      "description": "This path follows the institutions and movements through which residents educated children, debated public questions, practiced Judaism, performed theatre, and imagined collective futures. It shows a community that was religiously diverse, politically active, and culturally creative.",
+      "question": "What ideas and institutions shaped young people and public life?",
+      "steps": [
+        {
+          "title": "Religious learning and leadership",
+          "summary": "Children attended the Talmud Torah, while other testimony recalls Hebrew study and a small yeshiva. The memory of Rabbi Jacob Tirhoyz and the Husiatyn Hasidim illustrates the continuing importance of religious learning and rabbinic leadership.",
+          "recordIds": [
+            "mention_86c9a923d19914082774a456",
+            "mention_54b3b43ea340cc3e8297201c",
+            "mention_ed6857597dfb42abad2c2621"
+          ],
+          "records": [
+            {
+              "recordId": "mention_86c9a923d19914082774a456",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Talmud Torah",
+              "summary": "Traditional religious school attended by children in town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 22,
+              "printedPage": null,
+              "passageId": "passage_833b3291813103fe8041024a",
+              "quote": "ל י ד בי ת הכנס ת \"תלמו ד תורה"
+            },
+            {
+              "recordId": "mention_54b3b43ea340cc3e8297201c",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Podvolochyska",
+              "summary": "The narrator recalls studying Hebrew and at a small yeshiva there.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 56,
+              "printedPage": null,
+              "passageId": "passage_dd84db07a45950de4d1cd926",
+              "quote": "נחזו ר לפודוולוצ׳יסקה"
+            },
+            {
+              "recordId": "mention_ed6857597dfb42abad2c2621",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Husiatyn Hasidim of Podwoloczyska",
+              "summary": "A majority community in the town, led by Jacob Tirhoyz.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 31,
+              "printedPage": null,
+              "passageId": "passage_72a9906adaa9f556bf0f6930",
+              "quote": "רא ש וראשו ן לחסיד י הוסיאטין"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Modern schooling",
+          "summary": "A gymnasium was built in 1911, and students from Podwołoczyska traveled to secondary school in Ternopil. The town’s educational world therefore included both traditional Jewish schooling and broader modern studies.",
+          "recordIds": [
+            "event_candidate_1acdb20a86597b56d490d5fc",
+            "mention_7b32eb668540df6d4a53f3c1",
+            "mention_45f9f445ee18dfde8cf34a1c"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_1acdb20a86597b56d490d5fc",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Gymnasium construction",
+              "summary": "A gymnasium was built in town in 1911 between railway depots, near the Temple.",
+              "dateStart": "1911",
+              "dateEnd": "1911",
+              "scanIndex": 23,
+              "printedPage": null,
+              "passageId": "passage_9edf09fe32fbc1ca2bfd4cc9",
+              "quote": "בשנ ת 1911 , גימנסי ה"
+            },
+            {
+              "recordId": "mention_7b32eb668540df6d4a53f3c1",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Ternopol",
+              "summary": "City where students attended gymnasium and traveled daily from town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 23,
+              "printedPage": null,
+              "passageId": "passage_9edf09fe32fbc1ca2bfd4cc9",
+              "quote": "בגימנסי ה בטרנופול"
+            },
+            {
+              "recordId": "mention_45f9f445ee18dfde8cf34a1c",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Podvolochysk Gymnasium",
+              "summary": "The narrator had been director of the gymnasium before the occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 109,
+              "printedPage": null,
+              "passageId": "passage_f506195b9dc00e7147dc9cc2",
+              "quote": "כמנה ל הגימנסי ה בפודוולוצ׳יסקה"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Political participation and Zionist organizing",
+          "summary": "In the 1912 Austrian parliamentary election, the Rebbe urged one choice while most town Jews voted for Dr. Leon Reich, who won according to the account. Zionist activity also produced a proposed People’s House and public meetings, showing political disagreement alongside organized communal projects.",
+          "recordIds": [
+            "event_candidate_f05d39f5557d5a2f844e4cd4",
+            "event_candidate_d63c4aeccc9e1d36e098a67a",
+            "mention_2c5742134720821cf90287d7"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_f05d39f5557d5a2f844e4cd4",
+              "kind": "event",
+              "type": "MILITARY_SERVICE",
+              "title": "Austrian parliamentary election",
+              "summary": "The Rebbe directed his followers to vote for Count Goluchowski; most town Jews voted for Dr. Leon Reich, who won.",
+              "dateStart": "1912",
+              "dateEnd": "",
+              "scanIndex": 21,
+              "printedPage": null,
+              "passageId": "passage_a96936f07fc3d42e30a65a4a",
+              "quote": "בבחירו ת לפרלמנ ט האוסטר י בשנ ת 1912"
+            },
+            {
+              "recordId": "event_candidate_d63c4aeccc9e1d36e098a67a",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "People’s House cornerstone ceremony",
+              "summary": "The cornerstone was laid in the garden of Itche Biller near the railway; speakers included Ben-Zion Pat and Itchele.",
+              "dateStart": "1914-03-01",
+              "dateEnd": "1914-05-31",
+              "scanIndex": 28,
+              "printedPage": null,
+              "passageId": "passage_1a2c3dedd09536864f327c7e",
+              "quote": "באבי ב 1914"
+            },
+            {
+              "recordId": "mention_2c5742134720821cf90287d7",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "Venue for public meetings after the Zionist movement revived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 28,
+              "printedPage": null,
+              "passageId": "passage_e198ddca28986c961ae1799f",
+              "quote": "בי ת הכנס ת הגדול"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Youth movements and culture",
+          "summary": "Gordonia maintained a branch in Podwołoczyska, while Betar members used a farm as a training center. An amateur theatre troupe staged works including The Dybbuk and Tevye the Dairyman, demonstrating how youth organization and performance formed part of communal culture.",
+          "recordIds": [
+            "mention_bfb46b44e1f3711e3dc4e86b",
+            "mention_1f6346bd59e91b715094cc9f",
+            "mention_fbcd46286f5e7907f74ae221",
+            "mention_5df7c26148b281cbfd034449"
+          ],
+          "records": [
+            {
+              "recordId": "mention_bfb46b44e1f3711e3dc4e86b",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Gordonia",
+              "summary": "Zionist youth movement with a branch in Podvolochisk.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 53,
+              "printedPage": null,
+              "passageId": "passage_5d48725e3622015df8cf0ba7",
+              "quote": "סניפי ם ש ל גודוניה"
+            },
+            {
+              "recordId": "mention_1f6346bd59e91b715094cc9f",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Betar",
+              "summary": "Youth movement whose members used the farm as a training center.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 46,
+              "printedPage": null,
+              "passageId": "passage_027a416b7cb025f34a7498a4",
+              "quote": "בתנוע ת בית״ר"
+            },
+            {
+              "recordId": "mention_fbcd46286f5e7907f74ae221",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "The Dybbuk",
+              "summary": "Play by An-sky performed by the amateur theatre troupe.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 84,
+              "printedPage": null,
+              "passageId": "passage_610d28ec5eccbcda69f7592e",
+              "quote": "׳׳הדיבוק \""
+            },
+            {
+              "recordId": "mention_5df7c26148b281cbfd034449",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Tevye the Dairyman",
+              "summary": "Play by Sholem Aleichem staged by the amateur theatre troupe.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 84,
+              "printedPage": null,
+              "passageId": "passage_610d28ec5eccbcda69f7592e",
+              "quote": "\"טובי ה החולב \""
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "occupation-destruction",
+      "theme": "OCCUPATION_GHETTO",
+      "title": "How did occupation turn community life into persecution and destruction?",
+      "description": "This path traces the transition from the German invasion to forced labor, camps, Aktionen, deportations, and mass murder. It emphasizes the mechanisms described in the testimony and the human consequences for named families and individuals.",
+      "question": "How was Podwołoczyska’s Jewish population persecuted and destroyed?",
+      "steps": [
+        {
+          "title": "Occupation begins",
+          "summary": "The records date the German invasion of the Soviet Union to June 22, 1941, and German forces entered Podwołoczyska on July 5. Testimony describes the community continuing until September 1939 and then suffering under occupation, marking the collapse of earlier political and social conditions.",
+          "recordIds": [
+            "event_candidate_09120a2fc472d498cc108225",
+            "event_candidate_cc2f730d20cfe3f1eb60c570",
+            "mention_4469809bf4b893a5b032f3b1"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_09120a2fc472d498cc108225",
+              "kind": "event",
+              "type": "MILITARY_SERVICE",
+              "title": "German invasion of the Soviet Union",
+              "summary": "The German invasion of the Soviet Union is dated June 22, 1941.",
+              "dateStart": "1941-06-22",
+              "dateEnd": "",
+              "scanIndex": 16,
+              "printedPage": null,
+              "passageId": "passage_3ddef95bc10056b1ccf8244f",
+              "quote": "פליש ת הגרמני ם לברי ת המועצו ת ביו ם 22.6.41"
+            },
+            {
+              "recordId": "event_candidate_cc2f730d20cfe3f1eb60c570",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "German forces enter Podwoloczyska",
+              "summary": "German forces entered the town during their advance into Soviet territory.",
+              "dateStart": "1941-07-05",
+              "dateEnd": "",
+              "scanIndex": 86,
+              "printedPage": null,
+              "passageId": "passage_f45e92ec6bc6ab20b63fc3b5",
+              "quote": "וב־ 5.7.41 נכנ ס א ל העייר ה פודוולוצ׳יסקה"
+            },
+            {
+              "recordId": "mention_4469809bf4b893a5b032f3b1",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Podwoloczyska",
+              "summary": "The community maintained Jewish life until September 1939 and suffered under German occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 16,
+              "printedPage": null,
+              "passageId": "passage_3ddef95bc10056b1ccf8244f",
+              "quote": "הקהיל ה היהודי ת בפודוולוצ׳יסק ה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Forced administration and labor",
+          "summary": "A Judenrat was established, and SS and Gestapo personnel pressured it to provide Jews and valuables. Prisoners were then used for quarrying, stone breaking, and road construction under police supervision, while a camp sewing workshop produced clothing for German personnel.",
+          "recordIds": [
+            "mention_26b202fdfd0dedb362ddfbd6",
+            "mention_a9a12c0a4ac8f446cfae5ec7",
+            "event_candidate_a9721bbeaeea77ee3f145555",
+            "mention_2759b7148dcd702e71250d8e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_26b202fdfd0dedb362ddfbd6",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Judenrat",
+              "summary": "Jewish council established under German occupation in the town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 87,
+              "printedPage": null,
+              "passageId": "passage_ef8389108ad80eecd7313fc1",
+              "quote": "ברא ש היודנראט"
+            },
+            {
+              "recordId": "mention_a9a12c0a4ac8f446cfae5ec7",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Judenrat",
+              "summary": "Jewish council that SS and Gestapo personnel pressured to provide Jews and valuables.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 91,
+              "printedPage": null,
+              "passageId": "passage_2b7a229a228de6baa3b8a93f",
+              "quote": "א ל יודנרא ט"
+            },
+            {
+              "recordId": "event_candidate_a9721bbeaeea77ee3f145555",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Prisoner labor on road construction and quarry work",
+              "summary": "Prisoners worked in groups at the quarry and on stone breaking and road construction under police supervision.",
+              "dateStart": "1941-10-01",
+              "dateEnd": "",
+              "scanIndex": 89,
+              "printedPage": null,
+              "passageId": "passage_f43083a9c29722a392ec1ab9",
+              "quote": "האח ד באוקטוב ר 1941 , השע ה 5.00 בבוקר"
+            },
+            {
+              "recordId": "mention_2759b7148dcd702e71250d8e",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Sewing workshop in Camp III",
+              "summary": "Workshop producing clothing for SS personnel in Kamionki and the Gestapo in Ternopil.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 91,
+              "printedPage": null,
+              "passageId": "passage_2b7a229a228de6baa3b8a93f",
+              "quote": "הוקמ ה מתפרה"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Deportation and liquidation in 1942",
+          "summary": "The memorial-book account states that the community was liquidated in 1942: most Jews were deported to Skalat and Zbarazh, while others were sent to extermination. Individual family accounts, including the Gilsons and Vovkons, show how this process tore households apart.",
+          "recordIds": [
+            "event_candidate_7ce38f919a1485455d650bd2",
+            "event_candidate_f6a9602079e11ac5fa587fcb",
+            "event_candidate_5f57b609ad68b990a5630e51"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_7ce38f919a1485455d650bd2",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Liquidation and deportations of the Podwoloczyska Jewish community",
+              "summary": "In 1942, most Jews were deported to Skalat and Zbaraz; others were sent for extermination.",
+              "dateStart": "1942",
+              "dateEnd": "1942",
+              "scanIndex": 98,
+              "printedPage": null,
+              "passageId": "passage_439ae0642a44830d888bf086",
+              "quote": "בשנ ת 1942 חוסל ה קהיל ת פודוולוצ׳יסק ה ע ל יד י גירו ש רו ב היהודי ם א ל סקאל ט וא ל זבאראז׳ ."
+            },
+            {
+              "recordId": "event_candidate_f6a9602079e11ac5fa587fcb",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Deportation of Gilson family members",
+              "summary": "Remaining family members were sent to Zbarazh in 1942 and perished in Belzec.",
+              "dateStart": "1942",
+              "dateEnd": "1942",
+              "scanIndex": 95,
+              "printedPage": null,
+              "passageId": "passage_d3e23b9d3e59865945020fd6",
+              "quote": "הוצא ו בשנ ת 1942 לזבראז ׳"
+            },
+            {
+              "recordId": "event_candidate_5f57b609ad68b990a5630e51",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Deportation of Vovkon family",
+              "summary": "Members of the family were deported from the town in 1942.",
+              "dateStart": "1942",
+              "dateEnd": "",
+              "scanIndex": 93,
+              "printedPage": null,
+              "passageId": "passage_c4847760ce4d26bc9051c0d8",
+              "quote": "ממשפחו ת שמח ה וחיי ם כווקון , שהוצא ו מ ן העי ר בגירו ש ש ל 1942"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The final killings",
+          "summary": "On June 29–30, 1943, testimony places the murder of remaining Jews at pits and camp sites, including the liquidation of Camp G and shootings near the Zbruch River. Accounts name children, parents, and entire families among those killed, including Bashe Rosenstrauch, the Branklau family, and the Greenhaut family.",
+          "recordIds": [
+            "event_candidate_55d7b10fbb2d8fc7d6573208",
+            "event_candidate_df52930cffbff3f5660451d3",
+            "event_candidate_735bd66faa4cd2ac8c0c235b",
+            "event_candidate_a932ef56fe4849718090c34b"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_55d7b10fbb2d8fc7d6573208",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Murder of Bashe Rosenstrauch",
+              "summary": "Fourteen-year-old Bashe was shot into a mass grave during the liquidation of Camp III.",
+              "dateStart": "1943-06-29",
+              "dateEnd": "1943-06-29",
+              "scanIndex": 91,
+              "printedPage": null,
+              "passageId": "passage_2b7a229a228de6baa3b8a93f",
+              "quote": "הי א נורת ה א ל תו ך הבור"
+            },
+            {
+              "recordId": "event_candidate_df52930cffbff3f5660451d3",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Murder of the Branklau family",
+              "summary": "Four family members were shot during the liquidation of Camp G.",
+              "dateStart": "1943-06-29",
+              "dateEnd": "1943-06-30",
+              "scanIndex": 106,
+              "printedPage": null,
+              "passageId": "passage_d5b2e7d9dd32997139330a36",
+              "quote": "נרצח ו ביריו ת בע ת חיסו ל מחנ ה ג ׳ בפודוולוצ׳יסק ה ב־ 30.6.43 ־ 29"
+            },
+            {
+              "recordId": "event_candidate_735bd66faa4cd2ac8c0c235b",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Murder of the remaining Jews of the city",
+              "summary": "The remaining Jews of the city were shot at the large pit near the Zbruch River on June 29–30, 1943.",
+              "dateStart": "1943-06-29",
+              "dateEnd": "1943-06-30",
+              "scanIndex": 107,
+              "printedPage": null,
+              "passageId": "passage_5d2ba1a125634f4f8ed5e961",
+              "quote": "שהומת ו ביריו ת ב־ 30.6.43 ־ 29"
+            },
+            {
+              "recordId": "event_candidate_a932ef56fe4849718090c34b",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Tina Greenhut and family were murdered in an aktion",
+              "summary": "Tina, her younger sister, and their parents were murdered in an aktion.",
+              "dateStart": "1943-06-29",
+              "dateEnd": "1943-06-30",
+              "scanIndex": 102,
+              "printedPage": null,
+              "passageId": "passage_a300f2a49ec67707c3514173",
+              "quote": "נרצח ו באקצי ה בלי ל 30.6.43 — 29"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "survival-and-resistance",
+      "theme": "HIDING_ESCAPE_RESISTANCE",
+      "title": "How did people survive, resist, and help one another?",
+      "description": "The testimonies show survival as a series of perilous choices: fleeing east, hiding, escaping camps, joining partisans, using false identities, and relying on assistance. They also preserve the losses and uncertainties that shaped every survivor’s account.",
+      "question": "What forms of survival and resistance appear in the memorial book?",
+      "steps": [
+        {
+          "title": "Flight and hiding",
+          "summary": "Some people fled east or crossed borders, while others hid in bunkers, coal warehouses, or with non-Jewish families. One account recalls a girl born in 1932 or 1933 who was hidden during the war and later taken to Krakow when continued shelter became dangerous.",
+          "recordIds": [
+            "event_candidate_bd5a3cdc679135352948c7b9",
+            "mention_c9043ba506b8086bb85e5f32",
+            "event_candidate_0f4a4e2737e4c81de71e022a",
+            "event_candidate_a9aad56a061c7f274d7c7435"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_bd5a3cdc679135352948c7b9",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Departure from home",
+              "summary": "Michael left home to flee east with a group of youths while his mother was ill.",
+              "dateStart": "1941-07-11",
+              "dateEnd": "",
+              "scanIndex": 199,
+              "printedPage": null,
+              "passageId": "passage_a467e79a0886b8740f396c69",
+              "quote": "ז ה הי ה ביו ם 11.7.41"
+            },
+            {
+              "recordId": "mention_c9043ba506b8086bb85e5f32",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Reuven Weinstein family",
+              "summary": "The family hid in a bunker with the narrator's parents and sister; daughter Nushka survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 52,
+              "printedPage": null,
+              "passageId": "passage_026c038d9041be8ef999fc05",
+              "quote": "משפח ת ראוב ן ויינשטיי ן"
+            },
+            {
+              "recordId": "event_candidate_0f4a4e2737e4c81de71e022a",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Shlomo moved to a coal warehouse",
+              "summary": "Shlomo was moved to a coal warehouse to hide from the Germans.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 130,
+              "printedPage": null,
+              "passageId": "passage_a42c5452c7181925c6e53033",
+              "quote": "העביר ו א ת שלמ ה למחס ן ההוא"
+            },
+            {
+              "recordId": "event_candidate_a9aad56a061c7f274d7c7435",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "The girl was taken to Krakow",
+              "summary": "The Polish woman took the girl to Krakow when continued shelter became dangerous.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 59,
+              "printedPage": null,
+              "passageId": "passage_0d9e5bb1d3877f2125942c6e",
+              "quote": "האש ה לקח ה א ת הילד ה לקרקוב"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Escape from camps and deportation routes",
+          "summary": "A survivor’s testimony records escape from a labor camp with his father in April 1943, followed by hiding until liberation in March 1944. Other accounts describe attempts to cross into Hungary or escape Kamionki and later immigrate to Israel.",
+          "recordIds": [
+            "event_candidate_cca4195045c889f2a8f20a8d",
+            "event_candidate_181f4dc04f5b6be86e915eca",
+            "event_candidate_2743b6d4db662e2b84801f6c",
+            "event_candidate_b24a16d4e7ee8c6216db3de4"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_cca4195045c889f2a8f20a8d",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Escape from labor camp",
+              "summary": "The narrator and his father escaped the labor camp in April 1943.",
+              "dateStart": "1943-04",
+              "dateEnd": "",
+              "scanIndex": 196,
+              "printedPage": null,
+              "passageId": "passage_73ef3c5d01ca902a9ba350b2",
+              "quote": "באפרי ל 1943 הצלחנ ו לברו ח מהמחנ ה"
+            },
+            {
+              "recordId": "event_candidate_181f4dc04f5b6be86e915eca",
+              "kind": "event",
+              "type": "LIBERATION",
+              "title": "Liberation by the Red Army",
+              "summary": "The narrator and his father remained hidden until Red Army liberation in March 1944.",
+              "dateStart": "1944-03",
+              "dateEnd": "",
+              "scanIndex": 196,
+              "printedPage": null,
+              "passageId": "passage_73ef3c5d01ca902a9ba350b2",
+              "quote": "ע ד לשחרו ר ע״ י הצב א האדו ם במר ס 1944"
+            },
+            {
+              "recordId": "event_candidate_2743b6d4db662e2b84801f6c",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Attempted border crossing into Hungary",
+              "summary": "Shvach set out in disguise to cross from Lviv into Hungary, but his fate is unknown.",
+              "dateStart": "1943-01-01",
+              "dateEnd": "",
+              "scanIndex": 160,
+              "printedPage": null,
+              "passageId": "passage_845ed34499f73a3ce7e4551e",
+              "quote": "בחרנ ו ביו ם ה־ 1 בינוא ר 1943"
+            },
+            {
+              "recordId": "event_candidate_b24a16d4e7ee8c6216db3de4",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Zigmund Gilson immigrates to Israel",
+              "summary": "After escaping Kamionki and recovering from serious illness, Gilson immigrated to Israel.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 91,
+              "printedPage": null,
+              "passageId": "passage_eb031605b5361bd89234b377",
+              "quote": "אח ר מחל ה קש ה על ה ארצה"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Partisan resistance",
+          "summary": "In 1943, a narrator and his sister were accepted by Russian partisans after the narrator contacted them. The account places their activity within forces operating under Red Army instructions, showing armed resistance as one route through which some Jews sought survival.",
+          "recordIds": [
+            "event_candidate_b1b6157eb81f8a604c46aa45",
+            "mention_38ad845ccdc4546ddad07b20"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_b1b6157eb81f8a604c46aa45",
+              "kind": "event",
+              "type": "PARTISAN_JOINING",
+              "title": "Joining Russian partisans",
+              "summary": "The narrator and sister were accepted by Russian partisans after the narrator contacted them.",
+              "dateStart": "1943",
+              "dateEnd": "",
+              "scanIndex": 153,
+              "printedPage": null,
+              "passageId": "passage_0ae295ef2c7dd87a539fd08d",
+              "quote": "ה ם אמנ ם הסכימ ו לקבלנ י יח ד עימה"
+            },
+            {
+              "recordId": "mention_38ad845ccdc4546ddad07b20",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Red Army",
+              "summary": "The military force under whose instructions Russian partisans operated and in which the narrator served.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 153,
+              "printedPage": null,
+              "passageId": "passage_0ae295ef2c7dd87a539fd08d",
+              "quote": "הצב א האדום"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The fragile boundary of survival",
+          "summary": "The family testimonies repeatedly distinguish between those who survived and relatives who were murdered: the Weissnicht household had only Shlomo survive, while the Hirschklau family’s three daughters survived. These contrasts show that survival depended on circumstance, separation, help, and chance rather than on a single common experience.",
+          "recordIds": [
+            "mention_b78aee1bb969a95a5bfdedaf",
+            "mention_275da38c6292ceb3de3437d3",
+            "mention_90e7035cfbcd992f205c1a3e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_b78aee1bb969a95a5bfdedaf",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Weissnicht family",
+              "summary": "A father, five sons, and a daughter lived in a house on Trepolska Street; only Shlomo survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 100,
+              "printedPage": null,
+              "passageId": "passage_572c5925f721fbecda3cecf8",
+              "quote": "בי ת משפח ת וייסניכט"
+            },
+            {
+              "recordId": "mention_275da38c6292ceb3de3437d3",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Hirschklau family",
+              "summary": "A six-person family; three daughters survived, while other family members were murdered in Skalat.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 105,
+              "printedPage": null,
+              "passageId": "passage_c9fc1a62328872cb456ed307",
+              "quote": "ממשפח ת הירשקלא ו"
+            },
+            {
+              "recordId": "mention_90e7035cfbcd992f205c1a3e",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Samuel Yurish family",
+              "summary": "Two children survived; the parents and two daughters were murdered.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 95,
+              "printedPage": null,
+              "passageId": "passage_72b0032e8244c9aff5aa0791",
+              "quote": "ממשפח ת שמוא ל יורי ש"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "afterlife-memory",
+      "theme": "SURVIVAL_AFTERLIFE",
+      "title": "What happened after liberation, and how was Podwołoczyska remembered?",
+      "description": "This path follows survivors from liberation through return, migration, rebuilding, testimony, and legal efforts to document crimes. It explains how the memorial book itself became part of the community’s postwar life and an answer to destruction.",
+      "question": "How did survivors rebuild lives and preserve the memory of the town?",
+      "steps": [
+        {
+          "title": "Liberation and return",
+          "summary": "The accounts describe liberation by the Red Army in March 1944, followed by journeys through Poland, Vienna, Germany, Israel, the Soviet Union, and elsewhere. Some survivors returned to Podwołoczyska after the war, confronting a hometown whose Jewish community had been destroyed.",
+          "recordIds": [
+            "event_candidate_181f4dc04f5b6be86e915eca",
+            "event_candidate_d673f7e8c32f228f688027d5",
+            "mention_4503fe4126cc55731df9cffc",
+            "event_candidate_ae44428076f9bd4eadfad198"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_181f4dc04f5b6be86e915eca",
+              "kind": "event",
+              "type": "LIBERATION",
+              "title": "Liberation by the Red Army",
+              "summary": "The narrator and his father remained hidden until Red Army liberation in March 1944.",
+              "dateStart": "1944-03",
+              "dateEnd": "",
+              "scanIndex": 196,
+              "printedPage": null,
+              "passageId": "passage_73ef3c5d01ca902a9ba350b2",
+              "quote": "ע ד לשחרו ר ע״ י הצב א האדו ם במר ס 1944"
+            },
+            {
+              "recordId": "event_candidate_d673f7e8c32f228f688027d5",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Return west to Poland",
+              "summary": "The narrator and others returned west to Poland as repatriates.",
+              "dateStart": "1946",
+              "dateEnd": "1946",
+              "scanIndex": 42,
+              "printedPage": null,
+              "passageId": "passage_092f5d756ddb79e4b813f220",
+              "quote": "ב־ 1946 חזרנ ו כרפטריאנטי ם מערב ה לפולין"
+            },
+            {
+              "recordId": "mention_4503fe4126cc55731df9cffc",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Podvolochisk",
+              "summary": "Town to which the narrator and sister returned after the war.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 143,
+              "printedPage": null,
+              "passageId": "passage_3ddca1c6e1a98a719f62c9bc",
+              "quote": "למשפחתה , ומש ם הגענ ו שו ב לפודוולוצ׳יסקה"
+            },
+            {
+              "recordId": "event_candidate_ae44428076f9bd4eadfad198",
+              "kind": "event",
+              "type": "VISIT",
+              "title": "Return to Podwoloczyska",
+              "summary": "After release, the narrator traveled to Podwoloczyska to visit the town.",
+              "dateStart": "1949-09",
+              "dateEnd": "",
+              "scanIndex": 202,
+              "printedPage": null,
+              "passageId": "passage_da6c83044d6c76401c5945b2",
+              "quote": "נסעת י איפו א לפודוולוצ׳יסקה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Rebuilding across new countries",
+          "summary": "Survivors and descendants established lives in Israel, the United States, Canada, and other places recorded in the testimonies. The book connects Podwołoczyska to later lives in education, work, military service, family formation, and migration.",
+          "recordIds": [
+            "event_candidate_c6827ba5dd7a7684d08b7f24",
+            "event_candidate_2f73b1d1050a2f614fe1cc8c",
+            "event_candidate_bb82e8b0f7a7e61f147d8da1",
+            "mention_01e91061abc592096b437ed8"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_c6827ba5dd7a7684d08b7f24",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Emigration to the United States",
+              "summary": "The narrator's family emigrated to the United States in 1949.",
+              "dateStart": "1949",
+              "dateEnd": "",
+              "scanIndex": 196,
+              "printedPage": null,
+              "passageId": "passage_73ef3c5d01ca902a9ba350b2",
+              "quote": "בשנ ה 1949 הגרנ ו לארצו ת הברית"
+            },
+            {
+              "recordId": "event_candidate_2f73b1d1050a2f614fe1cc8c",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Arrival in Toronto",
+              "summary": "After Germany's defeat, Mishko reached Toronto and established a new family.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 195,
+              "printedPage": null,
+              "passageId": "passage_d36ad5a3b3a3f318326dc753",
+              "quote": "אחר י תבוס ת הגרמני ם הגי ע בדר ך ל א דר ך א ל טורונט ו שבקנדה"
+            },
+            {
+              "recordId": "event_candidate_bb82e8b0f7a7e61f147d8da1",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Kam Shalom arrives in Israel",
+              "summary": "Kam Shalom landed on Israel's shore on 12 March 1948.",
+              "dateStart": "1948-03-12",
+              "dateEnd": "",
+              "scanIndex": 177,
+              "printedPage": null,
+              "passageId": "passage_1e2721123aac5e8fa1173a68",
+              "quote": "בחו ף האר ץ ב־ 12 במאר ס 1948"
+            },
+            {
+              "recordId": "mention_01e91061abc592096b437ed8",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community in Lodz",
+              "summary": "A Jewish community formed in Lodz after the war.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 132,
+              "printedPage": null,
+              "passageId": "passage_2709997e96c80466b7a36e55",
+              "quote": "נוצר ה כב ר קהיל ה יהודית"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Justice and testimony",
+          "summary": "The Stuttgart/Tarnopol trial in January and February 1966 brought 128 witnesses to testify about the murder of Eastern Galician Jews. The account also records Herman Miller’s admission of his crime, showing survivors’ testimony entering a postwar legal record.",
+          "recordIds": [
+            "event_candidate_b652c9f6066a8a10d12c3ad4",
+            "mention_b8aed92000aba17388c4ab53",
+            "event_candidate_117c04cecc03228b37c7b7f6"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_b652c9f6066a8a10d12c3ad4",
+              "kind": "event",
+              "type": "IMPRISONMENT",
+              "title": "Tarnopol trial in Stuttgart",
+              "summary": "A trial in Stuttgart in January and February 1966 proved the extermination of Eastern Galician Jews.",
+              "dateStart": "1966-01",
+              "dateEnd": "1966-02",
+              "scanIndex": 97,
+              "printedPage": null,
+              "passageId": "passage_e5bfdbfb4544c263c8dc1435",
+              "quote": "במשפ ט טרנופול , שהתקיי ם בחדשי ם ינוא ר ופברוא ר 1966 בשטוטגר ט"
+            },
+            {
+              "recordId": "mention_b8aed92000aba17388c4ab53",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Tarnopol trial",
+              "summary": "Trial of defendants accused of murdering Tarnopol Jews; 128 witnesses testified.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 98,
+              "printedPage": null,
+              "passageId": "passage_80a34346191de2d8c279e914",
+              "quote": "במשפ ט הטרנופול י"
+            },
+            {
+              "recordId": "event_candidate_117c04cecc03228b37c7b7f6",
+              "kind": "event",
+              "type": "IMPRISONMENT",
+              "title": "Herman Miller admits his crime",
+              "summary": "Herman Miller admitted his crime during a court hearing on February 2, 1966.",
+              "dateStart": "1966-02-02",
+              "dateEnd": "1966-02-02",
+              "scanIndex": 96,
+              "printedPage": null,
+              "passageId": "passage_ddf103fd40b303417ce6d4bd",
+              "quote": "כ ך הוד ה מפק ד הגסטפ ו הרמ ן מיל ר בפשע ו"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The memorial book as communal memory",
+          "summary": "Sefer Podwoloczyska gathers survivor testimonies and preserves the names, families, institutions, places, and experiences of the town. A poem published in 1982 and the statement that 22 witnesses survived further show remembrance as an ongoing communal act rather than a single final record.",
+          "recordIds": [
+            "mention_902261e4cab88dc6ae51f4bc",
+            "mention_8ca1043d9e06cf9ebf7ba769",
+            "mention_85d492ec457aaebc6adba092"
+          ],
+          "records": [
+            {
+              "recordId": "mention_902261e4cab88dc6ae51f4bc",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Sefer Podwoloczyska",
+              "summary": "Memorial book collecting testimonies from town survivors.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 13,
+              "printedPage": null,
+              "passageId": "passage_b6c21584cc2ad816cb52c6bc",
+              "quote": "ספ ר פודוולוצ׳יסקה"
+            },
+            {
+              "recordId": "mention_8ca1043d9e06cf9ebf7ba769",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Algemeyner Journal",
+              "summary": "The poem was published in this newspaper on May 21, 1982.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 191,
+              "printedPage": null,
+              "passageId": "passage_9a284d5e048eeafe722f7d25",
+              "quote": "\"אלגעמיינע ר זשורנאל \""
+            },
+            {
+              "recordId": "mention_85d492ec457aaebc6adba092",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Podwoloczyska Jewish community",
+              "summary": "The passage states that 22 witnesses survived from this community.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 117,
+              "printedPage": null,
+              "passageId": "passage_5d5ca333dbbd5ea91cf8b405",
+              "quote": "קהיל ת פודוולוצ׳יסקה"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "Before 1914",
+      "periodEnd": "1913",
+      "dateLabel": "Before the First World War",
+      "title": "A Jewish border-town community",
+      "summary": "The memorial-book accounts describe Podwołoczyska as a border town with a large Jewish population, religious groups, family businesses, schools, and communal institutions. Jewish residents comprised approximately 60 percent of the town’s population in one testimony.",
+      "recordIds": [
+        "mention_a39ee3d7ccb2be3bf3eb17bd",
+        "mention_c98c2f19809f6746d0b2c049",
+        "mention_64669272f37f01730dfe81e4"
+      ],
+      "records": [
+        {
+          "recordId": "mention_a39ee3d7ccb2be3bf3eb17bd",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Podwoloczyska",
+          "summary": "Town described as a border town before World War I.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 99,
+          "printedPage": null,
+          "passageId": "passage_8020b064bca40e385d40b786",
+          "quote": "פודוולוצ׳יסק ה עייר ת גבו ל"
+        },
+        {
+          "recordId": "mention_c98c2f19809f6746d0b2c049",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Jewish community of Podvolochysk",
+          "summary": "Jewish residents comprised approximately 60 percent of the town population.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 82,
+          "printedPage": null,
+          "passageId": "passage_a896a2db58b930dd5361489b",
+          "quote": "יהוד י העיירה , שמנ ו כ־ 4200 נפש , 60% ש ל האוכלוסיה"
+        },
+        {
+          "recordId": "mention_64669272f37f01730dfe81e4",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Podwoloczyska",
+          "summary": "Town with railway facilities, schools, workshops, and expanding streets.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 19,
+          "printedPage": null,
+          "passageId": "passage_78a28344e071673111c7a87f",
+          "quote": "בפודוולוצ׳יסק ה"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1911",
+      "periodEnd": "1914",
+      "dateLabel": "1911–1914",
+      "title": "Schools, politics, and communal projects",
+      "summary": "A gymnasium was built in 1911, an Austrian parliamentary election took place in 1912, and Zionist leaders laid the cornerstone for a People’s House in 1914. Construction was halted by the outbreak of war, according to the account.",
+      "recordIds": [
+        "event_candidate_1acdb20a86597b56d490d5fc",
+        "event_candidate_f05d39f5557d5a2f844e4cd4",
+        "event_candidate_d63c4aeccc9e1d36e098a67a",
+        "event_candidate_6bdc06a2f5d7c466e093d00a"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_1acdb20a86597b56d490d5fc",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Gymnasium construction",
+          "summary": "A gymnasium was built in town in 1911 between railway depots, near the Temple.",
+          "dateStart": "1911",
+          "dateEnd": "1911",
+          "scanIndex": 23,
+          "printedPage": null,
+          "passageId": "passage_9edf09fe32fbc1ca2bfd4cc9",
+          "quote": "בשנ ת 1911 , גימנסי ה"
+        },
+        {
+          "recordId": "event_candidate_f05d39f5557d5a2f844e4cd4",
+          "kind": "event",
+          "type": "MILITARY_SERVICE",
+          "title": "Austrian parliamentary election",
+          "summary": "The Rebbe directed his followers to vote for Count Goluchowski; most town Jews voted for Dr. Leon Reich, who won.",
+          "dateStart": "1912",
+          "dateEnd": "",
+          "scanIndex": 21,
+          "printedPage": null,
+          "passageId": "passage_a96936f07fc3d42e30a65a4a",
+          "quote": "בבחירו ת לפרלמנ ט האוסטר י בשנ ת 1912"
+        },
+        {
+          "recordId": "event_candidate_d63c4aeccc9e1d36e098a67a",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "People’s House cornerstone ceremony",
+          "summary": "The cornerstone was laid in the garden of Itche Biller near the railway; speakers included Ben-Zion Pat and Itchele.",
+          "dateStart": "1914-03-01",
+          "dateEnd": "1914-05-31",
+          "scanIndex": 28,
+          "printedPage": null,
+          "passageId": "passage_1a2c3dedd09536864f327c7e",
+          "quote": "באבי ב 1914"
+        },
+        {
+          "recordId": "event_candidate_6bdc06a2f5d7c466e093d00a",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Construction of the People's Building halted",
+          "summary": "Building construction was not completed because of the war.",
+          "dateStart": "1914-05",
+          "dateEnd": "",
+          "scanIndex": 26,
+          "printedPage": null,
+          "passageId": "passage_ffe3b6186c63f1d2a3b238cb",
+          "quote": "שנאספ ו כב ר ד י אמצעי ם להקמתו , ל א הושל ם בגל ל המלחמה"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "Between the World Wars",
+      "periodEnd": "1938",
+      "dateLabel": "Between the World Wars",
+      "title": "Cultural and political vitality",
+      "summary": "The town’s Jewish life included Gordonia and Betar youth movements, Zionist meetings, religious education, and amateur theatre. The memorial book also recalls businesses, cafés, synagogues, and families whose lives extended across the town and beyond it.",
+      "recordIds": [
+        "mention_bfb46b44e1f3711e3dc4e86b",
+        "mention_1f6346bd59e91b715094cc9f",
+        "mention_fbcd46286f5e7907f74ae221",
+        "mention_2f6eb212cad092154d7acda8"
+      ],
+      "records": [
+        {
+          "recordId": "mention_bfb46b44e1f3711e3dc4e86b",
+          "kind": "mention",
+          "type": "ORGANIZATION",
+          "title": "Gordonia",
+          "summary": "Zionist youth movement with a branch in Podvolochisk.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 53,
+          "printedPage": null,
+          "passageId": "passage_5d48725e3622015df8cf0ba7",
+          "quote": "סניפי ם ש ל גודוניה"
+        },
+        {
+          "recordId": "mention_1f6346bd59e91b715094cc9f",
+          "kind": "mention",
+          "type": "ORGANIZATION",
+          "title": "Betar",
+          "summary": "Youth movement whose members used the farm as a training center.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 46,
+          "printedPage": null,
+          "passageId": "passage_027a416b7cb025f34a7498a4",
+          "quote": "בתנוע ת בית״ר"
+        },
+        {
+          "recordId": "mention_fbcd46286f5e7907f74ae221",
+          "kind": "mention",
+          "type": "WORK",
+          "title": "The Dybbuk",
+          "summary": "Play by An-sky performed by the amateur theatre troupe.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 84,
+          "printedPage": null,
+          "passageId": "passage_610d28ec5eccbcda69f7592e",
+          "quote": "׳׳הדיבוק \""
+        },
+        {
+          "recordId": "mention_2f6eb212cad092154d7acda8",
+          "kind": "mention",
+          "type": "BUSINESS",
+          "title": "Craft workshops",
+          "summary": "Workshops for various crafts were established.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 19,
+          "printedPage": null,
+          "passageId": "passage_78a28344e071673111c7a87f",
+          "quote": "נוסד ו סדנאו ת לבעל י מלאכ ה"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1939-09-01",
+      "periodEnd": "1939-09-17",
+      "dateLabel": "September 1939",
+      "title": "War and Soviet occupation",
+      "summary": "The Second World War began on September 1, 1939, and Red Army units entered eastern Poland on September 17. One account describes Jewish community life as continuing until September 1939 before later suffering under German occupation.",
+      "recordIds": [
+        "event_candidate_04a2139a7c988ec04cd099c8",
+        "event_candidate_095a0a0a321a53dc8ece095a",
+        "mention_4469809bf4b893a5b032f3b1"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_04a2139a7c988ec04cd099c8",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Outbreak of the Second World War",
+          "summary": "The passage states that the Second World War began on 1 September 1939.",
+          "dateStart": "1939-09-01",
+          "dateEnd": "",
+          "scanIndex": 85,
+          "printedPage": null,
+          "passageId": "passage_0dbfc812f97728513ef438c6",
+          "quote": "ב־ 1 בספטמב ר 1939 פרצ ה מלחמ ת העול ם השנייה"
+        },
+        {
+          "recordId": "event_candidate_095a0a0a321a53dc8ece095a",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Soviet forces enter eastern Poland",
+          "summary": "Red Army units crossed the Zbruch border river and occupied eastern Poland.",
+          "dateStart": "1939-09-17",
+          "dateEnd": "",
+          "scanIndex": 86,
+          "printedPage": null,
+          "passageId": "passage_82ad792f10062c0f1b88ef0d",
+          "quote": "ביו ם 17.9.39 הי ה כ ל שט ח פולי ן המזרחי ת"
+        },
+        {
+          "recordId": "mention_4469809bf4b893a5b032f3b1",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Jewish community of Podwoloczyska",
+          "summary": "The community maintained Jewish life until September 1939 and suffered under German occupation.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 16,
+          "printedPage": null,
+          "passageId": "passage_3ddef95bc10056b1ccf8244f",
+          "quote": "הקהיל ה היהודי ת בפודוולוצ׳יסק ה"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1941-06-22",
+      "periodEnd": "1941-10-01",
+      "dateLabel": "June–October 1941",
+      "title": "German invasion and forced labor",
+      "summary": "Germany invaded the Soviet Union on June 22, 1941, and German forces entered Podwołoczyska on July 5. Later that year, prisoners were assigned to quarrying, stone breaking, and road construction under police supervision.",
+      "recordIds": [
+        "event_candidate_09120a2fc472d498cc108225",
+        "event_candidate_cc2f730d20cfe3f1eb60c570",
+        "event_candidate_a9721bbeaeea77ee3f145555"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_09120a2fc472d498cc108225",
+          "kind": "event",
+          "type": "MILITARY_SERVICE",
+          "title": "German invasion of the Soviet Union",
+          "summary": "The German invasion of the Soviet Union is dated June 22, 1941.",
+          "dateStart": "1941-06-22",
+          "dateEnd": "",
+          "scanIndex": 16,
+          "printedPage": null,
+          "passageId": "passage_3ddef95bc10056b1ccf8244f",
+          "quote": "פליש ת הגרמני ם לברי ת המועצו ת ביו ם 22.6.41"
+        },
+        {
+          "recordId": "event_candidate_cc2f730d20cfe3f1eb60c570",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "German forces enter Podwoloczyska",
+          "summary": "German forces entered the town during their advance into Soviet territory.",
+          "dateStart": "1941-07-05",
+          "dateEnd": "",
+          "scanIndex": 86,
+          "printedPage": null,
+          "passageId": "passage_f45e92ec6bc6ab20b63fc3b5",
+          "quote": "וב־ 5.7.41 נכנ ס א ל העייר ה פודוולוצ׳יסקה"
+        },
+        {
+          "recordId": "event_candidate_a9721bbeaeea77ee3f145555",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Prisoner labor on road construction and quarry work",
+          "summary": "Prisoners worked in groups at the quarry and on stone breaking and road construction under police supervision.",
+          "dateStart": "1941-10-01",
+          "dateEnd": "",
+          "scanIndex": 89,
+          "printedPage": null,
+          "passageId": "passage_f43083a9c29722a392ec1ab9",
+          "quote": "האח ד באוקטוב ר 1941 , השע ה 5.00 בבוקר"
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1942",
+      "periodEnd": "1942",
+      "dateLabel": "1942",
+      "title": "Liquidation and deportation",
+      "summary": "The community was liquidated in 1942: most Jews were deported to Skalat and Zbarazh, while others were sent to extermination. Individual testimony records families being removed from Podwołoczyska during this deportation process.",
+      "recordIds": [
+        "event_candidate_7ce38f919a1485455d650bd2",
+        "event_candidate_f6a9602079e11ac5fa587fcb",
+        "event_candidate_5f57b609ad68b990a5630e51"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_7ce38f919a1485455d650bd2",
+          "kind": "event",
+          "type": "DEPORTATION",
+          "title": "Liquidation and deportations of the Podwoloczyska Jewish community",
+          "summary": "In 1942, most Jews were deported to Skalat and Zbaraz; others were sent for extermination.",
+          "dateStart": "1942",
+          "dateEnd": "1942",
+          "scanIndex": 98,
+          "printedPage": null,
+          "passageId": "passage_439ae0642a44830d888bf086",
+          "quote": "בשנ ת 1942 חוסל ה קהיל ת פודוולוצ׳יסק ה ע ל יד י גירו ש רו ב היהודי ם א ל סקאל ט וא ל זבאראז׳ ."
+        },
+        {
+          "recordId": "event_candidate_f6a9602079e11ac5fa587fcb",
+          "kind": "event",
+          "type": "DEPORTATION",
+          "title": "Deportation of Gilson family members",
+          "summary": "Remaining family members were sent to Zbarazh in 1942 and perished in Belzec.",
+          "dateStart": "1942",
+          "dateEnd": "1942",
+          "scanIndex": 95,
+          "printedPage": null,
+          "passageId": "passage_d3e23b9d3e59865945020fd6",
+          "quote": "הוצא ו בשנ ת 1942 לזבראז ׳"
+        },
+        {
+          "recordId": "event_candidate_5f57b609ad68b990a5630e51",
+          "kind": "event",
+          "type": "DEPORTATION",
+          "title": "Deportation of Vovkon family",
+          "summary": "Members of the family were deported from the town in 1942.",
+          "dateStart": "1942",
+          "dateEnd": "",
+          "scanIndex": 93,
+          "printedPage": null,
+          "passageId": "passage_c4847760ce4d26bc9051c0d8",
+          "quote": "ממשפחו ת שמח ה וחיי ם כווקון , שהוצא ו מ ן העי ר בגירו ש ש ל 1942"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1943-04-15",
+      "periodEnd": "1943-06-30",
+      "dateLabel": "April–June 1943",
+      "title": "Escapes, Aktionen, and final mass killings",
+      "summary": "Accounts describe escape from a labor camp, a children’s Aktion in Zbarazh, and the murder of Jews during the liquidation of camps and the town. On June 29–30, testimony places shootings of remaining Jews at mass graves and nearby sites.",
+      "recordIds": [
+        "event_candidate_cca4195045c889f2a8f20a8d",
+        "event_candidate_03c6536bbff2c6b936e46481",
+        "event_candidate_735bd66faa4cd2ac8c0c235b",
+        "event_candidate_df52930cffbff3f5660451d3"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_cca4195045c889f2a8f20a8d",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Escape from labor camp",
+          "summary": "The narrator and his father escaped the labor camp in April 1943.",
+          "dateStart": "1943-04",
+          "dateEnd": "",
+          "scanIndex": 196,
+          "printedPage": null,
+          "passageId": "passage_73ef3c5d01ca902a9ba350b2",
+          "quote": "באפרי ל 1943 הצלחנ ו לברו ח מהמחנ ה"
+        },
+        {
+          "recordId": "event_candidate_03c6536bbff2c6b936e46481",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Children's Aktion in Zbarazh",
+          "summary": "An Aktion against children took Yankele; Tushka went with him and died holding him.",
+          "dateStart": "1943-04-15",
+          "dateEnd": "",
+          "scanIndex": 52,
+          "printedPage": null,
+          "passageId": "passage_026c038d9041be8ef999fc05",
+          "quote": "ב־ 15.4.43 הית ה \"אקציה \" נג ד הילדי ם בזבראז׳"
+        },
+        {
+          "recordId": "event_candidate_735bd66faa4cd2ac8c0c235b",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Murder of the remaining Jews of the city",
+          "summary": "The remaining Jews of the city were shot at the large pit near the Zbruch River on June 29–30, 1943.",
+          "dateStart": "1943-06-29",
+          "dateEnd": "1943-06-30",
+          "scanIndex": 107,
+          "printedPage": null,
+          "passageId": "passage_5d2ba1a125634f4f8ed5e961",
+          "quote": "שהומת ו ביריו ת ב־ 30.6.43 ־ 29"
+        },
+        {
+          "recordId": "event_candidate_df52930cffbff3f5660451d3",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Murder of the Branklau family",
+          "summary": "Four family members were shot during the liquidation of Camp G.",
+          "dateStart": "1943-06-29",
+          "dateEnd": "1943-06-30",
+          "scanIndex": 106,
+          "printedPage": null,
+          "passageId": "passage_d5b2e7d9dd32997139330a36",
+          "quote": "נרצח ו ביריו ת בע ת חיסו ל מחנ ה ג ׳ בפודוולוצ׳יסק ה ב־ 30.6.43 ־ 29"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1944-03",
+      "periodEnd": "1945",
+      "dateLabel": "1944–1945",
+      "title": "Liberation and displaced lives",
+      "summary": "A survivor’s account places liberation by the Red Army in March 1944, followed by movement through Poland, Vienna, Germany, and other destinations. Other survivors returned to Podwołoczyska, while many began rebuilding elsewhere.",
+      "recordIds": [
+        "event_candidate_181f4dc04f5b6be86e915eca",
+        "event_candidate_d673f7e8c32f228f688027d5",
+        "event_candidate_fcfae31f50ac3cc4076d96d6"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_181f4dc04f5b6be86e915eca",
+          "kind": "event",
+          "type": "LIBERATION",
+          "title": "Liberation by the Red Army",
+          "summary": "The narrator and his father remained hidden until Red Army liberation in March 1944.",
+          "dateStart": "1944-03",
+          "dateEnd": "",
+          "scanIndex": 196,
+          "printedPage": null,
+          "passageId": "passage_73ef3c5d01ca902a9ba350b2",
+          "quote": "ע ד לשחרו ר ע״ י הצב א האדו ם במר ס 1944"
+        },
+        {
+          "recordId": "event_candidate_d673f7e8c32f228f688027d5",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Return west to Poland",
+          "summary": "The narrator and others returned west to Poland as repatriates.",
+          "dateStart": "1946",
+          "dateEnd": "1946",
+          "scanIndex": 42,
+          "printedPage": null,
+          "passageId": "passage_092f5d756ddb79e4b813f220",
+          "quote": "ב־ 1946 חזרנ ו כרפטריאנטי ם מערב ה לפולין"
+        },
+        {
+          "recordId": "event_candidate_fcfae31f50ac3cc4076d96d6",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Return to Vienna",
+          "summary": "The unnamed narrator returned to Vienna in 1945.",
+          "dateStart": "1945",
+          "dateEnd": "",
+          "scanIndex": 155,
+          "printedPage": null,
+          "passageId": "passage_92ff486154b0875830e41789",
+          "quote": "בשנ ת 1945 חזרת י לוינה"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1966",
+      "periodEnd": "1966",
+      "dateLabel": "January–February 1966",
+      "title": "The Tarnopol trial",
+      "summary": "The Stuttgart trial concerning the murder of Eastern Galician Jews heard testimony from 128 witnesses. The memorial-book account records Herman Miller’s admission of his crime at a court hearing.",
+      "recordIds": [
+        "event_candidate_b652c9f6066a8a10d12c3ad4",
+        "mention_b8aed92000aba17388c4ab53",
+        "event_candidate_117c04cecc03228b37c7b7f6"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_b652c9f6066a8a10d12c3ad4",
+          "kind": "event",
+          "type": "IMPRISONMENT",
+          "title": "Tarnopol trial in Stuttgart",
+          "summary": "A trial in Stuttgart in January and February 1966 proved the extermination of Eastern Galician Jews.",
+          "dateStart": "1966-01",
+          "dateEnd": "1966-02",
+          "scanIndex": 97,
+          "printedPage": null,
+          "passageId": "passage_e5bfdbfb4544c263c8dc1435",
+          "quote": "במשפ ט טרנופול , שהתקיי ם בחדשי ם ינוא ר ופברוא ר 1966 בשטוטגר ט"
+        },
+        {
+          "recordId": "mention_b8aed92000aba17388c4ab53",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Tarnopol trial",
+          "summary": "Trial of defendants accused of murdering Tarnopol Jews; 128 witnesses testified.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 98,
+          "printedPage": null,
+          "passageId": "passage_80a34346191de2d8c279e914",
+          "quote": "במשפ ט הטרנופול י"
+        },
+        {
+          "recordId": "event_candidate_117c04cecc03228b37c7b7f6",
+          "kind": "event",
+          "type": "IMPRISONMENT",
+          "title": "Herman Miller admits his crime",
+          "summary": "Herman Miller admitted his crime during a court hearing on February 2, 1966.",
+          "dateStart": "1966-02-02",
+          "dateEnd": "1966-02-02",
+          "scanIndex": 96,
+          "printedPage": null,
+          "passageId": "passage_ddf103fd40b303417ce6d4bd",
+          "quote": "כ ך הוד ה מפק ד הגסטפ ו הרמ ן מיל ר בפשע ו"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "1982",
+      "periodEnd": "1982",
+      "dateLabel": "1982",
+      "title": "Public remembrance",
+      "summary": "A poem remembering Podwołoczyska was published in the Algemeyner Journal. Together with the memorial book’s survivor testimonies, this publication represents the continuing effort to preserve the destroyed community in public memory.",
+      "recordIds": [
+        "mention_8ca1043e9d06cf9ebf7ba769",
+        "mention_902261e4cab88dc6ae51f4bc"
+      ],
+      "records": [
+        {
+          "recordId": "mention_902261e4cab88dc6ae51f4bc",
+          "kind": "mention",
+          "type": "WORK",
+          "title": "Sefer Podwoloczyska",
+          "summary": "Memorial book collecting testimonies from town survivors.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 13,
+          "printedPage": null,
+          "passageId": "passage_b6c21584cc2ad816cb52c6bc",
+          "quote": "ספ ר פודוולוצ׳יסקה"
+        }
+      ],
+      "position": 10
+    }
+  ]
+}

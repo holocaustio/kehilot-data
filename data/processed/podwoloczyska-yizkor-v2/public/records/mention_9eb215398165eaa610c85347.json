@@ -1,0 +1,105 @@
+{
+  "id": "mention_9eb215398165eaa610c85347",
+  "type": "Institution",
+  "title": "Christian Church near the synagogue",
+  "summary": "Christian church said to be as old as the nearby synagogue.",
+  "originalName": "כנסיה נוצרית",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 26,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "church",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_0a48270de4de2723ddf4a3f3",
+      "pageId": "page_nybc313937_0026",
+      "scanIndex": 26,
+      "leafNumber": 25,
+      "printedPage": null,
+      "passageCharStart": 770,
+      "passageCharEnd": 791,
+      "normalizedPassageCharStart": 770,
+      "normalizedPassageCharEnd": 791,
+      "pageCharStart": 2003,
+      "pageCharEnd": 2024,
+      "quote": "נמצא ה כנסי ה נוצרי ת",
+      "normalizedQuote": "נמצא ה כנסי ה נוצרי ת",
+      "modelQuote": "נמצאה כנסיה נוצרית",
+      "bbox": {
+        "left": 1735,
+        "top": 3477,
+        "right": 2393,
+        "bottom": 3525
+      },
+      "scanUrl": "https://archive.org/details/nybc313937/page/n25/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313937/nybc313937.pdf",
+      "passageChecksum": "e99e3748398d9588ceb47b57f3c841973480ebd754c7eb16e3ca44e84abcb10d",
+      "normalizedPassageChecksum": "916a0c59c18d378ad41716625c2992a83138ce0c93e5a2bf93fce859b9fb10ee",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_5e57870086723d77ab3c8df5",
+      "predicate": "Near",
+      "subjectTitle": "Volochiska Wooden Synagogue",
+      "objectTitle": "Christian Church near the synagogue",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_0a48270de4de2723ddf4a3f3",
+        "pageId": "page_nybc313937_0026",
+        "scanIndex": 26,
+        "leafNumber": 25,
+        "printedPage": null,
+        "passageCharStart": 750,
+        "passageCharEnd": 791,
+        "normalizedPassageCharStart": 750,
+        "normalizedPassageCharEnd": 791,
+        "pageCharStart": 1983,
+        "pageCharEnd": 2024,
+        "quote": "שבקרב ת בי ת הכנס ת נמצא ה כנסי ה נוצרי ת",
+        "normalizedQuote": "שבקרב ת בי ת הכנס ת נמצא ה כנסי ה נוצרי ת",
+        "modelQuote": "שבקרבת בית הכנסת נמצאה כנסיה נוצרית",
+        "bbox": {
+          "left": 1735,
+          "top": 3475,
+          "right": 3055,
+          "bottom": 3537
+        },
+        "scanUrl": "https://archive.org/details/nybc313937/page/n25/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313937/nybc313937.pdf",
+        "passageChecksum": "e99e3748398d9588ceb47b57f3c841973480ebd754c7eb16e3ca44e84abcb10d",
+        "normalizedPassageChecksum": "916a0c59c18d378ad41716625c2992a83138ce0c93e5a2bf93fce859b9fb10ee",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_6b585a09692351337984c661",
+      "type": "Institution",
+      "title": "Volochiska Wooden Synagogue",
+      "relation": "Near"
+    },
+    {
+      "id": "mention_c94ad0d7ee9a6bd7d937afcc",
+      "type": "Place",
+      "title": "Zbruch River",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_6b585a09692351337984c661",
+      "type": "Institution",
+      "title": "Volochiska Wooden Synagogue",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

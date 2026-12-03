@@ -1,0 +1,107 @@
+{
+  "id": "mention_b421a5c5ac1e2dcc884dd204",
+  "type": "Person",
+  "title": "Shlomo",
+  "summary": "A man taken with a group of men and later reported shot.",
+  "originalName": "שלמה",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 130,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "individual",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_b10e01d245940fbf89b6b576",
+      "pageId": "page_nybc313937_0130",
+      "scanIndex": 130,
+      "leafNumber": 129,
+      "printedPage": null,
+      "passageCharStart": 236,
+      "passageCharEnd": 240,
+      "normalizedPassageCharStart": 236,
+      "normalizedPassageCharEnd": 240,
+      "pageCharStart": 1635,
+      "pageCharEnd": 1639,
+      "quote": "שלמה",
+      "normalizedQuote": "שלמה",
+      "modelQuote": "שלמה",
+      "bbox": {
+        "left": 801,
+        "top": 2837,
+        "right": 987,
+        "bottom": 2899
+      },
+      "scanUrl": "https://archive.org/details/nybc313937/page/n129/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313937/nybc313937.pdf",
+      "passageChecksum": "1dbe98548bafdb8c724344c4cce7f105f4fbe4cc750fef6212888f6a172f9e76",
+      "normalizedPassageChecksum": "3fd288388b24bd6f947f87538885125a9b241f9e3e0e3988096ca32cc9194ec8",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_6ff8ca7de4278a3cc3422abb",
+      "type": "Murder",
+      "title": "Shooting of the men’s group",
+      "summary": "A German patrol separated men and women; the narrator says the entire group of men was shot.",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The narrator reports the group was shot but is unsure whether Yenko died with them.",
+      "evidence": {
+        "passageId": "passage_b10e01d245940fbf89b6b576",
+        "pageId": "page_nybc313937_0130",
+        "scanIndex": 130,
+        "leafNumber": 129,
+        "printedPage": null,
+        "passageCharStart": 719,
+        "passageCharEnd": 735,
+        "normalizedPassageCharStart": 719,
+        "normalizedPassageCharEnd": 735,
+        "pageCharStart": 2118,
+        "pageCharEnd": 2134,
+        "quote": "יר ו בכ ל\nהקבוצה",
+        "normalizedQuote": "יר ו בכ ל\nהקבוצה",
+        "modelQuote": "ירו בכל\nהקבוצה",
+        "bbox": {
+          "left": 543,
+          "top": 3421,
+          "right": 3047,
+          "bottom": 3591
+        },
+        "scanUrl": "https://archive.org/details/nybc313937/page/n129/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313937/nybc313937.pdf",
+        "passageChecksum": "1dbe98548bafdb8c724344c4cce7f105f4fbe4cc750fef6212888f6a172f9e76",
+        "normalizedPassageChecksum": "3fd288388b24bd6f947f87538885125a9b241f9e3e0e3988096ca32cc9194ec8",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_6ff8ca7de4278a3cc3422abb",
+      "type": "Event",
+      "title": "Shooting of the men’s group",
+      "relation": "Participated In",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_8569ab1ffb803385c5de09e9",
+      "type": "Person",
+      "title": "Neiko",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_5dbc16e327d8c812056a3617",
+      "type": "Person",
+      "title": "Yenko",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

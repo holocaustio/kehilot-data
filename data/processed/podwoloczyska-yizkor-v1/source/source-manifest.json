@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-03T10:32:25.927Z",
+  "community": {
+    "id": "community_podwoloczyska",
+    "displayName": "podwoloczyska",
+    "canonicalName": "podwoloczyska",
+    "country": "Ukraine"
+  },
+  "book": {
+    "id": "book_nybc313937",
+    "communityId": "community_podwoloczyska",
+    "internetArchiveId": "nybc313937",
+    "title": "Sefer Podṿolots'isḳah ṿeha-sevivah",
+    "alternateTitle": null,
+    "authors": [
+      "Ahuvyah, Avraham",
+      "Irgun yotsʼe Podṿolots'isḳah be-Yiśraʼel"
+    ],
+    "publication": "Ḥefah : Irgun yotsʼe Podṿolots'isḳah be-Yiśraʼel",
+    "language": "he",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc313937",
+    "pdfUrl": "https://archive.org/download/nybc313937/nybc313937.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "03069b478f8404d0935cf25a20761895cf1c30fa13f3f96321a91d46e1dc3ccd",
+      "djvuXml": "86b50edda362d75de8d4545f5218ffc8c3a7b82e701e55ac46b2c9e40bbcdb03",
+      "scandataXml": "4fde414b8b2cb32542cf400d8a3c3e1782e91dff0c87c824d28a9c5108bedaa7",
+      "pdf": "c116e7bc55428f14f1441489f8f56af1cc3a970e021232633a46fda3c9b3abf7"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 218,
+    "pagesWithText": 202,
+    "passages": 383,
+    "words": 108021,
+    "normalizationEdits": 105937,
+    "joinedFragments": 101999,
+    "softLineBreaks": 3938
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}
