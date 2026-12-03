@@ -1,0 +1,123 @@
+{
+  "id": "mention_23d1b50afe534f89b6d7189d",
+  "type": "Place",
+  "title": "Jewish Hospital",
+  "summary": "The account describes the deportation of patients from this hospital.",
+  "originalName": "בית החולים היהודי",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 660,
+  "printedPage": "648",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "hospital building",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_7952b65c1d639c5aff5f31db",
+      "pageId": "page_nybc313850_0660",
+      "scanIndex": 660,
+      "leafNumber": 659,
+      "printedPage": "648",
+      "passageCharStart": 717,
+      "passageCharEnd": 740,
+      "normalizedPassageCharStart": 717,
+      "normalizedPassageCharEnd": 740,
+      "pageCharStart": 717,
+      "pageCharEnd": 740,
+      "quote": "גירו ש ש ל בי ת החולי ם",
+      "normalizedQuote": "גירו ש ש ל בי ת החולי ם",
+      "modelQuote": "גירוש של בית החולים",
+      "bbox": {
+        "left": 757,
+        "top": 2760,
+        "right": 2307,
+        "bottom": 2854
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n659/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "2886c796b78844f1ca8ee6e3a12c28ec47e36c10a5864875105673c3aa30a427",
+      "normalizedPassageChecksum": "b13517faab2f09ce86017f0086167d1d120c84ce047f1ce4cdab4ffb5c1d9763",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_1d42b866b098984ba9ccce02",
+      "type": "Deportation",
+      "title": "Deportation from the Jewish Hospital",
+      "summary": "Patients were removed from the Jewish hospital and loaded onto trucks.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_7952b65c1d639c5aff5f31db",
+        "pageId": "page_nybc313850_0660",
+        "scanIndex": 660,
+        "leafNumber": 659,
+        "printedPage": "648",
+        "passageCharStart": 186,
+        "passageCharEnd": 224,
+        "normalizedPassageCharStart": 186,
+        "normalizedPassageCharEnd": 224,
+        "pageCharStart": 186,
+        "pageCharEnd": 224,
+        "quote": "א ת החולי ם הוציא ו ביח ד\nעם המזרוני ם",
+        "normalizedQuote": "א ת החולי ם הוציא ו ביח ד\nעם המזרוני ם",
+        "modelQuote": "את החולים הוציאו ביחד עם המזרונים",
+        "bbox": {
+          "left": 577,
+          "top": 1186,
+          "right": 3179,
+          "bottom": 1414
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n659/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "2886c796b78844f1ca8ee6e3a12c28ec47e36c10a5864875105673c3aa30a427",
+        "normalizedPassageChecksum": "b13517faab2f09ce86017f0086167d1d120c84ce047f1ce4cdab4ffb5c1d9763",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_1d42b866b098984ba9ccce02",
+      "type": "Event",
+      "title": "Deportation from the Jewish Hospital",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_0b60fddc3d41b0320ce0746a",
+      "type": "Person",
+      "title": "Hans Biebow",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_d12ac90a62f5f3aa6d081e74",
+      "type": "Person",
+      "title": "Chaim Zandenberg",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_ed31ad183b6346052a6324f0",
+      "type": "Person",
+      "title": "Hirsch Janowski",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_f4be76ed30b33658105c8dde",
+      "type": "Person",
+      "title": "Dr. Elishberg",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_c136a199f3a134e376229829",
+      "type": "Person",
+      "title": "Aliza Neuman",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

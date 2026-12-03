@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-03T10:32:28.269Z",
+  "community": {
+    "id": "community_lask",
+    "displayName": "lask",
+    "canonicalName": "lask",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313850",
+    "communityId": "community_lask",
+    "internetArchiveId": "nybc313850",
+    "title": "Lasḳ : sefer zikaron le-ʻir ṿa-em be-Yisŕaʼel, be-erets Polin, she-ḳehiltah ṿe-alafim rabim mi-yehudeyah hukḥadu ṿe-hushmedu ʻal-yede ha-Natsim ha-meratsḥim bi-shenot 1940-1945",
+    "alternateTitle": null,
+    "authors": [
+      "Tsurnamal, Zeev,editor"
+    ],
+    "publication": "Tel-Aviv : Ṿaʻadat ha-maʻarekhet shel ha-sefer she-le-yad irgun yotsʼe Lasḳ be-Yisŕaʼel",
+    "language": "he-yi",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc313850",
+    "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "81904f639503568f34dcbd4d2dc9c56d2d9a552b45c64c3b7d518b398f656c3a",
+      "djvuXml": "cbde764621b623fdff6b16013a34a554803d0f1c9d54a3fc40775c1913040d2c",
+      "scandataXml": "cf3532b68741a2806b106e6542274ea5bfae685dd4c080d3ac891fc0cf5e53a1",
+      "pdf": "512b73bd71308ae14142dc6ebd2d07e00d07903d178b434eea384ac08f24fa02"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 918,
+    "pagesWithText": 901,
+    "passages": 1184,
+    "words": 171634,
+    "normalizationEdits": 163767,
+    "joinedFragments": 147928,
+    "softLineBreaks": 15839
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

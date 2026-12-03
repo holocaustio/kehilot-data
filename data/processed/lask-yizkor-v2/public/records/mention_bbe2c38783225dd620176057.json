@@ -1,0 +1,127 @@
+{
+  "id": "mention_bbe2c38783225dd620176057",
+  "type": "Business",
+  "title": "Jewish Weaving Factory",
+  "summary": "A Jewish weaving factory established with JDC assistance in 1937.",
+  "originalName": "די יידישע לוין וועבעריי",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 300,
+  "printedPage": "288",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "weaving factory",
+  "uncertaintyNote": "The OCR wording around the factory name is unclear.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d49d3deb7f82c99a90e0f8ba",
+      "pageId": "page_nybc313850_0300",
+      "scanIndex": 300,
+      "leafNumber": 299,
+      "printedPage": "288",
+      "passageCharStart": 539,
+      "passageCharEnd": 566,
+      "normalizedPassageCharStart": 539,
+      "normalizedPassageCharEnd": 566,
+      "pageCharStart": 539,
+      "pageCharEnd": 566,
+      "quote": "ד י יידיש ע לוי ן וועבערי י",
+      "normalizedQuote": "ד י יידיש ע לוי ן וועבערי י",
+      "modelQuote": "די יידישע לוין וועבעריי",
+      "bbox": {
+        "left": 641,
+        "top": 4725,
+        "right": 2349,
+        "bottom": 4823
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n299/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "1adfd91db779a63dcf03c46b6c5a5fbbce84807abc2dece24d727cea5e7f2597",
+      "normalizedPassageChecksum": "dcc3100fb945e398f9423b46618d50152d8f01c51e14c299624371c7595ffe4f",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_fffed9d836c9a6518cb1696c",
+      "type": "Business Opening",
+      "title": "Opening of the Jewish weaving factory",
+      "summary": "A Jewish weaving factory established with JDC assistance opened in 1937.",
+      "dateStart": "1937",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The caption identifies an opening ceremony and gives 1937.",
+      "evidence": {
+        "passageId": "passage_d49d3deb7f82c99a90e0f8ba",
+        "pageId": "page_nybc313850_0300",
+        "scanIndex": 300,
+        "leafNumber": 299,
+        "printedPage": "288",
+        "passageCharStart": 521,
+        "passageCharEnd": 566,
+        "normalizedPassageCharStart": 521,
+        "normalizedPassageCharEnd": 566,
+        "pageCharStart": 521,
+        "pageCharEnd": 566,
+        "quote": "די ערעפנונ ג פו ן ד י יידיש ע לוי ן וועבערי י",
+        "normalizedQuote": "די ערעפנונ ג פו ן ד י יידיש ע לוי ן וועבערי י",
+        "modelQuote": "די ערעפנונג פון די יידישע לוין וועבעריי",
+        "bbox": {
+          "left": 641,
+          "top": 4725,
+          "right": 3123,
+          "bottom": 4823
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n299/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "1adfd91db779a63dcf03c46b6c5a5fbbce84807abc2dece24d727cea5e7f2597",
+        "normalizedPassageChecksum": "dcc3100fb945e398f9423b46618d50152d8f01c51e14c299624371c7595ffe4f",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_390c0e77616735e2208d7f79",
+      "type": "Organization",
+      "title": "JDC",
+      "relation": "Assisted By"
+    },
+    {
+      "id": "event_candidate_fffed9d836c9a6518cb1696c",
+      "type": "Event",
+      "title": "Opening of the Jewish weaving factory",
+      "relation": "Participated In",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_c9a93d2bd03658477ab7d963",
+      "type": "Person",
+      "title": "Moshe Lifmanovitch",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_7afd19f4466298eda6041b83",
+      "type": "Person",
+      "title": "Meir Berkenwald",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2b1ddecc5073704fbeffcc12",
+      "type": "Place",
+      "title": "Lask",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_390c0e77616735e2208d7f79",
+      "type": "Organization",
+      "title": "JDC",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

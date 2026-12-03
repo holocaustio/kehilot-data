@@ -1,0 +1,100 @@
+{
+  "id": "mention_c4ecbf6073c08239a2cab9e0",
+  "type": "Place",
+  "title": "Labor camp near Shepatovka",
+  "summary": "A labor camp to which ordinary soldiers were sent.",
+  "originalName": "ארבעטם לאגער",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 570,
+  "printedPage": "558",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "labor camp",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_7773a7913dd58eac49d5c8dd",
+      "pageId": "page_nybc313850_0570",
+      "scanIndex": 570,
+      "leafNumber": 569,
+      "printedPage": "558",
+      "passageCharStart": 446,
+      "passageCharEnd": 461,
+      "normalizedPassageCharStart": 446,
+      "normalizedPassageCharEnd": 461,
+      "pageCharStart": 446,
+      "pageCharEnd": 461,
+      "quote": "אארבעט ם לאגע ר",
+      "normalizedQuote": "אארבעט ם לאגע ר",
+      "modelQuote": "אארבעטם לאגער",
+      "bbox": {
+        "left": 1664,
+        "top": 1984,
+        "right": 2684,
+        "bottom": 2076
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n569/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "4f5b6d66b1a1eaefd5067ea9800065f53f19ea268121dfc1a1115798a483e0c6",
+      "normalizedPassageChecksum": "3eb7894fb678fea325156ed83855c4c5102cbe8ebce301ef12d4a6d00b78d444",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_816da2c2e2f479246566f625",
+      "predicate": "Sent To",
+      "subjectTitle": "Shmuel Friedman",
+      "objectTitle": "Labor camp near Shepatovka",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The text states he was sent to a labor camp, not explicitly that he was imprisoned there.",
+      "evidence": {
+        "passageId": "passage_7773a7913dd58eac49d5c8dd",
+        "pageId": "page_nybc313850_0570",
+        "scanIndex": 570,
+        "leafNumber": 569,
+        "printedPage": "558",
+        "passageCharStart": 423,
+        "passageCharEnd": 461,
+        "normalizedPassageCharStart": 423,
+        "normalizedPassageCharEnd": 461,
+        "pageCharStart": 423,
+        "pageCharEnd": 461,
+        "quote": "אפגעשיק ט\nגעווארן אי ן אארבעט ם לאגע ר",
+        "normalizedQuote": "אפגעשיק ט\nגעווארן אי ן אארבעט ם לאגע ר",
+        "modelQuote": "אפגעשיקט געווארן אין אארבעטם לאגער",
+        "bbox": {
+          "left": 728,
+          "top": 1838,
+          "right": 2916,
+          "bottom": 2076
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n569/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "4f5b6d66b1a1eaefd5067ea9800065f53f19ea268121dfc1a1115798a483e0c6",
+        "normalizedPassageChecksum": "3eb7894fb678fea325156ed83855c4c5102cbe8ebce301ef12d4a6d00b78d444",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_65a36f556c729f8c22966a7f",
+      "type": "Person",
+      "title": "Shmuel Friedman",
+      "relation": "Sent To"
+    },
+    {
+      "id": "mention_3d62f10fed1dc1bbfc1bac4c",
+      "type": "Place",
+      "title": "Shepatovka",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

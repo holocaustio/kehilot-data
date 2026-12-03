@@ -1,0 +1,1622 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-03T11:07:58.477Z",
+  "community": {
+    "id": "community_lask",
+    "displayName": "lask",
+    "canonicalName": "lask",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313850",
+    "title": "Lasḳ : sefer zikaron le-ʻir ṿa-em be-Yisŕaʼel, be-erets Polin, she-ḳehiltah ṿe-alafim rabim mi-yehudeyah hukḥadu ṿe-hushmedu ʻal-yede ha-Natsim ha-meratsḥim bi-shenot 1940-1945"
+  },
+  "source": {
+    "selectedVersion": "lask-yizkor-v2",
+    "graphPath": "data/processed/lask-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "a0f0962d797741591071beef187473c2257fb59359f19fb762ab55dfb5c064e2",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Jewish Łask through its memorial book",
+    "summary": "Jewish Łask was a longstanding community in Poland, sustained by religious institutions, schools, families, trades, welfare organizations, cultural life, and political movements (mention_542ecf4e0339aca07c211c25; mention_75c8ff9259a3f2cd90af4c54; mention_5a9ac98ce11212ead4cf3c64). The memorial book follows this community from everyday life and communal debate through German occupation, ghettoization, deportation, and murder, while preserving accounts of escape, rescue, survival, and liberation (event_candidate_1e472924780065ab722200c5; event_candidate_591950bb162c96d14c441352; event_candidate_74a72103342810a179a93c1f). It also records how survivors rebuilt relationships, aided one another, migrated, and created memorials and associations after the war (event_candidate_ffc7b9caab1c796027af84a2; event_candidate_c89908b287fb570a67c802db; mention_4f1ac9aaefe8c3675690fc5c). These paths help newcomers read Łask not only as a site of destruction, but as a community with institutions, choices, relationships, work, faith, and a continuing memory."
+  },
+  "paths": [
+    {
+      "id": "path-community-life",
+      "theme": "COMMUNITY_LIFE",
+      "title": "What kind of community was Jewish Łask?",
+      "description": "This path introduces Łask as a lived community: a place of worship, learning, family life, mutual aid, commerce, and public responsibility. By the end, readers will understand the social structures that made communal life possible before the Holocaust.",
+      "question": "How did Jewish residents of Łask organize everyday life and support one another?",
+      "steps": [
+        {
+          "title": "A community with deep roots",
+          "summary": "The memorial book presents Łask as an old Jewish community and preserves traces of its history in Christian community registers. It also remembers a study house established by Jews with the count’s permission, showing how communal institutions developed within the town’s broader civic setting.",
+          "recordIds": [
+            "mention_542ecf4e0339aca07c211c25",
+            "mention_e598a45ffc5b72779cf7add1",
+            "mention_39e3524fd2f49f2a3749c63e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_542ecf4e0339aca07c211c25",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Lask",
+              "summary": "Jewish community discussed in the passage.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 143,
+              "printedPage": "131",
+              "passageId": "passage_64f8e7f2267afad7ed92cbef",
+              "quote": "לאסק אינ ה קהיל ה עתיק ה"
+            },
+            {
+              "recordId": "mention_e598a45ffc5b72779cf7add1",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Christian community registers of Lask",
+              "summary": "The remaining written record of the Jewish community included brief traces in these registers.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 144,
+              "printedPage": "132",
+              "passageId": "passage_368ba7e452aefeaadf4f1471",
+              "quote": "בפנקס י הקהיל ה הנוצרי ת ש ל לאסק"
+            },
+            {
+              "recordId": "mention_39e3524fd2f49f2a3749c63e",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Study house of Lask",
+              "summary": "A study house established by the Jews with the count's permission.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 144,
+              "printedPage": "132",
+              "passageId": "passage_368ba7e452aefeaadf4f1471",
+              "quote": "הקימ ו היהודי ם לעצמם בי ת מדר ש"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Religious places and practice",
+          "summary": "Łask had a Great Synagogue, a large Beit Midrash, a mikveh, and other study and prayer spaces. Testimonies describe cheder education, regular prayer, Torah study, and the centrality of Torah scrolls and holiday practice.",
+          "recordIds": [
+            "mention_744b3ecf99e0bcb9263dec03",
+            "mention_2198e96e16f61a9532e79ada",
+            "mention_3d7c24f3e3357706d375b311",
+            "mention_d6caf01b336dde027d462b57"
+          ],
+          "records": [
+            {
+              "recordId": "mention_744b3ecf99e0bcb9263dec03",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "The town’s principal religious institution, renovated in the 1920s.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 61,
+              "printedPage": "49",
+              "passageId": "passage_581fb9e4e567cda3365d3263",
+              "quote": "ד י \"גרויס ע שול\""
+            },
+            {
+              "recordId": "mention_2198e96e16f61a9532e79ada",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Beit Midrash",
+              "summary": "A large study hall in the town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 119,
+              "printedPage": "107",
+              "passageId": "passage_14232c761fb33dee865fb544",
+              "quote": "אגרוי ם בי ת מדרש"
+            },
+            {
+              "recordId": "mention_3d7c24f3e3357706d375b311",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Synagogue",
+              "summary": "The mikveh was described as being behind the synagogue.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 91,
+              "printedPage": "79",
+              "passageId": "passage_8661c59410e0440a5a9c65bf",
+              "quote": "הינטער דע ר שול"
+            },
+            {
+              "recordId": "mention_d6caf01b336dde027d462b57",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Cheder",
+              "summary": "A religious school where children learned prayers and Torah.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 56,
+              "printedPage": "44",
+              "passageId": "passage_1dd4d5db07c9a8b0d53371b8",
+              "quote": "אי ן חד ר אריין"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Mutual aid as communal work",
+          "summary": "The Gmilut Hasadim Fund was established to assist families and others in Łask, and a later account records its officers and activity reports. The book also recalls residents caring for poor visitors and prisoners, making charity part of the community’s public life.",
+          "recordIds": [
+            "event_candidate_22e480556f89d861cd24e990",
+            "event_candidate_863786f3b6897ca537508507",
+            "mention_e60c47fdd35b802ba3690b15",
+            "mention_3c69d96bbb8512743af8ee97"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_22e480556f89d861cd24e990",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Formation of the Gmilut Hasadim Fund",
+              "summary": "A group formed the charity fund on May 10, 1927.",
+              "dateStart": "1927-05-10",
+              "dateEnd": "",
+              "scanIndex": 294,
+              "printedPage": "282",
+              "passageId": "passage_b509c83b0b25e97aef18b43e",
+              "quote": "אין 10 מא י 1927 או ן געשאפ ן ד י ג מי ל ות-חסד י ם קאסא"
+            },
+            {
+              "recordId": "mention_e60c47fdd35b802ba3690b15",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Gmilut Hasadim Fund",
+              "summary": "Charity fund established in 1927 to assist families and others in town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 294,
+              "printedPage": "282",
+              "passageId": "passage_b509c83b0b25e97aef18b43e",
+              "quote": "געשאפ ן ד י ג מי ל ות-חסד י ם קאסא"
+            },
+            {
+              "recordId": "mention_3c69d96bbb8512743af8ee97",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Lask",
+              "summary": "Jewish community whose residents cared for poor visitors and prisoners.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 75,
+              "printedPage": "63",
+              "passageId": "passage_76382933ffd3e4d0548eeb9e",
+              "quote": "לאסקע ר תפיס ה"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Work, trade, and household livelihoods",
+          "summary": "The book recalls grain merchants, soda and textile factories, a cooperative weaving enterprise, a flour mill, a sawmill, and an oil industry. These accounts show a community whose families depended on varied forms of commerce, manufacturing, and skilled work.",
+          "recordIds": [
+            "mention_357c489d6c4e1b347720e3bf",
+            "mention_5948c146b9996ea0ebbc9d97",
+            "mention_da53ec5d614f0d8866cc2b90",
+            "mention_2fb76aacb20c9db4e415aa5e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_357c489d6c4e1b347720e3bf",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Grain trade",
+              "summary": "Zeligel is described as a grain merchant throughout his life.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 194,
+              "printedPage": "182",
+              "passageId": "passage_cb7b6f05660b81ede7382d48",
+              "quote": "סוח ר תבואו ת הי ה"
+            },
+            {
+              "recordId": "mention_5948c146b9996ea0ebbc9d97",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Soda Factory",
+              "summary": "Factory owned in partnership by Shalom Brezinski and his brother Chaim Wolf.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 196,
+              "printedPage": "184",
+              "passageId": "passage_d21e4f0447069d1bbe6023c6",
+              "quote": "בעל \"־הסוד ה פאבריק \""
+            },
+            {
+              "recordId": "mention_da53ec5d614f0d8866cc2b90",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Lask weaving factory",
+              "summary": "Cooperative weaving factory that supported dozens of local families.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 278,
+              "printedPage": "266",
+              "passageId": "passage_85d8091d6269a160d8d4a21c",
+              "quote": "הוקם מפעל-א ר יגה-מ א ור ג ן"
+            },
+            {
+              "recordId": "mention_2fb76aacb20c9db4e415aa5e",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Kantorowicz and Partners Flour Mill",
+              "summary": "Flour mill listed among the city's industries.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 277,
+              "printedPage": "265",
+              "passageId": "passage_812508afdf0cbd77bd5ec7b8",
+              "quote": "טחנ ת הקמ ח ש ל קנטו -"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-belief-education-public-life",
+      "theme": "EDUCATION_CULTURE",
+      "title": "How did Łaskers debate the future?",
+      "description": "This path explores the relationship between religious learning, modern education, culture, Zionism, youth movements, and communal leadership. Readers will see that Łask was not politically or culturally uniform: its residents built institutions and argued about the community’s future.",
+      "question": "What ideas, movements, and cultural activities shaped public life in Łask?",
+      "steps": [
+        {
+          "title": "Education across religious settings",
+          "summary": "Children learned prayers and Torah in cheders, while the Beit Midrash served as a place of study and communal activity. Yesodei Torah and Talmud Torah was founded in 1918, and a permanent cheder building received its foundation stone in 1928.",
+          "recordIds": [
+            "mention_d6caf01b336dde027d462b57",
+            "event_candidate_5e55d266b2ed204bca830ffd",
+            "event_candidate_9ab2dc631c6576c420c09910"
+          ],
+          "records": [
+            {
+              "recordId": "mention_d6caf01b336dde027d462b57",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Cheder",
+              "summary": "A religious school where children learned prayers and Torah.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 56,
+              "printedPage": "44",
+              "passageId": "passage_1dd4d5db07c9a8b0d53371b8",
+              "quote": "אי ן חד ר אריין"
+            },
+            {
+              "recordId": "event_candidate_5e55d266b2ed204bca830ffd",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Yesodei Torah and Talmud Torah",
+              "summary": "A school named Yesodei Torah and Talmud Torah was founded in 1918.",
+              "dateStart": "1918",
+              "dateEnd": "",
+              "scanIndex": 374,
+              "printedPage": "362",
+              "passageId": "passage_fd646778aa45d263b48e6713",
+              "quote": "אי ן יא ר 1918 געגרינדע ט אחד ד \"יםודי תור ה ותלמו ד תורה**"
+            },
+            {
+              "recordId": "event_candidate_9ab2dc631c6576c420c09910",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Foundation stone laid for the cheder building",
+              "summary": "The foundation stone for a permanent cheder building was laid in a ceremony in 1928.",
+              "dateStart": "1928",
+              "dateEnd": "1928",
+              "scanIndex": 181,
+              "printedPage": "169",
+              "passageId": "passage_4e027aa2659a3a5c90167e51",
+              "quote": "בשנ ת 1928 הונח ה אב ן היסו ד לבני ן קבוע ש ל החדר"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Zionist organizing and political choice",
+          "summary": "Young men gathered in 1911 around ideas associated with Jewish national renewal, and a Zionist delegate from the district was chosen for the 1909 congress in Hamburg. In Łask, Zionist associations, Mizrachi, Agudat Israel, and other political currents participated in communal life.",
+          "recordIds": [
+            "event_candidate_94a9198bffde921169a47f3b",
+            "event_candidate_ba59b4c69b27e6efe24fcc02",
+            "mention_81024c8903290eade3538029",
+            "mention_2b441d69b4ae009b3968e8d3"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_94a9198bffde921169a47f3b",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Formation of a young Zionist group",
+              "summary": "Shalom Brzezinski gathered young men at an attic meeting in 1911.",
+              "dateStart": "1911",
+              "dateEnd": "",
+              "scanIndex": 308,
+              "printedPage": "296",
+              "passageId": "passage_2036f1d241969c378a61992a",
+              "quote": "שלו ם ברזזינסקי , שאס ף מני ן בחורים בכי * תמו ז בשנ ת 1911"
+            },
+            {
+              "recordId": "event_candidate_ba59b4c69b27e6efe24fcc02",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Election of a Zionist Congress delegate",
+              "summary": "A delegate from the district was chosen for the 1909 congress in Hamburg.",
+              "dateStart": "1909",
+              "dateEnd": "1909",
+              "scanIndex": 310,
+              "printedPage": "298",
+              "passageId": "passage_3d8515e4e69b90b5840f8745",
+              "quote": "המחו ז זכה פע ם ג ם לבחו ר בצי ר לקונגר ס הציונ י בהמבור ג בשנ ת 1909 והצי ר חי ח ל א אח ר מאש ר ר\" ' צב י ברקובי ץ"
+            },
+            {
+              "recordId": "mention_81024c8903290eade3538029",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Association of Zionists",
+              "summary": "Named among political parties and social movements.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 7,
+              "printedPage": null,
+              "passageId": "passage_9c4a41afadbd75f5f7abea91",
+              "quote": "אגוד ת הציוני ם"
+            },
+            {
+              "recordId": "mention_2b441d69b4ae009b3968e8d3",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Agudat Israel",
+              "summary": "The organization undertook to establish a school in Lask.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 378,
+              "printedPage": "366",
+              "passageId": "passage_8e26618373eb9fd0cf87e2a7",
+              "quote": "די \"אגוד ת ישראל \""
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Youth movements and culture",
+          "summary": "Hashomer Hatzair was founded in Łask in 1924 and became one of several youth organizations active among local young people. Zionist association rooms also housed a Hashomer Hatzair nest and library, while dramatic performances and a mixed mandolin orchestra created shared cultural life.",
+          "recordIds": [
+            "event_candidate_9bbe15e825684fee0278ad26",
+            "mention_511d844c43f6f67c23143ddf",
+            "mention_0e0c962bbee278408232e21b",
+            "mention_d263a790f902d6091adf85f0"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_9bbe15e825684fee0278ad26",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Hashomer Hatzair in Lask",
+              "summary": "Hashomer Hatzair was founded in Lask in 1924.",
+              "dateStart": "1924",
+              "dateEnd": "",
+              "scanIndex": 337,
+              "printedPage": "325",
+              "passageId": "passage_f35464e5dcce3cfad6a287ff",
+              "quote": "בשנת 1924 נוסד ה גלאס ק תנוער-נוע ר החלוצי ת \"השומר הצעיר\""
+            },
+            {
+              "recordId": "mention_511d844c43f6f67c23143ddf",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hashomer Hatzair",
+              "summary": "One of three youth organizations active among Lask youth.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 550,
+              "printedPage": "538",
+              "passageId": "passage_e4d5d9e6e75fbfefe193a45d",
+              "quote": "השומ ר הצעי ר"
+            },
+            {
+              "recordId": "mention_0e0c962bbee278408232e21b",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Zionist Association",
+              "summary": "Association whose apartment contained the Hashomer Hatzair nest and library.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 337,
+              "printedPage": "325",
+              "passageId": "passage_f35464e5dcce3cfad6a287ff",
+              "quote": "דיר ת אגוד ת הציונים"
+            },
+            {
+              "recordId": "mention_d263a790f902d6091adf85f0",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Mixed mandolin orchestra",
+              "summary": "A mixed mandolin orchestra organized by Sheye Meir Brzezinski.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 357,
+              "printedPage": "345",
+              "passageId": "passage_2c8c8a99eba4ab37b4243701",
+              "quote": "געמישט ן מאנדעלי ן ארקעסטער"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Leadership and representation",
+          "summary": "Accounts name Abba Bialik, Moshe Lipmanovitch, and Zacharia Reichbart among those involved in community administration and leadership. The book also records elections and the formation of a community representative body, showing that communal authority was organized and contested.",
+          "recordIds": [
+            "mention_1902b1c7dd88f735f5851c6c",
+            "mention_c9a93d2bd03658477ab7d963",
+            "mention_0e19f8597944b55de565c130",
+            "event_candidate_34f6d504c8696bba47b013af"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1902b1c7dd88f735f5851c6c",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "The Jewish State",
+              "summary": "A work cited as inspiring the young men’s political idea.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 308,
+              "printedPage": "296",
+              "passageId": "passage_2036f1d241969c378a61992a",
+              "quote": "במדינ ת היהודים"
+            },
+            {
+              "recordId": "mention_c9a93d2bd03658477ab7d963",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Moshe Lipmanovich",
+              "summary": "Named as a young community collaborator.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 265,
+              "printedPage": "253",
+              "passageId": "passage_d9cb6c25ff0d3ef1f78aaee6",
+              "quote": "משה ליפמאנאוויט ש"
+            },
+            {
+              "recordId": "mention_0e19f8597944b55de565c130",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Zacharia Reichbart",
+              "summary": "Named as part of the leadership that took over the Lask community.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 320,
+              "printedPage": "308",
+              "passageId": "passage_9b2fa6e9d486e30715e9009d",
+              "quote": "זכריה רייכבאר ט"
+            },
+            {
+              "recordId": "event_candidate_34f6d504c8696bba47b013af",
+              "kind": "event",
+              "type": "COMMUNITY_ELECTION",
+              "title": "Election of Jewish community representatives",
+              "summary": "The Jewish community was elected by the entire Jewish population under German occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 27,
+              "printedPage": "19",
+              "passageId": "passage_be9e06bc223e959b18428255",
+              "quote": "אויסגעוועלט געוואר ן דור ך גאנצע ר יידישע ר בעפעלקער׳ ו נ ג"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-occupation-destruction",
+      "theme": "OCCUPATION_GHETTO",
+      "title": "How was Jewish Łask destroyed?",
+      "description": "This path follows the transformation of communal life under German rule: the seizure of institutions, forced concentration, exploitation, deportation, and murder. It distinguishes the memorial book’s survivor testimony from a neutral chronology while showing how destruction affected leaders, families, workers, and the vulnerable.",
+      "question": "How did occupation dismantle Łask and lead to mass murder?",
+      "steps": [
+        {
+          "title": "Occupation and the remaking of communal authority",
+          "summary": "Under German occupation, representatives of the Jewish community were elected by the entire Jewish population, while German measures reshaped communal institutions. The account of Rabbi Leibel’s family shows the violence of this process: Germans converted the study house into a dairy and expelled the family, which was then cared for by the Judenrat.",
+          "recordIds": [
+            "event_candidate_34f6d504c8696bba47b013af",
+            "event_candidate_3363831b4be04ed3d96a3ea4",
+            "mention_449444f4c20dd4efae4df9b2"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_34f6d504c8696bba47b013af",
+              "kind": "event",
+              "type": "COMMUNITY_ELECTION",
+              "title": "Election of Jewish community representatives",
+              "summary": "The Jewish community was elected by the entire Jewish population under German occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 27,
+              "printedPage": "19",
+              "passageId": "passage_be9e06bc223e959b18428255",
+              "quote": "אויסגעוועלט געוואר ן דור ך גאנצע ר יידישע ר בעפעלקער׳ ו נ ג"
+            },
+            {
+              "recordId": "event_candidate_3363831b4be04ed3d96a3ea4",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Rabbi's family expelled from study house",
+              "summary": "The rabbi's family was expelled when the Germans converted the study house into a central dairy.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 184,
+              "printedPage": "172",
+              "passageId": "passage_dc24b8deed34074c9e89b09f",
+              "quote": "גירשו א ת משפח ת הר ב מ ן הבני ן הזה"
+            },
+            {
+              "recordId": "mention_449444f4c20dd4efae4df9b2",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Leibel Eisenberg's family",
+              "summary": "The rabbi's family was expelled from the former study house and cared for by the Judenrat.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 184,
+              "printedPage": "172",
+              "passageId": "passage_dc24b8deed34074c9e89b09f",
+              "quote": "משפח ת הר ב"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Ghetto life under coercion",
+          "summary": "The memorial book recalls ghetto customs and describes work assignments, hunger, and the forced use of Jewish labor. A kindergarten briefly opened in the ghetto in 1940, while a cooperative was established for the Jewish population, revealing both deprivation and continued efforts to organize daily life.",
+          "recordIds": [
+            "mention_2a81877e3d55af25027f5ea9",
+            "event_candidate_c94b0b3592b43a2262ca023f",
+            "event_candidate_288b690e811c89be6ac3b360",
+            "event_candidate_65d25ebb3f08fcad262b3a8"
+          ],
+          "records": [
+            {
+              "recordId": "mention_2a81877e3d55af25027f5ea9",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Lask Jewish community",
+              "summary": "The passage recalls life and customs in the Lask ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 746,
+              "printedPage": null,
+              "passageId": "passage_c45323c41a8ce42fe21fa479",
+              "quote": "אי ן לאסק"
+            },
+            {
+              "recordId": "event_candidate_c94b0b3592b43a2262ca023f",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Opening of a Jewish kindergarten",
+              "summary": "A Jewish kindergarten opened in the ghetto in 1940 and operated briefly.",
+              "dateStart": "1940",
+              "dateEnd": "",
+              "scanIndex": 440,
+              "printedPage": "428",
+              "passageId": "passage_e8db729de42e712437c9ea06",
+              "quote": "אי ן 1940 אי ז געעפנ ם געוואר ן איידישער קינדאר-גארט ן אי ן געטא"
+            },
+            {
+              "recordId": "event_candidate_288b690e811c89be6ac3b360",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Cooperative established for the Jewish ghetto population",
+              "summary": "A cooperative was established following intervention by the Jewish council in Lask.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 496,
+              "printedPage": "484",
+              "passageId": "passage_6f9302478d28757ac47272a9",
+              "quote": "סאי ז אויפגעשטעל ט געוואר ן דע ר קאאפעראסיו ו"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "The liquidation of Łask",
+          "summary": "The book dates the final evacuation and massacre of Łask Jews to 11 Elul 1942, and another testimony describes a September roundup in which residents were driven into a Catholic church. The accounts portray deportation as a violent process in which elderly and weak people could be shot in the streets.",
+          "recordIds": [
+            "event_candidate_1e472924780065ab722200c5",
+            "event_candidate_c52dd187cf83c2ff8c9de51e",
+            "event_candidate_9e9e2b486e8ca248a08a53c9",
+            "event_candidate_0a87b56dd7f5792923209cbd"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_1e472924780065ab722200c5",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "General evacuation from Lask",
+              "summary": "Narrator was in Lask on the final day of the general evacuation, dated 11 Elul 1942 in the account.",
+              "dateStart": "1942",
+              "dateEnd": "1942",
+              "scanIndex": 409,
+              "printedPage": "397",
+              "passageId": "passage_c6296de81a65236a568a949b",
+              "quote": "איך בי ן געווע ן אי ן לאס ק ביד ן לעצט ן טא ג פו ן דער אלגעמיינע ר אויסזידלונ ג"
+            },
+            {
+              "recordId": "event_candidate_c52dd187cf83c2ff8c9de51e",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Lask massacre",
+              "summary": "A massacre of Lask Jews is dated to 11 Elul 1942.",
+              "dateStart": "1942",
+              "dateEnd": "",
+              "scanIndex": 558,
+              "printedPage": "546",
+              "passageId": "passage_1d541e0f0f8bda4cd8c90141",
+              "quote": "אי ן טאג פו ן לאסקע ר מאםן-מאר ד י״ א באלו ל 1942"
+            },
+            {
+              "recordId": "event_candidate_9e9e2b486e8ca248a08a53c9",
+              "kind": "event",
+              "type": "AKTION_OR_RAID; omit the place attribution to Kolumna",
+              "title": "Roundup in September 1942",
+              "summary": "On Monday, September 3, 1942, the town was surrounded and its residents were driven into the Catholic church.",
+              "dateStart": "1942-09-03",
+              "dateEnd": "",
+              "scanIndex": 616,
+              "printedPage": "604",
+              "passageId": "passage_ba121b20a036201109c0cee5",
+              "quote": "דע ם 3-ם ן סעפטעמבע ר"
+            },
+            {
+              "recordId": "event_candidate_0a87b56dd7f5792923209cbd",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Shooting during roundup",
+              "summary": "Elderly and weak people were shot as the group was driven through the streets.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 498,
+              "printedPage": "486",
+              "passageId": "passage_cff2eae81add582ec13c967f",
+              "quote": "שוואכ ע או ן אלטע, וועלכענהאב ן ניש ט געקענ ט גיי ן שנע ל זענע ן דור ך די עם-ע ם דערשאס ן געווארן"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Families and leaders murdered",
+          "summary": "The memorial book states that Rabbi Leibel and his family were deported with Łask’s Jews and died at Chełmno. It also records the murder of Deborah Mirel with relatives and reports that Łask Jews, including women and children, were murdered at Chełmno.",
+          "recordIds": [
+            "event_candidate_fe6c95651ebe214b66c3e1f6",
+            "event_candidate_6017f6e9fd8258381fb1716a",
+            "event_candidate_6479931793a16259cc3c8a35",
+            "event_candidate_591950bb162c96d14c441352"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_fe6c95651ebe214b66c3e1f6",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Deportation during the liquidation of Lask's Jewish community",
+              "summary": "Rabbi Leibel and his family were deported with the Jews of Lask.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 185,
+              "printedPage": "173",
+              "passageId": "passage_85bbf01e6cdef22b6bafe995",
+              "quote": "יח ד ע ם כ ל היהודי ם גור ש ע ם משפחתו לכנסי ה הקתולי ת"
+            },
+            {
+              "recordId": "event_candidate_6017f6e9fd8258381fb1716a",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Death at Chelmno",
+              "summary": "Rabbi Leibel and his family were taken to Chelmno and died there.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 185,
+              "printedPage": "173",
+              "passageId": "passage_85bbf01e6cdef22b6bafe995",
+              "quote": "הר ב ומשפחת ו בתוכ ם הובל ו למוו ת למחנ ה ההשמדה ב״חלמנו \""
+            },
+            {
+              "recordId": "event_candidate_6479931793a16259cc3c8a35",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Murder of Deborah Mirel and relatives",
+              "summary": "Deborah Mirel and her family were taken to the gas chambers at Chelmno and killed.",
+              "dateStart": "1942",
+              "dateEnd": "",
+              "scanIndex": 220,
+              "printedPage": "208",
+              "passageId": "passage_e0a4971683223fbfada71385",
+              "quote": "הלכ ה אמ א דבור ה מירל עם - בני ה אפרי ם ויששכר , ובנותי ה שר ה ומחטשא"
+            },
+            {
+              "recordId": "event_candidate_591950bb162c96d14c441352",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Murder of the Jews of Lask",
+              "summary": "The account reports that Lask's Jews, including women and children, were murdered at Chełmno.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 472,
+              "printedPage": "460",
+              "passageId": "passage_32cafd3def6bfd0cc7e3799c",
+              "quote": "ד י לאסקע ר יידן , וועג ן אונדזער ע פרויע ן און קינדע ר ווא ס זענע ן אל ע דערמארדע ט געוואר ן אי ן כעלמנא"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-survival-resistance",
+      "theme": "HIDING_ESCAPE_RESISTANCE",
+      "title": "Who survived, and how?",
+      "description": "This path follows the fragmentary routes of people who escaped deportation, received help, hid, worked under compulsion, or endured camp transfers. It shows survival as shaped by individual action, family ties, outside assistance, and circumstances that the testimonies do not always fully explain.",
+      "question": "What forms of rescue, escape, endurance, and solidarity appear in the Łask testimonies?",
+      "steps": [
+        {
+          "title": "Rescue close to the moment of destruction",
+          "summary": "A testimony says that Singer and his wife were rescued by Christians a few days before the 1942 deportation and hidden until the end of the war. Singer later returned to Łask and organized aid for survivors and people in need.",
+          "recordIds": [
+            "event_candidate_d7efa5a0d05c41d51f3fbdc3",
+            "mention_6e4b34c4cd8674125cf99939"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_d7efa5a0d05c41d51f3fbdc3",
+              "kind": "event",
+              "type": "RESCUE",
+              "title": "Rescue and concealment of Singer and his wife",
+              "summary": "Singer and his wife were rescued by Christians a few days before the 1942 deportation and hidden until the end of the war.",
+              "dateStart": "1942",
+              "dateEnd": "",
+              "scanIndex": 260,
+              "printedPage": "248",
+              "passageId": "passage_87e42e6daae1aeeeaae14c37",
+              "quote": "זינגער מי ט זיי ן פרו י אפגעראטעווע ט געוואר ן דור ך קריסטן"
+            },
+            {
+              "recordId": "mention_6e4b34c4cd8674125cf99939",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Singer",
+              "summary": "Singer returned to Lask after liberation and organized aid for survivors and people in need.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 260,
+              "printedPage": "248",
+              "passageId": "passage_87e42e6daae1aeeeaae14c37",
+              "quote": "אי ז געווע ן זינגער"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Flight and underground assistance",
+          "summary": "The book records an escapee passing through Łask and another account in which Heinzel guided two escapees to the Polish underground for documents and hid them in his home. These testimonies show that escape depended on movement, concealment, and assistance from people outside the Jewish community as well as within it.",
+          "recordIds": [
+            "mention_e72d1db416a80088171be751",
+            "event_candidate_177e656e5666e6641f0a224f"
+          ],
+          "records": [
+            {
+              "recordId": "mention_e72d1db416a80088171be751",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Łask",
+              "summary": "The town through which the escaped Jewish man passed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 643,
+              "printedPage": "631",
+              "passageId": "passage_496f5da3a3bd2c2b36a59dfb",
+              "quote": "יהוד י דר ך לאסק"
+            },
+            {
+              "recordId": "event_candidate_177e656e5666e6641f0a224f",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Guiding two escapees to the Polish underground",
+              "summary": "Heinzel guided two escapees to the Polish underground to obtain Aryan documents and hid them in his home.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 683,
+              "printedPage": "671",
+              "passageId": "passage_f6c601dba505098fb7e24b6d",
+              "quote": "הדרי ך את השני ם לארגו ן המחתר ת הפולני"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Deportation, forced labor, and endurance",
+          "summary": "Survivors from Łask describe deportation to the Łódź Ghetto, later transfers to camps, and forced labor in ammunition factories and other work sites. The accounts include transport to Auschwitz, Bergen-Belsen, Braunschweig, Rochlitz, and the Zazel labor camp, reflecting the changing geography of persecution.",
+          "recordIds": [
+            "event_candidate_2e02b7f0275b8c1dbadd7261",
+            "event_candidate_3436021aebc775aaec0342f9",
+            "event_candidate_25d93bbd1ea9feed727e5c95",
+            "event_candidate_7562b9a60ae01d5cdc9cb096"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_2e02b7f0275b8c1dbadd7261",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Deportation from Lask to Lodz",
+              "summary": "The narrator says he was deported with others from Lask to the Lodz Ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 543,
+              "printedPage": "531",
+              "passageId": "passage_fcb7964543a35093dbe7d09d",
+              "quote": "אפגעפיר ם געווארן"
+            },
+            {
+              "recordId": "event_candidate_3436021aebc775aaec0342f9",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Transport to Auschwitz",
+              "summary": "The prisoners were transported to Auschwitz in September 1943.",
+              "dateStart": "1943-09",
+              "dateEnd": "",
+              "scanIndex": 471,
+              "printedPage": "459",
+              "passageId": "passage_9b2846beeb8073df5179532a",
+              "quote": "אין סעפטעמבע ר 1943 זענע ן מי ר איבערטראנם - פארטירט געוואר ן קיי ן אשוויץ"
+            },
+            {
+              "recordId": "event_candidate_25d93bbd1ea9feed727e5c95",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Transfer from Auschwitz to Bergen-Belsen",
+              "summary": "The narrator says that she and others were sent from Auschwitz to Bergen-Belsen.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 455,
+              "printedPage": "443",
+              "passageId": "passage_bc5ce4c51a1d07e4170668aa",
+              "quote": "געשיקט געוואר ן קיי ן \"בער ג ן ■בע ל ז ן ״"
+            },
+            {
+              "recordId": "event_candidate_7562b9a60ae01d5cdc9cb096",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Work at the Zazel labor camp",
+              "summary": "The four sisters worked at separate work sites in the camp in 1944.",
+              "dateStart": "1944",
+              "dateEnd": "1944",
+              "scanIndex": 537,
+              "printedPage": "525",
+              "passageId": "passage_d690460f72075e4f15327678",
+              "quote": "אין 1944 זענע ן מי ר געווע ן אי ן ארבעט ם לאגע ר \"זאזעל\""
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Liberation was not an immediate return to life",
+          "summary": "Several testimonies place liberation in April or May 1945, after escapes, evacuation marches, and continued wandering. The differing accounts and dates preserve individual survivor experiences rather than a single uniform path out of persecution.",
+          "recordIds": [
+            "event_candidate_b97af63db89cd587e688861a",
+            "event_candidate_53c928cdb2f06d54fb11c8b4",
+            "event_candidate_74a72103342810a179a93c1f",
+            "event_candidate_0e7bafb11bbeb6e720bba4a8"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_b97af63db89cd587e688861a",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Escape from the forced-labor convoy",
+              "summary": "On April 10, 1945, the narrator escaped from a convoy of forced labor prisoners.",
+              "dateStart": "1945-04-10",
+              "dateEnd": "",
+              "scanIndex": 630,
+              "printedPage": "618",
+              "passageId": "passage_bb408fdeda9eff828713d80b",
+              "quote": "ב- 10 באפרי ל 1945 , ברחת י מן השייר ה"
+            },
+            {
+              "recordId": "event_candidate_53c928cdb2f06d54fb11c8b4",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Arrival at Jiblechamer after forced evacuation march",
+              "summary": "The narrator arrived at Jiblechamer after a severe evacuation march beginning January 17.",
+              "dateStart": "1945-01-17",
+              "dateEnd": "",
+              "scanIndex": 521,
+              "printedPage": "509",
+              "passageId": "passage_73364007385ffa52c4145e83",
+              "quote": "נאך דע ם שווער ן ע וואקואי ר ונגס-מארש , ורא ם סהא ט זיך אנגעהויב ן צו ם 17-ט ן יאניאר , זענע ן מי ר ענדלי ו אנגעקומען קיי ן ייבלעכהאמער"
+            },
+            {
+              "recordId": "event_candidate_74a72103342810a179a93c1f",
+              "kind": "event",
+              "type": "LIBERATION",
+              "title": "Liberation from the camps",
+              "summary": "The speaker and Hershele were freed from camps by Americans at the end of April 1945.",
+              "dateStart": "1945-04",
+              "dateEnd": "1945-04",
+              "scanIndex": 523,
+              "printedPage": "511",
+              "passageId": "passage_fceb00ca0eb7b09b944ab773",
+              "quote": "באפריי ט צו ווער ן פו ן ד י לאגער ן"
+            },
+            {
+              "recordId": "event_candidate_0e7bafb11bbeb6e720bba4a8",
+              "kind": "event",
+              "type": "LIBERATION",
+              "title": "Liberation",
+              "summary": "The narrator dates liberation to May 5, 1945, and says Polish prisoners were subsequently confined in a camp; the place of liberation is not identified.",
+              "dateStart": "1945-05-05",
+              "dateEnd": "1945-05-05",
+              "scanIndex": 590,
+              "printedPage": "578",
+              "passageId": "passage_72af155ba80b3fef6f87dd17",
+              "quote": "דער 5-ע ר מא י 1945"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-afterlife-memory",
+      "theme": "SURVIVAL_AFTERLIFE",
+      "title": "What happened to Łask after the Holocaust?",
+      "description": "This path examines the postwar dispersal of survivors, their aid networks and migration, and the creation of memorial forms. Readers will understand how a destroyed community continued through people, associations, testimony, and remembrance rather than through a restored prewar town.",
+      "question": "How did survivors rebuild lives and preserve the memory of Łask?",
+      "steps": [
+        {
+          "title": "Survivors searching for one another",
+          "summary": "After liberation, survivors of Łask remained dispersed, and postwar accounts describe meetings in refugee camps and efforts to learn what happened to relatives. The Association of Lask Survivors was established in 1945 to aid survivors, turning shared loss into organized mutual support.",
+          "recordIds": [
+            "mention_688f8be4f67fcdd0d2a3090a",
+            "event_candidate_8c0cb52b9b78247bf621327d",
+            "event_candidate_ffc7b9caab1c796027af84a2"
+          ],
+          "records": [
+            {
+              "recordId": "mention_688f8be4f67fcdd0d2a3090a",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Lask",
+              "summary": "The narrator's hometown community; survivors remained dispersed after liberation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 631,
+              "printedPage": "619",
+              "passageId": "passage_3944fb2987ed98f356b74681",
+              "quote": "בני עירנ ו לאס ק"
+            },
+            {
+              "recordId": "event_candidate_8c0cb52b9b78247bf621327d",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Postwar meeting between Abraham Kozimin and Shraga Neumann",
+              "summary": "Abraham met Shraga, a survivor from Lask, while seeking news of his family.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 669,
+              "printedPage": "657",
+              "passageId": "passage_8bfd88869696d26c16775359",
+              "quote": "הפגיש ה ע ם שרגע נוימן"
+            },
+            {
+              "recordId": "event_candidate_ffc7b9caab1c796027af84a2",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Establishment of the Association of Lask Survivors",
+              "summary": "A meeting at Chaim Bialik's home established an association to aid Lask survivors.",
+              "dateStart": "1945",
+              "dateEnd": "1945",
+              "scanIndex": 689,
+              "printedPage": "677",
+              "passageId": "passage_a3fb357f4ed7efacfda48b18",
+              "quote": "אי ן איינע ם פו ן ד י מלחמ ה טע ג 1945"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Migration and rebuilding elsewhere",
+          "summary": "The book records survivors traveling toward the Land of Israel, including journeys through refugee camps and postwar escape operations. An Organization of Lask Emigrants in Tel Aviv connected survivors and assisted some with loans, showing how Łask’s social ties continued beyond the town.",
+          "recordIds": [
+            "mention_3ce1d876843020adf997a552",
+            "mention_4f1ac9aaefe8c3675690fc5c",
+            "mention_0872560398d787ab586f1102",
+            "event_candidate_f184b4e808b2029c2083136b"
+          ],
+          "records": [
+            {
+              "recordId": "mention_3ce1d876843020adf997a552",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Land of Israel",
+              "summary": "Destination the survivors hoped to reach.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 636,
+              "printedPage": "624",
+              "passageId": "passage_b5b98a3bd557ad4bccfa2af6",
+              "quote": "קיי ן ארץ ישראל"
+            },
+            {
+              "recordId": "mention_4f1ac9aaefe8c3675690fc5c",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Organization of Lask Emigrants",
+              "summary": "An organization in Tel Aviv connected survivors and assisted some with loans.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 677,
+              "printedPage": "665",
+              "passageId": "passage_0f06bf7251c3f1074ce46491",
+              "quote": "לארגו ן יוצא י לאסק"
+            },
+            {
+              "recordId": "mention_0872560398d787ab586f1102",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Eretz Israel",
+              "summary": "The destination the narrator mentions before leaving Sweden.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 562,
+              "printedPage": "550",
+              "passageId": "passage_e919f70922715c2c442bc4b8",
+              "quote": "קיי ן אר ץ ישרא ל"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "First memorials after liberation",
+          "summary": "Survivors held a first memorial for the martyrs of Łask on German soil shortly after liberation. This act placed remembrance at the center of postwar survivor life, even before a permanent memorial book was completed.",
+          "recordIds": [
+            "event_candidate_c89908b287fb570a67c802db"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_c89908b287fb570a67c802db",
+              "kind": "event",
+              "type": "LIBERATION",
+              "title": "First memorial for Lask martyrs",
+              "summary": "Survivors of the community held a memorial for Lask martyrs on German soil shortly after liberation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 675,
+              "printedPage": "663",
+              "passageId": "passage_1f20f6cc62bdb5c37dc6191a",
+              "quote": "אזכרה ראשונ ה לזכ ר קדוש י יילאסק \" שנערכ ה ע ל אדמ ת גרמניה"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The memorial book as communal testimony",
+          "summary": "The committee undertook to publish the Łask Yizkor Book, described as preserving the bitter truth for future generations. Its poems, personal accounts, names, and memories make the book itself part of the community’s postwar struggle against disappearance.",
+          "recordIds": [
+            "event_candidate_0d42cf42a9c713a19e1fe217",
+            "mention_ace18d48a32fb84cbcd5aea5",
+            "mention_618471620e9dbed7501ca906"
+          ],
+          "records": [
+            {
+              "recordId": "mention_ace18d48a32fb84cbcd5aea5",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Yizkor Book",
+              "summary": "A memorial book recounting the bitter truth for future generations.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 461,
+              "printedPage": "449",
+              "passageId": "passage_21583521513a18b9e10c5261",
+              "quote": "אין \"יזכו ר בוך \""
+            },
+            {
+              "recordId": "mention_618471620e9dbed7501ca906",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Lask Memorial Book",
+              "summary": "Memorial book about Lask and its Jewish community.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 10,
+              "printedPage": null,
+              "passageId": "passage_8dc5462f31bdc16f88fc4f04",
+              "quote": "ספר זיכרו ן"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "1905",
+      "periodEnd": "1905",
+      "dateLabel": "1905",
+      "title": "Revolutionary activity in the shtetl",
+      "summary": "The memorial-book account describes revolutionary opposition, conflict, and secret meetings in Łask in 1905.",
+      "recordIds": [
+        "event_candidate_802ca808ab6cc1c6f6ed4c58"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_802ca808ab6cc1c6f6ed4c58",
+          "kind": "event",
+          "type": "REVOLUTIONARY_ACTIVITY",
+          "title": "Revolutionary activity in 1905",
+          "summary": "The account describes revolutionary opposition, conflict, and secret meetings in the shtetl in 1905.",
+          "dateStart": "1905",
+          "dateEnd": "1905",
+          "scanIndex": 136,
+          "printedPage": "124",
+          "passageId": "passage_169335f936726b34cc069ca1",
+          "quote": "ווא ם האט זי ך געטוע ן אי ן שמעמ ל אי ן יא ר 1905"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1909",
+      "periodEnd": "1909",
+      "dateLabel": "1909",
+      "title": "A Zionist congress delegate is chosen",
+      "summary": "A delegate from the district was selected for the Zionist Congress in Hamburg.",
+      "recordIds": [
+        "event_candidate_ba59b4c69b27e6efe24fcc02"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_ba59b4c69b27e6efe24fcc02",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Election of a Zionist Congress delegate",
+          "summary": "A delegate from the district was chosen for the 1909 congress in Hamburg.",
+          "dateStart": "1909",
+          "dateEnd": "1909",
+          "scanIndex": 310,
+          "printedPage": "298",
+          "passageId": "passage_3d8515e4e69b90b5840f8745",
+          "quote": "המחו ז זכה פע ם ג ם לבחו ר בצי ר לקונגר ס הציונ י בהמבור ג בשנ ת 1909 והצי ר חי ח ל א אח ר מאש ר ר\" ' צב י ברקובי ץ"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1911",
+      "periodEnd": "1911",
+      "dateLabel": "1911",
+      "title": "A young Zionist group gathers",
+      "summary": "Shalom Brzezinski gathered young men in an attic meeting around ideas associated with Jewish national renewal.",
+      "recordIds": [
+        "event_candidate_94a9198bffde921169a47f3b"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_94a9198bffde921169a47f3b",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Formation of a young Zionist group",
+          "summary": "Shalom Brzezinski gathered young men at an attic meeting in 1911.",
+          "dateStart": "1911",
+          "dateEnd": "",
+          "scanIndex": 308,
+          "printedPage": "296",
+          "passageId": "passage_2036f1d241969c378a61992a",
+          "quote": "שלו ם ברזזינסקי , שאס ף מני ן בחורים בכי * תמו ז בשנ ת 1911"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1918",
+      "periodEnd": "1918",
+      "dateLabel": "1918",
+      "title": "Yesodei Torah and Talmud Torah is founded",
+      "summary": "A Jewish school named Yesodei Torah and Talmud Torah was founded in Łask.",
+      "recordIds": [
+        "event_candidate_5e55d266b2ed204bca830ffd"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_5e55d266b2ed204bca830ffd",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of Yesodei Torah and Talmud Torah",
+          "summary": "A school named Yesodei Torah and Talmud Torah was founded in 1918.",
+          "dateStart": "1918",
+          "dateEnd": "",
+          "scanIndex": 374,
+          "printedPage": "362",
+          "passageId": "passage_fd646778aa45d263b48e6713",
+          "quote": "אי ן יא ר 1918 געגרינדע ט אחד ד \"יםודי תור ה ותלמו ד תורה**"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1924",
+      "periodEnd": "1924",
+      "dateLabel": "1924",
+      "title": "Hashomer Hatzair is founded in Łask",
+      "summary": "The Zionist youth movement Hashomer Hatzair was established in the town.",
+      "recordIds": [
+        "event_candidate_9bbe15e825684fee0278ad26"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_9bbe15e825684fee0278ad26",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of Hashomer Hatzair in Lask",
+          "summary": "Hashomer Hatzair was founded in Lask in 1924.",
+          "dateStart": "1924",
+          "dateEnd": "",
+          "scanIndex": 337,
+          "printedPage": "325",
+          "passageId": "passage_f35464e5dcce3cfad6a287ff",
+          "quote": "בשנת 1924 נוסד ה גלאס ק תנוער-נוע ר החלוצי ת \"השומר הצעיר\""
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1927-05-10",
+      "periodEnd": "1927-05-10",
+      "dateLabel": "10 May 1927",
+      "title": "The Gmilut Hasadim Fund is established",
+      "summary": "A communal charity fund was formally established to assist families and others in Łask.",
+      "recordIds": [
+        "event_candidate_22e480556f89d861cd24e990"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_22e480556f89d861cd24e990",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Formation of the Gmilut Hasadim Fund",
+          "summary": "A group formed the charity fund on May 10, 1927.",
+          "dateStart": "1927-05-10",
+          "dateEnd": "",
+          "scanIndex": 294,
+          "printedPage": "282",
+          "passageId": "passage_b509c83b0b25e97aef18b43e",
+          "quote": "אין 10 מא י 1927 או ן געשאפ ן ד י ג מי ל ות-חסד י ם קאסא"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1937",
+      "periodEnd": "1937",
+      "dateLabel": "1937",
+      "title": "A Jewish weaving factory opens",
+      "summary": "A Jewish weaving factory established with JDC assistance opened in Łask.",
+      "recordIds": [
+        "event_candidate_fffed9d836c9a6518cb1696c"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_fffed9d836c9a6518cb1696c",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Opening of the Jewish weaving factory",
+          "summary": "A Jewish weaving factory established with JDC assistance opened in 1937.",
+          "dateStart": "1937",
+          "dateEnd": "",
+          "scanIndex": 300,
+          "printedPage": "288",
+          "passageId": "passage_d49d3deb7f82c99a90e0f8ba",
+          "quote": "די ערעפנונ ג פו ן ד י יידיש ע לוי ן וועבערי י"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1939-09",
+      "periodEnd": "1939-09",
+      "dateLabel": "Early September 1939",
+      "title": "Jewish refugees arrive",
+      "summary": "Jewish refugees from four towns arrived in the narrator’s town after the outbreak of war.",
+      "recordIds": [
+        "event_candidate_129d9a5703e4ffd5049f6ad8"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_129d9a5703e4ffd5049f6ad8",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Arrival of Jewish refugees",
+          "summary": "Jewish refugees from four towns arrived in the narrator's town in early September 1939.",
+          "dateStart": "1939-09",
+          "dateEnd": "",
+          "scanIndex": 396,
+          "printedPage": "384",
+          "passageId": "passage_8f72cb862b3186fe7f016095",
+          "quote": "יידיש ע פליטי ם פו ן וויעלון, קאליש , שעראד ז או ן זלאטשעוו"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1940",
+      "periodEnd": "1940",
+      "dateLabel": "1940",
+      "title": "A Jewish kindergarten opens in the ghetto",
+      "summary": "A Jewish kindergarten opened in the ghetto and operated briefly, even under conditions of confinement.",
+      "recordIds": [
+        "event_candidate_c94b0b3592b43a2262ca023f"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_c94b0b3592b43a2262ca023f",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Opening of a Jewish kindergarten",
+          "summary": "A Jewish kindergarten opened in the ghetto in 1940 and operated briefly.",
+          "dateStart": "1940",
+          "dateEnd": "",
+          "scanIndex": 440,
+          "printedPage": "428",
+          "passageId": "passage_e8db729de42e712437c9ea06",
+          "quote": "אי ן 1940 אי ז געעפנ ם געוואר ן איידישער קינדאר-גארט ן אי ן געטא"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "1942",
+      "periodEnd": "1942",
+      "dateLabel": "1942: liquidation and massacre of Łask Jews",
+      "title": "The community is deported and murdered",
+      "summary": "The memorial book dates the final evacuation and massacre to 1942 and records deportations, shootings, and the murder of Łask Jews at Chełmno.",
+      "recordIds": [
+        "event_candidate_1e472924780065ab722200c5",
+        "event_candidate_c52dd187cf83c2ff8c9de51e",
+        "event_candidate_591950bb162c96d14c441352"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_1e472924780065ab722200c5",
+          "kind": "event",
+          "type": "DEPORTATION",
+          "title": "General evacuation from Lask",
+          "summary": "Narrator was in Lask on the final day of the general evacuation, dated 11 Elul 1942 in the account.",
+          "dateStart": "1942",
+          "dateEnd": "1942",
+          "scanIndex": 409,
+          "printedPage": "397",
+          "passageId": "passage_c6296de81a65236a568a949b",
+          "quote": "איך בי ן געווע ן אי ן לאס ק ביד ן לעצט ן טא ג פו ן דער אלגעמיינע ר אויסזידלונ ג"
+        },
+        {
+          "recordId": "event_candidate_c52dd187cf83c2ff8c9de51e",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Lask massacre",
+          "summary": "A massacre of Lask Jews is dated to 11 Elul 1942.",
+          "dateStart": "1942",
+          "dateEnd": "",
+          "scanIndex": 558,
+          "printedPage": "546",
+          "passageId": "passage_1d541e0f0f8bda4cd8c90141",
+          "quote": "אי ן טאג פו ן לאסקע ר מאםן-מאר ד י״ א באלו ל 1942"
+        },
+        {
+          "recordId": "event_candidate_591950bb162c96d14c441352",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Murder of the Jews of Lask",
+          "summary": "The account reports that Lask's Jews, including women and children, were murdered at Chełmno.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 472,
+          "printedPage": "460",
+          "passageId": "passage_32cafd3def6bfd0cc7e3799c",
+          "quote": "ד י לאסקע ר יידן , וועג ן אונדזער ע פרויע ן און קינדע ר ווא ס זענע ן אל ע דערמארדע ט געוואר ן אי ן כעלמנא"
+        }
+      ],
+      "position": 10
+    },
+    {
+      "periodStart": "1944",
+      "periodEnd": "1944",
+      "dateLabel": "1944",
+      "title": "Further deportations from the Łódź Ghetto",
+      "summary": "Mindlen and her youngest daughter Feigele were taken from the Łódź Ghetto to Auschwitz and murdered, according to the account.",
+      "recordIds": [
+        "event_candidate_903168b475eb59ac7a1b045351",
+        "event_candidate_02fee5a6b639f22cc8ed17f5"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_02fee5a6b639f22cc8ed17f5",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Murder of Mindlen and Feigele in Auschwitz",
+          "summary": "The passage states that both were murdered after being taken to Auschwitz.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 245,
+          "printedPage": "233",
+          "passageId": "passage_d68a3013f0a4b29e16a74612",
+          "quote": "אי ן דאר ט הא ט מע ן זי י אומגעבראכט"
+        }
+      ],
+      "position": 11
+    },
+    {
+      "periodStart": "1945",
+      "periodEnd": "1945",
+      "dateLabel": "1945",
+      "title": "Liberation and survivor organization",
+      "summary": "Survivors describe liberation in spring 1945, followed by wandering, refugee-camp encounters, and the establishment of an Association of Lask Survivors.",
+      "recordIds": [
+        "event_candidate_74a72103342810a179a93c1f",
+        "event_candidate_6032f2fb8dfef55b2d5f3aca",
+        "event_candidate_ffc7b9caab1c796027af84a2"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_74a72103342810a179a93c1f",
+          "kind": "event",
+          "type": "LIBERATION",
+          "title": "Liberation from the camps",
+          "summary": "The speaker and Hershele were freed from camps by Americans at the end of April 1945.",
+          "dateStart": "1945-04",
+          "dateEnd": "1945-04",
+          "scanIndex": 523,
+          "printedPage": "511",
+          "passageId": "passage_fceb00ca0eb7b09b944ab773",
+          "quote": "באפריי ט צו ווער ן פו ן ד י לאגער ן"
+        },
+        {
+          "recordId": "event_candidate_6032f2fb8dfef55b2d5f3aca",
+          "kind": "event",
+          "type": "LIBERATION",
+          "title": "Liberation in May 1945",
+          "summary": "The women were taken to a place for liberation; the Americans were their liberators.",
+          "dateStart": "1945-05",
+          "dateEnd": "",
+          "scanIndex": 541,
+          "printedPage": "529",
+          "passageId": "passage_e7f9dfa7332e7c243789e4a3",
+          "quote": "איו מא י 1945"
+        },
+        {
+          "recordId": "event_candidate_ffc7b9caab1c796027af84a2",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Establishment of the Association of Lask Survivors",
+          "summary": "A meeting at Chaim Bialik's home established an association to aid Lask survivors.",
+          "dateStart": "1945",
+          "dateEnd": "1945",
+          "scanIndex": 689,
+          "printedPage": "677",
+          "passageId": "passage_a3fb357f4ed7efacfda48b18",
+          "quote": "אי ן איינע ם פו ן ד י מלחמ ה טע ג 1945"
+        }
+      ],
+      "position": 12
+    },
+    {
+      "periodStart": "",
+      "periodEnd": "",
+      "dateLabel": "Shortly after liberation",
+      "title": "The first memorial for Łask martyrs",
+      "summary": "Survivors held a memorial for the martyrs of Łask on German soil shortly after liberation.",
+      "recordIds": [
+        "event_candidate_c89908b287fb570a67c802db"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_c89908b287fb570a67c802db",
+          "kind": "event",
+          "type": "LIBERATION",
+          "title": "First memorial for Lask martyrs",
+          "summary": "Survivors of the community held a memorial for Lask martyrs on German soil shortly after liberation.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 675,
+          "printedPage": "663",
+          "passageId": "passage_1f20f6cc62bdb5c37dc6191a",
+          "quote": "אזכרה ראשונ ה לזכ ר קדוש י יילאסק \" שנערכ ה ע ל אדמ ת גרמניה"
+        }
+      ],
+      "position": 13
+    },
+    {
+      "periodStart": "1948-05-14",
+      "periodEnd": "1948-05-14",
+      "dateLabel": "14 May 1948",
+      "title": "The Jewish state is established",
+      "summary": "The memorial book records the establishment of the Jewish state, a destination and aspiration present in several survivor accounts.",
+      "recordIds": [
+        "event_candidate_7ed80cf5d320ebbfeb38e2fd",
+        "mention_3ce1d876843020adf997a552"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_7ed80cf5d320ebbfeb38e2fd",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Establishment of the Jewish state",
+          "summary": "The Jewish state was established on May 14, 1948.",
+          "dateStart": "1948-05-14",
+          "dateEnd": "",
+          "scanIndex": 542,
+          "printedPage": "530",
+          "passageId": "passage_74d1d444c15740c3699da6da",
+          "quote": "אי ן 14-םט ן מאי 1948 אי ז ענטשטאנע ן ד י יידיש ע מדינה"
+        },
+        {
+          "recordId": "mention_3ce1d876843020adf997a552",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Land of Israel",
+          "summary": "Destination the survivors hoped to reach.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 636,
+          "printedPage": "624",
+          "passageId": "passage_b5b98a3bd557ad4bccfa2af6",
+          "quote": "קיי ן ארץ ישראל"
+        }
+      ],
+      "position": 14
+    },
+    {
+      "periodStart": "",
+      "periodEnd": "",
+      "dateLabel": "Postwar years",
+      "title": "The Łask Yizkor Book is undertaken",
+      "summary": "The committee undertook to publish a memorial book preserving the community’s history and its testimony for future generations.",
+      "recordIds": [
+        "event_candidate_0d42cf42a9c713a19e1fe217",
+        "mention_ace18d48a32fb84cbcd5aea5"
+      ],
+      "records": [
+        {
+          "recordId": "mention_ace18d48a32fb84cbcd5aea5",
+          "kind": "mention",
+          "type": "WORK",
+          "title": "Yizkor Book",
+          "summary": "A memorial book recounting the bitter truth for future generations.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 461,
+          "printedPage": "449",
+          "passageId": "passage_21583521513a18b9e10c5261",
+          "quote": "אין \"יזכו ר בוך \""
+        }
+      ],
+      "position": 15
+    }
+  ]
+}

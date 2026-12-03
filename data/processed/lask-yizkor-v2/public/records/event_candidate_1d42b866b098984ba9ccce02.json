@@ -1,0 +1,62 @@
+{
+  "id": "event_candidate_1d42b866b098984ba9ccce02",
+  "type": "Event",
+  "title": "Deportation from the Jewish Hospital",
+  "summary": "Patients were removed from the Jewish hospital and loaded onto trucks.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 660,
+  "printedPage": "648",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Deportation",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_7952b65c1d639c5aff5f31db",
+      "pageId": "page_nybc313850_0660",
+      "scanIndex": 660,
+      "leafNumber": 659,
+      "printedPage": "648",
+      "passageCharStart": 186,
+      "passageCharEnd": 224,
+      "normalizedPassageCharStart": 186,
+      "normalizedPassageCharEnd": 224,
+      "pageCharStart": 186,
+      "pageCharEnd": 224,
+      "quote": "א ת החולי ם הוציא ו ביח ד\nעם המזרוני ם",
+      "normalizedQuote": "א ת החולי ם הוציא ו ביח ד\nעם המזרוני ם",
+      "modelQuote": "את החולים הוציאו ביחד עם המזרונים",
+      "bbox": {
+        "left": 577,
+        "top": 1186,
+        "right": 3179,
+        "bottom": 1414
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n659/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "2886c796b78844f1ca8ee6e3a12c28ec47e36c10a5864875105673c3aa30a427",
+      "normalizedPassageChecksum": "b13517faab2f09ce86017f0086167d1d120c84ce047f1ce4cdab4ffb5c1d9763",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_23d1b50afe534f89b6d7189d",
+      "type": "Place",
+      "title": "Jewish Hospital",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_0b60fddc3d41b0320ce0746a",
+      "type": "Person",
+      "title": "Hans Biebow",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

@@ -1,0 +1,63 @@
+{
+  "id": "event_candidate_70287a57bcdcb1856d476604",
+  "type": "Event",
+  "title": "Yosef dies at Auschwitz",
+  "summary": "Yosef died at Auschwitz with 300 men.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 520,
+  "printedPage": "508",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Murder",
+  "uncertaintyNote": "The text says he died but does not explicitly specify how.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_755150fc81936cb3acdfdc46",
+      "pageId": "page_nybc313850_0520",
+      "scanIndex": 520,
+      "leafNumber": 519,
+      "printedPage": "508",
+      "passageCharStart": 669,
+      "passageCharEnd": 728,
+      "normalizedPassageCharStart": 669,
+      "normalizedPassageCharEnd": 728,
+      "pageCharStart": 669,
+      "pageCharEnd": 728,
+      "quote": "ער אי ז אומגעקומע ן אי ן אשווי ץ צוזאמע ן מי ם ד י\n300 מא ן",
+      "normalizedQuote": "ער אי ז אומגעקומע ן אי ן אשווי ץ צוזאמע ן מי ם ד י\n300 מא ן",
+      "modelQuote": "ער איז אומגעקומען אין אשוויץ צוזאמען מים די 300 מאן",
+      "bbox": {
+        "left": 561,
+        "top": 2861,
+        "right": 3283,
+        "bottom": 3093
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n519/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "059fd5e5e3a8435ea717ea5003cb5e91c624381921b84c2a90b7d21e3244b9fb",
+      "normalizedPassageChecksum": "3d600b3e8075782652c4729cc6e6e1c7a24a6c7862dc89e8dd6f9c5c88638ae7",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_b69bbda206a6105fe908ea20",
+      "type": "Place",
+      "title": "Auschwitz",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_7931312d453312126d6fcd5f",
+      "type": "Person",
+      "title": "Yosef",
+      "relation": "Participant",
+      "role": "Victim"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

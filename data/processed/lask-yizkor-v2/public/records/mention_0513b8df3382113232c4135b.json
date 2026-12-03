@@ -1,0 +1,102 @@
+{
+  "id": "mention_0513b8df3382113232c4135b",
+  "type": "Place",
+  "title": "Wiesdorf",
+  "summary": "The Russians entered the town during the final days before liberation.",
+  "originalName": "וויסלדארף",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 426,
+  "printedPage": "414",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "city",
+  "uncertaintyNote": "The OCR rendering of the town name is uncertain.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_37b3eaad4b74e211151f1512",
+      "pageId": "page_nybc313850_0426",
+      "scanIndex": 426,
+      "leafNumber": 425,
+      "printedPage": "414",
+      "passageCharStart": 641,
+      "passageCharEnd": 675,
+      "normalizedPassageCharStart": 641,
+      "normalizedPassageCharEnd": 675,
+      "pageCharStart": 641,
+      "pageCharEnd": 675,
+      "quote": "ד י רוס ן אדיי ן קיי ן\nו ויסלדאר ף",
+      "normalizedQuote": "ד י רוס ן אדיי ן קיי ן\nו ויסלדאר ף",
+      "modelQuote": "די רוסן אדיין קיין וויסלדארף",
+      "bbox": {
+        "left": 391,
+        "top": 2632,
+        "right": 3147,
+        "bottom": 2866
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n425/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "7c7f860dfe434cb3828673ea7dd9ad02822250a778f2e2d7322f0b1c3ca1fa5a",
+      "normalizedPassageChecksum": "3e69cb5c8f1f849d34b797da25017d517e69b48a216267ff825d8a7cc85bf79a",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_c9f5d057140b864e85247638",
+      "type": "Liberation",
+      "title": "Russian forces entered Wiesdorf",
+      "summary": "Russian forces entered Wiesdorf during the final days before liberation.",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The text places this shortly before liberation but gives no date.",
+      "evidence": {
+        "passageId": "passage_37b3eaad4b74e211151f1512",
+        "pageId": "page_nybc313850_0426",
+        "scanIndex": 426,
+        "leafNumber": 425,
+        "printedPage": "414",
+        "passageCharStart": 619,
+        "passageCharEnd": 675,
+        "normalizedPassageCharStart": 619,
+        "normalizedPassageCharEnd": 675,
+        "pageCharStart": 619,
+        "pageCharEnd": 675,
+        "quote": "ערש ט פארנאכ ט זענע ן ד י רוס ן אדיי ן קיי ן\nו ויסלדאר ף",
+        "normalizedQuote": "ערש ט פארנאכ ט זענע ן ד י רוס ן אדיי ן קיי ן\nו ויסלדאר ף",
+        "modelQuote": "ערשט פארנאכט זענען די רוסן אדיין קיין וויסלדארף",
+        "bbox": {
+          "left": 391,
+          "top": 2632,
+          "right": 3147,
+          "bottom": 2866
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n425/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "7c7f860dfe434cb3828673ea7dd9ad02822250a778f2e2d7322f0b1c3ca1fa5a",
+        "normalizedPassageChecksum": "3e69cb5c8f1f849d34b797da25017d517e69b48a216267ff825d8a7cc85bf79a",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_c9f5d057140b864e85247638",
+      "type": "Event",
+      "title": "Russian forces entered Wiesdorf",
+      "relation": "Occurred At",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_fd7f2cfe0258cd60a6911b86",
+      "type": "Person",
+      "title": "Frau Gardner",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

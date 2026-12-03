@@ -1,0 +1,112 @@
+{
+  "id": "mention_6ec9ad88630c04fce2944476",
+  "type": "Person",
+  "title": "Miriam",
+  "summary": "Wife of the rabbi; Germans took and beat her.",
+  "originalName": "מרים",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 406,
+  "printedPage": "394",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "individual",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_8236e77eb3de81436be006e8",
+      "pageId": "page_nybc313850_0406",
+      "scanIndex": 406,
+      "leafNumber": 405,
+      "printedPage": "394",
+      "passageCharStart": 310,
+      "passageCharEnd": 332,
+      "normalizedPassageCharStart": 310,
+      "normalizedPassageCharEnd": 332,
+      "pageCharStart": 1295,
+      "pageCharEnd": 1317,
+      "quote": "מרי ם דע ם רב׳ ם פרו י",
+      "normalizedQuote": "מרי ם דע ם רב׳ ם פרו י",
+      "modelQuote": "מרים דעם רב׳ם פרוי",
+      "bbox": {
+        "left": 708,
+        "top": 4378,
+        "right": 2006,
+        "bottom": 4480
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n405/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "15c792ff6989c4ff98188075bda61cbf2e9b297fa28c1b949c31e763d2f81269",
+      "normalizedPassageChecksum": "cba924cf1f2857e6d5e8b279f08f6a450d0dd2600b22d546d225d93aae6f82f8",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_7f7eab95b212455b752672d2",
+      "predicate": "Spouse Of",
+      "subjectTitle": "Miriam",
+      "objectTitle": "The rabbi",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_8236e77eb3de81436be006e8",
+        "pageId": "page_nybc313850_0406",
+        "scanIndex": 406,
+        "leafNumber": 405,
+        "printedPage": "394",
+        "passageCharStart": 310,
+        "passageCharEnd": 332,
+        "normalizedPassageCharStart": 310,
+        "normalizedPassageCharEnd": 332,
+        "pageCharStart": 1295,
+        "pageCharEnd": 1317,
+        "quote": "מרי ם דע ם רב׳ ם פרו י",
+        "normalizedQuote": "מרי ם דע ם רב׳ ם פרו י",
+        "modelQuote": "מרים דעם רב׳ם פרוי",
+        "bbox": {
+          "left": 708,
+          "top": 4378,
+          "right": 2006,
+          "bottom": 4480
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n405/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "15c792ff6989c4ff98188075bda61cbf2e9b297fa28c1b949c31e763d2f81269",
+        "normalizedPassageChecksum": "cba924cf1f2857e6d5e8b279f08f6a450d0dd2600b22d546d225d93aae6f82f8",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_a222bc2001652fe6d6e44163",
+      "type": "Person",
+      "title": "The rabbi",
+      "relation": "Spouse Of"
+    },
+    {
+      "id": "event_candidate_b9e23f044f5d09d35c3a53c1",
+      "type": "Event",
+      "title": "Miriam taken and beaten",
+      "relation": "Participated In",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_a222bc2001652fe6d6e44163",
+      "type": "Person",
+      "title": "The rabbi",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b02f020592f36ebd6acd05ee",
+      "type": "Place",
+      "title": "Old cemetery",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

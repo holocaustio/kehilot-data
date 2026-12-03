@@ -1,0 +1,195 @@
+{
+  "id": "mention_1e64d7be6bb993b62ac2ec05",
+  "type": "Institution",
+  "title": "Jewish hospital",
+  "summary": "A Jewish hospital was established in a house on Tilna Street.",
+  "originalName": "יידיש שפיטאל",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 440,
+  "printedPage": "428",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Hospital",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_e8db729de42e712437c9ea06",
+      "pageId": "page_nybc313850_0440",
+      "scanIndex": 440,
+      "leafNumber": 439,
+      "printedPage": "428",
+      "passageCharStart": 717,
+      "passageCharEnd": 730,
+      "normalizedPassageCharStart": 717,
+      "normalizedPassageCharEnd": 730,
+      "pageCharStart": 717,
+      "pageCharEnd": 730,
+      "quote": "איידיש שפיטאל",
+      "normalizedQuote": "איידיש שפיטאל",
+      "modelQuote": "איידיש שפיטאל",
+      "bbox": {
+        "left": 2521,
+        "top": 2695,
+        "right": 2973,
+        "bottom": 2765
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n439/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "2d229daecdb2af803fd07334ed4c659278f9603ef02bd45c062fdd5b69415ffb",
+      "normalizedPassageChecksum": "5d2fecaa40e71e3de7171ea81635b1a29c27ee0006819103fcf7cc8498a05289",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_006ae29794cc95f307be50e9",
+      "predicate": "Located In",
+      "subjectTitle": "Jewish hospital",
+      "objectTitle": "Tilna Street",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_e8db729de42e712437c9ea06",
+        "pageId": "page_nybc313850_0440",
+        "scanIndex": 440,
+        "leafNumber": 439,
+        "printedPage": "428",
+        "passageCharStart": 672,
+        "passageCharEnd": 688,
+        "normalizedPassageCharStart": 672,
+        "normalizedPassageCharEnd": 688,
+        "pageCharStart": 672,
+        "pageCharEnd": 688,
+        "quote": "אי ן טילנ א גא ם",
+        "normalizedQuote": "אי ן טילנ א גא ם",
+        "modelQuote": "אין טילנא גאם",
+        "bbox": {
+          "left": 1947,
+          "top": 2535,
+          "right": 2965,
+          "bottom": 2625
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n439/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "2d229daecdb2af803fd07334ed4c659278f9603ef02bd45c062fdd5b69415ffb",
+        "normalizedPassageChecksum": "5d2fecaa40e71e3de7171ea81635b1a29c27ee0006819103fcf7cc8498a05289",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    },
+    {
+      "id": "claim_candidate_ff7cf86a2807499cd1c094de",
+      "predicate": "Supervised By",
+      "subjectTitle": "Jewish hospital",
+      "objectTitle": "Singer",
+      "confidence": "MEDIUM",
+      "evidence": {
+        "passageId": "passage_e8db729de42e712437c9ea06",
+        "pageId": "page_nybc313850_0440",
+        "scanIndex": 440,
+        "leafNumber": 439,
+        "printedPage": "428",
+        "passageCharStart": 741,
+        "passageCharEnd": 782,
+        "normalizedPassageCharStart": 741,
+        "normalizedPassageCharEnd": 782,
+        "pageCharStart": 741,
+        "pageCharEnd": 782,
+        "quote": "דע ר אויפזיכ ט פו ן דיי ר בא ל\nאון זינגער",
+        "normalizedQuote": "דע ר אויפזיכ ט פו ן דיי ר בא ל\nאון זינגער",
+        "modelQuote": "דער אויפזיכט פון דייר באל און זינגער",
+        "bbox": {
+          "left": 607,
+          "top": 2699,
+          "right": 3131,
+          "bottom": 2935
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n439/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "2d229daecdb2af803fd07334ed4c659278f9603ef02bd45c062fdd5b69415ffb",
+        "normalizedPassageChecksum": "5d2fecaa40e71e3de7171ea81635b1a29c27ee0006819103fcf7cc8498a05289",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_3ab1ec6e1da6ab61bd04eb9d",
+      "type": "Place",
+      "title": "Tilna Street",
+      "relation": "Located In"
+    },
+    {
+      "id": "mention_6e4b34c4cd8674125cf99939",
+      "type": "Person",
+      "title": "Singer",
+      "relation": "Supervised By"
+    },
+    {
+      "id": "mention_50a7bddb18dda395b7e3b530",
+      "type": "Institution",
+      "title": "Jewish Council",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2fa79d16ebcc8c4008eb34e3",
+      "type": "Place",
+      "title": "Lask Ghetto",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8ae2d30a8ca5e7971db96d75",
+      "type": "Institution",
+      "title": "Jewish kindergarten",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_042a9bffc7480279be6a905c",
+      "type": "Institution",
+      "title": "Soup kitchen",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_ffe30fcd0f273fa0c266b00f",
+      "type": "Organization",
+      "title": "Cooperative",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_3ab1ec6e1da6ab61bd04eb9d",
+      "type": "Place",
+      "title": "Tilna Street",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_a764fb2dfaeb443f425cea37",
+      "type": "Institution",
+      "title": "Jewish court",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_ffc1a73b465e3a071fad3708",
+      "type": "Person",
+      "title": "Isaac Kantorowicz",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_ce9a390ff2c6b186df75b2b0",
+      "type": "Person",
+      "title": "Mordecai Faivel Kachman",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_6e4b34c4cd8674125cf99939",
+      "type": "Person",
+      "title": "Singer",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

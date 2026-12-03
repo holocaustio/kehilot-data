@@ -1,0 +1,125 @@
+{
+  "id": "mention_542485bb55a5984bd57b5871",
+  "type": "Organization",
+  "title": "German army",
+  "summary": "Army forces deployed alongside the Gestapo during the roundup.",
+  "originalName": "צבא",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 656,
+  "printedPage": "644",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Military",
+  "uncertaintyNote": "The text says army without explicitly identifying it as German in this phrase.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d24c8359f7d270118bd35df7",
+      "pageId": "page_nybc313850_0656",
+      "scanIndex": 656,
+      "leafNumber": 655,
+      "printedPage": "644",
+      "passageCharStart": 591,
+      "passageCharEnd": 603,
+      "normalizedPassageCharStart": 591,
+      "normalizedPassageCharEnd": 603,
+      "pageCharStart": 591,
+      "pageCharEnd": 603,
+      "quote": "גיסטפ ו\nוצבא",
+      "normalizedQuote": "גיסטפ ו\nוצבא",
+      "modelQuote": "גיסטפו וצבא",
+      "bbox": {
+        "left": 498,
+        "top": 2514,
+        "right": 3024,
+        "bottom": 2766
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n655/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "533dd2fe12438c0efdce1126a0266a949172e7af99d1156a6baabb23bd2b8cbc",
+      "normalizedPassageChecksum": "9f7f9c228bdaf8c69fb9fdee0710520e9785c298bbad649c0f60d9931507ba64",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_87669e372e39cca5b1840526",
+      "type": "Aktion Or Raid",
+      "title": "Violent roundup in the Lodz Ghetto",
+      "summary": "Bibow and armed forces carried out a violent roundup, shooting Jews who resisted or were caught.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_d24c8359f7d270118bd35df7",
+        "pageId": "page_nybc313850_0656",
+        "scanIndex": 656,
+        "leafNumber": 655,
+        "printedPage": "644",
+        "passageCharStart": 605,
+        "passageCharEnd": 637,
+        "normalizedPassageCharStart": 605,
+        "normalizedPassageCharEnd": 637,
+        "pageCharStart": 605,
+        "pageCharEnd": 637,
+        "quote": "והעבי ר \"אקציה ״ מהנוראו ת ביותר",
+        "normalizedQuote": "והעבי ר \"אקציה ״ מהנוראו ת ביותר",
+        "modelQuote": "והעביר \"אקציה״ מהנוראות ביותר",
+        "bbox": {
+          "left": 1072,
+          "top": 2678,
+          "right": 3024,
+          "bottom": 2766
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n655/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "533dd2fe12438c0efdce1126a0266a949172e7af99d1156a6baabb23bd2b8cbc",
+        "normalizedPassageChecksum": "9f7f9c228bdaf8c69fb9fdee0710520e9785c298bbad649c0f60d9931507ba64",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_87669e372e39cca5b1840526",
+      "type": "Event",
+      "title": "Violent roundup in the Lodz Ghetto",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_0b60fddc3d41b0320ce0746a",
+      "type": "Person",
+      "title": "Bibow",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_384aa93a429474edc38b27fa",
+      "type": "Community",
+      "title": "Lodz Ghetto",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_69e1a78f62ca6a9ccdc7e556",
+      "type": "Person",
+      "title": "Dr. Daniel Weiskopf",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_770a9d0c2bee98b59ab011ea",
+      "type": "Person",
+      "title": "Dr. Lamberg",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_55758021371382f37cbe6a3f",
+      "type": "Organization",
+      "title": "Gestapo",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

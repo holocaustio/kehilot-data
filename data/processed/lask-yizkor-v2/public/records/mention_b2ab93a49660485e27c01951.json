@@ -1,0 +1,137 @@
+{
+  "id": "mention_b2ab93a49660485e27c01951",
+  "type": "Person",
+  "title": "Mother",
+  "summary": "Addressed by the speaker in a memorial poem; described as murdered and cremated.",
+  "originalName": "מאמע",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 567,
+  "printedPage": "555",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Unidentified mother",
+  "uncertaintyNote": "Her personal identity is not stated.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_61e5c162826035b3aa328269",
+      "pageId": "page_nybc313850_0567",
+      "scanIndex": 567,
+      "leafNumber": 566,
+      "printedPage": "555",
+      "passageCharStart": 340,
+      "passageCharEnd": 380,
+      "normalizedPassageCharStart": 340,
+      "normalizedPassageCharEnd": 380,
+      "pageCharStart": 340,
+      "pageCharEnd": 380,
+      "quote": "מאמע, כוויי ס ווא ס אי ז מי ט די ר געשען",
+      "normalizedQuote": "מאמע, כוויי ס ווא ס אי ז מי ט די ר געשען",
+      "modelQuote": "מאמע, כווייס וואס איז מיט דיר געשען",
+      "bbox": {
+        "left": 1003,
+        "top": 3000,
+        "right": 2765,
+        "bottom": 3076
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n566/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "07ec9bd019ead8aa529fec56d02f41f8cd4642673b1ddc2bbea8b2e2965884ae",
+      "normalizedPassageChecksum": "0f66a306732263fd2ea1f2bbd031bc63dce3d463dd6c460af23750318a10a035",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    },
+    {
+      "passageId": "passage_02cd2ab525aac47ff301e89b",
+      "pageId": "page_nybc313850_0568",
+      "scanIndex": 568,
+      "leafNumber": 567,
+      "printedPage": "556",
+      "passageCharStart": 325,
+      "passageCharEnd": 341,
+      "normalizedPassageCharStart": 325,
+      "normalizedPassageCharEnd": 341,
+      "pageCharStart": 325,
+      "pageCharEnd": 341,
+      "quote": "טאטא-מאמ ע מיינע",
+      "normalizedQuote": "טאטא-מאמ ע מיינע",
+      "modelQuote": "טאטא-מאמע מיינע",
+      "bbox": {
+        "left": 1171,
+        "top": 2528,
+        "right": 2131,
+        "bottom": 2602
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n567/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "9b16cd22f18ceabacfd45f48e893a9c6e87397ca22abfce7da1f0a5e7c0c30b7",
+      "normalizedPassageChecksum": "2a3363bfc6389e50f3f79fe9ebd76088a6fcea1b36ae68bfac6b355fff66ffe8",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_89d5cdbdf3900bb13137d1f6",
+      "type": "Murder",
+      "title": "Mother's murder",
+      "summary": "The poem says the mother's body was burned by the perpetrators; it does not establish that Khelmno was the place of death.",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The poem does not specify a date or explicitly identify Khelmno as the place of death.",
+      "evidence": {
+        "passageId": "passage_61e5c162826035b3aa328269",
+        "pageId": "page_nybc313850_0567",
+        "scanIndex": 567,
+        "leafNumber": 566,
+        "printedPage": "555",
+        "passageCharStart": 525,
+        "passageCharEnd": 560,
+        "normalizedPassageCharStart": 525,
+        "normalizedPassageCharEnd": 560,
+        "pageCharStart": 525,
+        "pageCharEnd": 560,
+        "quote": "דיי ן קערפע ר האב ן \"זיי \" פארברענט",
+        "normalizedQuote": "דיי ן קערפע ר האב ן \"זיי \" פארברענט",
+        "modelQuote": "דיין קערפער האבן \"זיי\" פארברענט",
+        "bbox": {
+          "left": 831,
+          "top": 3768,
+          "right": 2831,
+          "bottom": 3856
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n566/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "07ec9bd019ead8aa529fec56d02f41f8cd4642673b1ddc2bbea8b2e2965884ae",
+        "normalizedPassageChecksum": "0f66a306732263fd2ea1f2bbd031bc63dce3d463dd6c460af23750318a10a035",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_89d5cdbdf3900bb13137d1f6",
+      "type": "Event",
+      "title": "Mother's murder",
+      "relation": "Participated In",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_e50be56a98052abf4ea943fb",
+      "type": "Place",
+      "title": "Khelmno",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_6253998994962b8e9a8bac9b",
+      "type": "Person",
+      "title": "Father",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

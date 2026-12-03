@@ -1,0 +1,63 @@
+{
+  "id": "event_candidate_b7baada3551bbe7b8120d88d",
+  "type": "Event",
+  "title": "Narrator escapes transport at Vienna station",
+  "summary": "The narrator jumped from one train and joined a second transport at Vienna station.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 585,
+  "printedPage": "573",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Migration",
+  "uncertaintyNote": "The text describes changing transports; the precise itinerary is unclear.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_b1c5e61d716f415088ae93bd",
+      "pageId": "page_nybc313850_0585",
+      "scanIndex": 585,
+      "leafNumber": 584,
+      "printedPage": "573",
+      "passageCharStart": 1058,
+      "passageCharEnd": 1111,
+      "normalizedPassageCharStart": 1058,
+      "normalizedPassageCharEnd": 1111,
+      "pageCharStart": 1058,
+      "pageCharEnd": 1111,
+      "quote": "בי ן אי ו\nדורך דע ר צווייטע ר טי ר אראפגעשפ ר ו נגע ן",
+      "normalizedQuote": "בי ן אי ו\nדורך דע ר צווייטע ר טי ר אראפגעשפ ר ו נגע ן",
+      "modelQuote": "בין איו דורך דער צווייטער טיר אראפגעשפרונגען",
+      "bbox": {
+        "left": 518,
+        "top": 3829,
+        "right": 3038,
+        "bottom": 4075
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n584/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "6b1ccbedaf8cd0bfaa0e157ebe46ba25a710df995211bea3e2afaf163b1fd98d",
+      "normalizedPassageChecksum": "db0d6e91ceb36611a9fe34c40fd899e524abf2ab539436ffed52a3a5bd733147",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_589efb37ec2753094d661866",
+      "type": "Place",
+      "title": "Vienna railway station",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_8032858509ac9fae8f2a2bca",
+      "type": "Person",
+      "title": "Narrator",
+      "relation": "Participant",
+      "role": "Subject"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

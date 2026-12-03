@@ -1,0 +1,105 @@
+{
+  "id": "mention_fe031d329910d9481255f8e4",
+  "type": "Place",
+  "title": "Lemberg",
+  "summary": "The city from which the Frankel family came.",
+  "originalName": "לעמבערג",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 479,
+  "printedPage": "467",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "city",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_6be91d8229c214e7779121ec",
+      "pageId": "page_nybc313850_0479",
+      "scanIndex": 479,
+      "leafNumber": 478,
+      "printedPage": "467",
+      "passageCharStart": 49,
+      "passageCharEnd": 60,
+      "normalizedPassageCharStart": 49,
+      "normalizedPassageCharEnd": 60,
+      "pageCharStart": 1356,
+      "pageCharEnd": 1367,
+      "quote": "פון לעמבערג",
+      "normalizedQuote": "פון לעמבערג",
+      "modelQuote": "פון לעמבערג",
+      "bbox": {
+        "left": 2586,
+        "top": 4686,
+        "right": 3088,
+        "bottom": 4780
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n478/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "fc9bb21d6d31bfe026d620dfd8ee7545b594f68512173e39e0dc5ff11397c981",
+      "normalizedPassageChecksum": "93141810ed6d754ce9a1c573b7cbff248718063eea120f396476acb4854da1da",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_313b025b3d4c4b5f8b02a876",
+      "predicate": "Located In",
+      "subjectTitle": "Frankel family",
+      "objectTitle": "Lemberg",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_6be91d8229c214e7779121ec",
+        "pageId": "page_nybc313850_0479",
+        "scanIndex": 479,
+        "leafNumber": 478,
+        "printedPage": "467",
+        "passageCharStart": 39,
+        "passageCharEnd": 60,
+        "normalizedPassageCharStart": 39,
+        "normalizedPassageCharEnd": 60,
+        "pageCharStart": 1346,
+        "pageCharEnd": 1367,
+        "quote": "אפאמילי ע\nפון לעמבערג",
+        "normalizedQuote": "אפאמילי ע\nפון לעמבערג",
+        "modelQuote": "אפאמיליע פון לעמבערג",
+        "bbox": {
+          "left": 602,
+          "top": 4506,
+          "right": 3088,
+          "bottom": 4780
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n478/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "fc9bb21d6d31bfe026d620dfd8ee7545b594f68512173e39e0dc5ff11397c981",
+        "normalizedPassageChecksum": "93141810ed6d754ce9a1c573b7cbff248718063eea120f396476acb4854da1da",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_f78524962e1898af724c0ed1",
+      "type": "Family",
+      "title": "Frankel family",
+      "relation": "Located In"
+    },
+    {
+      "id": "mention_f78524962e1898af724c0ed1",
+      "type": "Family",
+      "title": "Frankel family",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_a5d5d0e264b6d1ab58ddaa17",
+      "type": "Person",
+      "title": "Unnamed narrator",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

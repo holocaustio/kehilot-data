@@ -1,0 +1,130 @@
+{
+  "id": "mention_3d8b0449bd8952bd09fdfe51",
+  "type": "Place",
+  "title": "Kraków",
+  "summary": "City mentioned as a location near which Jews were killed.",
+  "originalName": "קרקוב",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 668,
+  "printedPage": "656",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "city",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_7aebaa918df8956ab768d44d",
+      "pageId": "page_nybc313850_0668",
+      "scanIndex": 668,
+      "leafNumber": 667,
+      "printedPage": "656",
+      "passageCharStart": 386,
+      "passageCharEnd": 399,
+      "normalizedPassageCharStart": 386,
+      "normalizedPassageCharEnd": 399,
+      "pageCharStart": 386,
+      "pageCharEnd": 399,
+      "quote": "על-י ד קרקו ב",
+      "normalizedQuote": "על-י ד קרקו ב",
+      "modelQuote": "על-יד קרקוב",
+      "bbox": {
+        "left": 695,
+        "top": 1874,
+        "right": 1709,
+        "bottom": 1964
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n667/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "30efdc3986e1a0c95d6ac6093daf08b259df92931eee63835bde4f63fbe977ef",
+      "normalizedPassageChecksum": "eb0312835991d36d46ab2889962225f269cb5df5a85d138149cfe09685105844",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_fb41ab3303e32a8079badd5d",
+      "type": "Murder",
+      "title": "Jews killed near Kraków",
+      "summary": "Seven Jews were killed near Kraków.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_7aebaa918df8956ab768d44d",
+        "pageId": "page_nybc313850_0668",
+        "scanIndex": 668,
+        "leafNumber": 667,
+        "printedPage": "656",
+        "passageCharStart": 386,
+        "passageCharEnd": 418,
+        "normalizedPassageCharStart": 386,
+        "normalizedPassageCharEnd": 418,
+        "pageCharStart": 386,
+        "pageCharEnd": 418,
+        "quote": "על-י ד קרקו ב נהרג ו\nשבעה יהודים",
+        "normalizedQuote": "על-י ד קרקו ב נהרג ו\nשבעה יהודים",
+        "modelQuote": "על-יד קרקוב נהרגו שבעה יהודים",
+        "bbox": {
+          "left": 643,
+          "top": 1874,
+          "right": 3059,
+          "bottom": 2104
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n667/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "30efdc3986e1a0c95d6ac6093daf08b259df92931eee63835bde4f63fbe977ef",
+        "normalizedPassageChecksum": "eb0312835991d36d46ab2889962225f269cb5df5a85d138149cfe09685105844",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_fb41ab3303e32a8079badd5d",
+      "type": "Event",
+      "title": "Jews killed near Kraków",
+      "relation": "Occurred At",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_759cfe2fdabf41dddf68e652",
+      "type": "Place",
+      "title": "Przeb",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_c07509b7f2b2b1debab36a4b",
+      "type": "Place",
+      "title": "Czech border",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_be0634ccf8be0e048e7b2d10",
+      "type": "Organization",
+      "title": "Armia Krajowa",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_9c7f2ba11e4f78cc3d9bbf9b",
+      "type": "Place",
+      "title": "Poland",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b5a1c65bbf34e028e2a1d4a2",
+      "type": "Person",
+      "title": "Heinrich Himmler",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4e5ae19faf95a73db9143881",
+      "type": "Person",
+      "title": "Adolf Hitler",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

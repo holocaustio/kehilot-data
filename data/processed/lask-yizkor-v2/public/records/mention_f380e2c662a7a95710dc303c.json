@@ -1,0 +1,102 @@
+{
+  "id": "mention_f380e2c662a7a95710dc303c",
+  "type": "Place",
+  "title": "Rochlitz",
+  "summary": "Place where the narrator was sent in 1944.",
+  "originalName": "ראכליץ",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 502,
+  "printedPage": "490",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "locality",
+  "uncertaintyNote": "The OCR spelling may be imperfect.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_96fcbfe31e655d589cc5194f",
+      "pageId": "page_nybc313850_0502",
+      "scanIndex": 502,
+      "leafNumber": 501,
+      "printedPage": "490",
+      "passageCharStart": 51,
+      "passageCharEnd": 57,
+      "normalizedPassageCharStart": 51,
+      "normalizedPassageCharEnd": 57,
+      "pageCharStart": 356,
+      "pageCharEnd": 362,
+      "quote": "ראכליץ",
+      "normalizedQuote": "ראכליץ",
+      "modelQuote": "ראכליץ",
+      "bbox": {
+        "left": 2573,
+        "top": 1820,
+        "right": 2893,
+        "bottom": 1890
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n501/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "282888fec8b4e302fcac7e61c48521aa8e90246470ed41e9128e2969d7b29220",
+      "normalizedPassageChecksum": "d22b55dbb4c4d23dadb7208af0219ad49f407f88706b4894b130371d16b74e12",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_7410625e6445c49cb7199ac5",
+      "type": "Migration",
+      "title": "Sent to Rochlitz",
+      "summary": "In 1944, the narrator says they were sent from there toward Rochlitz and remained there for a long time, working in an ammunition factory.",
+      "dateStart": "1944",
+      "confidence": "MEDIUM",
+      "evidence": {
+        "passageId": "passage_96fcbfe31e655d589cc5194f",
+        "pageId": "page_nybc313850_0502",
+        "scanIndex": 502,
+        "leafNumber": 501,
+        "printedPage": "490",
+        "passageCharStart": 0,
+        "passageCharEnd": 57,
+        "normalizedPassageCharStart": 0,
+        "normalizedPassageCharEnd": 57,
+        "pageCharStart": 305,
+        "pageCharEnd": 362,
+        "quote": "אין 1944 הא ט מע ן מי ך פו ן דאר ט געשיק ט קיי ן\n,/ראכליץ",
+        "normalizedQuote": "אין 1944 הא ט מע ן מי ך פו ן דאר ט געשיק ט קיי ן\n,/ראכליץ",
+        "modelQuote": "אין1944 האט מען מיך פון דארט געשיקט קיין ,/ראכליץ",
+        "bbox": {
+          "left": 653,
+          "top": 1644,
+          "right": 2895,
+          "bottom": 1890
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n501/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "282888fec8b4e302fcac7e61c48521aa8e90246470ed41e9128e2969d7b29220",
+        "normalizedPassageChecksum": "d22b55dbb4c4d23dadb7208af0219ad49f407f88706b4894b130371d16b74e12",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_7410625e6445c49cb7199ac5",
+      "type": "Event",
+      "title": "Sent to Rochlitz",
+      "relation": "Occurred At",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_e0ae6f38241d730b63c4747d",
+      "type": "Business",
+      "title": "Ammunition factory",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

@@ -1,0 +1,120 @@
+{
+  "id": "mention_8e7e9cdb97e9bbf0a3c2e72e",
+  "type": "Place",
+  "title": "Bełchatów",
+  "summary": "Young Jews from Bełchatów were deported on the same train.",
+  "originalName": "בעלכאטאוו",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 442,
+  "printedPage": "430",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Town",
+  "uncertaintyNote": "Transliteration follows the recognizable town name.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_973725df30b19ed86c87c583",
+      "pageId": "page_nybc313850_0442",
+      "scanIndex": 442,
+      "leafNumber": 441,
+      "printedPage": "430",
+      "passageCharStart": 792,
+      "passageCharEnd": 806,
+      "normalizedPassageCharStart": 792,
+      "normalizedPassageCharEnd": 806,
+      "pageCharStart": 792,
+      "pageCharEnd": 806,
+      "quote": "או ן בעלכאטאוו",
+      "normalizedQuote": "או ן בעלכאטאוו",
+      "modelQuote": "און בעלכאטאוו",
+      "bbox": {
+        "left": 349,
+        "top": 3196,
+        "right": 1187,
+        "bottom": 3280
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n441/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "3422879ab63e2334f3a310eb993157e5c93fa5f3459597abdd5f3e643d8537c9",
+      "normalizedPassageChecksum": "9f6ac3bf88637b3885680760a2de3e5209dfbc6267cb7555b380eca97a705599",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_27d9dfc3ebd1b8f8df6389f5",
+      "type": "Deportation",
+      "title": "Deportation of young Jews for labor",
+      "summary": "Seventy young men from Lask and young Jews from Zelów and Bełchatów were sent by train toward work in the Poznań area.",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The OCR indicates approximately 70 men from Lask; exact spelling and number notation are unclear.",
+      "evidence": {
+        "passageId": "passage_973725df30b19ed86c87c583",
+        "pageId": "page_nybc313850_0442",
+        "scanIndex": 442,
+        "leafNumber": 441,
+        "printedPage": "430",
+        "passageCharStart": 472,
+        "passageCharEnd": 493,
+        "normalizedPassageCharStart": 472,
+        "normalizedPassageCharEnd": 493,
+        "pageCharStart": 472,
+        "pageCharEnd": 493,
+        "quote": "מי ר\nשיקז נא ד 70 מאן",
+        "normalizedQuote": "מי ר\nשיקז נא ד 70 מאן",
+        "modelQuote": "מיר שיקז נאד70 מאן",
+        "bbox": {
+          "left": 633,
+          "top": 2270,
+          "right": 3043,
+          "bottom": 2490
+        },
+        "scanUrl": "https://archive.org/details/nybc313850/page/n441/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+        "passageChecksum": "3422879ab63e2334f3a310eb993157e5c93fa5f3459597abdd5f3e643d8537c9",
+        "normalizedPassageChecksum": "9f6ac3bf88637b3885680760a2de3e5209dfbc6267cb7555b380eca97a705599",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_27d9dfc3ebd1b8f8df6389f5",
+      "type": "Event",
+      "title": "Deportation of young Jews for labor",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_1370ae97c6f78455283710e4",
+      "type": "Place",
+      "title": "Zelów",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_411d73dfcb125781ea60b035",
+      "type": "Place",
+      "title": "Poznań region",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_9231ad1cf5c5b33d8b140ad0",
+      "type": "Institution",
+      "title": "Lask Jewish Council",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_45dc594ff46f938feee21229",
+      "type": "Organization",
+      "title": "Jewish police",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

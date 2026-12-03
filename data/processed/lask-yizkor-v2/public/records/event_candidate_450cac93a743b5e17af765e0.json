@@ -1,0 +1,69 @@
+{
+  "id": "event_candidate_450cac93a743b5e17af765e0",
+  "type": "Event",
+  "title": "Murder of Dr. Lamberg",
+  "summary": "Bibow ordered Lamberg removed from a train and transferred to the Gestapo, where he was killed.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 657,
+  "printedPage": "645",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Murder",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_bc14e8aeb3ac9418723caf55",
+      "pageId": "page_nybc313850_0657",
+      "scanIndex": 657,
+      "leafNumber": 656,
+      "printedPage": "645",
+      "passageCharStart": 252,
+      "passageCharEnd": 284,
+      "normalizedPassageCharStart": 252,
+      "normalizedPassageCharEnd": 284,
+      "pageCharStart": 252,
+      "pageCharEnd": 284,
+      "quote": "העביר ו לגיסטפ ו וש ם רצ ח אות ו",
+      "normalizedQuote": "העביר ו לגיסטפ ו וש ם רצ ח אות ו",
+      "modelQuote": "העבירו לגיסטפו ושם רצח אותו",
+      "bbox": {
+        "left": 358,
+        "top": 1273,
+        "right": 1988,
+        "bottom": 1355
+      },
+      "scanUrl": "https://archive.org/details/nybc313850/page/n656/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313850/nybc313850.pdf",
+      "passageChecksum": "ebd80ff3f11a7599b7141d46d19fd07f47afdc8ed0d5fe6b8813b5ac3db4835a",
+      "normalizedPassageChecksum": "fbc16ff15da9ab826e884af07e3814d13970dd449c7de79da9757d91dc2a3cc6",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_55758021371382f37cbe6a3f",
+      "type": "Organization",
+      "title": "Gestapo",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_595a0e916a8aeea2707f7818",
+      "type": "Person",
+      "title": "Dr. Lamberg",
+      "relation": "Participant",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_0b60fddc3d41b0320ce0746a",
+      "type": "Person",
+      "title": "Hans Bibow",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}
