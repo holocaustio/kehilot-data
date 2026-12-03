@@ -1,0 +1,112 @@
+{
+  "id": "mention_c98e4339b0ca6458eb30163d",
+  "type": "Place",
+  "title": "Fish Lane",
+  "summary": "A lane associated with Ehrlich's house.",
+  "originalName": "פיש־געסל",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 853,
+  "printedPage": "847",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "street",
+  "uncertaintyNote": "The street-name rendering is approximate.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_f2e66405097807cb162ff482",
+      "pageId": "page_nybc313907_0853",
+      "scanIndex": 853,
+      "leafNumber": 852,
+      "printedPage": "847",
+      "passageCharStart": 110,
+      "passageCharEnd": 125,
+      "normalizedPassageCharStart": 110,
+      "normalizedPassageCharEnd": 125,
+      "pageCharStart": 1874,
+      "pageCharEnd": 1889,
+      "quote": "אינע ם פיש־געסל",
+      "normalizedQuote": "אינע ם פיש־געסל",
+      "modelQuote": "אינעם פיש־געסל",
+      "bbox": {
+        "left": 1530,
+        "top": 3108,
+        "right": 2130,
+        "bottom": 3178
+      },
+      "scanUrl": "https://archive.org/details/nybc313907/page/n852/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+      "passageChecksum": "49c67545d70616aa8f012876b4eb6f2d8cbb1262157989d56c01e88f147f951e",
+      "normalizedPassageChecksum": "2fe5f6ae35030f8e2d3658b0b7b9657103e75203c4e239301af9244d079dea9f",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_11d1deec9b30e3dd5a152bb3",
+      "type": "Murder",
+      "title": "Shooting of the Neushtat man and wife",
+      "summary": "The Neushtat man and his wife were shot at Ehrlich's house.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_f2e66405097807cb162ff482",
+        "pageId": "page_nybc313907_0853",
+        "scanIndex": 853,
+        "leafNumber": 852,
+        "printedPage": "847",
+        "passageCharStart": 128,
+        "passageCharEnd": 190,
+        "normalizedPassageCharStart": 128,
+        "normalizedPassageCharEnd": 190,
+        "pageCharStart": 1892,
+        "pageCharEnd": 1954,
+        "quote": "האב ן ז ײ דערשאם ן ד י משפח ה\nנײשטאט, דע ם מא ן או ן זײ ן פרוי",
+        "normalizedQuote": "האב ן ז ײ דערשאם ן ד י משפח ה\nנײשטאט, דע ם מא ן או ן זײ ן פרוי",
+        "modelQuote": "האבן זײ דערשאםן די משפחה נײשטאט, דעם מאן און זײן פרוי",
+        "bbox": {
+          "left": 450,
+          "top": 3126,
+          "right": 2912,
+          "bottom": 3294
+        },
+        "scanUrl": "https://archive.org/details/nybc313907/page/n852/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+        "passageChecksum": "49c67545d70616aa8f012876b4eb6f2d8cbb1262157989d56c01e88f147f951e",
+        "normalizedPassageChecksum": "2fe5f6ae35030f8e2d3658b0b7b9657103e75203c4e239301af9244d079dea9f",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_11d1deec9b30e3dd5a152bb3",
+      "type": "Event",
+      "title": "Shooting of the Neushtat man and wife",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_be88a908c0a809c4d14fc938",
+      "type": "Person",
+      "title": "Yaakov Yehoshua Ehrlich",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_18a8540acc984cf4ccc908bf",
+      "type": "Family",
+      "title": "Neushtat family",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_aecf4467f8777898bbfd2947",
+      "type": "Person",
+      "title": "Gestapo commander",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

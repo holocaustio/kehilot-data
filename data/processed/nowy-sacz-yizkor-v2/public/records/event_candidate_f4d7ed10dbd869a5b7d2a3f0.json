@@ -1,0 +1,64 @@
+{
+  "id": "event_candidate_f4d7ed10dbd869a5b7d2a3f0",
+  "type": "Event",
+  "title": "Alleged murder of an unidentified student",
+  "summary": "Jacob ben Abush was accused of murdering a student who had lodged with him.",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 124,
+  "printedPage": "118",
+  "reviewStatus": "MACHINE_ADJUDICATED",
+  "kind": "event",
+  "subtype": "Murder",
+  "uncertaintyNote": "The text reports an accusation; no date or location for the alleged killing is specified.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_cc2f51dd01b41225b3d8863e",
+      "pageId": "page_nybc313907_0124",
+      "scanIndex": 124,
+      "leafNumber": 123,
+      "printedPage": "118",
+      "passageCharStart": 545,
+      "passageCharEnd": 583,
+      "normalizedPassageCharStart": 545,
+      "normalizedPassageCharEnd": 583,
+      "pageCharStart": 1947,
+      "pageCharEnd": 1985,
+      "quote": "ע ר אלײ ן הא ט דערמארדע ט דע ם\nםטודענט",
+      "normalizedQuote": "ע ר אלײ ן הא ט דערמארדע ט דע ם\nםטודענט",
+      "modelQuote": "ער אלײן האט דערמארדעט דעם םטודענט",
+      "bbox": {
+        "left": 415,
+        "top": 3219,
+        "right": 2825,
+        "bottom": 3389
+      },
+      "scanUrl": "https://archive.org/details/nybc313907/page/n123/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+      "passageChecksum": "9d2e4345f86d0e08a6a1b6a3fbf17641a6ea4642bf7f38c3e9e2a4588ca813ba",
+      "normalizedPassageChecksum": "cd630da0e672d25d4704307c2ae5aaa01fa863cef83987ebbdcf77c1d8677875",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_05af0fc04ae69f3fd0096baf",
+      "type": "Person",
+      "title": "Jacob ben Abush",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    },
+    {
+      "id": "mention_9ec8d2530f37db308a10fae4",
+      "type": "Person",
+      "title": "Unidentified student",
+      "relation": "Participant",
+      "role": "Victim"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

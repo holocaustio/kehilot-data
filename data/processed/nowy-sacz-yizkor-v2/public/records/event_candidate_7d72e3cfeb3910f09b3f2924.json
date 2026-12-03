@@ -1,0 +1,71 @@
+{
+  "id": "event_candidate_7d72e3cfeb3910f09b3f2924",
+  "type": "Event",
+  "title": "House sale to Abraham",
+  "summary": "Radwanski sold his house on Polish Street to the Jewish merchant Abraham.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 52,
+  "printedPage": "46",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Business Opening",
+  "dateStart": "1677",
+  "dateEnd": "1677",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_60d5538c07296568baee7988",
+      "pageId": "page_nybc313907_0052",
+      "scanIndex": 52,
+      "leafNumber": 51,
+      "printedPage": "46",
+      "passageCharStart": 61,
+      "passageCharEnd": 85,
+      "normalizedPassageCharStart": 61,
+      "normalizedPassageCharEnd": 85,
+      "pageCharStart": 61,
+      "pageCharEnd": 85,
+      "quote": "הא ט פארקויפ ט זײ ן\nהויז",
+      "normalizedQuote": "הא ט פארקויפ ט זײ ן\nהויז",
+      "modelQuote": "האט פארקויפט זײן הויז",
+      "bbox": {
+        "left": 401,
+        "top": 653,
+        "right": 2965,
+        "bottom": 811
+      },
+      "scanUrl": "https://archive.org/details/nybc313907/page/n51/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+      "passageChecksum": "86af429d021d7a34d49e297ca5e05e26c999ec6b8a233a873676e8a3ad05241e",
+      "normalizedPassageChecksum": "f926f19922e9d67c5c5077f1c8428a69831b137ddb19c84fdf9d51db40772a89",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_1a68e0006ebdd6691dbcfbff",
+      "type": "Place",
+      "title": "Polish Street (later Jewish Street)",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_ec494f55b96d3d35f213f4e7",
+      "type": "Person",
+      "title": "Wojciech Radwanski",
+      "relation": "Participant",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_2c5127a8e002376d73bfb4fc",
+      "type": "Person",
+      "title": "Abraham son of Aharon",
+      "relation": "Participant",
+      "role": "Participant"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

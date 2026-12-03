@@ -1,0 +1,106 @@
+{
+  "id": "mention_982b4c81e7f91812bbb4414e",
+  "type": "Place",
+  "title": "Kraszewskiego Street",
+  "summary": "Street where the Jewish hospital was located.",
+  "originalName": "רחוב קרשבםקיגו",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 804,
+  "printedPage": "798",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "street",
+  "uncertaintyNote": "The street name is OCR-corrupted.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_715638651cd57278b64c1307",
+      "pageId": "page_nybc313907_0804",
+      "scanIndex": 804,
+      "leafNumber": 803,
+      "printedPage": "798",
+      "passageCharStart": 385,
+      "passageCharEnd": 406,
+      "normalizedPassageCharStart": 385,
+      "normalizedPassageCharEnd": 406,
+      "pageCharStart": 1487,
+      "pageCharEnd": 1508,
+      "quote": "הי ח ברחו ב קרשבםקיגו",
+      "normalizedQuote": "הי ח ברחו ב קרשבםקיגו",
+      "modelQuote": "היח ברחוב קרשבםקיגו",
+      "bbox": {
+        "left": 1864,
+        "top": 4436,
+        "right": 2610,
+        "bottom": 4504
+      },
+      "scanUrl": "https://archive.org/details/nybc313907/page/n803/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+      "passageChecksum": "84e049879cf52dbb4c41385f019d944d828aebb85e962e89b67779c5efc89355",
+      "normalizedPassageChecksum": "cfbb327f2082574759dc12adc5521e67a19b08165ab3960dcaa0ed16fb02375a",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_f186f59f6e2083175cd236c7",
+      "predicate": "Located In",
+      "subjectTitle": "Jewish Hospital",
+      "objectTitle": "Kraszewskiego Street",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_715638651cd57278b64c1307",
+        "pageId": "page_nybc313907_0804",
+        "scanIndex": 804,
+        "leafNumber": 803,
+        "printedPage": "798",
+        "passageCharStart": 385,
+        "passageCharEnd": 406,
+        "normalizedPassageCharStart": 385,
+        "normalizedPassageCharEnd": 406,
+        "pageCharStart": 1487,
+        "pageCharEnd": 1508,
+        "quote": "הי ח ברחו ב קרשבםקיגו",
+        "normalizedQuote": "הי ח ברחו ב קרשבםקיגו",
+        "modelQuote": "היח ברחוב קרשבםקיגו",
+        "bbox": {
+          "left": 1864,
+          "top": 4436,
+          "right": 2610,
+          "bottom": 4504
+        },
+        "scanUrl": "https://archive.org/details/nybc313907/page/n803/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+        "passageChecksum": "84e049879cf52dbb4c41385f019d944d828aebb85e962e89b67779c5efc89355",
+        "normalizedPassageChecksum": "cfbb327f2082574759dc12adc5521e67a19b08165ab3960dcaa0ed16fb02375a",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_72b9ab3d308fc5f0ce74b707",
+      "type": "Institution",
+      "title": "Jewish Hospital",
+      "relation": "Located In"
+    },
+    {
+      "id": "mention_72b9ab3d308fc5f0ce74b707",
+      "type": "Institution",
+      "title": "Jewish Hospital",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_edd612cee7fa61c0075f9ff4",
+      "type": "Place",
+      "title": "Ghetto",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

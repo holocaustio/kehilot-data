@@ -1,0 +1,1623 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-03T11:43:23.482Z",
+  "community": {
+    "id": "community_nowy_sacz",
+    "displayName": "nowy-sacz",
+    "canonicalName": "nowy-sacz",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313907",
+    "title": "Seyfer Sants"
+  },
+  "source": {
+    "selectedVersion": "nowy-sacz-yizkor-v2",
+    "graphPath": "data/processed/nowy-sacz-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "7785fcd858214b017d540b407d8b135656232ba5c6ee16d40420bccaf00fbfcd",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Seyfer Sants: Jewish Nowy Sącz through its memorial book",
+    "summary": "Nowy Sącz—called Sanz or Sącz in the memorial book—was home to a Jewish community with religious institutions, schools, businesses, families, political movements, and cultural organizations. The book traces this world from its historical roots and communal development through German occupation, ghettoization, deportation, and murder. It also preserves accounts of survival, wartime aid, and the efforts of survivors and descendants to reconstruct what was lost. Exploring the paths below will help readers understand both the community’s varied prewar life and the meaning of its remembrance."
+  },
+  "paths": [
+    {
+      "id": "community-roots",
+      "theme": "COMMUNITY_LIFE",
+      "title": "How did Jewish Nowy Sącz take root and organize itself?",
+      "description": "This path follows the community from early settlement and legal recognition to its religious buildings, leadership, taxation, and civic relationships. By the end, readers will see Jewish Nowy Sącz as an organized community shaped by both internal institutions and negotiation with town authorities.",
+      "question": "How did a Jewish community become established and sustain communal life?",
+      "steps": [
+        {
+          "title": "From settlement to recognized community",
+          "summary": "The memorial book describes Jewish immigration to Sanz from Kraków and Wisznicz between the seventeenth and nineteenth centuries. It records a royal privilege for Jewish settlement in 1673 and the establishment of a legally recognized Jewish community in the same year, marking an important institutional foundation. [event_candidate_d269047b881342f8d6b9de4c] [event_candidate_dc52ee473914dd8faf171adb] [event_candidate_05cad9da040469a3b2cf79cd]",
+          "recordIds": [
+            "event_candidate_d269047b881342f8d6b9de4c",
+            "event_candidate_dc52ee473914dd8faf171adb",
+            "event_candidate_05cad9da040469a3b2cf79cd"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_d269047b881342f8d6b9de4c",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Jewish immigration to Sanz",
+              "summary": "Jewish immigration from Krakow and Wisznicz to Sanz is described across the 17th to 19th centuries.",
+              "dateStart": "1600",
+              "dateEnd": "1899",
+              "scanIndex": 42,
+              "printedPage": "36",
+              "passageId": "passage_997ae6d0fcd9f2a7cd899a40",
+              "quote": "פו ן דע ר גרויםע ר קהיל ה קראקע געגאנגע ן א שטרא ם פו ן ײדישע ר אײנװאנדערונ ג קײ ן םאנץ"
+            },
+            {
+              "recordId": "event_candidate_dc52ee473914dd8faf171adb",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Permission for Jews to settle in Sandz",
+              "summary": "King Michael Korybut granted Jews a privilege to settle in Sandz.",
+              "dateStart": "1673",
+              "dateEnd": "",
+              "scanIndex": 47,
+              "printedPage": "41",
+              "passageId": "passage_276268800791f1f46fa254d2",
+              "quote": "אי ן יא ר 1673 האט ע ר ארויסגעגעב ן א פרױוילעגי ע פא ר ײד ן"
+            },
+            {
+              "recordId": "event_candidate_05cad9da040469a3b2cf79cd",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Establishment of a legally recognized Jewish community in Sącz",
+              "summary": "A legally recognized Jewish community was established in Sącz in 1673.",
+              "dateStart": "1673",
+              "dateEnd": "",
+              "scanIndex": 48,
+              "printedPage": "42",
+              "passageId": "passage_efb22198b5359ad53fdcb692",
+              "quote": "אי ן םאנ ץ הא ט זי ך געגרינדע ט א לעגאל ע ײדיש ע קהילה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Communal authority and civic negotiation",
+          "summary": "The book records agreements between Jewish representatives and the town over taxation, including the 1733 agreement signed by four community trustees. These records show the community acting collectively through elders and representatives while managing its obligations within the town. [event_candidate_b67114d50c9814b5a1b4848f] [event_candidate_54bbfb4915fc8dca1ad183fb] [mention_d643469f6296a8435285ac47]",
+          "recordIds": [
+            "event_candidate_b67114d50c9814b5a1b4848f",
+            "event_candidate_54bbfb4915fc8dca1ad183fb",
+            "mention_d643469f6296a8435285ac47"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_b67114d50c9814b5a1b4848f",
+              "kind": "event",
+              "type": "AGREEMENT_SIGNING",
+              "title": "Tax agreement signed",
+              "summary": "Town and community representatives signed an agreement in April 1733.",
+              "dateStart": "1733-04",
+              "dateEnd": "",
+              "scanIndex": 91,
+              "printedPage": "85",
+              "passageId": "passage_14a389b7f8c37dbb5cda1c16",
+              "quote": "אויף דע ם דאזיק ן אפמא ד פו ן סנסט ן אפרי ל 1733 , האב ן זי ד געחתמע ט"
+            },
+            {
+              "recordId": "event_candidate_54bbfb4915fc8dca1ad183fb",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Agreement between Jewish elders and the town",
+              "summary": "Four Jewish elders signed an agreement with the town in 1733.",
+              "dateStart": "1733",
+              "dateEnd": "",
+              "scanIndex": 99,
+              "printedPage": "93",
+              "passageId": "passage_42dc4476e73d225ca17dc281",
+              "quote": "חתימו ת פו ן ידדיש ע עלטםט ע װא ם האב ן זי ך געחתמע ט אויפ ן אפמא ד מיט דע ר שטא ט אי ן יא ר 1733"
+            },
+            {
+              "recordId": "mention_d643469f6296a8435285ac47",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "1733 agreement between the community and the town",
+              "summary": "An agreement signed by four community trustees and the town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 100,
+              "printedPage": "94",
+              "passageId": "passage_b0ac346e052a448fa30c06d0",
+              "quote": "אויפ ן אפמא ך פו ן דע ר קהילה ^ מי ט דע ר שטא ט"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Building a synagogue and sacred institutions",
+          "summary": "The community repeatedly sought permission to build or replace a synagogue, facing interventions by the magistrate, governorate, and bishop. The memorial book dates a synagogue’s construction to 1746 and also describes a later building project that began no earlier than 1769 and was completed no earlier than 1777, reflecting the importance and difficulty of maintaining communal religious space. [event_candidate_ea6249566e00c44624fbe8fc] [event_candidate_47c28e96efd5aea5b8ea5ea6] [mention_8e1c9b1612734da770216b5a] [mention_7a8bf1ad11eca0ecb1ffca89]",
+          "recordIds": [
+            "event_candidate_ea6249566e00c44624fbe8fc",
+            "event_candidate_47c28e96efd5aea5b8ea5ea6",
+            "mention_8e1c9b1612734da770216b5a",
+            "mention_7a8bf1ad11eca0ecb1ffca89"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_ea6249566e00c44624fbe8fc",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Synagogue construction",
+              "summary": "The synagogue was built in 1746.",
+              "dateStart": "1746",
+              "dateEnd": "1746",
+              "scanIndex": 168,
+              "printedPage": "162",
+              "passageId": "passage_e3883339f9a6bfad5bf8fa73",
+              "quote": "ז י שטאמ ט פו ן יא ר 1746"
+            },
+            {
+              "recordId": "event_candidate_47c28e96efd5aea5b8ea5ea6",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Synagogue construction and completion",
+              "summary": "The synagogue was not begun before 1769 and was completed no earlier than 1777.",
+              "dateStart": "1769",
+              "dateEnd": "1777",
+              "scanIndex": 173,
+              "printedPage": "167",
+              "passageId": "passage_8d7d641157f6681842476b41",
+              "quote": "הא ט מע ן ניש ט אנגעהויב ן צ ו בויע ן פא ר 1769"
+            },
+            {
+              "recordId": "mention_8e1c9b1612734da770216b5a",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Magistrate",
+              "summary": "The magistrate expelled Jews digging foundations at the proposed synagogue site.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 153,
+              "printedPage": "147",
+              "passageId": "passage_28e092687b12a9d10dd7ecc0",
+              "quote": "דע ר מאגיםטרא ט"
+            },
+            {
+              "recordId": "mention_7a8bf1ad11eca0ecb1ffca89",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Sanz Jewish community",
+              "summary": "Jewish community permitted to complete construction of its synagogue.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 167,
+              "printedPage": "161",
+              "passageId": "passage_3704d0119e2b37315a6cc2d5",
+              "quote": "ד י סאנדזע ר ייד ן"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Livelihoods, law, and commerce",
+          "summary": "Court and community records name Jewish merchants, mill leaseholders, a goldsmith, and people engaged in credit, trade, and other occupations. Together, these accounts place Jewish residents within the town’s economic and legal life rather than treating the community only as a religious body. [mention_fba3067d828ca7654657dc91] [event_candidate_9756f9284a724896b858f9f3] [mention_83c706f298e3f8a2583ff1a6] [event_candidate_0cf94102752542ef1e3a259b]",
+          "recordIds": [
+            "mention_fba3067d828ca7654657dc91",
+            "event_candidate_9756f9284a724896b858f9f3",
+            "mention_83c706f298e3f8a2583ff1a6",
+            "event_candidate_0cf94102752542ef1e3a259b"
+          ],
+          "records": [
+            {
+              "recordId": "mention_fba3067d828ca7654657dc91",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Sanz",
+              "summary": "Jewish community discussed in a 1866 tax and occupations account.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 210,
+              "printedPage": "204",
+              "passageId": "passage_4ee291085ca6142fe1d1ebfb",
+              "quote": "אי ן סאנ ץ אי ן יא ר 1866"
+            },
+            {
+              "recordId": "event_candidate_9756f9284a724896b858f9f3",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Jacob Lewek's goldsmith work",
+              "summary": "Jewish goldsmith Jacob Lewek is mentioned in court records across several years.",
+              "dateStart": "1726",
+              "dateEnd": "1732",
+              "scanIndex": 73,
+              "printedPage": "67",
+              "passageId": "passage_359707e59f4fe22f05c342ff",
+              "quote": "אײנער או ן דע ר זעלבע ר יידישע ר גאלדשמיד , יעק ב לעװע ק (לוי ) װער ט דערמאנ ט אין ד י געריכט־אקט ן עטלעכ ע מא ל ; 1726 , 1728 , 1729 או ן 1732"
+            },
+            {
+              "recordId": "mention_83c706f298e3f8a2583ff1a6",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Nowy Sącz mills",
+              "summary": "Mills leased by Josef Itzkowicz.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 111,
+              "printedPage": "105",
+              "passageId": "passage_a1d907e977ab4e674a4356d4",
+              "quote": "ד י סאנדזע ר מיל ן"
+            },
+            {
+              "recordId": "event_candidate_0cf94102752542ef1e3a259b",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Yona ben Shlomo presents a debt instrument",
+              "summary": "In 1697, Yona presented a 1,500-złoty debt instrument to the town court, with Wojciech Chalevitch present.",
+              "dateStart": "1697-10-11",
+              "dateEnd": "",
+              "scanIndex": 65,
+              "printedPage": "59",
+              "passageId": "passage_76c1b93d1cb2cb56612b251a",
+              "quote": "אי ן יא ר 1697 , דע ם 11ט ן אקטאבער , באװײז ט ע ר לש ם ״אבלאטע״ פאר ן שטאט־געריכ ט א שולד־ברױ ו אוי ף 1500 זלאטי"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "everyday-world",
+      "theme": "FAMILIES",
+      "title": "What did everyday Jewish life look like in Nowy Sącz?",
+      "description": "This path moves from occupations and households to education, worship, sociability, and family memory. It helps readers imagine the community as a network of homes, shops, schools, gathering places, and relationships.",
+      "question": "Who lived in this community, how did they work, and where did daily life unfold?",
+      "steps": [
+        {
+          "title": "Work and craft across the town",
+          "summary": "The book discusses Jewish and Christian craftspeople and occupations in Nowy Sącz, as well as a 1866 account linking taxation with occupations. It also recalls specialized and family businesses, including food shops, mills, a restaurant, a hotel and café, and a fishing family known for supplying fish locally. [mention_0aad54ebf8c16fa6e4913f43] [mention_fba3067d828ca7654657dc91] [mention_8cdf192757454f27f722e8c4] [mention_0834?]",
+          "recordIds": [
+            "mention_0aad54ebf8c16fa6e4913f43",
+            "mention_fba3067d828ca7654657dc91",
+            "mention_8cdf192757454f27f722e8c4",
+            "mention_0934c1797d110ea4953c1b6f"
+          ],
+          "records": [
+            {
+              "recordId": "mention_0aad54ebf8c16fa6e4913f43",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Nowy Sącz",
+              "summary": "The passage discusses Jewish and Christian craftspeople and occupations in the town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 215,
+              "printedPage": "209",
+              "passageId": "passage_88796176e987cc69e86deeb5",
+              "quote": "יידישע ר מלאכ ה אי ן שטא ט"
+            },
+            {
+              "recordId": "mention_fba3067d828ca7654657dc91",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Sanz",
+              "summary": "Jewish community discussed in a 1866 tax and occupations account.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 210,
+              "printedPage": "204",
+              "passageId": "passage_4ee291085ca6142fe1d1ebfb",
+              "quote": "אי ן סאנ ץ אי ן יא ר 1866"
+            },
+            {
+              "recordId": "mention_8cdf192757454f27f722e8c4",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Anisfeld family food shop",
+              "summary": "Food shop taken over by Matek and Shiek after their father.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 699,
+              "printedPage": "693",
+              "passageId": "passage_c45f76abef15e3d13388eb7d",
+              "quote": "ד י שפײז־קרא ם"
+            },
+            {
+              "recordId": "mention_0934c1797d110ea4953c1b6f",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Boyman family",
+              "summary": "A Jewish fishing family known for expertise and supplying fish to the local population.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 436,
+              "printedPage": "430",
+              "passageId": "passage_acb64e94bc8f6635e1bb2d9d",
+              "quote": "ד י משפחה בוימאן"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Families and neighborhood memory",
+          "summary": "Family sketches name religious households, shopkeeping families, students’ meeting places, and residents living in particular houses and quarters. These recollections matter because they restore social texture and individual connections to streets and buildings later associated with destruction. [mention_24903599fd8879a6380670a7] [mention_d9ed58abab2650b8ee76c13f] [mention_99bcf1904606385477746e66] [mention_14a6028d88148248253c13d6]",
+          "recordIds": [
+            "mention_24903599fd8879a6380670a7",
+            "mention_d9ed58abab2650b8ee76c13f",
+            "mention_99bcf1904606385477746e66",
+            "mention_14a6028d88148248253c13d6"
+          ],
+          "records": [
+            {
+              "recordId": "mention_24903599fd8879a6380670a7",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Anisfeld family",
+              "summary": "A religious family with four sons and one daughter.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 699,
+              "printedPage": "693",
+              "passageId": "passage_c45f76abef15e3d13388eb7d",
+              "quote": "שטאר ק פרומע ר משפח ה אניספעלד"
+            },
+            {
+              "recordId": "mention_d9ed58abab2650b8ee76c13f",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Prans family",
+              "summary": "Family whose home was a gathering place for students.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 698,
+              "printedPage": "692",
+              "passageId": "passage_4c073f6b6da1f0b7616ab374",
+              "quote": "ד י משפה ה פרנם"
+            },
+            {
+              "recordId": "mention_99bcf1904606385477746e66",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Lampel family",
+              "summary": "Lived in the corner house opposite the magistrate.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 695,
+              "printedPage": "689",
+              "passageId": "passage_49e07191c246fdecc46d3928",
+              "quote": "ד י משפח ה לאמפעל"
+            },
+            {
+              "recordId": "mention_14a6028d88148248253c13d6",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Kleizner family",
+              "summary": "The old Kleizners owned a food shop; their son Yaakov went to Berlin.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 686,
+              "printedPage": "680",
+              "passageId": "passage_b20017b37230fada0db68072",
+              "quote": "די אלטיטשק ע קלויזנערס"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Education and Hebrew culture",
+          "summary": "The community supported organized Hebrew education through the Safa Brura Hebrew School and the Yavne Mizrahi cheder, founded around 1929–1930 for Torah and Hebrew studies. A 1896 brochure about Jewish schooling and education further shows that educational questions were part of public communal discussion. [mention_783e7051125b1ea89e43c1ac] [mention_07e38ad7f2f9946470ce336c] [mention_700ebda46602beb77f6d9709]",
+          "recordIds": [
+            "mention_783e7051125b1ea89e43c1ac",
+            "mention_07e38ad7f2f9946470ce336c",
+            "mention_700ebda46602beb77f6d9709"
+          ],
+          "records": [
+            {
+              "recordId": "mention_783e7051125b1ea89e43c1ac",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Clear Language Hebrew School",
+              "summary": "An association founded to provide organized Hebrew education.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 474,
+              "printedPage": "468",
+              "passageId": "passage_b08a83165d0b378f9c55819a",
+              "quote": "האגודה ״בי ת ספ ר עבר י שפ ה ברורה ״"
+            },
+            {
+              "recordId": "mention_07e38ad7f2f9946470ce336c",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Yavne Mizrahi cheder",
+              "summary": "Boys' school founded around 1929–1930 for Torah and Hebrew studies.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 507,
+              "printedPage": "501",
+              "passageId": "passage_039a76ec3455da62336d3ec7",
+              "quote": "בי ת הספ ר לבני ם ״חד ר — מזרח י יבנה״"
+            },
+            {
+              "recordId": "mention_700ebda46602beb77f6d9709",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Brochure on Jewish schooling and education",
+              "summary": "A brochure featuring a lecture by Samuel Goldberg in the Kaufmann Association in Sącz in 1896.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 359,
+              "printedPage": "353",
+              "passageId": "passage_059f8c7d592560418de8f297",
+              "quote": "בראשור ע װעג ן יידישע ר שול ע או ן דערצדונג"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Religious life and communal care",
+          "summary": "Rabbi Chaim was appointed as the Sącz community’s religious authority, while the Jewish Hospital is described as having 24 beds and medical facilities. A holiday collection raised money for the hospital, showing religious leadership and charitable care operating together within communal life. [mention_4fba6f00b3b2e2199eeae8aa] [mention_67fa7e46c5477572235d3fdb] [mention_585c9dd82548ae64da48fe45]",
+          "recordIds": [
+            "mention_4fba6f00b3b2e2199eeae8aa",
+            "mention_67fa7e46c5477572235d3fdb",
+            "mention_585c9dd82548ae64da48fe45"
+          ],
+          "records": [
+            {
+              "recordId": "mention_4fba6f00b3b2e2199eeae8aa",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Chaim",
+              "summary": "Rabbi appointed as the Sącz community's religious authority; previously rabbi in Rudnik.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 192,
+              "printedPage": "186",
+              "passageId": "passage_f50dde2804ab1b213a53a94d",
+              "quote": "ר ׳ חײם"
+            },
+            {
+              "recordId": "mention_67fa7e46c5477572235d3fdb",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Jewish Hospital",
+              "summary": "A Jewish hospital in Sanz described as having 24 beds and medical facilities.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 763,
+              "printedPage": "757",
+              "passageId": "passage_3b12345c65bbb3baf456da2a",
+              "quote": "יידיש ן שפיטא ל"
+            },
+            {
+              "recordId": "mention_585c9dd82548ae64da48fe45",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Holiday Collection",
+              "summary": "A holiday collection that brought in money for the hospital.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 773,
+              "printedPage": "767",
+              "passageId": "passage_37fe405c0fe7cb87a75e1526",
+              "quote": "דע ר ױם־טוב־זאמלונ ג"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "politics-culture",
+      "theme": "POLITICS",
+      "title": "How did politics, Zionism, and culture shape the community?",
+      "description": "This path follows Jewish public life through newspapers, socialist politics, Zionist youth movements, lectures, performances, and commemorations. Readers will understand that Nowy Sącz contained debate and organized activity across generations and ideological currents.",
+      "question": "How did Jewish residents express political commitments and cultural aspirations?",
+      "steps": [
+        {
+          "title": "A public world of newspapers and debate",
+          "summary": "Correspondence from Nowy Sącz appeared in Yidisher Arbeyter, while Hebrew-language publications carried articles by writers associated with the region. These publications connected local concerns to wider Jewish political, cultural, and intellectual networks. [mention_8f88f969941fdd965127b0e3] [mention_5964a08159d53e48ae3e6d5b] [mention_862b77e0f23b0214cbbfbf0a] [mention_1668725e843551faf9eedc87]",
+          "recordIds": [
+            "mention_8f88f969941fdd965127b0e3",
+            "mention_5964a08159d53e48ae3e6d5b",
+            "mention_862b77e0f23b0214cbbfbf0a",
+            "mention_1668725e843551faf9eedc87"
+          ],
+          "records": [
+            {
+              "recordId": "mention_8f88f969941fdd965127b0e3",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Yidisher Arbeyter",
+              "summary": "Newspaper in which a Nowy Sącz correspondence was published on September 11, 1906.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 383,
+              "printedPage": "377",
+              "passageId": "passage_13de3fb9de19f2741e6f8cc5",
+              "quote": "״יידיש ן ארבײטער ״"
+            },
+            {
+              "recordId": "mention_5964a08159d53e48ae3e6d5b",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Yidisher Arbeter",
+              "summary": "Newspaper in which correspondence was published on June 1, 1911.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 398,
+              "printedPage": "392",
+              "passageId": "passage_a65a78c40640284c9cc4728a",
+              "quote": "אינע ם ״יידיש ן ארבײטער״"
+            },
+            {
+              "recordId": "mention_862b77e0f23b0214cbbfbf0a",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Ha-Matzpeh",
+              "summary": "Weekly periodical in which Ben Zion Rapoport published early articles in Krakow.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 615,
+              "printedPage": "609",
+              "passageId": "passage_80ad11bef66a560888544ac3",
+              "quote": "בשבועו ן ״המצפה״"
+            },
+            {
+              "recordId": "mention_1668725e843551faf9eedc87",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Ha-Olam",
+              "summary": "Weekly periodical in which Ben Zion Rapoport published philosophical articles.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 615,
+              "printedPage": "609",
+              "passageId": "passage_18024a4f66616c5b4c80300f",
+              "quote": "בשבועו ן ״העולם״"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Poale Zion and organized political life",
+          "summary": "Poale Zion activists in Nowy Sącz organized professional associations, worked among youth and adults, participated in election campaigns, and took part in public demonstrations. The movement’s local activity shows how labor politics and Jewish national ideas were practiced through organizations rather than held only as private beliefs. [mention_64e758736d5f4b379e77a633] [mention_6ed16c47fb41c98c92990868] [mention_8affc89a05992c825812f15f] [mention_6650dbee63adc0b470fd4aa5]",
+          "recordIds": [
+            "mention_64e758736d5f4b379e77a633",
+            "mention_6ed16c47fb41c98c92990868",
+            "mention_8affc89a05992c825812f15f",
+            "mention_6650dbee63adc0b470fd4aa5"
+          ],
+          "records": [
+            {
+              "recordId": "mention_64e758736d5f4b379e77a633",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Poalei Zion",
+              "summary": "Political party whose local activists worked among Nowy Sącz's Jewish population.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 386,
+              "printedPage": "380",
+              "passageId": "passage_2bb5a679ac076fc12872dabd",
+              "quote": "פועלי־צױ ן פארט ײ"
+            },
+            {
+              "recordId": "mention_6ed16c47fb41c98c92990868",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Poalei Zion",
+              "summary": "The party held influence among youth and adults in the town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 469,
+              "printedPage": "463",
+              "passageId": "passage_16d33c37148ec5ada83efdea",
+              "quote": "ד י פארט ײ פועלי־צױ ן"
+            },
+            {
+              "recordId": "mention_8affc89a05992c825812f15f",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Poalei Zion",
+              "summary": "Political group whose activists participated prominently in the election campaign.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 397,
+              "printedPage": "391",
+              "passageId": "passage_2362bf91be71fab8d423de12",
+              "quote": "ד י פועלי־צױ ן אקטױויסט ן"
+            },
+            {
+              "recordId": "mention_6650dbee63adc0b470fd4aa5",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Demonstration against the Brest agreement",
+              "summary": "The local Poalei Zion committee participated in a citywide demonstration opposing the agreement concerning Chełm.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 411,
+              "printedPage": "405",
+              "passageId": "passage_643ff04d634f8eff5b955df9",
+              "quote": "אי ן דע ר גרויםע ר דעמאנםטראצי ע"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Youth movements and Zionist identity",
+          "summary": "Photographs in the memorial book identify Hashomer Hatzair members around 1918, a HeHalutz group in 1927, and a Zionist movement group around 1930. The book also records a Herzl memorial observance and a regional Jewish summer camp near Sants in 1926, revealing organized youth culture and collective identification. [mention_ce56a6c96eb0a3cba70039f9] [mention_d45fa2ef3cc46f939b6e3f8b] [mention_426ef39997bd133ef797ac01] [mention_22f7071bde20df9530738a6c] [mention_401d676ba047154bfa6444eb]",
+          "recordIds": [
+            "mention_ce56a6c96eb0a3cba70039f9",
+            "mention_d45fa2ef3cc46f939b6e3f8b",
+            "mention_426ef39997bd57b54d6766ceb",
+            "mention_22f7071bde20df9530738a6c"
+          ],
+          "records": [
+            {
+              "recordId": "mention_ce56a6c96eb0a3cba70039f9",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Hashomer Hatzair group photograph, around 1918",
+              "summary": "Photograph caption lists members in standing and seated rows.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 486,
+              "printedPage": "480",
+              "passageId": "passage_21386c82f571dc8576539eb1",
+              "quote": "א גרופ ע פו ן .השומ ר הצעיר״ , ארו ם יא ר 1918"
+            },
+            {
+              "recordId": "mention_d45fa2ef3cc46f939b6e3f8b",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "1927 HeHalutz group photograph",
+              "summary": "Caption identifies the pictured people by row and position.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 499,
+              "printedPage": "493",
+              "passageId": "passage_40e31f09c80759f9fbda4a8c",
+              "quote": "א גרופ ע פו ן ״החיװץ ״ אי ן 1927"
+            },
+            {
+              "recordId": "mention_22f7071bde20df9530738a6c",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Herzl memorial observance",
+              "summary": "A Herzl memorial day was observed jointly with other youth movements and the wider public.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 490,
+              "printedPage": "484",
+              "passageId": "passage_e7ebd5dbb6b5d7b12bc27416",
+              "quote": "את ױ ם הזכרו ן להרצ ל"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Performance, memory, and shared culture",
+          "summary": "The community’s cultural life included amateur dramatic performances, including The Zvi Family and J. L. Peretz’s The Three Gifts. Memorial gatherings for Herzl and A. D. Gordon brought youth movements and the wider public together, joining cultural expression to collective remembrance. [mention_bb7b3cbc8f32005f5920b47f] [mention_d9e33faf197df6e26e822e02] [mention_30fadafa8220fdb3ef8581e4]",
+          "recordIds": [
+            "mention_bb7b3cbc8f32005f5920b47f",
+            "mention_d9e33faf197df6e26e822e02",
+            "mention_30fadafa8220fdb3ef8581e4"
+          ],
+          "records": [
+            {
+              "recordId": "mention_bb7b3cbc8f32005f5920b47f",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "The Zvi Family",
+              "summary": "Play staged successfully by the association's amateur dramatic circle.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 383,
+              "printedPage": "377",
+              "passageId": "passage_a65f6c7e712d0c762c5f75d3",
+              "quote": "״ד י פאמילי ע צבי ״"
+            },
+            {
+              "recordId": "mention_d9e33faf197df6e26e822e02",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "The Three Gifts",
+              "summary": "A play by J. L. Peretz, directed by the narrator.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 532,
+              "printedPage": "526",
+              "passageId": "passage_26895a75958afc8127842977",
+              "quote": "״ד י דר ײ מתנות ״"
+            },
+            {
+              "recordId": "mention_30fadafa8220fdb3ef8581e4",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Annual A. D. Gordon memorial gathering",
+              "summary": "Gordonia members held an annual memorial gathering jointly with members of the Association.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 490,
+              "printedPage": "484",
+              "passageId": "passage_e7ebd5dbb6b5d7b12bc27416",
+              "quote": "הי ו עורכי ם במשות ף ע ם חבר י ״התאחדות ״ עצרת־זכרו ן"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "occupation-destruction",
+      "theme": "DEPORTATION_MURDER",
+      "title": "How did occupation destroy Jewish Nowy Sącz?",
+      "description": "This path explains the sequence from German occupation and forced relocation to ghetto administration, selections, liquidation, and deportation. By the end, readers will understand both the mechanisms of destruction and the testimony’s attention to named people and families.",
+      "question": "How was the community persecuted, confined, and destroyed?",
+      "steps": [
+        {
+          "title": "Occupation and imposed administration",
+          "summary": "The memorial book describes the Jewish council established after the German occupation of Nowy Sącz and identifies community heads during the occupation. It also refers to two ghettos in Sanz and to forced relocation affecting the Jewish community. [mention_ed1122d1ce4e0ad34e203a88] [mention_01d631e409b4c6e1125ade03] [mention_24e4bd76db672e67370dee81] [mention_1f6475348bee9c26470eaf02]",
+          "recordIds": [
+            "mention_ed1122d1ce4e0ad34e203a88",
+            "mention_01d631e409b4c6e1125ade03",
+            "mention_24e4bd76db672e67370dee81",
+            "mention_1f6475348bee9c26470eaf02"
+          ],
+          "records": [
+            {
+              "recordId": "mention_ed1122d1ce4e0ad34e203a88",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Judenrat of Nowy Sącz",
+              "summary": "Jewish council established after German occupation of Nowy Sącz.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 829,
+              "printedPage": "823",
+              "passageId": "passage_5caebb963d47dcdeb90a7031",
+              "quote": "אי ז געשאפ ן געװארן א יודענראט"
+            },
+            {
+              "recordId": "mention_01d631e409b4c6e1125ade03",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Yaakov Marin",
+              "summary": "Listed among the heads of the community during the occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 817,
+              "printedPage": "811",
+              "passageId": "passage_0877e11c62a26d31a1c6a883",
+              "quote": "יעק ב מארין"
+            },
+            {
+              "recordId": "mention_24e4bd76db672e67370dee81",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Nowy Sącz Jewish community",
+              "summary": "Jewish community in Nowy Sącz, described in connection with its ghettos.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 793,
+              "printedPage": "787",
+              "passageId": "passage_2141d60d2ea98bd7f5375337",
+              "quote": "די צװ ײ געטא ס אי ן םאנ ץ"
+            },
+            {
+              "recordId": "mention_1f6475348bee9c26470eaf02",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Sanz Jewish Community",
+              "summary": "Jewish community affected by forced relocation into two ghettos.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 767,
+              "printedPage": "761",
+              "passageId": "passage_1163497c73a4c401243a254a",
+              "quote": "דע ר סאנדזע ר קהילה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Terror under Haman",
+          "summary": "The testimony names Haman as Gestapo chief who summoned Jewish service bodies and announced evacuation, ordered Jewish police to bring Yosele Frankel, and abused people at Finder’s restaurant. These accounts show terror operating through public humiliation, threats, summonses, and forced cooperation. [mention_05f2561e2c26085f46416073] [mention_b880b8caf9d309b3ee1895b4] [mention_ddf0d1e1a6ad356ed3af3540]",
+          "recordIds": [
+            "mention_05f2561e2c26085f46416073",
+            "mention_b880b8caf9d309b3ee1895b4",
+            "mention_ddf0d1e1a6ad356ed3af3540"
+          ],
+          "records": [
+            {
+              "recordId": "mention_05f2561e2c26085f46416073",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Haman",
+              "summary": "Gestapo chief who summoned Jewish service bodies and announced the population’s evacuation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 794,
+              "printedPage": "788",
+              "passageId": "passage_f8678376fd18f5d9a692a597",
+              "quote": "הא ט האמא ן דער שע ף"
+            },
+            {
+              "recordId": "mention_b880b8caf9d309b3ee1895b4",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Haman",
+              "summary": "Gestapo chief who ordered Jewish police to bring Yosele Frankel to him.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 825,
+              "printedPage": "819",
+              "passageId": "passage_4b9b66f3470d2fe25b62efb2",
+              "quote": "דע ר געסטאפא־שעף , האמאן"
+            },
+            {
+              "recordId": "mention_ddf0d1e1a6ad356ed3af3540",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Haman",
+              "summary": "Named as a German occupier who visited Finder’s restaurant and abused Fried.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 781,
+              "printedPage": "775",
+              "passageId": "passage_0cabce0cb0ddee71fe949fcc",
+              "quote": "האמא ן פלעג ט קומע ן"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Selections and the liquidation of the ghetto",
+          "summary": "The book identifies the Black Sabbath of August 22, 1942, as the liquidation of the Nowy Sącz ghetto and surrounding area. It records Haman personally selecting residents, with elderly, ill, and disabled people set aside for transport to mass graves. [mention_804cf607646d3f1850d3a8a1] [mention_46d71f99f43444241aeec980]",
+          "recordIds": [
+            "mention_804cf607646d3f1850d3a8a1",
+            "mention_46d71f99f43444241aeec980"
+          ],
+          "records": [
+            {
+              "recordId": "mention_804cf607646d3f1850d3a8a1",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Black Sabbath of August 22, 1942",
+              "summary": "The passage identifies this date as the liquidation of the Nowy Sącz ghetto and surrounding area.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 806,
+              "printedPage": "800",
+              "passageId": "passage_3e66b0d3be677d7c1e4a907a",
+              "quote": "השב ת השחור ה ש ל 22 באוגוס ט 1942"
+            },
+            {
+              "recordId": "mention_46d71f99f43444241aeec980",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Selection during the resettlement operation",
+              "summary": "Haman personally selected residents; elderly, ill, and disabled people were set aside for transport to mass graves.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 841,
+              "printedPage": "835",
+              "passageId": "passage_650e5c691ad637e637b0e8e3",
+              "quote": "הא ט האמא ן פערזענלע ך דורכגעפירט ד י םעלעקציע"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Deportation to Bełżec",
+          "summary": "The memorial account states that ghetto prisoners were sent to Bełżec in three transports. It identifies Bełżec as the death camp where deportees were murdered, connecting the emptying of the ghetto to systematic killing beyond Nowy Sącz. [mention_be7409c9bbfb4ca774e56ed3] [mention_4ead02879677f963c00fb437] [mention_658610d41ba1f362f1cc0652]",
+          "recordIds": [
+            "mention_be7409c9bbfb4ca774e56ed3",
+            "mention_4ead02879677f963c00fb437",
+            "mention_658610d41ba1f362f1cc0652"
+          ],
+          "records": [
+            {
+              "recordId": "mention_be7409c9bbfb4ca774e56ed3",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Three transports of ghetto prisoners",
+              "summary": "Ghetto prisoners were sent to Belzec in three transports.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 796,
+              "printedPage": "790",
+              "passageId": "passage_e2a6a24cb00ceb66a07daab1",
+              "quote": "אין דרי י טראנםפארט ן זענע ן ד י געטא־געפאנגענ ע אפגעשיק ט געװאר ן קיי ן בעל ־ זשעץ"
+            },
+            {
+              "recordId": "mention_4ead02879677f963c00fb437",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Bełżec",
+              "summary": "Destination of deportations from the Sącz ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 728,
+              "printedPage": "722",
+              "passageId": "passage_2cd67a3994f798fce03241e2",
+              "quote": "קײ ן בעלזשעץ"
+            },
+            {
+              "recordId": "mention_658610d41ba1f362f1cc0652",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Bełżec",
+              "summary": "Described as the death camp where deportees were murdered.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 846,
+              "printedPage": "840",
+              "passageId": "passage_232edd5536c109fa80f7614c",
+              "quote": "טויטן־לאגע ר אי ן בעלזשע ץ"
+            }
+          ],
+          "position": 4
+        },
+        {
+          "title": "Named families within the destruction",
+          "summary": "Family accounts describe the extermination of Asher Miller’s family in the ghetto and record that only Mordechai is said to have survived from the Kanengiser family. Such entries bring the large-scale destruction back to households, relatives, and remembered individuals. [mention_0be5777eea29b4698d0c8873] [mention_a055cddf7840566f9852cc67]",
+          "recordIds": [
+            "mention_0be5777eea29b4698d0c8873",
+            "mention_a055cddf7840566f9852cc67"
+          ],
+          "records": [
+            {
+              "recordId": "mention_0be5777eea29b4698d0c8873",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Asher Miller family",
+              "summary": "A family in the ghetto was exterminated in early August.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 790,
+              "printedPage": "784",
+              "passageId": "passage_4b18c01deb354c16da126e73",
+              "quote": "פאמיליע אש ר מיללער"
+            },
+            {
+              "recordId": "mention_a055cddf7840566f9852cc67",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Kanengiser family",
+              "summary": "A family living in the house; only son Mordechai is said to have survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 852,
+              "printedPage": "846",
+              "passageId": "passage_ae2c126d1f9da183802eaeaa",
+              "quote": "ד י משפח ה יעק ב קאנענגיסער"
+            }
+          ],
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "survival-memory",
+      "theme": "SURVIVAL_AFTERLIFE",
+      "title": "What survived, and how was Nowy Sącz remembered?",
+      "description": "This path examines the fragments that remained after destruction: survivors, medical and mutual-aid work, documentary preservation, and the making of the Yizkor book. It shows remembrance as an active effort to recover people, institutions, and moral meaning from catastrophe.",
+      "question": "How did survivors and later memorialists preserve the community’s history?",
+      "steps": [
+        {
+          "title": "Care and solidarity under persecution",
+          "summary": "The book describes a Jewish medical service in the Sanz ghetto and records the Jewish Hospital’s facilities and early typhus cases. These accounts show that communal care continued under conditions of persecution, even as the community was being confined and destroyed. [mention_6c2a149ace50327e7af1d6c5] [mention_67fa7e46c5477572235d3fdb] [mention_b7b5bbc75c668686c0fd9598]",
+          "recordIds": [
+            "mention_6c2a149ace50327e7af1d6c5",
+            "mention_67fa7e46c5477572235d3fdb",
+            "mention_b7b5bbc75c668686c0fd9598"
+          ],
+          "records": [
+            {
+              "recordId": "mention_6c2a149ace50327e7af1d6c5",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Sanz Jewish community",
+              "summary": "The text describes its ghetto and medical service during the Nazi period.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 804,
+              "printedPage": "798",
+              "passageId": "passage_5d6a9ef753f6444626422438",
+              "quote": "השרו ת הרפוא י בגיט ו סאנץ"
+            },
+            {
+              "recordId": "mention_67fa7e46c5477572235d3fdb",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Jewish Hospital",
+              "summary": "A Jewish hospital in Sanz described as having 24 beds and medical facilities.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 763,
+              "printedPage": "757",
+              "passageId": "passage_3b12345c65bbb3baf456da2a",
+              "quote": "יידיש ן שפיטא ל"
+            },
+            {
+              "recordId": "mention_b7b5bbc75c668686c0fd9598",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Jewish hospital",
+              "summary": "Hospital where early typhus cases were reported.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 765,
+              "printedPage": "759",
+              "passageId": "passage_8c6d151f45e3bcf04eca54d6",
+              "quote": "אי ן יידישן שפיטאל"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Survival in family testimony",
+          "summary": "The memorial book records that some members of the Gutfreind family survived the occupation and describes the Windling family as having survived. These brief statements are important precisely because they preserve traces of lives that continued after the destruction. [mention_1a02331871c0d7db03f284d5] [mention_13da084cfc67604eb3b73d2e]",
+          "recordIds": [
+            "mention_1a02331871c0d7db03f284d5",
+            "mention_13da084cfc67604eb3b73d2e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1a02331871c0d7db03f284d5",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Gutfreind family",
+              "summary": "The family had six daughters and one son; some members survived the occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 702,
+              "printedPage": "696",
+              "passageId": "passage_fe1ffb0eaf1717f94670cbb8",
+              "quote": "ד י גוטפרוינדם האב ן געהא ט זעק ס טעכטע ר או ן אײ ן זמ • עװא"
+            },
+            {
+              "recordId": "mention_13da084cfc67604eb3b73d2e",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Windling family",
+              "summary": "Family that lived in the house and is described as having survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 692,
+              "printedPage": "686",
+              "passageId": "passage_7a1ceaf029b285ffc988f452",
+              "quote": "ד י משפח ה וױינדלינג"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Preserving evidence during catastrophe",
+          "summary": "The book presents Emanuel Ringelblum as a historian who documented ghetto life, organized the Warsaw Ghetto Archive, and continued archive work during mass deportations. It also refers to a complete publication-ready manuscript recovered from hiding in Katowice, illustrating the risks taken to preserve Jewish testimony and history. [mention_6cad760ea83d8a20cadb2390] [mention_897b93954548f243a96331b3] [mention_6534bbadd052cba275352233] [mention_d2961bb4242e87bfb80b249e]",
+          "recordIds": [
+            "mention_6cad760ea83d8a20cadb2390",
+            "mention_897b93954548f243a96331b3",
+            "mention_6534bbadd052cba275352233",
+            "mention_d2961bb4242e87bfb80b249e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_6cad760ea83d8a20cadb2390",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Ringelblum",
+              "summary": "Historian whose diary documented life in the ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 665,
+              "printedPage": "659",
+              "passageId": "passage_e74a04b3d704f68e15973e0d",
+              "quote": "רינגעלבלומ ס טאגבוך"
+            },
+            {
+              "recordId": "mention_897b93954548f243a96331b3",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Warsaw Ghetto Archive",
+              "summary": "Archive organized and led by Ringelblum under the conspiratorial name Oyneg Shabes.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 651,
+              "printedPage": "645",
+              "passageId": "passage_96e6304f4521a622b1c70067",
+              "quote": "ארכױ ו פו ן װארשעװע ר געטא"
+            },
+            {
+              "recordId": "mention_6534bbadd052cba275352233",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Emanuel Ringelblum",
+              "summary": "Continued his archive work during the mass deportations from the Warsaw Ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 673,
+              "printedPage": "667",
+              "passageId": "passage_e328e34d524eba53870d846d",
+              "quote": "עמנוא ל רינגעלבלום"
+            },
+            {
+              "recordId": "mention_d2961bb4242e87bfb80b249e",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Preserved manuscript",
+              "summary": "A complete, publication-ready manuscript recovered from hiding in Katowice.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 616,
+              "printedPage": "610",
+              "passageId": "passage_993fb56c3ac90863b3068c79",
+              "quote": "כתב־י ד שלם , ערו ך לדפו ס"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The Yizkor book as an act of return",
+          "summary": "The memorial book records that materials were being prepared for a Yizkor book, including a history of the Zionist movement in Sants. Its family sketches, institutional histories, photographs, and survivor accounts make remembrance a way to restore the community’s presence after its destruction. [mention_4b7ab7d369d5eabca9cc913e] [mention_bb6a679227e082e67fffa0a8] [mention_784df05e8c0fca02bc330727]",
+          "recordIds": [
+            "mention_4b7ab7d369d5eabca9cc913e",
+            "mention_bb6a679227e082e67fffa0a8",
+            "mention_784df05e8c0fca02bc330727"
+          ],
+          "records": [
+            {
+              "recordId": "mention_4b7ab7d369d5eabca9cc913e",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Yizkor book",
+              "summary": "Memorial book for which materials were being prepared, including a history of the Zionist movement in Sants.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 606,
+              "printedPage": "600",
+              "passageId": "passage_3b14e577723a95dc42ce094d",
+              "quote": "יזכור ־ בוד"
+            },
+            {
+              "recordId": "mention_bb6a679227e082e67fffa0a8",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Sanz Jewish community",
+              "summary": "Jewish survivors in Sanz after the destruction of the ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 797,
+              "printedPage": "791",
+              "passageId": "passage_01684201064bd119c1de4a23",
+              "quote": "רעשטלע ך פו ן יידן אי ן סאנץ"
+            },
+            {
+              "recordId": "mention_784df05e8c0fca02bc330727",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Sanz",
+              "summary": "The Jewish community whose destruction is mourned in this memorial text.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 808,
+              "printedPage": "802",
+              "passageId": "passage_40b96d2c5c2fa8ed3d999940",
+              "quote": "יידיש ן םאנץ"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "1600",
+      "periodEnd": "1899",
+      "dateLabel": "17th–19th centuries",
+      "title": "Jewish migration to Sanz",
+      "summary": "The book describes Jewish immigration to Sanz from Kraków and Wisznicz across the seventeenth to nineteenth centuries. [event_candidate_d269047b881342f8d6b9de4c]",
+      "recordIds": [
+        "event_candidate_d269047b881342f8d6b9de4c"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_d269047b881342f8d6b9de4c",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Jewish immigration to Sanz",
+          "summary": "Jewish immigration from Krakow and Wisznicz to Sanz is described across the 17th to 19th centuries.",
+          "dateStart": "1600",
+          "dateEnd": "1899",
+          "scanIndex": 42,
+          "printedPage": "36",
+          "passageId": "passage_997ae6d0fcd9f2a7cd899a40",
+          "quote": "פו ן דע ר גרויםע ר קהיל ה קראקע געגאנגע ן א שטרא ם פו ן ײדישע ר אײנװאנדערונ ג קײ ן םאנץ"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1673",
+      "periodEnd": "1673",
+      "dateLabel": "1673",
+      "title": "Legal recognition and settlement privilege",
+      "summary": "A royal privilege permitted Jews to settle in Sandz, and the book dates the establishment of a legally recognized Jewish community there to the same year. [event_candidate_dc52ee473914dd8faf171adb] [event_candidate_05cad9da040469a3b2cf79cd]",
+      "recordIds": [
+        "event_candidate_dc52ee473914dd8faf171adb",
+        "event_candidate_05cad9da040469a3b2cf79cd"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_dc52ee473914dd8faf171adb",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Permission for Jews to settle in Sandz",
+          "summary": "King Michael Korybut granted Jews a privilege to settle in Sandz.",
+          "dateStart": "1673",
+          "dateEnd": "",
+          "scanIndex": 47,
+          "printedPage": "41",
+          "passageId": "passage_276268800791f1f46fa254d2",
+          "quote": "אי ן יא ר 1673 האט ע ר ארויסגעגעב ן א פרױוילעגי ע פא ר ײד ן"
+        },
+        {
+          "recordId": "event_candidate_05cad9da040469a3b2cf79cd",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Establishment of a legally recognized Jewish community in Sącz",
+          "summary": "A legally recognized Jewish community was established in Sącz in 1673.",
+          "dateStart": "1673",
+          "dateEnd": "",
+          "scanIndex": 48,
+          "printedPage": "42",
+          "passageId": "passage_efb22198b5359ad53fdcb692",
+          "quote": "אי ן םאנ ץ הא ט זי ך געגרינדע ט א לעגאל ע ײדיש ע קהילה"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1733",
+      "periodEnd": "1733",
+      "dateLabel": "1733",
+      "title": "Community–town agreement",
+      "summary": "Four Jewish trustees or elders signed an agreement with the town concerning the community’s relationship and taxes. [event_candidate_b67114d50c9814b5a1b4848f] [event_candidate_54bbfb4915fc8dca1ad183fb]",
+      "recordIds": [
+        "event_candidate_b67114d50c9814b5a1b4848f",
+        "event_candidate_54bbfb4915fc8dca1ad183fb"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_b67114d50c9814b5a1b4848f",
+          "kind": "event",
+          "type": "AGREEMENT_SIGNING",
+          "title": "Tax agreement signed",
+          "summary": "Town and community representatives signed an agreement in April 1733.",
+          "dateStart": "1733-04",
+          "dateEnd": "",
+          "scanIndex": 91,
+          "printedPage": "85",
+          "passageId": "passage_14a389b7f8c37dbb5cda1c16",
+          "quote": "אויף דע ם דאזיק ן אפמא ד פו ן סנסט ן אפרי ל 1733 , האב ן זי ד געחתמע ט"
+        },
+        {
+          "recordId": "event_candidate_54bbfb4915fc8dca1ad183fb",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Agreement between Jewish elders and the town",
+          "summary": "Four Jewish elders signed an agreement with the town in 1733.",
+          "dateStart": "1733",
+          "dateEnd": "",
+          "scanIndex": 99,
+          "printedPage": "93",
+          "passageId": "passage_42dc4476e73d225ca17dc281",
+          "quote": "חתימו ת פו ן ידדיש ע עלטםט ע װא ם האב ן זי ך געחתמע ט אויפ ן אפמא ד מיט דע ר שטא ט אי ן יא ר 1733"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1746",
+      "periodEnd": "1746",
+      "dateLabel": "1746",
+      "title": "Synagogue construction",
+      "summary": "The memorial book dates the construction of a synagogue in Nowy Sącz to 1746. [event_candidate_ea6249566e00c44624fbe8fc]",
+      "recordIds": [
+        "event_candidate_ea6249566e00c44624fbe8fc"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_ea6249566e00c44624fbe8fc",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Synagogue construction",
+          "summary": "The synagogue was built in 1746.",
+          "dateStart": "1746",
+          "dateEnd": "1746",
+          "scanIndex": 168,
+          "printedPage": "162",
+          "passageId": "passage_e3883339f9a6bfad5bf8fa73",
+          "quote": "ז י שטאמ ט פו ן יא ר 1746"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1769",
+      "periodEnd": "1777",
+      "dateLabel": "1769–1777 or later",
+      "title": "Fire and rebuilding",
+      "summary": "A fire in 1769 destroyed the old wooden synagogue. The book states that a later synagogue project was not begun before 1769 and was completed no earlier than 1777. [event_candidate_854bd1293db21756871f489c] [event_candidate_47c28e96efd5aea5b8ea5ea6]",
+      "recordIds": [
+        "event_candidate_854bd1293db21756871f489c",
+        "event_candidate_47c28e96efd5aea5b8ea5ea6"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_854bd1293db21756871f489c",
+          "kind": "event",
+          "type": "FIRE",
+          "title": "Fire of 1769",
+          "summary": "A fire destroyed the old wooden synagogue; the house at Yanasove was also destroyed in the fire.",
+          "dateStart": "1769",
+          "dateEnd": "1769",
+          "scanIndex": 153,
+          "printedPage": "147",
+          "passageId": "passage_28e092687b12a9d10dd7ecc0",
+          "quote": "שריפ ה פו ן יא ר 1769"
+        },
+        {
+          "recordId": "event_candidate_47c28e96efd5aea5b8ea5ea6",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Synagogue construction and completion",
+          "summary": "The synagogue was not begun before 1769 and was completed no earlier than 1777.",
+          "dateStart": "1769",
+          "dateEnd": "1777",
+          "scanIndex": 173,
+          "printedPage": "167",
+          "passageId": "passage_8d7d641157f6681842476b41",
+          "quote": "הא ט מע ן ניש ט אנגעהויב ן צ ו בויע ן פא ר 1769"
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1896",
+      "periodEnd": "1930",
+      "dateLabel": "Late 19th century–around 1930",
+      "title": "Education, Zionism, and youth organization",
+      "summary": "The book records a 1896 discussion of Jewish schooling, a regional Jewish summer camp in 1926, a HeHalutz group in 1927, and Zionist movement activity around 1930. [mention_700ebda46602beb77f6d9709] [event_candidate_401d676ba047154bfa6444eb] [mention_d45fa2ef3cc46f939b6e3f8b] [mention_426ef39997bd133ef797ac01]",
+      "recordIds": [
+        "mention_700ebda46602beb77f6d9709",
+        "event_candidate_401d676ba047154bfa6444eb",
+        "mention_d45fa2ef3cc46f939b6e3f8b",
+        "mention_426ef39997bd133ef797ac01"
+      ],
+      "records": [
+        {
+          "recordId": "mention_700ebda46602beb77f6d9709",
+          "kind": "mention",
+          "type": "DOCUMENT",
+          "title": "Brochure on Jewish schooling and education",
+          "summary": "A brochure featuring a lecture by Samuel Goldberg in the Kaufmann Association in Sącz in 1896.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 359,
+          "printedPage": "353",
+          "passageId": "passage_059f8c7d592560418de8f297",
+          "quote": "בראשור ע װעג ן יידישע ר שול ע או ן דערצדונג"
+        },
+        {
+          "recordId": "mention_d45fa2ef3cc46f939b6e3f8b",
+          "kind": "mention",
+          "type": "PHOTOGRAPH",
+          "title": "1927 HeHalutz group photograph",
+          "summary": "Caption identifies the pictured people by row and position.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 499,
+          "printedPage": "493",
+          "passageId": "passage_40e31f09c80759f9fbda4a8c",
+          "quote": "א גרופ ע פו ן ״החיװץ ״ אי ן 1927"
+        },
+        {
+          "recordId": "mention_426ef39997bd133ef797ac01",
+          "kind": "mention",
+          "type": "PHOTOGRAPH",
+          "title": "Zionist movement group photograph",
+          "summary": "Caption identifies a Zionist movement group in Sanz, around 1930.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 579,
+          "printedPage": "573",
+          "passageId": "passage_7fd0ef8c9cd57b54d6766ceb",
+          "quote": "א גרופ ע פו ן דע ר צױניסטישע ר באװעגונ ג אי ן סאנ ץ"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1939",
+      "periodEnd": "1942",
+      "dateLabel": "German occupation period",
+      "title": "Occupation, ghettos, and imposed administration",
+      "summary": "The testimony describes German occupation, the establishment of a Judenrat, forced relocation, and two ghettos in Nowy Sącz. [mention_ed1122d1ce4e0ad34e203a88] [mention_1f6475348bee9c26470eaf02] [mention_24e4bd76db672e67370dee81]",
+      "recordIds": [
+        "mention_ed1122d1ce4e0ad34e203a88",
+        "mention_1f6475348bee9c26470eaf02",
+        "mention_24e4bd76db672e67370dee81"
+      ],
+      "records": [
+        {
+          "recordId": "mention_ed1122d1ce4e0ad34e203a88",
+          "kind": "mention",
+          "type": "INSTITUTION",
+          "title": "Judenrat of Nowy Sącz",
+          "summary": "Jewish council established after German occupation of Nowy Sącz.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 829,
+          "printedPage": "823",
+          "passageId": "passage_5caebb963d47dcdeb90a7031",
+          "quote": "אי ז געשאפ ן געװארן א יודענראט"
+        },
+        {
+          "recordId": "mention_1f6475348bee9c26470eaf02",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Sanz Jewish Community",
+          "summary": "Jewish community affected by forced relocation into two ghettos.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 767,
+          "printedPage": "761",
+          "passageId": "passage_1163497c73a4c401243a254a",
+          "quote": "דע ר סאנדזע ר קהילה"
+        },
+        {
+          "recordId": "mention_24e4bd76db672e67370dee81",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Nowy Sącz Jewish community",
+          "summary": "Jewish community in Nowy Sącz, described in connection with its ghettos.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 793,
+          "printedPage": "787",
+          "passageId": "passage_2141d60d2ea98bd7f5375337",
+          "quote": "די צװ ײ געטא ס אי ן םאנ ץ"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1942-08-22",
+      "periodEnd": "1942-08-22",
+      "dateLabel": "22 August 1942",
+      "title": "Liquidation of the ghetto",
+      "summary": "The memorial book calls this date the Black Sabbath and identifies it as the liquidation of the Nowy Sącz ghetto and surrounding area. [mention_804cf607646d3f1850d3a8a1]",
+      "recordIds": [
+        "mention_804cf607646d3f1850d3a8a1"
+      ],
+      "records": [
+        {
+          "recordId": "mention_804cf607646d3f1850d3a8a1",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Black Sabbath of August 22, 1942",
+          "summary": "The passage identifies this date as the liquidation of the Nowy Sącz ghetto and surrounding area.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 806,
+          "printedPage": "800",
+          "passageId": "passage_3e66b0d3be677d7c1e4a907a",
+          "quote": "השב ת השחור ה ש ל 22 באוגוס ט 1942"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1942",
+      "periodEnd": "1943",
+      "dateLabel": "1942–1943",
+      "title": "Deportations to Bełżec",
+      "summary": "The Sanz ghetto was emptied through deportations in 1942 and 1943, including three transports of ghetto prisoners to Bełżec, described in the testimony as a death camp. [mention_a945a1e509959e9cf3a98d7b] [mention_be7409c9bbfb4ca774e56ed3] [mention_658610d41ba1f362f1cc0652]",
+      "recordIds": [
+        "mention_a945a1e509959e9cf3a98d7b",
+        "mention_be7409c9bbfb4ca774e56ed3",
+        "mention_658610d41ba1f362f1cc0652"
+      ],
+      "records": [
+        {
+          "recordId": "mention_a945a1e509959e9cf3a98d7b",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Sanz ghetto",
+          "summary": "The ghetto in Sanz, emptied through deportations in 1942 and 1943.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 799,
+          "printedPage": "793",
+          "passageId": "passage_4eb7ffb3029cbc939ed250eb",
+          "quote": "אין סאנדזע ר געט א"
+        },
+        {
+          "recordId": "mention_be7409c9bbfb4ca774e56ed3",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Three transports of ghetto prisoners",
+          "summary": "Ghetto prisoners were sent to Belzec in three transports.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 796,
+          "printedPage": "790",
+          "passageId": "passage_e2a6a24cb00ceb66a07daab1",
+          "quote": "אין דרי י טראנםפארט ן זענע ן ד י געטא־געפאנגענ ע אפגעשיק ט געװאר ן קיי ן בעל ־ זשעץ"
+        },
+        {
+          "recordId": "mention_658610d41ba1f362f1cc0652",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Bełżec",
+          "summary": "Described as the death camp where deportees were murdered.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 846,
+          "printedPage": "840",
+          "passageId": "passage_232edd5536c109fa80f7614c",
+          "quote": "טויטן־לאגע ר אי ן בעלזשע ץ"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "After 1942",
+      "periodEnd": "After 1942",
+      "dateLabel": "After the destruction",
+      "title": "Survivors and remembrance",
+      "summary": "The memorial book refers to Jewish survivors in Sanz after the destruction of the ghetto and to materials prepared for a Yizkor book about the community and its Zionist movement. [mention_bb6a679227e082e67fffa0a8] [mention_4b7ab7d369d5eabca9cc913e]",
+      "recordIds": [
+        "mention_bb6a679227e082e67fffa0a8",
+        "mention_4b7ab7d369d5eabca9cc913e"
+      ],
+      "records": [
+        {
+          "recordId": "mention_bb6a679227e082e67fffa0a8",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Sanz Jewish community",
+          "summary": "Jewish survivors in Sanz after the destruction of the ghetto.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 797,
+          "printedPage": "791",
+          "passageId": "passage_01684201064bd119c1de4a23",
+          "quote": "רעשטלע ך פו ן יידן אי ן סאנץ"
+        },
+        {
+          "recordId": "mention_4b7ab7d369d5eabca9cc913e",
+          "kind": "mention",
+          "type": "DOCUMENT",
+          "title": "Yizkor book",
+          "summary": "Memorial book for which materials were being prepared, including a history of the Zionist movement in Sants.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 606,
+          "printedPage": "600",
+          "passageId": "passage_3b14e577723a95dc42ce094d",
+          "quote": "יזכור ־ בוד"
+        }
+      ],
+      "position": 10
+    }
+  ]
+}

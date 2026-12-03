@@ -1,0 +1,112 @@
+{
+  "id": "mention_0e48818249bed4a63a3aab17",
+  "type": "Place",
+  "title": "Pustkow",
+  "summary": "Destination of a deportation transport and site of a camp described as an extermination camp.",
+  "originalName": "פוםטקאװ",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 826,
+  "printedPage": "820",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "geographic site",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_5762fc18deedd03be2f75c30",
+      "pageId": "page_nybc313907_0826",
+      "scanIndex": 826,
+      "leafNumber": 825,
+      "printedPage": "820",
+      "passageCharStart": 194,
+      "passageCharEnd": 206,
+      "normalizedPassageCharStart": 194,
+      "normalizedPassageCharEnd": 206,
+      "pageCharStart": 2257,
+      "pageCharEnd": 2269,
+      "quote": "קײ ן פוםטקאװ",
+      "normalizedQuote": "קײ ן פוםטקאװ",
+      "modelQuote": "קײן פוםטקאװ",
+      "bbox": {
+        "left": 1574,
+        "top": 4177,
+        "right": 2070,
+        "bottom": 4237
+      },
+      "scanUrl": "https://archive.org/details/nybc313907/page/n825/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+      "passageChecksum": "e80d0a83dcfa41b6beb492f60d145a0d50743ce68e76e2fc7f7e6e79cf6a744a",
+      "normalizedPassageChecksum": "ff265633eeeb891c31cb5b0eb4a41bbbe9bc49f1a57dc9030bfdc2c86dfe4743",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_a00e3b4fb9c3e491e5b30d06",
+      "type": "Deportation",
+      "title": "Transport sought for Pustkow",
+      "summary": "Authorities sought a contingent to send to Pustkow, described as an extermination camp where no one survived. The passage says Einhorn was caught among the prisoners, but does not establish that he was sent on this transport.",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The passage describes a sought transport; it does not explicitly say Einhorn was sent.",
+      "evidence": {
+        "passageId": "passage_5762fc18deedd03be2f75c30",
+        "pageId": "page_nybc313907_0826",
+        "scanIndex": 826,
+        "leafNumber": 825,
+        "printedPage": "820",
+        "passageCharStart": 151,
+        "passageCharEnd": 206,
+        "normalizedPassageCharStart": 151,
+        "normalizedPassageCharEnd": 206,
+        "pageCharStart": 2214,
+        "pageCharEnd": 2269,
+        "quote": "מע ן הא ט\nגעזוכט א ״קאנטינגענט ״ אפצושיק ן קײ ן פוםטקאװ",
+        "normalizedQuote": "מע ן הא ט\nגעזוכט א ״קאנטינגענט ״ אפצושיק ן קײ ן פוםטקאװ",
+        "modelQuote": "מען האט געזוכטא ״קאנטינגענט״ אפצושיקן קײן פוםטקאװ",
+        "bbox": {
+          "left": 468,
+          "top": 4077,
+          "right": 2956,
+          "bottom": 4237
+        },
+        "scanUrl": "https://archive.org/details/nybc313907/page/n825/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+        "passageChecksum": "e80d0a83dcfa41b6beb492f60d145a0d50743ce68e76e2fc7f7e6e79cf6a744a",
+        "normalizedPassageChecksum": "ff265633eeeb891c31cb5b0eb4a41bbbe9bc49f1a57dc9030bfdc2c86dfe4743",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_a00e3b4fb9c3e491e5b30d06",
+      "type": "Event",
+      "title": "Transport sought for Pustkow",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_b9acbdbf16bf4eb7067b3e77",
+      "type": "Person",
+      "title": "Einhorn",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_63feb831765d237359c3d4da",
+      "type": "Place",
+      "title": "Grybow",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4afe5713d716015bc909ac63",
+      "type": "Place",
+      "title": "Pustkow extermination camp",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

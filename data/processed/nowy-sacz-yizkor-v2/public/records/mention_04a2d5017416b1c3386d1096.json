@@ -1,0 +1,114 @@
+{
+  "id": "mention_04a2d5017416b1c3386d1096",
+  "type": "Place",
+  "title": "Ptashkova",
+  "summary": "Village whose lease is described in the contract passage.",
+  "originalName": "פטאשקאװא",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 78,
+  "printedPage": "72",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "village",
+  "uncertaintyNote": "The place-name transliteration follows the OCR.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_c54a5dfa0f5fa82fc6bf3a9b",
+      "pageId": "page_nybc313907_0078",
+      "scanIndex": 78,
+      "leafNumber": 77,
+      "printedPage": "72",
+      "passageCharStart": 112,
+      "passageCharEnd": 127,
+      "normalizedPassageCharStart": 112,
+      "normalizedPassageCharEnd": 127,
+      "pageCharStart": 228,
+      "pageCharEnd": 243,
+      "quote": "דאר ף פטאשקאװ א",
+      "normalizedQuote": "דאר ף פטאשקאװ א",
+      "modelQuote": "דארף פטאשקאװא",
+      "bbox": {
+        "left": 1413,
+        "top": 946,
+        "right": 2129,
+        "bottom": 1010
+      },
+      "scanUrl": "https://archive.org/details/nybc313907/page/n77/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+      "passageChecksum": "fccbc16be0788375a2da6371c4bc4c2a7826bde1640e3d3e5fa0cb7c028fd5c7",
+      "normalizedPassageChecksum": "c1ad00f7ef506842732311214aec23ae9a6b785f3b676ba95e436b58cd747d60",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_1f37ff11221a8d9b96055855",
+      "type": "Lease Agreement",
+      "title": "Lease contract for the village",
+      "summary": "A three-year lease contract for the village and its taverns, brewery, fields, and mill was concluded on July 26, 1784.",
+      "dateStart": "1784-07-26",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The contract is explicit, but BUSINESS_OPENING may not precisely represent a lease agreement.",
+      "evidence": {
+        "passageId": "passage_c54a5dfa0f5fa82fc6bf3a9b",
+        "pageId": "page_nybc313907_0078",
+        "scanIndex": 78,
+        "leafNumber": 77,
+        "printedPage": "72",
+        "passageCharStart": 0,
+        "passageCharEnd": 41,
+        "normalizedPassageCharStart": 0,
+        "normalizedPassageCharEnd": 41,
+        "pageCharStart": 116,
+        "pageCharEnd": 157,
+        "quote": "דעם 26םט ן ױל י 1784 אי ן דע ר אנװעזנהײ ט",
+        "normalizedQuote": "דעם 26םט ן ױל י 1784 אי ן דע ר אנװעזנהײ ט",
+        "modelQuote": "דעם 26םטן ױלי1784 אין דער אנװעזנהײט",
+        "bbox": {
+          "left": 1525,
+          "top": 824,
+          "right": 2853,
+          "bottom": 904
+        },
+        "scanUrl": "https://archive.org/details/nybc313907/page/n77/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+        "passageChecksum": "fccbc16be0788375a2da6371c4bc4c2a7826bde1640e3d3e5fa0cb7c028fd5c7",
+        "normalizedPassageChecksum": "c1ad00f7ef506842732311214aec23ae9a6b785f3b676ba95e436b58cd747d60",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_1f37ff11221a8d9b96055855",
+      "type": "Event",
+      "title": "Lease contract for the village",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_44363ea4ed3456ffb40a6950",
+      "type": "Person",
+      "title": "Feygl",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2d1f800e43465500d823788c",
+      "type": "Person",
+      "title": "Hershl son of Aharon",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_782982f9c1950e5bdc6f1451",
+      "type": "Person",
+      "title": "Yona son of Shmuel",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

@@ -1,0 +1,118 @@
+{
+  "id": "mention_25c8222844bdafee1a84efd0",
+  "type": "Place",
+  "title": "Kochanowski Street",
+  "summary": "Street near the school where a pre-expulsion gathering took place.",
+  "originalName": "קאכאנאװםקי־גאם",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 825,
+  "printedPage": "819",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "street",
+  "uncertaintyNote": "The street name is transliterated from unclear OCR.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_c26c289b89c35026d4558f77",
+      "pageId": "page_nybc313907_0825",
+      "scanIndex": 825,
+      "leafNumber": 824,
+      "printedPage": "819",
+      "passageCharStart": 0,
+      "passageCharEnd": 19,
+      "normalizedPassageCharStart": 0,
+      "normalizedPassageCharEnd": 19,
+      "pageCharStart": 2178,
+      "pageCharEnd": 2197,
+      "quote": "אויף קאכאנאװםקי־גאם",
+      "normalizedQuote": "אויף קאכאנאװםקי־גאם",
+      "modelQuote": "אויף קאכאנאװםקי־גאם",
+      "bbox": {
+        "left": 2306,
+        "top": 3756,
+        "right": 2928,
+        "bottom": 3822
+      },
+      "scanUrl": "https://archive.org/details/nybc313907/page/n824/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+      "passageChecksum": "102bbc2b34b9a294472272454f8d118cf1099f06cb209d2cab4b79302d2ad103",
+      "normalizedPassageChecksum": "a84c2b22b4e2e8be32cc83f4468d2a103d9284289bba0b0d4789b7f60e2483a8",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_be82bf9ca8a91ab64af80a18",
+      "type": "Aktion Or Raid",
+      "title": "Pre-expulsion gathering",
+      "summary": "A Jewish police gathering gave instructions about conduct during the expulsion.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_c26c289b89c35026d4558f77",
+        "pageId": "page_nybc313907_0825",
+        "scanIndex": 825,
+        "leafNumber": 824,
+        "printedPage": "819",
+        "passageCharStart": 111,
+        "passageCharEnd": 158,
+        "normalizedPassageCharStart": 111,
+        "normalizedPassageCharEnd": 158,
+        "pageCharStart": 2289,
+        "pageCharEnd": 2336,
+        "quote": "אי ז פארגעקומע ן א ״פאר־אויםזידלונג־פארזאמלונג״",
+        "normalizedQuote": "אי ז פארגעקומע ן א ״פאר־אויםזידלונג־פארזאמלונג״",
+        "modelQuote": "איז פארגעקומעןא ״פאר־אויםזידלונג־פארזאמלונג״",
+        "bbox": {
+          "left": 448,
+          "top": 3834,
+          "right": 2112,
+          "bottom": 3924
+        },
+        "scanUrl": "https://archive.org/details/nybc313907/page/n824/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313907/nybc313907.pdf",
+        "passageChecksum": "102bbc2b34b9a294472272454f8d118cf1099f06cb209d2cab4b79302d2ad103",
+        "normalizedPassageChecksum": "a84c2b22b4e2e8be32cc83f4468d2a103d9284289bba0b0d4789b7f60e2483a8",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_be82bf9ca8a91ab64af80a18",
+      "type": "Event",
+      "title": "Pre-expulsion gathering",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_483128aa50446cf67a3e839d",
+      "type": "Institution",
+      "title": "School",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_9ea90d0852d5c883d6184f45",
+      "type": "Organization",
+      "title": "Jewish Police",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8f8c0562f51290754a7065eb",
+      "type": "Person",
+      "title": "Blustein",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_a82fb1d30ad00d88262d3858",
+      "type": "Place",
+      "title": "Ukraine",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}
