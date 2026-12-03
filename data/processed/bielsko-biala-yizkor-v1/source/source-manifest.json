@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-03T10:32:38.590Z",
+  "community": {
+    "id": "community_bielsko_biala",
+    "displayName": "bielsko-biala",
+    "canonicalName": "bielsko-biala",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc314180",
+    "communityId": "community_bielsko_biala",
+    "internetArchiveId": "nybc314180",
+    "title": "Belits-Biala = (Belisḳo-Biala) : Pirḳe ʻavar",
+    "alternateTitle": null,
+    "authors": [],
+    "publication": "E. Miron",
+    "language": "he",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc314180",
+    "pdfUrl": "https://archive.org/download/nybc314180/nybc314180.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "e5e2eb1a3eedaaf86c1de5b084c8de03de6b399999dff8765988c81d12ce099a",
+      "djvuXml": "3a72bdb8efe344ff57c4fd3b10ee70118a93a51567725d54fc507257cde9dc7d",
+      "scandataXml": "1c472705ed81c056b9693cc565945614e846e40e246713372a85329c139e9ea9",
+      "pdf": "cc8797a8150f51450eb139e72f50e3b92f530e54f9177dcd7ba47ef6d5a4bd66"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 202,
+    "pagesWithText": 191,
+    "passages": 369,
+    "words": 71577,
+    "normalizationEdits": 69595,
+    "joinedFragments": 64992,
+    "softLineBreaks": 4603
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

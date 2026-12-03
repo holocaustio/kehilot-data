@@ -1,0 +1,117 @@
+{
+  "id": "mention_f2c42fb586eccb787b6991c7",
+  "type": "Place",
+  "title": "Labor camp",
+  "summary": "The narrator and other women were held and worked at this camp.",
+  "originalName": "המחנה",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 125,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "labor camp",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_1afbb4942c6a7d6ba83b94cc",
+      "pageId": "page_nybc314180_0125",
+      "scanIndex": 125,
+      "leafNumber": 124,
+      "printedPage": null,
+      "passageCharStart": 1147,
+      "passageCharEnd": 1166,
+      "normalizedPassageCharStart": 1147,
+      "normalizedPassageCharEnd": 1166,
+      "pageCharStart": 1147,
+      "pageCharEnd": 1166,
+      "quote": "לא\nנמצא גרמני במחנה",
+      "normalizedQuote": "לא\nנמצא גרמני במחנה",
+      "modelQuote": "לא נמצא גרמני במחנה",
+      "bbox": {
+        "left": 1340,
+        "top": 3078,
+        "right": 4061,
+        "bottom": 3240
+      },
+      "scanUrl": "https://archive.org/details/nybc314180/page/n124/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314180/nybc314180.pdf",
+      "passageChecksum": "af3b52a108955b870687a645d4fc034348074b8ffc0128c15479eae63bfd0a2c",
+      "normalizedPassageChecksum": "bc0df9100bd23a23f8cbacc61d95755de026709237e22edee6473b881f83d3f6",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_ffc9b019e34140919bfd0024",
+      "type": "Soviet Arrival",
+      "title": "Soviet arrival at the camp",
+      "summary": "The German guards left the camp overnight; the following morning no German was there, and Soviet forces arrived an hour later.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_1afbb4942c6a7d6ba83b94cc",
+        "pageId": "page_nybc314180_0125",
+        "scanIndex": 125,
+        "leafNumber": 124,
+        "printedPage": null,
+        "passageCharStart": 1141,
+        "passageCharEnd": 1191,
+        "normalizedPassageCharStart": 1141,
+        "normalizedPassageCharEnd": 1191,
+        "pageCharStart": 1141,
+        "pageCharEnd": 1191,
+        "quote": "בבוקר לא\nנמצא גרמני במחנה. שעה לאחר מכן באו הרוסים",
+        "normalizedQuote": "בבוקר לא\nנמצא גרמני במחנה. שעה לאחר מכן באו הרוסים",
+        "modelQuote": "בבוקר לא\nנמצא גרמני במחנה. שעה לאחר מכן באו הרוסים",
+        "bbox": {
+          "left": 1340,
+          "top": 3078,
+          "right": 4061,
+          "bottom": 3252
+        },
+        "scanUrl": "https://archive.org/details/nybc314180/page/n124/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314180/nybc314180.pdf",
+        "passageChecksum": "af3b52a108955b870687a645d4fc034348074b8ffc0128c15479eae63bfd0a2c",
+        "normalizedPassageChecksum": "bc0df9100bd23a23f8cbacc61d95755de026709237e22edee6473b881f83d3f6",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_ffc9b019e34140919bfd0024",
+      "type": "Event",
+      "title": "Soviet arrival at the camp",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_da57e3846aebdf7a30eb1d6d",
+      "type": "Organization",
+      "title": "Gestapo",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_52aaefdabde3ea3104ca7ca1",
+      "type": "Organization",
+      "title": "German army",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4fd9a491c4dcfa12f8443af8",
+      "type": "Organization",
+      "title": "American forces",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b55c551be39601a74447ea11",
+      "type": "Organization",
+      "title": "Soviet forces",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

@@ -1,0 +1,1262 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-03T10:44:54.353Z",
+  "community": {
+    "id": "community_bielsko_biala",
+    "displayName": "bielsko-biala",
+    "canonicalName": "bielsko-biala",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc314180",
+    "title": "Belits-Biala = (Belisḳo-Biala) : Pirḳe ʻavar"
+  },
+  "source": {
+    "selectedVersion": "bielsko-biala-yizkor-v2",
+    "graphPath": "data/processed/bielsko-biala-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "7aab792aac599bd37a8fc1c2dc4b36066248d64aac61225ed89522b0fff8e60b",
+    "candidateCount": 72
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Jewish Bielsko-Biała through its Memorial Book",
+    "summary": "The memorial book presents Bielsko-Biała (Bielitz and Biała) as a Jewish community with schools, synagogues, religious leadership, cultural associations, businesses, families, and competing political visions. Its account follows the community from nineteenth-century institutional growth through Zionist and communal activity, Nazi occupation, arrests, deportation, murder, forced labor, escape, and survival. It also shows that Jewish life continued through migration, rebuilding, archival preservation, and remembrance. By following the paths below, readers can understand both the structures of communal life and the individual choices and losses recorded in the memorial book."
+  },
+  "paths": [
+    {
+      "id": "community-formation",
+      "theme": "COMMUNITY_LIFE",
+      "title": "How did Jewish life become established in Bielsko-Biała?",
+      "description": "This path traces the community’s institutional development from legal recognition and education to religious leadership and cultural achievement. By the end, readers will see that Jewish Bielsko-Biała was a structured civic community, not only a collection of families.",
+      "question": "How did a Jewish community take root and build the institutions of everyday life?",
+      "steps": [
+        {
+          "title": "Legal recognition and the first Jewish school",
+          "summary": "The memorial book records that in 1865 the Jewish community of Bielitz was approved as a legal body representing the Jewish congregation, and that the first school for Jewish children was founded that same year. These developments show communal organization taking shape through both public recognition and education.",
+          "recordIds": [
+            "event_candidate_ee2dbb5ee9b2dec164132d1f",
+            "event_candidate_019fde1d2bc9dd1182fd7bec"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_ee2dbb5ee9b2dec164132d1f",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Legal recognition of the Jewish community of Bielitz",
+              "summary": "The Jewish community of Bielitz was approved as a legal body representing the Jewish congregation.",
+              "dateStart": "1865",
+              "dateEnd": "1865",
+              "scanIndex": 28,
+              "printedPage": null,
+              "passageId": "passage_84eed3ce02242965ea36a780",
+              "quote": "רק בשנת 1865 אושרה הקהילה היהודית בביליץ ־־ כגוף חוקי המייצג את העדה היהודית"
+            },
+            {
+              "recordId": "event_candidate_019fde1d2bc9dd1182fd7bec",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "First Jewish school founded in Bielitz",
+              "summary": "The first school for Jewish children in Bielitz was founded.",
+              "dateStart": "1865",
+              "dateEnd": "1865",
+              "scanIndex": 28,
+              "printedPage": null,
+              "passageId": "passage_84eed3ce02242965ea36a780",
+              "quote": "בשנה זאת נוסד בית הספר הראשון לילדי היהודים בביליץ"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Synagogues and religious leadership",
+          "summary": "The community’s religious life included a New Synagogue inaugurated in 1881, a central synagogue that became the seat of Rabbi Aaron Halberstam, and a central prayer building later described as erased. The records place worship, rabbinic authority, and the destruction of communal space within the same historical arc.",
+          "recordIds": [
+            "mention_a0cffbc0a47340e3e1fb2bb1",
+            "mention_671071f95bb9c81f572a0b00",
+            "mention_51b23413e6b49bba56ff831f",
+            "mention_7e9f1228fd7d80e2773d1a7a"
+          ],
+          "records": [
+            {
+              "recordId": "mention_a0cffbc0a47340e3e1fb2bb1",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "New Synagogue",
+              "summary": "Synagogue inaugurated in 1881 on the city's main street.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 23,
+              "printedPage": null,
+              "passageId": "passage_07e48fe87b79a6c5fa7330ce",
+              "quote": "בית הכנסת החדש"
+            },
+            {
+              "recordId": "mention_671071f95bb9c81f572a0b00",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Central Synagogue",
+              "summary": "A central synagogue building became the seat of Rabbi Aaron Halberstam.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 60,
+              "printedPage": null,
+              "passageId": "passage_48a4bc94a15e62003c04e314",
+              "quote": "בנין בית-כנסת מרכזי"
+            },
+            {
+              "recordId": "mention_51b23413e6b49bba56ff831f",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Rabbi Aharon Halberstam",
+              "summary": "Spiritual leader of Orthodox Jews in Bielitz; descendant of the Sandz dynasty.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 58,
+              "printedPage": null,
+              "passageId": "passage_ab34d04b8940fa28dc7def4b",
+              "quote": "ומנהיגם הרוחני היה הרב אהרן הלברשטם"
+            },
+            {
+              "recordId": "mention_7e9f1228fd7d80e2773d1a7a",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Temple of the Jews of Bilitz",
+              "summary": "Central prayer building of the Jewish community of Bilitz; its existence was erased.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 128,
+              "printedPage": null,
+              "passageId": "passage_d83959cc477fead99a7d78a4",
+              "quote": "בית התפילה המרכזי של יהודי ביליץ"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Education and culture as communal achievements",
+          "summary": "The Jewish school on Gizela Street and the S. Z. Halberstam Library point to education and reading as established parts of communal life. The library is remembered as a major cultural achievement, even though its building was later used as housing.",
+          "recordIds": [
+            "mention_11bb3bc9a1ce65401590a9fb",
+            "mention_9d886742149e154d34fbd89e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_11bb3bc9a1ce65401590a9fb",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Jewish School on Gizela Street",
+              "summary": "Volunteers assembled at the Jewish school on Gizela Street.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 52,
+              "printedPage": null,
+              "passageId": "passage_6f91e7d122e24e4e529c6c51",
+              "quote": "בית הספר היהודי בגיזלה שטראסע"
+            },
+            {
+              "recordId": "mention_9d886742149e154d34fbd89e",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "S. Z. Halberstam Library",
+              "summary": "Community library described as a major cultural achievement; its building was later used as housing.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 128,
+              "printedPage": null,
+              "passageId": "passage_d83959cc477fead99a7d78a4",
+              "quote": "הספריה ע״ש ש.ז. הלברשטם"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "A connected regional setting",
+          "summary": "The book places Bielitz alongside Teschen’s Jewish community and describes Biała as a neighboring community whose organization came later than Bielitz’s. It also records that Jews were initially prohibited from settling in Biała, helping explain why communal development there followed a different course.",
+          "recordIds": [
+            "mention_ffea936ea91ded37b7004099",
+            "mention_86d32d400a0335d5e263fef4",
+            "mention_7381920a394885a33e59b0e3"
+          ],
+          "records": [
+            {
+              "recordId": "mention_ffea936ea91ded37b7004099",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Teschen",
+              "summary": "City whose Jewish community included Bielitz during the period described.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 28,
+              "printedPage": null,
+              "passageId": "passage_84eed3ce02242965ea36a780",
+              "quote": "לקהילה היהודית בטעשען"
+            },
+            {
+              "recordId": "mention_86d32d400a0335d5e263fef4",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Bielitz Jewish community",
+              "summary": "Neighboring Jewish community whose organization preceded Biała's by ten years.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 103,
+              "printedPage": null,
+              "passageId": "passage_96215d54b08fbfaa25c20d54",
+              "quote": "עשר שנים מאוחר יותר מאשר זו של ביליץ השכנה"
+            },
+            {
+              "recordId": "mention_7381920a394885a33e59b0e3",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Biała",
+              "summary": "City where Jews were initially prohibited from settling.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 103,
+              "printedPage": null,
+              "passageId": "passage_96215d54b08fbfaa25c20d54",
+              "quote": "האיסור שהטיל השלטון המקומי על יהודים להשתקע בעיר"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "life-beyond-worship",
+      "theme": "EDUCATION_CULTURE",
+      "title": "What did Jewish people do, make, and share beyond the synagogue?",
+      "description": "This path explores schools, music, sport, scholarship, business, and family life as evidence of a diverse community. It helps readers encounter Bielsko-Biała’s Jewish residents as active participants in cultural, professional, and social worlds before the destruction.",
+      "question": "How was Jewish identity lived through culture, education, work, and family?",
+      "steps": [
+        {
+          "title": "Music in response to exclusion",
+          "summary": "After Jewish youths were barred from a German singing association, they founded a Jewish Singing Association. The episode shows how exclusion could lead not only to isolation but also to new Jewish cultural institutions.",
+          "recordIds": [
+            "event_candidate_7a366a3384e68bfbdfe2abfc",
+            "mention_619a4fa84607ec1604a4c2e0"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_7a366a3384e68bfbdfe2abfc",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of the Jewish Singing Association",
+              "summary": "A Jewish singing association was founded after Jewish youths were excluded from a German singing association.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 20,
+              "printedPage": null,
+              "passageId": "passage_e22b7be19baaad5b11c2d5d8",
+              "quote": "נוסדה אגודת הזימרה היהודית"
+            },
+            {
+              "recordId": "mention_619a4fa84607ec1604a4c2e0",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Jewish Singing Association",
+              "summary": "Jewish singing association founded after Jewish youths were barred from a German singing association.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 20,
+              "printedPage": null,
+              "passageId": "passage_e22b7be19baaad5b11c2d5d8",
+              "quote": "אגודת הזימרה היהודית"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Sport and public association",
+          "summary": "Hakoah began its activities in 1909 and established swimming and water-polo sections. Such organized sport was part of the community’s associational life and connected Jewish identity with physical culture and collective participation.",
+          "recordIds": [
+            "event_candidate_83182d03f97cd9204f93f515",
+            "mention_0c987df208292aec56717f07"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_83182d03f97cd9204f93f515",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Hakoah begins operations",
+              "summary": "Hakoah began its activities in 1909.",
+              "dateStart": "1909",
+              "dateEnd": "",
+              "scanIndex": 46,
+              "printedPage": null,
+              "passageId": "passage_741d623878efb78cd183d99b",
+              "quote": "בשנת 1909 התחילה אגודת \"הכוח\" את פעולתה"
+            },
+            {
+              "recordId": "mention_0c987df208292aec56717f07",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hakoah",
+              "summary": "Sports association that established a swimming and water-polo section.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 48,
+              "printedPage": null,
+              "passageId": "passage_442c971a20ecea55e6b52a45",
+              "quote": "\"הכוח\" היתה האגודה הראשונה"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Education and intellectual life",
+          "summary": "The memorial book recalls a local gymnasium in Brody where Berkowitz enrolled and completed his studies, and Professor Berkowitz is described as having known Herzl personally and worked as his assistant and secretary. These accounts connect local education with wider Jewish intellectual and political networks.",
+          "recordIds": [
+            "mention_1bbab0777e1e653e77a4ea5f",
+            "mention_5879f0a42b4a112b71ea11bd"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1bbab0777e1e653e77a4ea5f",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Local gymnasium in Brody",
+              "summary": "Berkowitz enrolled in and completed studies at the local gymnasium.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 83,
+              "printedPage": null,
+              "passageId": "passage_7b7631de997ba4dbbffe8d16",
+              "quote": "מתקבל לגמנסיה המקומית"
+            },
+            {
+              "recordId": "mention_5879f0a42b4a112b71ea11bd",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Professor Berkowitz",
+              "summary": "Teacher who knew Herzl personally and worked as his assistant and secretary.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 85,
+              "printedPage": null,
+              "passageId": "passage_56f61ec178bd3e5b1955bd74",
+              "quote": "פרופ' ברקוביץ לא בלבד הכיר אותו אישית"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Work, industry, and family networks",
+          "summary": "The Rappaport family is remembered as owning a network of textile factories, while another account describes a father returning as manager at one of the city’s large textile factories. These records show how textile work and family enterprise formed part of the social and economic history of Jewish Bielsko-Biała.",
+          "recordIds": [
+            "mention_b9d357a66170f1a101167e5b",
+            "mention_28eede86a0d0b87836988401"
+          ],
+          "records": [
+            {
+              "recordId": "mention_b9d357a66170f1a101167e5b",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Rappaport family",
+              "summary": "Owned a network of textile factories.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 54,
+              "printedPage": null,
+              "passageId": "passage_09502b470d49d5aeac0702e0",
+              "quote": "מפעלי הטקסטיל, שבבעלות בני משפחתו"
+            },
+            {
+              "recordId": "mention_28eede86a0d0b87836988401",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "One of the city’s large textile factories",
+              "summary": "The father returned to work as manager at one of the city’s large textile factories.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 134,
+              "printedPage": null,
+              "passageId": "passage_277d233c2796ac1928c51bc4",
+              "quote": "מפעלי הטקסטיל הגדולים בעיר"
+            }
+          ],
+          "position": 4
+        },
+        {
+          "title": "Children and family memory",
+          "summary": "The book preserves the memory of Mordechai Schönberg, son of Yitzhak and Rosel, born in 1938. A brief family detail such as this brings the community’s history back to children and households living at the edge of catastrophe.",
+          "recordIds": [
+            "mention_52f87f7f9e0c0261abed4185"
+          ],
+          "records": [
+            {
+              "recordId": "mention_52f87f7f9e0c0261abed4185",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Mordechai Schönberg",
+              "summary": "Son of Yitzhak and Rosel, born in 1938.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 146,
+              "printedPage": null,
+              "passageId": "passage_ac047d93e0664cae1517486a",
+              "quote": "מרדכי התינוק"
+            }
+          ],
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "choices-and-zionism",
+      "theme": "POLITICS",
+      "title": "How did communal politics and Zionism shape Jewish choices?",
+      "description": "This path follows changing communal leadership, youth movements, women’s organizing, and migration projects. Readers will understand Zionism not as a single activity but as a network of education, politics, fundraising, preparation, and personal decisions about where to live.",
+      "question": "How did Jewish people in Bielsko-Biała debate leadership, identity, and the future?",
+      "steps": [
+        {
+          "title": "A change in communal leadership",
+          "summary": "Following the 1931 election, control of the community passed from liberal-assimilationist leadership to the Zionists, and Sigmund Arzt became chairman. This change reveals political debate within Jewish public life before the destruction.",
+          "recordIds": [
+            "event_candidate_8bf7f703b0b35281e84ab1a0"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_8bf7f703b0b35281e84ab1a0",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Change in Jewish community leadership",
+              "summary": "Following the 1931 election, Zionists took control of the community and Sigmund Arzt became chairman.",
+              "dateStart": "1931",
+              "dateEnd": "",
+              "scanIndex": 32,
+              "printedPage": null,
+              "passageId": "passage_15918bc99a346005e2231f3e",
+              "quote": "השליטה בקהילה שהיתה מראשית קיומה בידי ליברלים־מתבוללים עברה לידי הציונים"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Youth movements and organized preparation",
+          "summary": "At a 1931 conference, participants decided to establish HaNoar HaTzioni; the book also names the HaNoar HaIvri Akiva faction and the general Zionist organization Hashachar. These movements gave young people organized frameworks for education, affiliation, and collective action.",
+          "recordIds": [
+            "event_candidate_119c7763066c5ee860bc5b2c",
+            "mention_3980cb0cbb633c246e647725",
+            "mention_a97e7d8ba564332610b562d7"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_119c7763066c5ee860bc5b2c",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Formation decision at the Basel conference",
+              "summary": "At the 1931 conference, participants decided to establish HaNoar HaTzioni.",
+              "dateStart": "1931",
+              "dateEnd": "1931",
+              "scanIndex": 68,
+              "printedPage": null,
+              "passageId": "passage_b7b6c8347474f4834c15292e",
+              "quote": "בכנס זה הוחלט להקים את תנועת \"הנוער הציוני\""
+            },
+            {
+              "recordId": "mention_3980cb0cbb633c246e647725",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "HaNoar HaIvri Akiva",
+              "summary": "Faction established by the leaders within HaNoar HaTzioni.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 68,
+              "printedPage": null,
+              "passageId": "passage_54c7431e42465555df8c36e0",
+              "quote": "\"הנוער העברי עקיבא\""
+            },
+            {
+              "recordId": "mention_a97e7d8ba564332610b562d7",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hashachar",
+              "summary": "A general Zionist organization that participated in the association's activities.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 44,
+              "printedPage": null,
+              "passageId": "passage_7a6479036a711881d957b162",
+              "quote": "הארגון הכלל ציוני \"השחר\""
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Women’s and academic organizing",
+          "summary": "The Jewish Women’s Association is remembered as a long-established body active in humanitarian and social work, while Emunah appears as both a student association and an association of academics. Together, these records show that communal participation extended across gender, age, and educational backgrounds.",
+          "recordIds": [
+            "mention_43079bdb0743db5cc90cd9bb",
+            "mention_439bfd89b0f7df73ba97714f",
+            "mention_031b0745eeacea16ea0ec797"
+          ],
+          "records": [
+            {
+              "recordId": "mention_43079bdb0743db5cc90cd9bb",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Jewish Women's Association",
+              "summary": "Long-established local association active in humanitarian and social work.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 65,
+              "printedPage": null,
+              "passageId": "passage_aa86ef4137e7f89cac9b8955",
+              "quote": "\"אגודת נשים יהודיות\""
+            },
+            {
+              "recordId": "mention_439bfd89b0f7df73ba97714f",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Emunah",
+              "summary": "A student association founded as part of Zionist organizing in the city.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 30,
+              "printedPage": null,
+              "passageId": "passage_570ade0fc351b7d6910d1a2d",
+              "quote": "נוסדה אגודת הסטודנ¬ טים \"אמונה\""
+            },
+            {
+              "recordId": "mention_031b0745eeacea16ea0ec797",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Emunah Association of Academics",
+              "summary": "Association of academics whose member Farber urged to immigrate.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 72,
+              "printedPage": null,
+              "passageId": "passage_26a444515b8dc479a8c26034",
+              "quote": "אגודת האקדמאים \"אמונה\""
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Migration as a practical project",
+          "summary": "The Help for Pioneers Association raised funds for pioneers’ expenses, and a group affiliated with Hashomer Hadati received certificates in February 1941 and traveled through Russia, Turkey, and Syria toward safety. The book therefore presents migration as both an organized communal effort and a dangerous journey.",
+          "recordIds": [
+            "mention_58ce9060f3f01cc8d69c7176",
+            "event_candidate_69e7195c09a621fec833f44f",
+            "mention_c6d7b1ec27018ac3d725b47a"
+          ],
+          "records": [
+            {
+              "recordId": "mention_58ce9060f3f01cc8d69c7176",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Help for Pioneers Association",
+              "summary": "The association raised funds to finance the pioneers’ expenses.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 77,
+              "printedPage": null,
+              "passageId": "passage_f8eecc6fa4bd3d924453985a",
+              "quote": "האגודה \"עזרה לחלו¬ צים\""
+            },
+            {
+              "recordId": "event_candidate_69e7195c09a621fec833f44f",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Pioneer group's journey to safety",
+              "summary": "The group traveled via Russia, Turkey, and Syria, crossing the final border toward safety.",
+              "dateStart": "1941-02",
+              "dateEnd": "",
+              "scanIndex": 121,
+              "printedPage": null,
+              "passageId": "passage_40acb0c99c7de163b75610ff",
+              "quote": "בפברואר 1941 זכינו אנו לקבלת הסרטיפיקטים. נסענו בדרך עקלקלות. דרך רוסיה הגענו לטורקיה ומשם דרך סוריה עברנו את הגבול האחרון"
+            },
+            {
+              "recordId": "mention_c6d7b1ec27018ac3d725b47a",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hashomer Hadati",
+              "summary": "The movement named as the affiliation of the group of pioneers who received certificates.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 121,
+              "printedPage": null,
+              "passageId": "passage_40acb0c99c7de163b75610ff",
+              "quote": "קבוצת חלוצים של \"השומר הדתי\""
+            }
+          ],
+          "position": 4
+        },
+        {
+          "title": "Personal decisions about the future",
+          "summary": "Meir ben Yehezkel immigrated to the Land of Israel in 1933, while Samuel Bel wrote that he had chosen the Land of Israel as his intended destination. These accounts show how the question of departure became a personal horizon for members of the community.",
+          "recordIds": [
+            "event_candidate_cc7c6587e8942caf8ba61408",
+            "mention_5b57def76d7cb8aafaedb4ef"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_cc7c6587e8942caf8ba61408",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Meir's immigration to the Land of Israel",
+              "summary": "Meir ben Yehezkel immigrated to the Land of Israel in 1933.",
+              "dateStart": "1933",
+              "dateEnd": "",
+              "scanIndex": 144,
+              "printedPage": null,
+              "passageId": "passage_6a7be3b7184b97dd818a7854",
+              "quote": "בשנת 1933 עלה לארץ ישראל"
+            },
+            {
+              "recordId": "mention_5b57def76d7cb8aafaedb4ef",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Land of Israel",
+              "summary": "Samuel Bel chose it as his intended destination.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 112,
+              "printedPage": null,
+              "passageId": "passage_76bbf52bc7d1f9d31f58b3d8",
+              "quote": "קבעתי לי את ארץ-ישראל כמחוז חפצי"
+            }
+          ],
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "occupation-destruction-survival",
+      "theme": "DEPORTATION_MURDER",
+      "title": "What happened to the community under occupation, and how did people respond?",
+      "description": "This path moves from preparations for war to occupation measures, arrest, deportation, forced labor, murder, and escape. It also preserves evidence of aid and resistance by people who used documents, relationships, and dangerous routes to survive.",
+      "question": "How did persecution transform Jewish life, and what forms of survival remained possible?",
+      "steps": [
+        {
+          "title": "A city preparing for danger",
+          "summary": "The book records that the government of Bielsko-Biała prepared for possible war and occupation, including the possibility of leaving the city. This provides the setting for the later accounts of upheaval and persecution.",
+          "recordIds": [
+            "mention_6e2c48bd7f6e61aea4e29d94"
+          ],
+          "records": [
+            {
+              "recordId": "mention_6e2c48bd7f6e61aea4e29d94",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Bielsko-Biala",
+              "summary": "City whose government prepared for possible war and occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 111,
+              "printedPage": null,
+              "passageId": "passage_a478f3f0ad01581c6b662840",
+              "quote": "עזיבת העיר"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Occupation measures against Jews",
+          "summary": "Jewish residents were directed to report to the police to receive apartment keys, but they were arrested instead; the account also describes occupation measures, arrests, and confiscation of property directed mainly against Jews. These actions turned ordinary civic procedures and housing into instruments of persecution.",
+          "recordIds": [
+            "mention_ec6ba6a60319da401f9c2549",
+            "mention_ba6ee8ffdbeaba27a45e9982"
+          ],
+          "records": [
+            {
+              "recordId": "mention_ec6ba6a60319da401f9c2549",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Police",
+              "summary": "Jewish residents were told to report there to retrieve apartment keys and were arrested.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 121,
+              "printedPage": null,
+              "passageId": "passage_0f20f262af939c69b57e9c57",
+              "quote": "לבוא למשטרה לשם קבלת המפתח"
+            },
+            {
+              "recordId": "mention_ba6ee8ffdbeaba27a45e9982",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jews of Bielsko-Biala",
+              "summary": "Jewish residents subjected to occupation measures, arrests, and confiscation of property.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 121,
+              "printedPage": null,
+              "passageId": "passage_0f20f262af939c69b57e9c57",
+              "quote": "הם כוונו בעיקר ליהודים"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Deportation to Nisko",
+          "summary": "In mid-October 1939, prisoners were transferred by train to Nisko and ordered to leave immediately. The episode marks an early forced displacement in the book’s account of the destruction of Jewish life.",
+          "recordIds": [
+            "event_candidate_f34660e070f01fa9a315c3b2"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_f34660e070f01fa9a315c3b2",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Transfer to Nisko",
+              "summary": "Prisoners were transferred by train to Nisko in mid-October 1939 and ordered to leave immediately.",
+              "dateStart": "1939-10",
+              "dateEnd": "",
+              "scanIndex": 120,
+              "printedPage": null,
+              "passageId": "passage_0c02e8a5cb3aa1f24aca5ac3",
+              "quote": "באמצע אוקטובר 1939 מתבצעת פקודת ההעברה לניסקו"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Forced labor and murder",
+          "summary": "One testimony describes women held and working in a labor camp, while another records that Miriam Volkan and her child Ruth were murdered in the Plaszow ghetto. Read together, these accounts show the range of Nazi persecution, from forced labor to the murder of families.",
+          "recordIds": [
+            "mention_f2c42fb586eccb787b6991c7",
+            "event_candidate_c36a1f2ae6ebfb1ca98655ef"
+          ],
+          "records": [
+            {
+              "recordId": "mention_f2c42fb586eccb787b6991c7",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Labor camp",
+              "summary": "The narrator and other women were held and worked at this camp.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 125,
+              "printedPage": null,
+              "passageId": "passage_1afbb4942c6a7d6ba83b94cc",
+              "quote": "לא נמצא גרמני במחנה"
+            },
+            {
+              "recordId": "event_candidate_c36a1f2ae6ebfb1ca98655ef",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Miriam Volkan and child Ruth murdered",
+              "summary": "Miriam Volkan and her child Ruth were murdered in the Plaszow ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 133,
+              "printedPage": null,
+              "passageId": "passage_58d74074918b3b616b81f1a9",
+              "quote": "וילדם רות נרצחו בגיטו פלשוב"
+            }
+          ],
+          "position": 4
+        },
+        {
+          "title": "Escape through relationships and false papers",
+          "summary": "A narrator’s wife was helped by a German school friend to arrange an escape, and a former student obtained an Aryan document for the narrator. These testimonies show how survival could depend on personal trust, assistance, and forged or obtained identity papers.",
+          "recordIds": [
+            "mention_fd23f440ef3c8287b0a56666",
+            "mention_6f096f6f4d00b09560e7a413"
+          ],
+          "records": [
+            {
+              "recordId": "mention_fd23f440ef3c8287b0a56666",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Unnamed German school friend",
+              "summary": "The narrator's wife's German school friend helped arrange his escape.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 115,
+              "printedPage": null,
+              "passageId": "passage_2bce88297623cb7188df7fc5",
+              "quote": "חברה לבית-ספר, גרמניה טובת- לב"
+            },
+            {
+              "recordId": "mention_6f096f6f4d00b09560e7a413",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Unnamed former student of the narrator's husband",
+              "summary": "A Christian young man living in Lublin obtained the narrator's Aryan document.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 124,
+              "printedPage": null,
+              "passageId": "passage_502ab628793043aacd78128e",
+              "quote": "תלמיד לשעבר של בעלי"
+            }
+          ],
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "survival-memory",
+      "theme": "SURVIVAL_AFTERLIFE",
+      "title": "How did people carry the community forward after destruction?",
+      "description": "This path follows migration, later lives, preserved documents, and the memorial book itself as forms of survival and remembrance. Readers will see that the community’s afterlife was created through people, archives, and deliberate acts of testimony.",
+      "question": "What remained after destruction, and how was Jewish Bielsko-Biała remembered?",
+      "steps": [
+        {
+          "title": "Survival through migration",
+          "summary": "The book records a pioneer group’s dangerous journey toward safety in February 1941 and Meir ben Yehezkel’s immigration to the Land of Israel in 1933. These accounts preserve migration as both a collective rescue effort and an individual life decision.",
+          "recordIds": [
+            "event_candidate_69e7195c09a621fec833f44f",
+            "event_candidate_cc7c6587e8942caf8ba61408"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_69e7195c09a621fec833f44f",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Pioneer group's journey to safety",
+              "summary": "The group traveled via Russia, Turkey, and Syria, crossing the final border toward safety.",
+              "dateStart": "1941-02",
+              "dateEnd": "",
+              "scanIndex": 121,
+              "printedPage": null,
+              "passageId": "passage_40acb0c99c7de163b75610ff",
+              "quote": "בפברואר 1941 זכינו אנו לקבלת הסרטיפיקטים. נסענו בדרך עקלקלות. דרך רוסיה הגענו לטורקיה ומשם דרך סוריה עברנו את הגבול האחרון"
+            },
+            {
+              "recordId": "event_candidate_cc7c6587e8942caf8ba61408",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Meir's immigration to the Land of Israel",
+              "summary": "Meir ben Yehezkel immigrated to the Land of Israel in 1933.",
+              "dateStart": "1933",
+              "dateEnd": "",
+              "scanIndex": 144,
+              "printedPage": null,
+              "passageId": "passage_6a7be3b7184b97dd818a7854",
+              "quote": "בשנת 1933 עלה לארץ ישראל"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Lives rebuilt elsewhere",
+          "summary": "Greta and Michael Ackerman are remembered as having lived and died in Netanya, while another account recalls a survivor’s father returning to manage a large textile factory in the city. The book thus follows people beyond the wartime rupture into later homes and work.",
+          "recordIds": [
+            "mention_89e73843587ae54cb491426f",
+            "mention_28eede86a0d0b87836988401"
+          ],
+          "records": [
+            {
+              "recordId": "mention_89e73843587ae54cb491426f",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Netanya",
+              "summary": "Greta and Michael Ackerman lived and died there.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 143,
+              "printedPage": null,
+              "passageId": "passage_0e3304f9e760c8b73f8b427a",
+              "quote": "נפטרה בנתניה בשנת 1972"
+            },
+            {
+              "recordId": "mention_28eede86a0d0b87836988401",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "One of the city’s large textile factories",
+              "summary": "The father returned to work as manager at one of the city’s large textile factories.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 134,
+              "printedPage": null,
+              "passageId": "passage_277d233c2796ac1928c51bc4",
+              "quote": "מפעלי הטקסטיל הגדולים בעיר"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Documents preserved across borders",
+          "summary": "In 1967, former Emunah member K. Lubert transferred the association’s protocols from New York to the Zionist Archive in Jerusalem. Preserving these records allowed an earlier layer of Bielsko-Biała’s organized Jewish life to remain accessible after the community’s destruction.",
+          "recordIds": [
+            "event_candidate_5d4095911dbe979edd38c232",
+            "mention_a9ac1d7d02fe9f585ebf9654"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_5d4095911dbe979edd38c232",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Transfer of Emunah protocols to the Zionist Archive",
+              "summary": "K. Lubert transferred Emunah association protocols from New York to the Zionist Archive in Jerusalem.",
+              "dateStart": "1967",
+              "dateEnd": "1967",
+              "scanIndex": 43,
+              "printedPage": null,
+              "passageId": "passage_c5bd9928356953a66a0b3fed",
+              "quote": "שהועברו בשנת 1967 על ידי חבר \"אמונה\" לשעבר ק. לוברט מניו-יורק (ארה״ב) לארכיון הציוני בירושלים"
+            },
+            {
+              "recordId": "mention_a9ac1d7d02fe9f585ebf9654",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "K. Lubert",
+              "summary": "Former Emunah member who transferred association protocols to the Zionist Archive in Jerusalem.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 43,
+              "printedPage": null,
+              "passageId": "passage_c5bd9928356953a66a0b3fed",
+              "quote": "חבר \"אמונה\" לשעבר ק. לוברט"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The memorial book as an act of remembrance",
+          "summary": "The book acknowledges assistance from the Hebrew University Library in Jerusalem and preserves accounts of institutions, families, political movements, persecution, and survival. Its very structure makes memory an act of reconstruction: it gathers scattered lives into a history of Jewish Bielsko-Biała.",
+          "recordIds": [
+            "mention_e6d7d32d7d6c56a5ca14d402",
+            "mention_a52a4fe3ac4d1cff74f66ea9"
+          ],
+          "records": [
+            {
+              "recordId": "mention_e6d7d32d7d6c56a5ca14d402",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Hebrew University Library in Jerusalem",
+              "summary": "Acknowledged for assistance with the book.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 9,
+              "printedPage": null,
+              "passageId": "passage_a3f7b302501ab72be4af963f",
+              "quote": "האוניברסיטה העברית בירושלים"
+            },
+            {
+              "recordId": "mention_a52a4fe3ac4d1cff74f66ea9",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Bielitz Jewish community",
+              "summary": "Jewish community discussed in relation to Zionist activity and the city's setting.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 63,
+              "printedPage": null,
+              "passageId": "passage_3cf6e7f3136d1530b5853864",
+              "quote": "של קהילה נאה זו"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "1865",
+      "periodEnd": "1865",
+      "dateLabel": "1865",
+      "title": "Community recognized and first Jewish school founded",
+      "summary": "The Jewish community of Bielitz was approved as a legal body, and the first school for Jewish children was founded. These records mark a major stage in institutional and educational development.",
+      "recordIds": [
+        "event_candidate_ee2dbb5ee9b2dec164132d1f",
+        "event_candidate_019fde1d2bc9dd1182fd7bec"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_ee2dbb5ee9b2dec164132d1f",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Legal recognition of the Jewish community of Bielitz",
+          "summary": "The Jewish community of Bielitz was approved as a legal body representing the Jewish congregation.",
+          "dateStart": "1865",
+          "dateEnd": "1865",
+          "scanIndex": 28,
+          "printedPage": null,
+          "passageId": "passage_84eed3ce02242965ea36a780",
+          "quote": "רק בשנת 1865 אושרה הקהילה היהודית בביליץ ־־ כגוף חוקי המייצג את העדה היהודית"
+        },
+        {
+          "recordId": "event_candidate_019fde1d2bc9dd1182fd7bec",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "First Jewish school founded in Bielitz",
+          "summary": "The first school for Jewish children in Bielitz was founded.",
+          "dateStart": "1865",
+          "dateEnd": "1865",
+          "scanIndex": 28,
+          "printedPage": null,
+          "passageId": "passage_84eed3ce02242965ea36a780",
+          "quote": "בשנה זאת נוסד בית הספר הראשון לילדי היהודים בביליץ"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1881",
+      "periodEnd": "1881",
+      "dateLabel": "1881",
+      "title": "New Synagogue inaugurated",
+      "summary": "A New Synagogue was inaugurated on the city’s main street, adding to the community’s religious infrastructure.",
+      "recordIds": [
+        "mention_a0cffbc0a47340e3e1fb2bb1"
+      ],
+      "records": [
+        {
+          "recordId": "mention_a0cffbc0a47340e3e1fb2bb1",
+          "kind": "mention",
+          "type": "INSTITUTION",
+          "title": "New Synagogue",
+          "summary": "Synagogue inaugurated in 1881 on the city's main street.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 23,
+          "printedPage": null,
+          "passageId": "passage_07e48fe87b79a6c5fa7330ce",
+          "quote": "בית הכנסת החדש"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1909",
+      "periodEnd": "1909",
+      "dateLabel": "1909",
+      "title": "Hakoah begins its activities",
+      "summary": "Hakoah began operating and established swimming and water-polo sections, demonstrating the importance of organized sport in Jewish communal life.",
+      "recordIds": [
+        "event_candidate_83182d03f97cd9204f93f515",
+        "mention_0c987df208292aec56717f07"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_83182d03f97cd9204f93f515",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Hakoah begins operations",
+          "summary": "Hakoah began its activities in 1909.",
+          "dateStart": "1909",
+          "dateEnd": "",
+          "scanIndex": 46,
+          "printedPage": null,
+          "passageId": "passage_741d623878efb78cd183d99b",
+          "quote": "בשנת 1909 התחילה אגודת \"הכוח\" את פעולתה"
+        },
+        {
+          "recordId": "mention_0c987df208292aec56717f07",
+          "kind": "mention",
+          "type": "ORGANIZATION",
+          "title": "Hakoah",
+          "summary": "Sports association that established a swimming and water-polo section.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 48,
+          "printedPage": null,
+          "passageId": "passage_442c971a20ecea55e6b52a45",
+          "quote": "\"הכוח\" היתה האגודה הראשונה"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1926",
+      "periodEnd": "1926",
+      "dateLabel": "1926",
+      "title": "Hirschfeld appointed rabbi of Biała",
+      "summary": "The Biała community invited Hirschfeld to serve as city rabbi, reflecting the continuing importance of religious leadership in the region.",
+      "recordIds": [
+        "event_candidate_0e9589e002233d7b6a75bf4f"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_0e9589e002233d7b6a75bf4f",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Appointment as rabbi of Biala",
+          "summary": "In 1926, the Biala community invited Hirschfeld to serve as city rabbi.",
+          "dateStart": "1926",
+          "dateEnd": "",
+          "scanIndex": 89,
+          "printedPage": null,
+          "passageId": "passage_31fff9814c8b51c9195d7438",
+          "quote": "בשנת 1926 הוזמן על ידי הקהילה בעיר ביאלא - בגבול שלזיה, לכהן כרב העיר"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1931",
+      "periodEnd": "1931",
+      "dateLabel": "1931",
+      "title": "Zionists take control of the community",
+      "summary": "After the 1931 election, communal control passed from liberal-assimilationist leadership to the Zionists, with Sigmund Arzt becoming chairman. A 1931 conference also decided to establish HaNoar HaTzioni.",
+      "recordIds": [
+        "event_candidate_8bf7f703b0b35281e84ab1a0",
+        "event_candidate_119c7763066c5ee860bc5b2c"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_8bf7f703b0b35281e84ab1a0",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Change in Jewish community leadership",
+          "summary": "Following the 1931 election, Zionists took control of the community and Sigmund Arzt became chairman.",
+          "dateStart": "1931",
+          "dateEnd": "",
+          "scanIndex": 32,
+          "printedPage": null,
+          "passageId": "passage_15918bc99a346005e2231f3e",
+          "quote": "השליטה בקהילה שהיתה מראשית קיומה בידי ליברלים־מתבוללים עברה לידי הציונים"
+        },
+        {
+          "recordId": "event_candidate_119c7763066c5ee860bc5b2c",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Formation decision at the Basel conference",
+          "summary": "At the 1931 conference, participants decided to establish HaNoar HaTzioni.",
+          "dateStart": "1931",
+          "dateEnd": "1931",
+          "scanIndex": 68,
+          "printedPage": null,
+          "passageId": "passage_b7b6c8347474f4834c15292e",
+          "quote": "בכנס זה הוחלט להקים את תנועת \"הנוער הציוני\""
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1933",
+      "periodEnd": "1933",
+      "dateLabel": "1933",
+      "title": "Leadership change and immigration",
+      "summary": "Dr. Moshe Hakeh was appointed school director, while Meir ben Yehezkel immigrated to the Land of Israel. The records show both continued local institution-building and movement beyond the city.",
+      "recordIds": [
+        "event_candidate_9b0dd344b937?",
+        "event_candidate_cc7c6587e8942caf8ba61408"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_cc7c6587e8942caf8ba61408",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Meir's immigration to the Land of Israel",
+          "summary": "Meir ben Yehezkel immigrated to the Land of Israel in 1933.",
+          "dateStart": "1933",
+          "dateEnd": "",
+          "scanIndex": 144,
+          "printedPage": null,
+          "passageId": "passage_6a7be3b7184b97dd818a7854",
+          "quote": "בשנת 1933 עלה לארץ ישראל"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1939-10",
+      "periodEnd": "1939-10",
+      "dateLabel": "Mid-October 1939",
+      "title": "Prisoners transferred to Nisko",
+      "summary": "Prisoners were transferred by train to Nisko and ordered to leave immediately, marking a forced displacement in the wartime history recorded by the memorial book.",
+      "recordIds": [
+        "event_candidate_f34660e070f01fa9a315c3b2"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_f34660e070f01fa9a315c3b2",
+          "kind": "event",
+          "type": "DEPORTATION",
+          "title": "Transfer to Nisko",
+          "summary": "Prisoners were transferred by train to Nisko in mid-October 1939 and ordered to leave immediately.",
+          "dateStart": "1939-10",
+          "dateEnd": "",
+          "scanIndex": 120,
+          "printedPage": null,
+          "passageId": "passage_0c02e8a5cb3aa1f24aca5ac3",
+          "quote": "באמצע אוקטובר 1939 מתבצעת פקודת ההעברה לניסקו"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1941-02",
+      "periodEnd": "1941-02",
+      "dateLabel": "February 1941",
+      "title": "A pioneer group travels toward safety",
+      "summary": "A group that received certificates traveled through Russia, Turkey, and Syria before crossing the final border toward safety.",
+      "recordIds": [
+        "event_candidate_69e7195c09a621fec833f44f"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_69e7195c09a621fec833f44f",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Pioneer group's journey to safety",
+          "summary": "The group traveled via Russia, Turkey, and Syria, crossing the final border toward safety.",
+          "dateStart": "1941-02",
+          "dateEnd": "",
+          "scanIndex": 121,
+          "printedPage": null,
+          "passageId": "passage_40acb0c99c7de163b75610ff",
+          "quote": "בפברואר 1941 זכינו אנו לקבלת הסרטיפיקטים. נסענו בדרך עקלקלות. דרך רוסיה הגענו לטורקיה ומשם דרך סוריה עברנו את הגבול האחרון"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1967",
+      "periodEnd": "1967",
+      "dateLabel": "1967",
+      "title": "Emunah records transferred to an archive",
+      "summary": "K. Lubert transferred Emunah association protocols from New York to the Zionist Archive in Jerusalem, preserving documentary evidence of communal life.",
+      "recordIds": [
+        "event_candidate_5d4095911dbe979edd38c232"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_5d4095911dbe979edd38c232",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Transfer of Emunah protocols to the Zionist Archive",
+          "summary": "K. Lubert transferred Emunah association protocols from New York to the Zionist Archive in Jerusalem.",
+          "dateStart": "1967",
+          "dateEnd": "1967",
+          "scanIndex": 43,
+          "printedPage": null,
+          "passageId": "passage_c5bd9928356953a66a0b3fed",
+          "quote": "שהועברו בשנת 1967 על ידי חבר \"אמונה\" לשעבר ק. לוברט מניו-יורק (ארה״ב) לארכיון הציוני בירושלים"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "1972",
+      "periodEnd": "1972",
+      "dateLabel": "1972",
+      "title": "A later life remembered in Netanya",
+      "summary": "The book records that Greta Ackerman died in Netanya in 1972, preserving a later chapter of a life connected to the community.",
+      "recordIds": [
+        "mention_89e73843587ae54cb491426f"
+      ],
+      "records": [
+        {
+          "recordId": "mention_89e73843587ae54cb491426f",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Netanya",
+          "summary": "Greta and Michael Ackerman lived and died there.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 143,
+          "printedPage": null,
+          "passageId": "passage_0e3304f9e760c8b73f8b427a",
+          "quote": "נפטרה בנתניה בשנת 1972"
+        }
+      ],
+      "position": 10
+    }
+  ]
+}

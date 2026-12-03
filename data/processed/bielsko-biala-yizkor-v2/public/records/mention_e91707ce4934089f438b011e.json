@@ -1,0 +1,131 @@
+{
+  "id": "mention_e91707ce4934089f438b011e",
+  "type": "Place",
+  "title": "City railway station",
+  "summary": "Station where the last train departed and a group of Jews became stranded.",
+  "originalName": "התחנה",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 111,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "railway station",
+  "uncertaintyNote": "The station is not individually named.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_3edcd31d42d3a99df10a4282",
+      "pageId": "page_nybc314180_0111",
+      "scanIndex": 111,
+      "leafNumber": 110,
+      "printedPage": null,
+      "passageCharStart": 479,
+      "passageCharEnd": 506,
+      "normalizedPassageCharStart": 479,
+      "normalizedPassageCharEnd": 506,
+      "pageCharStart": 2172,
+      "pageCharEnd": 2199,
+      "quote": "עזבה הרכבת האחרונה את התחנה",
+      "normalizedQuote": "עזבה הרכבת האחרונה את התחנה",
+      "modelQuote": "עזבה הרכבת האחרונה את התחנה",
+      "bbox": {
+        "left": 2063,
+        "top": 4988,
+        "right": 3321,
+        "bottom": 5040
+      },
+      "scanUrl": "https://archive.org/details/nybc314180/page/n110/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314180/nybc314180.pdf",
+      "passageChecksum": "ec6052ac1b75a6c964c9c8011bb11c94d1a22e98c191909301c0ed235b634f18",
+      "normalizedPassageChecksum": "24a956fd59e0472afbb9aecc1b8c6cfa9806056d9e729d442eac81d03362a748",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_868af9f44366a84b27bf4db9",
+      "type": "Migration",
+      "title": "Last train leaves the city",
+      "summary": "The last train departed the station at 9:00 on September 2, 1939.",
+      "dateStart": "1939-09-02T09:00",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_3edcd31d42d3a99df10a4282",
+        "pageId": "page_nybc314180_0111",
+        "scanIndex": 111,
+        "leafNumber": 110,
+        "printedPage": null,
+        "passageCharStart": 464,
+        "passageCharEnd": 506,
+        "normalizedPassageCharStart": 464,
+        "normalizedPassageCharEnd": 506,
+        "pageCharStart": 2157,
+        "pageCharEnd": 2199,
+        "quote": "בשעה 9.00 בבקר עזבה הרכבת האחרונה את התחנה",
+        "normalizedQuote": "בשעה 9.00 בבקר עזבה הרכבת האחרונה את התחנה",
+        "modelQuote": "בשעה 9.00 בבקר עזבה הרכבת האחרונה את התחנה",
+        "bbox": {
+          "left": 2063,
+          "top": 4974,
+          "right": 4009,
+          "bottom": 5047
+        },
+        "scanUrl": "https://archive.org/details/nybc314180/page/n110/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314180/nybc314180.pdf",
+        "passageChecksum": "ec6052ac1b75a6c964c9c8011bb11c94d1a22e98c191909301c0ed235b634f18",
+        "normalizedPassageChecksum": "24a956fd59e0472afbb9aecc1b8c6cfa9806056d9e729d442eac81d03362a748",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_868af9f44366a84b27bf4db9",
+      "type": "Event",
+      "title": "Last train leaves the city",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_1ffa8d26a9ebecc447fa10ad",
+      "type": "Place",
+      "title": "Bielsko-Biala",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_3413f4417855ea19dd6449ba",
+      "type": "Community",
+      "title": "Poles",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_886c94aa83b1e16c4a159f3b",
+      "type": "Community",
+      "title": "Jews",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_429544bd1c0529dd6d839b0c",
+      "type": "Place",
+      "title": "Będzin",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_34f1833bba65e46ddd4e3016",
+      "type": "Place",
+      "title": "Katowice",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2efcf84bc4287b470cf7e157",
+      "type": "Place",
+      "title": "Krakow",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

@@ -1,0 +1,175 @@
+{
+  "id": "mention_fe543ab1229811e73cf2c57a",
+  "type": "Person",
+  "title": "The narrator's father",
+  "summary": "He evacuated with his family, remained in the Jasło ghetto, and received an immigration certificate before its liquidation.",
+  "originalName": "אבי",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 126,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "person",
+  "uncertaintyNote": "His personal name is not given.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_eba2ca1a242e07d3ef5e1cb3",
+      "pageId": "page_nybc314180_0126",
+      "scanIndex": 126,
+      "leafNumber": 125,
+      "printedPage": null,
+      "passageCharStart": 154,
+      "passageCharEnd": 165,
+      "normalizedPassageCharStart": 154,
+      "normalizedPassageCharEnd": 165,
+      "pageCharStart": 1067,
+      "pageCharEnd": 1078,
+      "quote": "אבי ומשפחתו",
+      "normalizedQuote": "אבי ומשפחתו",
+      "modelQuote": "אבי ומשפחתו",
+      "bbox": {
+        "left": 2324,
+        "top": 3344,
+        "right": 2809,
+        "bottom": 3387
+      },
+      "scanUrl": "https://archive.org/details/nybc314180/page/n125/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314180/nybc314180.pdf",
+      "passageChecksum": "ddcdfb64a01f64f860acc4bb51a53564f82fb1ffac70fff4abff2e081b42c64c",
+      "normalizedPassageChecksum": "a2dc481207b2ba9f7e6ca2efc6363582df9c764606634cc0831284006eb563a2",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_76179edfa8b7f38a46753bca",
+      "predicate": "Member Of Family",
+      "subjectTitle": "The narrator's father",
+      "objectTitle": "The narrator's family",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_eba2ca1a242e07d3ef5e1cb3",
+        "pageId": "page_nybc314180_0126",
+        "scanIndex": 126,
+        "leafNumber": 125,
+        "printedPage": null,
+        "passageCharStart": 154,
+        "passageCharEnd": 165,
+        "normalizedPassageCharStart": 154,
+        "normalizedPassageCharEnd": 165,
+        "pageCharStart": 1067,
+        "pageCharEnd": 1078,
+        "quote": "אבי ומשפחתו",
+        "normalizedQuote": "אבי ומשפחתו",
+        "modelQuote": "אבי ומשפחתו",
+        "bbox": {
+          "left": 2324,
+          "top": 3344,
+          "right": 2809,
+          "bottom": 3387
+        },
+        "scanUrl": "https://archive.org/details/nybc314180/page/n125/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314180/nybc314180.pdf",
+        "passageChecksum": "ddcdfb64a01f64f860acc4bb51a53564f82fb1ffac70fff4abff2e081b42c64c",
+        "normalizedPassageChecksum": "a2dc481207b2ba9f7e6ca2efc6363582df9c764606634cc0831284006eb563a2",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    },
+    {
+      "id": "claim_candidate_dfd265e39305243dd9a40e64",
+      "predicate": "Received Immigration Certificate For",
+      "subjectTitle": "The narrator's father",
+      "objectTitle": "Land of Israel",
+      "confidence": "HIGH",
+      "qualifiers": {
+        "status": "immigration certificate received; not used"
+      },
+      "evidence": {
+        "passageId": "passage_eba2ca1a242e07d3ef5e1cb3",
+        "pageId": "page_nybc314180_0126",
+        "scanIndex": 126,
+        "leafNumber": 125,
+        "printedPage": null,
+        "passageCharStart": 782,
+        "passageCharEnd": 816,
+        "normalizedPassageCharStart": 782,
+        "normalizedPassageCharEnd": 816,
+        "pageCharStart": 1695,
+        "pageCharEnd": 1729,
+        "quote": "קיבל אבי סרטיפיקט לעליה\nלארץ־ישראל",
+        "normalizedQuote": "קיבל אבי סרטיפיקט לעליה\nלארץ־ישראל",
+        "modelQuote": "קיבל אבי סרטיפיקט לעליה\nלארץ־ישראל",
+        "bbox": {
+          "left": 979,
+          "top": 4406,
+          "right": 3994,
+          "bottom": 4585
+        },
+        "scanUrl": "https://archive.org/details/nybc314180/page/n125/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314180/nybc314180.pdf",
+        "passageChecksum": "ddcdfb64a01f64f860acc4bb51a53564f82fb1ffac70fff4abff2e081b42c64c",
+        "normalizedPassageChecksum": "a2dc481207b2ba9f7e6ca2efc6363582df9c764606634cc0831284006eb563a2",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_905bc5e232fbcefb6285d8c9",
+      "type": "Family",
+      "title": "The narrator's family",
+      "relation": "Member Of Family"
+    },
+    {
+      "id": "mention_4e1aa493c0d2f2fbf1fc17b4",
+      "type": "Place",
+      "title": "Land of Israel",
+      "relation": "Received Immigration Certificate For"
+    },
+    {
+      "id": "mention_905bc5e232fbcefb6285d8c9",
+      "type": "Family",
+      "title": "The narrator's family",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_90c10fecd6e03a431042bc39",
+      "type": "Place",
+      "title": "Tarnów",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4e1aa493c0d2f2fbf1fc17b4",
+      "type": "Place",
+      "title": "Land of Israel",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_418d644b80b5de557dff3dd3",
+      "type": "Place",
+      "title": "Family home on Stegasse Street",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_1b5fdfb6f5e935847225c77e",
+      "type": "Place",
+      "title": "Jasło ghetto",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b1a11570280a30d8433f508a",
+      "type": "Place",
+      "title": "Extermination camp",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}
