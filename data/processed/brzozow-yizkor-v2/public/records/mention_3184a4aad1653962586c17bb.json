@@ -1,0 +1,173 @@
+{
+  "id": "mention_3184a4aad1653962586c17bb",
+  "type": "Person",
+  "title": "Unidentified German officer",
+  "summary": "German officer described as having shot a Jewish boy and other Jews on the road.",
+  "originalName": "דייטשער אפיציר",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 253,
+  "printedPage": "239",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "German officer",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_954eaad424051dc1dd412651",
+      "pageId": "page_nybc313715_0253",
+      "scanIndex": 253,
+      "leafNumber": 252,
+      "printedPage": "239",
+      "passageCharStart": 350,
+      "passageCharEnd": 367,
+      "normalizedPassageCharStart": 350,
+      "normalizedPassageCharEnd": 367,
+      "pageCharStart": 3202,
+      "pageCharEnd": 3219,
+      "quote": "א\nדייטשער אפיצי ר",
+      "normalizedQuote": "א\nדייטשער אפיצי ר",
+      "modelQuote": "א דייטשער אפיציר",
+      "bbox": {
+        "left": 453,
+        "top": 1211,
+        "right": 2129,
+        "bottom": 1383
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n252/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "701c75bfa2df681415ef01b8817ba6bfd44c1149a0042989168b29ac1b249444",
+      "normalizedPassageChecksum": "1de2eb4022d4c3c87604ce7951ebe3da630a6e643e275d0d682c3aa5cb3e11f2",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_6f1501e1a5fb58301417474b",
+      "predicate": "Murdered At",
+      "subjectTitle": "Unidentified German officer",
+      "objectTitle": "Unidentified Jewish boy",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The passage says he was shot, and the boy was described as dead.",
+      "evidence": {
+        "passageId": "passage_954eaad424051dc1dd412651",
+        "pageId": "page_nybc313715_0253",
+        "scanIndex": 253,
+        "leafNumber": 252,
+        "printedPage": "239",
+        "passageCharStart": 437,
+        "passageCharEnd": 454,
+        "normalizedPassageCharStart": 437,
+        "normalizedPassageCharEnd": 454,
+        "pageCharStart": 3289,
+        "pageCharEnd": 3306,
+        "quote": "הא ט אי ם דערשאסן",
+        "normalizedQuote": "הא ט אי ם דערשאסן",
+        "modelQuote": "האט אים דערשאסן",
+        "bbox": {
+          "left": 783,
+          "top": 1429,
+          "right": 1495,
+          "bottom": 1501
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n252/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "701c75bfa2df681415ef01b8817ba6bfd44c1149a0042989168b29ac1b249444",
+        "normalizedPassageChecksum": "1de2eb4022d4c3c87604ce7951ebe3da630a6e643e275d0d682c3aa5cb3e11f2",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    },
+    {
+      "id": "claim_candidate_8f59da4270597d42d48ae84b",
+      "predicate": "Murdered",
+      "subjectTitle": "Unidentified German officer",
+      "objectTitle": "Kolbuszowa",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The text says the officer shot other Jews encountered on the road but does not name them.",
+      "evidence": {
+        "passageId": "passage_954eaad424051dc1dd412651",
+        "pageId": "page_nybc313715_0253",
+        "scanIndex": 253,
+        "leafNumber": 252,
+        "printedPage": "239",
+        "passageCharStart": 457,
+        "passageCharEnd": 479,
+        "normalizedPassageCharStart": 457,
+        "normalizedPassageCharEnd": 479,
+        "pageCharStart": 3309,
+        "pageCharEnd": 3331,
+        "quote": "וו י אוי ד\nאנדערע יידן",
+        "normalizedQuote": "וו י אוי ד\nאנדערע יידן",
+        "modelQuote": "ווי אויד אנדערע יידן",
+        "bbox": {
+          "left": 453,
+          "top": 1435,
+          "right": 2165,
+          "bottom": 1611
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n252/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "701c75bfa2df681415ef01b8817ba6bfd44c1149a0042989168b29ac1b249444",
+        "normalizedPassageChecksum": "1de2eb4022d4c3c87604ce7951ebe3da630a6e643e275d0d682c3aa5cb3e11f2",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_395e1526e28b2aebfdaa5b85",
+      "type": "Person",
+      "title": "Unidentified Jewish boy",
+      "relation": "Murdered At"
+    },
+    {
+      "id": "mention_4747b7a429e8994096439923",
+      "type": "Place",
+      "title": "Kolbuszowa",
+      "relation": "Murdered"
+    },
+    {
+      "id": "mention_4747b7a429e8994096439923",
+      "type": "Place",
+      "title": "Kolbuszowa",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_395e1526e28b2aebfdaa5b85",
+      "type": "Person",
+      "title": "Unidentified Jewish boy",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_3df55d6fd9799f0aab4893ad",
+      "type": "Place",
+      "title": "Rzeszów",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_7789c59a5dec7fa9003cc804",
+      "type": "Place",
+      "title": "Synagogue courtyard",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_d5478cdd6efef96c3b104127",
+      "type": "Person",
+      "title": "Unidentified head of the Kolbuszowa community",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_9d84da47f8acdbcc09362b5e",
+      "type": "Community",
+      "title": "Kolbuszowa Jews",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

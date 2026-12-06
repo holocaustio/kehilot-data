@@ -1,0 +1,105 @@
+{
+  "id": "mention_78a240634ac2a00e48723690",
+  "type": "Object",
+  "title": "Pharmacy sign",
+  "summary": "A glass sign with golden letters on a black background.",
+  "originalName": "שילד פון גלאז",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 186,
+  "printedPage": "172",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "sign",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d74d59e12d37562498bc9ff4",
+      "pageId": "page_nybc313715_0186",
+      "scanIndex": 186,
+      "leafNumber": 185,
+      "printedPage": "172",
+      "passageCharStart": 24,
+      "passageCharEnd": 95,
+      "normalizedPassageCharStart": 24,
+      "normalizedPassageCharEnd": 95,
+      "pageCharStart": 3067,
+      "pageCharEnd": 3138,
+      "quote": "וואונדערבאר ע שיל ד פו ן גלא ז\nמיט גאלדענ ע אותיו ת אוי ף שווארצ ן באדן",
+      "normalizedQuote": "וואונדערבאר ע שיל ד פו ן גלא ז\nמיט גאלדענ ע אותיו ת אוי ף שווארצ ן באדן",
+      "modelQuote": "וואונדערבארע שילד פון גלאז מיט גאלדענע אותיות אויף שווארצן באדן",
+      "bbox": {
+        "left": 465,
+        "top": 5107,
+        "right": 2299,
+        "bottom": 5295
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n185/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "5f4bfece8c6578e6280b8409b08387fe34745395314ea9b26f743c56f3cd23d6",
+      "normalizedPassageChecksum": "90fc796cc67dcb6ca4754d73195cba0843d3bf2df84956b433988d9a1b6160cb",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_309661e4ca449688378d783a",
+      "predicate": "Part Of",
+      "subjectTitle": "Pharmacy sign",
+      "objectTitle": "The pharmacy",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_d74d59e12d37562498bc9ff4",
+        "pageId": "page_nybc313715_0186",
+        "scanIndex": 186,
+        "leafNumber": 185,
+        "printedPage": "172",
+        "passageCharStart": 16,
+        "passageCharEnd": 43,
+        "normalizedPassageCharStart": 16,
+        "normalizedPassageCharEnd": 43,
+        "pageCharStart": 3059,
+        "pageCharEnd": 3086,
+        "quote": "דאר ט א וואונדערבאר ע שיל ד",
+        "normalizedQuote": "דאר ט א וואונדערבאר ע שיל ד",
+        "modelQuote": "דארטא וואונדערבארע שילד",
+        "bbox": {
+          "left": 671,
+          "top": 5107,
+          "right": 1805,
+          "bottom": 5183
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n185/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "5f4bfece8c6578e6280b8409b08387fe34745395314ea9b26f743c56f3cd23d6",
+        "normalizedPassageChecksum": "90fc796cc67dcb6ca4754d73195cba0843d3bf2df84956b433988d9a1b6160cb",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_8f734712d316ad553e9b2ce0",
+      "type": "Business",
+      "title": "The pharmacy",
+      "relation": "Part Of"
+    },
+    {
+      "id": "mention_c00d2a8b365f814c7dd8b5c6",
+      "type": "Object",
+      "title": "Pharmacy entrance door",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_58e393b6d5878f8ca8ab9c1b",
+      "type": "Object",
+      "title": "Pharmacy doorbell",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

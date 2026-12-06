@@ -1,0 +1,124 @@
+{
+  "id": "mention_4e226367eeb2660d6214c084",
+  "type": "Place",
+  "title": "The ghetto",
+  "summary": "Ghetto where the described murders occurred.",
+  "originalName": "געטא",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 249,
+  "printedPage": "235",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "ghetto",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_5bb0f5ce1b63513b1e0938b8",
+      "pageId": "page_nybc313715_0249",
+      "scanIndex": 249,
+      "leafNumber": 248,
+      "printedPage": "235",
+      "passageCharStart": 249,
+      "passageCharEnd": 274,
+      "normalizedPassageCharStart": 249,
+      "normalizedPassageCharEnd": 274,
+      "pageCharStart": 1547,
+      "pageCharEnd": 1572,
+      "quote": "אריינגעדרונגע ן אי ן געטא",
+      "normalizedQuote": "אריינגעדרונגע ן אי ן געטא",
+      "modelQuote": "אריינגעדרונגען אין געטא",
+      "bbox": {
+        "left": 3313,
+        "top": 3571,
+        "right": 4189,
+        "bottom": 3635
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n248/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "4884b19de9bb9b181d88284bf4fe51156b7bcfe64d5446b75ab3f4086991798b",
+      "normalizedPassageChecksum": "77202683536e28b36b77fae87c4f80d1b5cefe935551b1babe681b4df8ee4594",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_9323fb086180a304be72e751",
+      "type": "Aktion Or Raid",
+      "title": "November action",
+      "summary": "A November action is referenced; afterward, workers cleaned blood and bodies from a hospital, and remaining Jews received identification cloths.",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The action is explicitly dated by month, but the passage does not clearly state that it is the same event as the earlier shooting described.",
+      "evidence": {
+        "passageId": "passage_e0b8d90c513d5ae73e0a5731",
+        "pageId": "page_nybc313715_0249",
+        "scanIndex": 249,
+        "leafNumber": 248,
+        "printedPage": "235",
+        "passageCharStart": 838,
+        "passageCharEnd": 864,
+        "normalizedPassageCharStart": 838,
+        "normalizedPassageCharEnd": 864,
+        "pageCharStart": 2949,
+        "pageCharEnd": 2975,
+        "quote": "נאך דע ר נאוועמבע ר אקצי ע",
+        "normalizedQuote": "נאך דע ר נאוועמבע ר אקצי ע",
+        "modelQuote": "נאך דער נאוועמבער אקציע",
+        "bbox": {
+          "left": 1057,
+          "top": 860,
+          "right": 2183,
+          "bottom": 928
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n248/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "d7d08ff273e2d0c1b5bd767615dfa6e0fc55c4aad66b344184f3a700fd845480",
+        "normalizedPassageChecksum": "3e3120e805310ce679f27586d4b0345b967041490a6973fbca308a14cf6aadbe",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_9323fb086180a304be72e751",
+      "type": "Event",
+      "title": "November action",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_9e9197f65f03945b4dbc4b36",
+      "type": "Place",
+      "title": "Jasienica",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e3d01e68508c2fd14e210de1",
+      "type": "Institution",
+      "title": "Wiśnicz Prison",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_62a8f00bf9257981fe603f76",
+      "type": "Institution",
+      "title": "Hospital",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_47826fb15d20ec208934e102",
+      "type": "Place",
+      "title": "Bochnia",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_0a14f9efae030171daf1ac74",
+      "type": "Organization",
+      "title": "German police",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

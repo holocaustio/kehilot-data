@@ -1,0 +1,118 @@
+{
+  "id": "mention_fd7e193b423b2db3ca050598",
+  "type": "Place",
+  "title": "Kazav",
+  "summary": "Place where Jews were assembled and 600 were taken away and shot.",
+  "originalName": "קאזאווע",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 277,
+  "printedPage": "263",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Town",
+  "uncertaintyNote": "OCR spelling does not securely identify the modern place name.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_0578b0bc9105ecd985d4fc74",
+      "pageId": "page_nybc313715_0277",
+      "scanIndex": 277,
+      "leafNumber": 276,
+      "printedPage": "263",
+      "passageCharStart": 220,
+      "passageCharEnd": 233,
+      "normalizedPassageCharStart": 220,
+      "normalizedPassageCharEnd": 233,
+      "pageCharStart": 2160,
+      "pageCharEnd": 2173,
+      "quote": "אי ן קאזאוו ע",
+      "normalizedQuote": "אי ן קאזאוו ע",
+      "modelQuote": "אין קאזאווע",
+      "bbox": {
+        "left": 2612,
+        "top": 4831,
+        "right": 3194,
+        "bottom": 4897
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n276/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "cb40bac9b4cc268fd78502bcaef756b91b4134fb067a893b19f55c3c1fa1e818",
+      "normalizedPassageChecksum": "023a5a3c1b0333c2b422eee0894ae5e6e332d4874428f98fbde20cebc966a3c8",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_94960c98617cb2e1cb9f716f",
+      "type": "Murder",
+      "title": "Mass shooting of Jews at Kazav",
+      "summary": "The perpetrators took 600 Jews to an unknown location and shot them.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_0578b0bc9105ecd985d4fc74",
+        "pageId": "page_nybc313715_0277",
+        "scanIndex": 277,
+        "leafNumber": 276,
+        "printedPage": "263",
+        "passageCharStart": 318,
+        "passageCharEnd": 413,
+        "normalizedPassageCharStart": 318,
+        "normalizedPassageCharEnd": 413,
+        "pageCharStart": 2258,
+        "pageCharEnd": 2353,
+        "quote": "אויםגעקליב ן 600 פו ן זי י או ן אוועקגעפיר ט\nאויף איי ן אומבאקאנ ט אר ט או ן זי י דאר ט דערשאםן",
+        "normalizedQuote": "אויםגעקליב ן 600 פו ן זי י או ן אוועקגעפיר ט\nאויף איי ן אומבאקאנ ט אר ט או ן זי י דאר ט דערשאםן",
+        "modelQuote": "אויםגעקליבן600 פון זיי און אוועקגעפירט אויף איין אומבאקאנט ארט און זיי דארט דערשאםן",
+        "bbox": {
+          "left": 2596,
+          "top": 5033,
+          "right": 4404,
+          "bottom": 5225
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n276/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "cb40bac9b4cc268fd78502bcaef756b91b4134fb067a893b19f55c3c1fa1e818",
+        "normalizedPassageChecksum": "023a5a3c1b0333c2b422eee0894ae5e6e332d4874428f98fbde20cebc966a3c8",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_94960c98617cb2e1cb9f716f",
+      "type": "Event",
+      "title": "Mass shooting of Jews at Kazav",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_7c5be4c9c783bbf473cabbb5",
+      "type": "Community",
+      "title": "Jewish communities",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e44dadafed02f03f5add0be6",
+      "type": "Place",
+      "title": "Eastern Galicia",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_30df71a7712e44fd993a0658",
+      "type": "Place",
+      "title": "Poland",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4d334abbf17de7925bcc7e4e",
+      "type": "Place",
+      "title": "Soviet Ukraine",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

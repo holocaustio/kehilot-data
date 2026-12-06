@@ -1,0 +1,145 @@
+{
+  "id": "mention_2243de4de750ddb990271cf8",
+  "type": "Place",
+  "title": "Jeruzalemska Street",
+  "summary": "Street where a special labor camp was established.",
+  "originalName": "ירוזולימסקה",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 84,
+  "printedPage": "70",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "street",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_578dd51ec33c86cbac221827",
+      "pageId": "page_nybc313715_0084",
+      "scanIndex": 84,
+      "leafNumber": 83,
+      "printedPage": "70",
+      "passageCharStart": 114,
+      "passageCharEnd": 144,
+      "normalizedPassageCharStart": 114,
+      "normalizedPassageCharEnd": 144,
+      "pageCharStart": 114,
+      "pageCharEnd": 144,
+      "quote": "למחנה מיוח ד ברח ׳ ירוזולימסקה",
+      "normalizedQuote": "למחנה מיוח ד ברח ׳ ירוזולימסקה",
+      "modelQuote": "למחנה מיוחד ברח׳ ירוזולימסקה",
+      "bbox": {
+        "left": 3413,
+        "top": 837,
+        "right": 4335,
+        "bottom": 917
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n83/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "0bac76d744bbbec950650a327e4a5bffe832440f81f6e7794dd58aecc9cc4465",
+      "normalizedPassageChecksum": "ac596a174c993142c479ca3043ac46bb0b4686e0b60cab492b934e2427210904",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_8a90c4e4600caaedc890f6c6",
+      "predicate": "Led By",
+      "subjectTitle": "Sturmpführer Get",
+      "objectTitle": "Jeruzalemska Street",
+      "confidence": "HIGH",
+      "qualifiers": {
+        "role": "camp commandant"
+      },
+      "evidence": {
+        "passageId": "passage_578dd51ec33c86cbac221827",
+        "pageId": "page_nybc313715_0084",
+        "scanIndex": 84,
+        "leafNumber": 83,
+        "printedPage": "70",
+        "passageCharStart": 253,
+        "passageCharEnd": 272,
+        "normalizedPassageCharStart": 253,
+        "normalizedPassageCharEnd": 272,
+        "pageCharStart": 253,
+        "pageCharEnd": 272,
+        "quote": "ממני ם למפק ד המחנה",
+        "normalizedQuote": "ממני ם למפק ד המחנה",
+        "modelQuote": "ממנים למפקד המחנה",
+        "bbox": {
+          "left": 2833,
+          "top": 1049,
+          "right": 3531,
+          "bottom": 1129
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n83/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "0bac76d744bbbec950650a327e4a5bffe832440f81f6e7794dd58aecc9cc4465",
+        "normalizedPassageChecksum": "ac596a174c993142c479ca3043ac46bb0b4686e0b60cab492b934e2427210904",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event_candidate_d0e709dbe5e9cd68274a77f9",
+      "type": "Employment",
+      "title": "Appointment of Get as camp commandant",
+      "summary": "Get was appointed commandant of the labor camp on Jeruzalemska Street.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_578dd51ec33c86cbac221827",
+        "pageId": "page_nybc313715_0084",
+        "scanIndex": 84,
+        "leafNumber": 83,
+        "printedPage": "70",
+        "passageCharStart": 253,
+        "passageCharEnd": 272,
+        "normalizedPassageCharStart": 253,
+        "normalizedPassageCharEnd": 272,
+        "pageCharStart": 253,
+        "pageCharEnd": 272,
+        "quote": "ממני ם למפק ד המחנה",
+        "normalizedQuote": "ממני ם למפק ד המחנה",
+        "modelQuote": "ממנים למפקד המחנה",
+        "bbox": {
+          "left": 2833,
+          "top": 1049,
+          "right": 3531,
+          "bottom": 1129
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n83/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "0bac76d744bbbec950650a327e4a5bffe832440f81f6e7794dd58aecc9cc4465",
+        "normalizedPassageChecksum": "ac596a174c993142c479ca3043ac46bb0b4686e0b60cab492b934e2427210904",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_f469c99e499d17f68332dd50",
+      "type": "Person",
+      "title": "Sturmpführer Get",
+      "relation": "Led By"
+    },
+    {
+      "id": "event_candidate_d0e709dbe5e9cd68274a77f9",
+      "type": "Event",
+      "title": "Appointment of Get as camp commandant",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_f469c99e499d17f68332dd50",
+      "type": "Person",
+      "title": "Sturmpführer Get",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

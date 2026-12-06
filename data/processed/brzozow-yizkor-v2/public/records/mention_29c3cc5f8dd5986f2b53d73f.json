@@ -1,0 +1,211 @@
+{
+  "id": "mention_29c3cc5f8dd5986f2b53d73f",
+  "type": "Person",
+  "title": "Abraham Astreicher",
+  "summary": "Aaron's son, who left Breziv.",
+  "originalName": "אברהם",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 127,
+  "printedPage": "113",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "person",
+  "uncertaintyNote": "The text identifies him as Aaron's son and names the Astreicher family, but gives only his first name.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_e8a69d76ef7d804213f4ac19",
+      "pageId": "page_nybc313715_0127",
+      "scanIndex": 127,
+      "leafNumber": 126,
+      "printedPage": "113",
+      "passageCharStart": 167,
+      "passageCharEnd": 189,
+      "normalizedPassageCharStart": 167,
+      "normalizedPassageCharEnd": 189,
+      "pageCharStart": 167,
+      "pageCharEnd": 189,
+      "quote": "אברהם , עז ב\nאת ברעזיב",
+      "normalizedQuote": "אברהם , עז ב\nאת ברעזיב",
+      "modelQuote": "אברהם, עזב את ברעזיב",
+      "bbox": {
+        "left": 2568,
+        "top": 1068,
+        "right": 4438,
+        "bottom": 1230
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n126/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "08733c5c8916b5a7319b3f198bd68cef521af711038e1a573efcca5d55e69ead",
+      "normalizedPassageChecksum": "fd01357a42d31bfcca4bbd5dc270fc7444eb48db64af029b265631b125746b85",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_6cb41a0ae6b09dc9bd5f0bcd",
+      "predicate": "Parent Of",
+      "subjectTitle": "Aaron Astreicher",
+      "objectTitle": "Abraham Astreicher",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_e8a69d76ef7d804213f4ac19",
+        "pageId": "page_nybc313715_0127",
+        "scanIndex": 127,
+        "leafNumber": 126,
+        "printedPage": "113",
+        "passageCharStart": 154,
+        "passageCharEnd": 172,
+        "normalizedPassageCharStart": 154,
+        "normalizedPassageCharEnd": 172,
+        "pageCharStart": 154,
+        "pageCharEnd": 172,
+        "quote": "אחר י שהבן , אברהם",
+        "normalizedQuote": "אחר י שהבן , אברהם",
+        "modelQuote": "אחרי שהבן, אברהם",
+        "bbox": {
+          "left": 2738,
+          "top": 1068,
+          "right": 3428,
+          "bottom": 1130
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n126/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "08733c5c8916b5a7319b3f198bd68cef521af711038e1a573efcca5d55e69ead",
+        "normalizedPassageChecksum": "fd01357a42d31bfcca4bbd5dc270fc7444eb48db64af029b265631b125746b85",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    },
+    {
+      "id": "claim_candidate_eeaba0752b12fbd387fb0bcf",
+      "predicate": "Migrated To",
+      "subjectTitle": "Abraham Astreicher",
+      "objectTitle": "Breziv",
+      "confidence": "HIGH",
+      "qualifiers": {
+        "direction": "left"
+      },
+      "evidence": {
+        "passageId": "passage_e8a69d76ef7d804213f4ac19",
+        "pageId": "page_nybc313715_0127",
+        "scanIndex": 127,
+        "leafNumber": 126,
+        "printedPage": "113",
+        "passageCharStart": 175,
+        "passageCharEnd": 189,
+        "normalizedPassageCharStart": 175,
+        "normalizedPassageCharEnd": 189,
+        "pageCharStart": 175,
+        "pageCharEnd": 189,
+        "quote": "עז ב\nאת ברעזיב",
+        "normalizedQuote": "עז ב\nאת ברעזיב",
+        "modelQuote": "עזב את ברעזיב",
+        "bbox": {
+          "left": 2568,
+          "top": 1068,
+          "right": 4438,
+          "bottom": 1230
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n126/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "08733c5c8916b5a7319b3f198bd68cef521af711038e1a573efcca5d55e69ead",
+        "normalizedPassageChecksum": "fd01357a42d31bfcca4bbd5dc270fc7444eb48db64af029b265631b125746b85",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_0a2f8e53bbeea1a164849856",
+      "type": "Person",
+      "title": "Aaron Astreicher",
+      "relation": "Parent Of"
+    },
+    {
+      "id": "mention_24e9cd007b02692323ae7a0b",
+      "type": "Place",
+      "title": "Breziv (Brzozów)",
+      "relation": "Migrated To"
+    },
+    {
+      "id": "mention_0a2f8e53bbeea1a164849856",
+      "type": "Person",
+      "title": "Aaron Astreicher",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_24e9cd007b02692323ae7a0b",
+      "type": "Place",
+      "title": "Breziv (Brzozów)",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_0db8eb1ea6d6ac8b71432e8f",
+      "type": "Person",
+      "title": "Chaim Leib Diller",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e4203ca66f0617c3463d1daa",
+      "type": "Person",
+      "title": "Meir Bracha",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_12e57046b4342a3a43a392d3",
+      "type": "Person",
+      "title": "Gela Wilopolski",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b19e55a5aa36ca34db429dca",
+      "type": "Family",
+      "title": "Bracha family",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2c3a62e600e6146d1fb0cd6c",
+      "type": "Person",
+      "title": "Meir Bracha",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_3e0db9d92c6695177f252e3e",
+      "type": "Person",
+      "title": "Atla Bracha",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_118cec8376a7a8824dd36618",
+      "type": "Person",
+      "title": "Beila Bracha",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b459544da7758adc2f0688ef",
+      "type": "Person",
+      "title": "Beila's infant daughter",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_111ba3f2481413a6b66da4d8",
+      "type": "Person",
+      "title": "Chaya (Helena)",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_94e7bb5dba8ece8bb3d413ed",
+      "type": "Person",
+      "title": "Moshe",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

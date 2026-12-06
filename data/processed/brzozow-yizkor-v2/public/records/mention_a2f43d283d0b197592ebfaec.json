@@ -1,0 +1,112 @@
+{
+  "id": "mention_a2f43d283d0b197592ebfaec",
+  "type": "Organization",
+  "title": "Ukrainian peasant bands",
+  "summary": "Bands of Ukrainian peasants attacked and robbed refugees on the road.",
+  "originalName": "כנופיית איכרים אוקראיניים",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 93,
+  "printedPage": "79",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "armed bands",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d0e0285e640291244f5cab91",
+      "pageId": "page_nybc313715_0093",
+      "scanIndex": 93,
+      "leafNumber": 92,
+      "printedPage": "79",
+      "passageCharStart": 46,
+      "passageCharEnd": 72,
+      "normalizedPassageCharStart": 46,
+      "normalizedPassageCharEnd": 72,
+      "pageCharStart": 1116,
+      "pageCharEnd": 1142,
+      "quote": "כנופיי ת\nאיכרים אוקראיניים",
+      "normalizedQuote": "כנופיי ת\nאיכרים אוקראיניים",
+      "modelQuote": "כנופיית איכרים אוקראיניים",
+      "bbox": {
+        "left": 2577,
+        "top": 2700,
+        "right": 4309,
+        "bottom": 2874
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n92/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "4e83445089b66bd0a7089cf7641f4be4264d59762fa013e54a8326ed09cb00a2",
+      "normalizedPassageChecksum": "c531fc91381df9e3c9f78391239facd3b357399158940ce9f3cfebfd0c86c80c",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_8202f0dd0fab6839ec5f811e",
+      "type": "Aktion Or Raid",
+      "title": "Attack and robbery of refugees",
+      "summary": "Armed Ukrainian peasant bands attacked refugees resting in a field and robbed them.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_d0e0285e640291244f5cab91",
+        "pageId": "page_nybc313715_0093",
+        "scanIndex": 93,
+        "leafNumber": 92,
+        "printedPage": "79",
+        "passageCharStart": 227,
+        "passageCharEnd": 245,
+        "normalizedPassageCharStart": 227,
+        "normalizedPassageCharEnd": 245,
+        "pageCharStart": 1297,
+        "pageCharEnd": 1315,
+        "quote": "התנפל ו ע ל\nהאנשים",
+        "normalizedQuote": "התנפל ו ע ל\nהאנשים",
+        "modelQuote": "התנפלו על האנשים",
+        "bbox": {
+          "left": 2577,
+          "top": 3006,
+          "right": 4243,
+          "bottom": 3188
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n92/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "4e83445089b66bd0a7089cf7641f4be4264d59762fa013e54a8326ed09cb00a2",
+        "normalizedPassageChecksum": "c531fc91381df9e3c9f78391239facd3b357399158940ce9f3cfebfd0c86c80c",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_27ab29a54d3129ddff484d4c",
+      "type": "Organization",
+      "title": "Banderovtsi",
+      "relation": "Part Of"
+    },
+    {
+      "id": "event_candidate_8202f0dd0fab6839ec5f811e",
+      "type": "Event",
+      "title": "Attack and robbery of refugees",
+      "relation": "Participated In",
+      "role": "Perpetrator"
+    },
+    {
+      "id": "mention_aa285d7fc1e82141b46f755f",
+      "type": "Organization",
+      "title": "Einsatzgruppen",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_27ab29a54d3129ddff484d4c",
+      "type": "Organization",
+      "title": "Banderovtsi",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

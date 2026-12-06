@@ -1,0 +1,111 @@
+{
+  "id": "mention_9f79833928bd9cde03d1d45b",
+  "type": "Place",
+  "title": "Elder Rabbi's wooden house",
+  "summary": "The rabbi's wooden residence, attached to the Kloiz and containing a court room.",
+  "originalName": "בית-העץ של הרב הישיש",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 32,
+  "printedPage": "18",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "house",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_241c6986d86d17a004ee6d92",
+      "pageId": "page_nybc313715_0032",
+      "scanIndex": 32,
+      "leafNumber": 31,
+      "printedPage": "18",
+      "passageCharStart": 828,
+      "passageCharEnd": 851,
+      "normalizedPassageCharStart": 828,
+      "normalizedPassageCharEnd": 851,
+      "pageCharStart": 3720,
+      "pageCharEnd": 3743,
+      "quote": "בית-הע ץ ש ל הר ב הישיש",
+      "normalizedQuote": "בית-הע ץ ש ל הר ב הישיש",
+      "modelQuote": "בית-העץ של הרב הישיש",
+      "bbox": {
+        "left": 475,
+        "top": 2343,
+        "right": 1337,
+        "bottom": 2425
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n31/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "d102119cdb296c1f3422fbadbe8aa65a7fa2612018a4874b708dc28de568ff0d",
+      "normalizedPassageChecksum": "8fe8e9e151a2533e601ad42e69c0e74925f03e8cc35b3e39f419fb55df75b7f7",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_13db05072f50c282fdd62110",
+      "predicate": "Contains",
+      "subjectTitle": "Elder Rabbi's wooden house",
+      "objectTitle": "Rabbinical court room",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_241c6986d86d17a004ee6d92",
+        "pageId": "page_nybc313715_0032",
+        "scanIndex": 32,
+        "leafNumber": 31,
+        "printedPage": "18",
+        "passageCharStart": 907,
+        "passageCharEnd": 951,
+        "normalizedPassageCharStart": 907,
+        "normalizedPassageCharEnd": 951,
+        "pageCharStart": 3799,
+        "pageCharEnd": 3843,
+        "quote": "הבי ת\nכולל א ת דיר ת הר ב וא ת ה״בעזן-שטוב ״",
+        "normalizedQuote": "הבי ת\nכולל א ת דיר ת הר ב וא ת ה״בעזן-שטוב ״",
+        "modelQuote": "הבית כולל את דירת הרב ואת ה״בעזן-שטוב״",
+        "bbox": {
+          "left": 455,
+          "top": 2469,
+          "right": 2261,
+          "bottom": 2639
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n31/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "d102119cdb296c1f3422fbadbe8aa65a7fa2612018a4874b708dc28de568ff0d",
+        "normalizedPassageChecksum": "8fe8e9e151a2533e601ad42e69c0e74925f03e8cc35b3e39f419fb55df75b7f7",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_26927e832520e22fc962e256",
+      "type": "Place",
+      "title": "Rabbinical court room",
+      "relation": "Contains"
+    },
+    {
+      "id": "mention_e56d682ed242eb803a95b8c0",
+      "type": "Institution",
+      "title": "Sadigurer Kloiz",
+      "relation": "Near"
+    },
+    {
+      "id": "mention_e56d682ed242eb803a95b8c0",
+      "type": "Institution",
+      "title": "Sadigurer Kloiz",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_26927e832520e22fc962e256",
+      "type": "Place",
+      "title": "Rabbinical court room",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

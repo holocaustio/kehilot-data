@@ -1,0 +1,124 @@
+{
+  "id": "mention_30f073604d29e182f89baeb4",
+  "type": "Institution",
+  "title": "Charity hospital",
+  "summary": "General charity hospital in a large city, supervised by a Catholic institution.",
+  "originalName": "אנ־אלגעמיינער צדקה שפיטאל",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 335,
+  "printedPage": "321",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "hospital",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_8c189a5f30f8fbdbc4eae9ba",
+      "pageId": "page_nybc313715_0335",
+      "scanIndex": 335,
+      "leafNumber": 334,
+      "printedPage": "321",
+      "passageCharStart": 103,
+      "passageCharEnd": 145,
+      "normalizedPassageCharStart": 103,
+      "normalizedPassageCharEnd": 145,
+      "pageCharStart": 3707,
+      "pageCharEnd": 3749,
+      "quote": "ס׳אי ז געוועז ן\nאנ־אלגעמיינער צדק ה שפיטאל",
+      "normalizedQuote": "ס׳אי ז געוועז ן\nאנ־אלגעמיינער צדק ה שפיטאל",
+      "modelQuote": "ס׳איז געוועזן אנ־אלגעמיינער צדקה שפיטאל",
+      "bbox": {
+        "left": 462,
+        "top": 3639,
+        "right": 1942,
+        "bottom": 3815
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n334/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "35ab4f30f1d0809ae7bf43662132d6fc2ce7c139661d11eb281184ce3286e1c2",
+      "normalizedPassageChecksum": "af6a3a555ae17e6c33cd88fdc5b3edcc787942d52adfd7ddba4855e8f689117a",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_44c16f1e79a0b2fe42af3043",
+      "type": "Imprisonment",
+      "title": "Child hospitalized for treatment",
+      "summary": "A young son underwent surgery and remained in a hospital for an extended period.",
+      "confidence": "HIGH",
+      "uncertaintyNote": "Hospitalization is not an allowed event type; the event type is not a direct match.",
+      "evidence": {
+        "passageId": "passage_2e3ee3bdbb668992a76db6d4",
+        "pageId": "page_nybc313715_0335",
+        "scanIndex": 335,
+        "leafNumber": 334,
+        "printedPage": "321",
+        "passageCharStart": 978,
+        "passageCharEnd": 1087,
+        "normalizedPassageCharStart": 978,
+        "normalizedPassageCharEnd": 1087,
+        "pageCharStart": 3310,
+        "pageCharEnd": 3419,
+        "quote": "א יינג ל פו ן א יא ר פינ ף אדע ר זעקס , אי ז געוועז ן\nשווער קראנ ק או ן געמוז ט דורכמאכ ן א שווער ע אפעראצי ע",
+        "normalizedQuote": "א יינג ל פו ן א יא ר פינ ף אדע ר זעקס , אי ז געוועז ן\nשווער קראנ ק או ן געמוז ט דורכמאכ ן א שווער ע אפעראצי ע",
+        "modelQuote": "א יינגל פוןא יאר פינף אדער זעקס, איז געוועזן שווער קראנק און געמוזט דורכמאכןא שווערע אפעראציע",
+        "bbox": {
+          "left": 2609,
+          "top": 5452,
+          "right": 4371,
+          "bottom": 5638
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n334/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "9e585cc0577867ee741dcfad14cf5c7e1170b0f0bd05bf3ff7ba8c31385f9fb5",
+        "normalizedPassageChecksum": "a2ab242834fd3265960afbc650d2c64c255af67d764c78b4bd7d66ed9fd0aa1f",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_44c16f1e79a0b2fe42af3043",
+      "type": "Event",
+      "title": "Child hospitalized for treatment",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_941b4d8c611f322a1587d500",
+      "type": "Institution",
+      "title": "Catholic institution",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_48df4c89dbe8dc7d3caefd9f",
+      "type": "Institution",
+      "title": "Catholic Church",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_177b6aba2208d7045fbfbdf6",
+      "type": "Community",
+      "title": "Jewish community of Breziv",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_14d9e16294af8e5d499aeb64",
+      "type": "Person",
+      "title": "Dr. Zelnfreund",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_40277ced51f21773f6a10876",
+      "type": "Person",
+      "title": "Catholic nuns",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

@@ -1,0 +1,107 @@
+{
+  "id": "mention_b7560ce83fab99fdcd0efdbf",
+  "type": "Place",
+  "title": "Bielsko",
+  "summary": "The stated hometown of Eisenberg.",
+  "originalName": "ביליץ",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 254,
+  "printedPage": "240",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "city",
+  "uncertaintyNote": "The place-name reading is based on OCR.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_267d42fecc41eb8c1ff996ce",
+      "pageId": "page_nybc313715_0254",
+      "scanIndex": 254,
+      "leafNumber": 253,
+      "printedPage": "240",
+      "passageCharStart": 743,
+      "passageCharEnd": 754,
+      "normalizedPassageCharStart": 743,
+      "normalizedPassageCharEnd": 754,
+      "pageCharStart": 1817,
+      "pageCharEnd": 1828,
+      "quote": "פו ן בילי ץ",
+      "normalizedQuote": "פו ן בילי ץ",
+      "modelQuote": "פון ביליץ",
+      "bbox": {
+        "left": 3222,
+        "top": 4043,
+        "right": 3772,
+        "bottom": 4125
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n253/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "e9f87ac44abd8d868745415a4f0bbed8c52677989791cddf2de8d8fcbae7c7f0",
+      "normalizedPassageChecksum": "37969a100a5431d942b61c785ee541272dfd3dcd39b0e9d6c81eb39644f31894",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_aae15a1ff38a8a5bf8af7083",
+      "predicate": "From Place",
+      "subjectTitle": "Eisenberg",
+      "objectTitle": "Bielsko",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The passage says he was from the place; it does not explicitly state birthplace.",
+      "evidence": {
+        "passageId": "passage_267d42fecc41eb8c1ff996ce",
+        "pageId": "page_nybc313715_0254",
+        "scanIndex": 254,
+        "leafNumber": 253,
+        "printedPage": "240",
+        "passageCharStart": 737,
+        "passageCharEnd": 754,
+        "normalizedPassageCharStart": 737,
+        "normalizedPassageCharEnd": 754,
+        "pageCharStart": 1811,
+        "pageCharEnd": 1828,
+        "quote": "בחו ר פו ן בילי ץ",
+        "normalizedQuote": "בחו ר פו ן בילי ץ",
+        "modelQuote": "בחור פון ביליץ",
+        "bbox": {
+          "left": 3222,
+          "top": 4043,
+          "right": 3966,
+          "bottom": 4125
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n253/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "e9f87ac44abd8d868745415a4f0bbed8c52677989791cddf2de8d8fcbae7c7f0",
+        "normalizedPassageChecksum": "37969a100a5431d942b61c785ee541272dfd3dcd39b0e9d6c81eb39644f31894",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_26e86730d6819810d85048e4",
+      "type": "Person",
+      "title": "Eisenberg",
+      "relation": "From Place"
+    },
+    {
+      "id": "mention_85807fdf819519764bdb8a62",
+      "type": "Place",
+      "title": "Barrack 23",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_26e86730d6819810d85048e4",
+      "type": "Person",
+      "title": "Eisenberg",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

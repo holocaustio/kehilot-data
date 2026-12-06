@@ -1,0 +1,107 @@
+{
+  "id": "mention_265321829ff885cc861431c6",
+  "type": "Institution",
+  "title": "Hospital in the ghetto",
+  "summary": "Hospital in the Krakow Ghetto where the narrator was sent.",
+  "originalName": "שפיטאל",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 283,
+  "printedPage": "269",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "hospital",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d553e97ee1b6111b10c74eea",
+      "pageId": "page_nybc313715_0283",
+      "scanIndex": 283,
+      "leafNumber": 282,
+      "printedPage": "269",
+      "passageCharStart": 352,
+      "passageCharEnd": 385,
+      "normalizedPassageCharStart": 352,
+      "normalizedPassageCharEnd": 385,
+      "pageCharStart": 4702,
+      "pageCharEnd": 4735,
+      "quote": "אי ן\nשפיטאל, אי ן קראקאווע ר געטא",
+      "normalizedQuote": "אי ן\nשפיטאל, אי ן קראקאווע ר געטא",
+      "modelQuote": "אין שפיטאל, אין קראקאווער געטא",
+      "bbox": {
+        "left": 464,
+        "top": 4630,
+        "right": 2120,
+        "bottom": 4796
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n282/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "e82f61db46066c1db66ed1c914cfcf00c42d064458dcb0169919fb7a1ebbac28",
+      "normalizedPassageChecksum": "bc182716010f2f9fe73a5b57a7b64eb639a4e4b1d5b659cb029e3580afd81df4",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_9b9363d13495f0c83727f00e",
+      "type": "Journey Or Transfer",
+      "title": "Sent to hospital in the Krakow Ghetto",
+      "summary": "The narrator was sent to a hospital in the Krakow Ghetto after enduring abuse and illness.",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The narrator is unnamed; sending to a hospital may not represent migration.",
+      "evidence": {
+        "passageId": "passage_d553e97ee1b6111b10c74eea",
+        "pageId": "page_nybc313715_0283",
+        "scanIndex": 283,
+        "leafNumber": 282,
+        "printedPage": "269",
+        "passageCharStart": 337,
+        "passageCharEnd": 385,
+        "normalizedPassageCharStart": 337,
+        "normalizedPassageCharEnd": 385,
+        "pageCharStart": 4687,
+        "pageCharEnd": 4735,
+        "quote": "שיק ט געוואר ן אי ן\nשפיטאל, אי ן קראקאווע ר געטא",
+        "normalizedQuote": "שיק ט געוואר ן אי ן\nשפיטאל, אי ן קראקאווע ר געטא",
+        "modelQuote": "שיקט געווארן אין שפיטאל, אין קראקאווער געטא",
+        "bbox": {
+          "left": 464,
+          "top": 4628,
+          "right": 2120,
+          "bottom": 4796
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n282/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "e82f61db46066c1db66ed1c914cfcf00c42d064458dcb0169919fb7a1ebbac28",
+        "normalizedPassageChecksum": "bc182716010f2f9fe73a5b57a7b64eb639a4e4b1d5b659cb029e3580afd81df4",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_9b9363d13495f0c83727f00e",
+      "type": "Event",
+      "title": "Sent to hospital in the Krakow Ghetto",
+      "relation": "Occurred At",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_599d4cb84bd3bbb5c326a3ca",
+      "type": "Place",
+      "title": "Kraków Ghetto",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_bcb951fbb51bcf2cfeba7d75",
+      "type": "Place",
+      "title": "Podgórze",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

@@ -1,0 +1,70 @@
+{
+  "id": "event_candidate_a0a0ce735128084266c28387",
+  "type": "Event",
+  "title": "Murder of Yasker Tag",
+  "summary": "Yasker Tag was murdered at Rimanov station after liberation by the Palansky brothers.",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 300,
+  "printedPage": "286",
+  "reviewStatus": "MACHINE_ADJUDICATED",
+  "kind": "event",
+  "subtype": "Murder",
+  "uncertaintyNote": "The OCR splits the murder verb and name; the text explicitly places the murder after liberation.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_e9364042b5064f181b29c70f",
+      "pageId": "page_nybc313715_0300",
+      "scanIndex": 300,
+      "leafNumber": 299,
+      "printedPage": "286",
+      "passageCharStart": 631,
+      "passageCharEnd": 726,
+      "normalizedPassageCharStart": 631,
+      "normalizedPassageCharEnd": 726,
+      "pageCharStart": 3068,
+      "pageCharEnd": 3163,
+      "quote": "ערמאר ־\nד־עט געוואר ן יאסק ע טא ג הי״ד , דע ר זו ן פו ן צדו ק טא ג —\nדורך ד י ברידע ר פאלאנסק י",
+      "normalizedQuote": "ערמאר ־\nד־עט געוואר ן יאסק ע טא ג הי״ד , דע ר זו ן פו ן צדו ק טא ג —\nדורך ד י ברידע ר פאלאנסק י",
+      "modelQuote": "ערמאר־ ד־עט געווארן יאסקע טאג הי״ד, דער זון פון צדוק טאג— דורך די ברידער פאלאנסקי",
+      "bbox": {
+        "left": 449,
+        "top": 1190,
+        "right": 2273,
+        "bottom": 1472
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n299/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "bac579976015f68e5e0152c6e57bfadfefd9e61b020b4be44a9b984f64957869",
+      "normalizedPassageChecksum": "63560f1517e9d4d6b10a6cf18c5def6e14e4b402dec6bb3a091bd54e9adf9431",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_7d4aed1977875e06d757fe14",
+      "type": "Place",
+      "title": "Rimanov railway station",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_2daee4c7f90e17a4489aec51",
+      "type": "Person",
+      "title": "Yasker Tag",
+      "relation": "Participant",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_e148dd26cf0533a9253703c8",
+      "type": "Family",
+      "title": "Palansky brothers",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

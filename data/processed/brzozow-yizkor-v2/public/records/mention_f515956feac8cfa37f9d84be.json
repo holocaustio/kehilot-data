@@ -1,0 +1,119 @@
+{
+  "id": "mention_f515956feac8cfa37f9d84be",
+  "type": "Person",
+  "title": "Three Russian prisoners",
+  "summary": "Three captured Russian soldiers who were executed in a forest.",
+  "originalName": "שלושה שבויים רוסיים",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 121,
+  "printedPage": "107",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "group of prisoners",
+  "uncertaintyNote": "The individuals are unnamed.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_2cdd9111e377835ea3731d36",
+      "pageId": "page_nybc313715_0121",
+      "scanIndex": 121,
+      "leafNumber": 120,
+      "printedPage": "107",
+      "passageCharStart": 225,
+      "passageCharEnd": 246,
+      "normalizedPassageCharStart": 225,
+      "normalizedPassageCharEnd": 246,
+      "pageCharStart": 1394,
+      "pageCharEnd": 1415,
+      "quote": "שלוש ה שבויי ם\nרוסיים",
+      "normalizedQuote": "שלוש ה שבויי ם\nרוסיים",
+      "modelQuote": "שלושה שבויים רוסיים",
+      "bbox": {
+        "left": 461,
+        "top": 1155,
+        "right": 2169,
+        "bottom": 1331
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n120/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "8f2bb2569dcfbc4a5b693a0810495d661f40e0e654362a372e40687ffd9a1042",
+      "normalizedPassageChecksum": "e349dd52a6cc985ea55df4ad0a4cd09dd7024103c482b31d6fa14bf21c36f024",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_3bf0d62bc470ce94d21b6978",
+      "type": "Murder",
+      "title": "Execution of three Russian prisoners",
+      "summary": "Three Russian prisoners were shot in a forest after a German soldier ordered the narrator to inform them.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_2cdd9111e377835ea3731d36",
+        "pageId": "page_nybc313715_0121",
+        "scanIndex": 121,
+        "leafNumber": 120,
+        "printedPage": "107",
+        "passageCharStart": 748,
+        "passageCharEnd": 764,
+        "normalizedPassageCharStart": 748,
+        "normalizedPassageCharEnd": 764,
+        "pageCharStart": 1917,
+        "pageCharEnd": 1933,
+        "quote": "וש ם נור ו למוות",
+        "normalizedQuote": "וש ם נור ו למוות",
+        "modelQuote": "ושם נורו למוות",
+        "bbox": {
+          "left": 1289,
+          "top": 2221,
+          "right": 1879,
+          "bottom": 2293
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n120/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "8f2bb2569dcfbc4a5b693a0810495d661f40e0e654362a372e40687ffd9a1042",
+        "normalizedPassageChecksum": "e349dd52a6cc985ea55df4ad0a4cd09dd7024103c482b31d6fa14bf21c36f024",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_3bf0d62bc470ce94d21b6978",
+      "type": "Event",
+      "title": "Execution of three Russian prisoners",
+      "relation": "Participated In",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_a096ed33e16ac9791aba4da2",
+      "type": "Person",
+      "title": "Unidentified German soldier",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_dd0081bcc7e955d3ba8488d0",
+      "type": "Place",
+      "title": "Police building",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b8814a758e0dabab376456b6",
+      "type": "Place",
+      "title": "Forest",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_0a14f9efae030171daf1ac74",
+      "type": "Organization",
+      "title": "German police",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

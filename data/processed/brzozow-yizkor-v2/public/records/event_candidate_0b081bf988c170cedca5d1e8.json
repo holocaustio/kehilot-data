@@ -1,0 +1,63 @@
+{
+  "id": "event_candidate_0b081bf988c170cedca5d1e8",
+  "type": "Event",
+  "title": "Prisoners released at Terezin",
+  "summary": "A Russian commander ordered the prisoners released after Russian forces appeared.",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 121,
+  "printedPage": "107",
+  "reviewStatus": "MACHINE_ADJUDICATED",
+  "kind": "event",
+  "subtype": "Liberation",
+  "uncertaintyNote": "The passage describes release but does not provide a date.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_eeab014dfc3429650c404233",
+      "pageId": "page_nybc313715_0121",
+      "scanIndex": 121,
+      "leafNumber": 120,
+      "printedPage": "107",
+      "passageCharStart": 696,
+      "passageCharEnd": 725,
+      "normalizedPassageCharStart": 696,
+      "normalizedPassageCharEnd": 725,
+      "pageCharStart": 696,
+      "pageCharEnd": 725,
+      "quote": "האי ש הור ה מי ד לשחר ר אותנו",
+      "normalizedQuote": "האי ש הור ה מי ד לשחר ר אותנו",
+      "modelQuote": "האיש הורה מיד לשחרר אותנו",
+      "bbox": {
+        "left": 3108,
+        "top": 1889,
+        "right": 4064,
+        "bottom": 1961
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n120/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "a111860db7b805c6c6b0537a0720f974f04ac553a7e05772b9813183bd9e86b6",
+      "normalizedPassageChecksum": "4d2addac50ca7f16f6e78d5b9d2ec5083375082256ee8fc6a802c4e0622e1ab3",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_6aad8cab452715f3f428e77a",
+      "type": "Place",
+      "title": "Terezin",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_58cd4dba98d691679d42d694",
+      "type": "Person",
+      "title": "Russian commander",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

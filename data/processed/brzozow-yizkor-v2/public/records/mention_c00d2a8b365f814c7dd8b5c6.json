@@ -1,0 +1,105 @@
+{
+  "id": "mention_c00d2a8b365f814c7dd8b5c6",
+  "type": "Object",
+  "title": "Pharmacy entrance door",
+  "summary": "A glass door at the pharmacy entrance.",
+  "originalName": "טיר ביים איינגאנג",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 186,
+  "printedPage": "172",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "door",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d74d59e12d37562498bc9ff4",
+      "pageId": "page_nybc313715_0186",
+      "scanIndex": 186,
+      "leafNumber": 185,
+      "printedPage": "172",
+      "passageCharStart": 301,
+      "passageCharEnd": 342,
+      "normalizedPassageCharStart": 301,
+      "normalizedPassageCharEnd": 342,
+      "pageCharStart": 3344,
+      "pageCharEnd": 3385,
+      "quote": "ד י טי ר ביי ם איינגאנ ג אי ז א גלעזערנ ע",
+      "normalizedQuote": "ד י טי ר ביי ם איינגאנ ג אי ז א גלעזערנ ע",
+      "modelQuote": "די טיר ביים איינגאנג איזא גלעזערנע",
+      "bbox": {
+        "left": 847,
+        "top": 5641,
+        "right": 2267,
+        "bottom": 5725
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n185/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "5f4bfece8c6578e6280b8409b08387fe34745395314ea9b26f743c56f3cd23d6",
+      "normalizedPassageChecksum": "90fc796cc67dcb6ca4754d73195cba0843d3bf2df84956b433988d9a1b6160cb",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_69bee0ccbde5e92af0a1443b",
+      "predicate": "Part Of",
+      "subjectTitle": "Pharmacy entrance door",
+      "objectTitle": "The pharmacy",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_d74d59e12d37562498bc9ff4",
+        "pageId": "page_nybc313715_0186",
+        "scanIndex": 186,
+        "leafNumber": 185,
+        "printedPage": "172",
+        "passageCharStart": 301,
+        "passageCharEnd": 325,
+        "normalizedPassageCharStart": 301,
+        "normalizedPassageCharEnd": 325,
+        "pageCharStart": 3344,
+        "pageCharEnd": 3368,
+        "quote": "ד י טי ר ביי ם איינגאנ ג",
+        "normalizedQuote": "ד י טי ר ביי ם איינגאנ ג",
+        "modelQuote": "די טיר ביים איינגאנג",
+        "bbox": {
+          "left": 1399,
+          "top": 5659,
+          "right": 2267,
+          "bottom": 5725
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n185/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "5f4bfece8c6578e6280b8409b08387fe34745395314ea9b26f743c56f3cd23d6",
+        "normalizedPassageChecksum": "90fc796cc67dcb6ca4754d73195cba0843d3bf2df84956b433988d9a1b6160cb",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_8f734712d316ad553e9b2ce0",
+      "type": "Business",
+      "title": "The pharmacy",
+      "relation": "Part Of"
+    },
+    {
+      "id": "mention_78a240634ac2a00e48723690",
+      "type": "Object",
+      "title": "Pharmacy sign",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_58e393b6d5878f8ca8ab9c1b",
+      "type": "Object",
+      "title": "Pharmacy doorbell",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

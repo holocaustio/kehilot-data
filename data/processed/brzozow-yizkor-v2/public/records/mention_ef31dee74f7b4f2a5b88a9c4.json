@@ -1,0 +1,108 @@
+{
+  "id": "mention_ef31dee74f7b4f2a5b88a9c4",
+  "type": "Place",
+  "title": "Unnamed village near Kolbuszowa",
+  "summary": "Village where the group was captured after a German attack.",
+  "originalName": "דארף",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 253,
+  "printedPage": "239",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "village",
+  "uncertaintyNote": "The village is not named.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_a448b920cfad2e84d2f00b9f",
+      "pageId": "page_nybc313715_0253",
+      "scanIndex": 253,
+      "leafNumber": 252,
+      "printedPage": "239",
+      "passageCharStart": 385,
+      "passageCharEnd": 413,
+      "normalizedPassageCharStart": 385,
+      "normalizedPassageCharEnd": 413,
+      "pageCharStart": 2703,
+      "pageCharEnd": 2731,
+      "quote": "צ ו א דאר ף נעב ן קאלביעשאוו",
+      "normalizedQuote": "צ ו א דאר ף נעב ן קאלביעשאוו",
+      "modelQuote": "צוא דארף נעבן קאלביעשאוו",
+      "bbox": {
+        "left": 2763,
+        "top": 5695,
+        "right": 3833,
+        "bottom": 5777
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n252/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "4baf5a54049f506ff1c0e65d5231cf798a65694407b778279c2b395304bde6fc",
+      "normalizedPassageChecksum": "b80267a0bf70eca72b2a9cc7405d943a990ede88faefaa2a3770016284802b5d",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_c42d35205c5360783eeb89aa",
+      "type": "Arrest",
+      "title": "Capture by German forces",
+      "summary": "The group was taken captive after a German attack near Kolbuszowa.",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The passage states captivity but does not explicitly identify who captured them.",
+      "evidence": {
+        "passageId": "passage_a448b920cfad2e84d2f00b9f",
+        "pageId": "page_nybc313715_0253",
+        "scanIndex": 253,
+        "leafNumber": 252,
+        "printedPage": "239",
+        "passageCharStart": 483,
+        "passageCharEnd": 530,
+        "normalizedPassageCharStart": 483,
+        "normalizedPassageCharEnd": 530,
+        "pageCharStart": 2801,
+        "pageCharEnd": 2848,
+        "quote": "מי ר זענע ן גענומע ן געוואר ן אי ן געפאנגענשאפט",
+        "normalizedQuote": "מי ר זענע ן גענומע ן געוואר ן אי ן געפאנגענשאפט",
+        "modelQuote": "מיר זענען גענומען געווארן אין געפאנגענשאפט",
+        "bbox": {
+          "left": 2841,
+          "top": 5925,
+          "right": 4441,
+          "bottom": 5995
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n252/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "4baf5a54049f506ff1c0e65d5231cf798a65694407b778279c2b395304bde6fc",
+        "normalizedPassageChecksum": "b80267a0bf70eca72b2a9cc7405d943a990ede88faefaa2a3770016284802b5d",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_c42d35205c5360783eeb89aa",
+      "type": "Event",
+      "title": "Capture by German forces",
+      "relation": "Occurred At",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_4747b7a429e8994096439923",
+      "type": "Place",
+      "title": "Kolbuszowa",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e3522b25257e344b20420ee7",
+      "type": "Place",
+      "title": "Radomyśl",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

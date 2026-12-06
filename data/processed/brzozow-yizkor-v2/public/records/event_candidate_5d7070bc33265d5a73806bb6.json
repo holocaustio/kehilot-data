@@ -1,0 +1,62 @@
+{
+  "id": "event_candidate_5d7070bc33265d5a73806bb6",
+  "type": "Event",
+  "title": "Killing of hospital patients and nurses",
+  "summary": "Hospital patients were massacred in their beds, and nurses were subsequently shot. The hospital was the location, not a victim.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 83,
+  "printedPage": "69",
+  "reviewStatus": "MACHINE_ADJUDICATED",
+  "kind": "event",
+  "subtype": "Massacre",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_daa6c824a4767a2e57da01f9",
+      "pageId": "page_nybc313715_0083",
+      "scanIndex": 83,
+      "leafNumber": 82,
+      "printedPage": "69",
+      "passageCharStart": 828,
+      "passageCharEnd": 904,
+      "normalizedPassageCharStart": 828,
+      "normalizedPassageCharEnd": 904,
+      "pageCharStart": 3701,
+      "pageCharEnd": 3777,
+      "quote": "א ת החולי ם ששכב ו בבי ת החולי ם טבח ו במיטו -\nתיהם, ולבסו ף יר ו ג ם באחיות",
+      "normalizedQuote": "א ת החולי ם ששכב ו בבי ת החולי ם טבח ו במיטו -\nתיהם, ולבסו ף יר ו ג ם באחיות",
+      "modelQuote": "את החולים ששכבו בבית החולים טבחו במיטו- תיהם, ולבסוף ירו גם באחיות",
+      "bbox": {
+        "left": 456,
+        "top": 2126,
+        "right": 2206,
+        "bottom": 2318
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n82/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "e0b149b93c66e9eadaa62a128a5ba6b78ab0de59cdd64bb58a3b123d90a90d70",
+      "normalizedPassageChecksum": "1fb761483f16bed5233f429ad86b6815def1dc06dd764628bfac94586cdfabad",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_62a8f00bf9257981fe603f76",
+      "type": "Institution",
+      "title": "Hospital",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_62a8f00bf9257981fe603f76",
+      "type": "Institution",
+      "title": "Hospital",
+      "relation": "Participant",
+      "role": "Victim"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

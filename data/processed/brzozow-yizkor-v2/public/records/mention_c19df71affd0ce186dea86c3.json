@@ -1,0 +1,159 @@
+{
+  "id": "mention_c19df71affd0ce186dea86c3",
+  "type": "Institution",
+  "title": "Camp hospital",
+  "summary": "Hospital in the camp where the narrator was treated.",
+  "originalName": "ביה״ח של המחנה",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 110,
+  "printedPage": "96",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "hospital",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_4f7569e5c3867efd05fd19af",
+      "pageId": "page_nybc313715_0110",
+      "scanIndex": 110,
+      "leafNumber": 109,
+      "printedPage": "96",
+      "passageCharStart": 557,
+      "passageCharEnd": 573,
+      "normalizedPassageCharStart": 557,
+      "normalizedPassageCharEnd": 573,
+      "pageCharStart": 4319,
+      "pageCharEnd": 4335,
+      "quote": "ביה״ ח ש ל המחנה",
+      "normalizedQuote": "ביה״ ח ש ל המחנה",
+      "modelQuote": "ביה״ח של המחנה",
+      "bbox": {
+        "left": 1403,
+        "top": 3850,
+        "right": 2071,
+        "bottom": 3920
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n109/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "610d8611bd1e24733182a511ed89d28bdd755790beee054a83a39f2e5d22636c",
+      "normalizedPassageChecksum": "633c3330bab521dc35028f87cf16d5a77ab4f7adeae278b4d7ac940bc3f345d9",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    },
+    {
+      "passageId": "passage_8a81dedf5cc7c84edf896285",
+      "pageId": "page_nybc313715_0287",
+      "scanIndex": 287,
+      "leafNumber": 286,
+      "printedPage": "273",
+      "passageCharStart": 380,
+      "passageCharEnd": 403,
+      "normalizedPassageCharStart": 380,
+      "normalizedPassageCharEnd": 403,
+      "pageCharStart": 5517,
+      "pageCharEnd": 5540,
+      "quote": "אי ן שפיטא ל פו ן לאגער",
+      "normalizedQuote": "אי ן שפיטא ל פו ן לאגער",
+      "modelQuote": "אין שפיטאל פון לאגער",
+      "bbox": {
+        "left": 1055,
+        "top": 5550,
+        "right": 1847,
+        "bottom": 5632
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n286/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "905599856fe5e6d54eaa63c2d05ed950712f1371fe988f1d81ab44f9589f0388",
+      "normalizedPassageChecksum": "0c97af7d4966c7f22cd09b0908d15a96c94df5f975fccd21d2cdd6f3d3cba8cf",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_a496f2e2cc3d966b5567791b",
+      "type": "Employment",
+      "title": "Treatment by a Polish surgeon",
+      "summary": "The narrator was treated by an unnamed Polish surgeon in the camp hospital.",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The event does not fit the available event types; treatment is not employment.",
+      "evidence": {
+        "passageId": "passage_4f7569e5c3867efd05fd19af",
+        "pageId": "page_nybc313715_0110",
+        "scanIndex": 110,
+        "leafNumber": 109,
+        "printedPage": "96",
+        "passageCharStart": 621,
+        "passageCharEnd": 637,
+        "normalizedPassageCharStart": 621,
+        "normalizedPassageCharEnd": 637,
+        "pageCharStart": 4383,
+        "pageCharEnd": 4399,
+        "quote": "טיפ ל ב י כירורג",
+        "normalizedQuote": "טיפ ל ב י כירורג",
+        "modelQuote": "טיפל בי כירורג",
+        "bbox": {
+          "left": 1321,
+          "top": 3956,
+          "right": 1879,
+          "bottom": 4026
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n109/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "610d8611bd1e24733182a511ed89d28bdd755790beee054a83a39f2e5d22636c",
+        "normalizedPassageChecksum": "633c3330bab521dc35028f87cf16d5a77ab4f7adeae278b4d7ac940bc3f345d9",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_a496f2e2cc3d966b5567791b",
+      "type": "Event",
+      "title": "Treatment by a Polish surgeon",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_2bd8d0b19193e9473fccd3b6",
+      "type": "Person",
+      "title": "Monja Fidrer",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b4714c7565c96258353e7845",
+      "type": "Place",
+      "title": "Auschwitz",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_397912699b91450f19025ada",
+      "type": "Person",
+      "title": "Unnamed Polish surgeon",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_885317aa7660147af40db095",
+      "type": "Place",
+      "title": "Krakow",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_3ab8303e35916d45aff19a03",
+      "type": "Place",
+      "title": "Auschwitz",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_46674898dfd8c018dfc59359",
+      "type": "Person",
+      "title": "Polish surgeon from Krakow",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

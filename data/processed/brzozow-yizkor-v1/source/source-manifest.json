@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-06T13:44:26.281Z",
+  "community": {
+    "id": "community_brzozow",
+    "displayName": "brzozow",
+    "canonicalName": "brzozow",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313715",
+    "communityId": "community_brzozow",
+    "internetArchiveId": "nybc313715",
+    "title": "Sefer zikaron ḳehilat Breziv (Bz'ozuv)",
+    "alternateTitle": null,
+    "authors": [
+      "Levite, Avraham"
+    ],
+    "publication": "[Israel] : Yotsʾe Bz'ozuv ṿeha-sevivah",
+    "language": "he",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc313715",
+    "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "11a769aaa5c47aebb2d3f10e1f116cee383b5c53314a8cbd7bf440aba7738c92",
+      "djvuXml": "330f6fa2bf9249d1922d095553e4c6ffe26d114b82df54deb5970c4a128e65af",
+      "scandataXml": "73c48346307add6fdca126f9e9e939bede0d3944d90d5b298d22a54f0fd3d4a3",
+      "pdf": "6396df7209f8212e944c384b2dd2c1cec4ed35b50b0a26d701ce7482307865f9"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 584,
+    "pagesWithText": 567,
+    "passages": 1894,
+    "words": 372482,
+    "normalizationEdits": 361812,
+    "joinedFragments": 327074,
+    "softLineBreaks": 34738
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

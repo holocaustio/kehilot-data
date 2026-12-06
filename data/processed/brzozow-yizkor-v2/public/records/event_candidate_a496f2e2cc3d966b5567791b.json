@@ -1,0 +1,63 @@
+{
+  "id": "event_candidate_a496f2e2cc3d966b5567791b",
+  "type": "Event",
+  "title": "Treatment by a Polish surgeon",
+  "summary": "The narrator was treated by an unnamed Polish surgeon in the camp hospital.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 110,
+  "printedPage": "96",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Employment",
+  "uncertaintyNote": "The event does not fit the available event types; treatment is not employment.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_4f7569e5c3867efd05fd19af",
+      "pageId": "page_nybc313715_0110",
+      "scanIndex": 110,
+      "leafNumber": 109,
+      "printedPage": "96",
+      "passageCharStart": 621,
+      "passageCharEnd": 637,
+      "normalizedPassageCharStart": 621,
+      "normalizedPassageCharEnd": 637,
+      "pageCharStart": 4383,
+      "pageCharEnd": 4399,
+      "quote": "טיפ ל ב י כירורג",
+      "normalizedQuote": "טיפ ל ב י כירורג",
+      "modelQuote": "טיפל בי כירורג",
+      "bbox": {
+        "left": 1321,
+        "top": 3956,
+        "right": 1879,
+        "bottom": 4026
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n109/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "610d8611bd1e24733182a511ed89d28bdd755790beee054a83a39f2e5d22636c",
+      "normalizedPassageChecksum": "633c3330bab521dc35028f87cf16d5a77ab4f7adeae278b4d7ac940bc3f345d9",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_c19df71affd0ce186dea86c3",
+      "type": "Institution",
+      "title": "Camp hospital",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_397912699b91450f19025ada",
+      "type": "Person",
+      "title": "Unnamed Polish surgeon",
+      "relation": "Participant",
+      "role": "Employer"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

@@ -1,0 +1,69 @@
+{
+  "id": "event_candidate_25ff2ddc5d46116afb2e8cef",
+  "type": "Event",
+  "title": "Deportation from Kraków Ghetto to Auschwitz",
+  "summary": "Sol and his 15-year-old brother were taken to Auschwitz after the ghetto liquidation.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 120,
+  "printedPage": "106",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Deportation",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_9d3b84e5fa3f5f0f54bc1b4f",
+      "pageId": "page_nybc313715_0120",
+      "scanIndex": 120,
+      "leafNumber": 119,
+      "printedPage": "106",
+      "passageCharStart": 730,
+      "passageCharEnd": 776,
+      "normalizedPassageCharStart": 730,
+      "normalizedPassageCharEnd": 776,
+      "pageCharStart": 2057,
+      "pageCharEnd": 2103,
+      "quote": "הובלנו , אחי ,\nבנימין ב ן ה־ 15 ואני , לאושביץ",
+      "normalizedQuote": "הובלנו , אחי ,\nבנימין ב ן ה־ 15 ואני , לאושביץ",
+      "modelQuote": "הובלנו, אחי, בנימין בן ה־15 ואני, לאושביץ",
+      "bbox": {
+        "left": 464,
+        "top": 3501,
+        "right": 2206,
+        "bottom": 3683
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n119/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "05b00138a298e4c5daa40c2313d20d0d199d9b08233f90614918741897d3d1f9",
+      "normalizedPassageChecksum": "387ec85f0be654021882bb469bf02c630ba469945a09e303ba38caf0d8b39532",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_3ab8303e35916d45aff19a03",
+      "type": "Place",
+      "title": "Auschwitz",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_652a72c80336ed66ca670a52",
+      "type": "Person",
+      "title": "Sol Piller",
+      "relation": "Participant",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_0755bb4bf69d2e20388ab566",
+      "type": "Person",
+      "title": "Binyamin Piller",
+      "relation": "Participant",
+      "role": "Participant"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

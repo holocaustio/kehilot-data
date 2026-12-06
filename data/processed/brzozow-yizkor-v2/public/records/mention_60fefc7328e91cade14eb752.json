@@ -1,0 +1,101 @@
+{
+  "id": "mention_60fefc7328e91cade14eb752",
+  "type": "Place",
+  "title": "Alchowitz",
+  "summary": "A military camp where refugees were detained and questioned.",
+  "originalName": "אלכאוויץ",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 273,
+  "printedPage": "259",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "military camp",
+  "uncertaintyNote": "The OCR place-name spelling is uncertain.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_f82da79b08cbf11f3f41fee8",
+      "pageId": "page_nybc313715_0273",
+      "scanIndex": 273,
+      "leafNumber": 272,
+      "printedPage": "259",
+      "passageCharStart": 691,
+      "passageCharEnd": 729,
+      "normalizedPassageCharStart": 691,
+      "normalizedPassageCharEnd": 729,
+      "pageCharStart": 5385,
+      "pageCharEnd": 5423,
+      "quote": "אי ן דע ם מיליטער־לאגע ר אי ן\nאלכאוויץ",
+      "normalizedQuote": "אי ן דע ם מיליטער־לאגע ר אי ן\nאלכאוויץ",
+      "modelQuote": "אין דעם מיליטער־לאגער אין אלכאוויץ",
+      "bbox": {
+        "left": 474,
+        "top": 5351,
+        "right": 2104,
+        "bottom": 5537
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n272/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "ed646cb6c7aadefb26435057cbd6b9da5a792354f533df15c878301edab36c7d",
+      "normalizedPassageChecksum": "2e310eea8cd4f40c361bd1114430ccfe10ea199b255bcf6bb60eb6fa6b2be913",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_274bf099feeaa9f2c751b35e",
+      "type": "Imprisonment",
+      "title": "Refugees held at the Alchowitz military camp",
+      "summary": "Refugees who crossed the river were taken to a military camp for questioning and released after one or two days.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_f82da79b08cbf11f3f41fee8",
+        "pageId": "page_nybc313715_0273",
+        "scanIndex": 273,
+        "leafNumber": 272,
+        "printedPage": "259",
+        "passageCharStart": 610,
+        "passageCharEnd": 729,
+        "normalizedPassageCharStart": 610,
+        "normalizedPassageCharEnd": 729,
+        "pageCharStart": 5304,
+        "pageCharEnd": 5423,
+        "quote": "ד י פליטי ם ווא ט זענע ן אדור ך דע ם טיי ך אי ן אנפאנג ,\nזענען גענומע ן געוואר ן אי ן דע ם מיליטער־לאגע ר אי ן\nאלכאוויץ",
+        "normalizedQuote": "ד י פליטי ם ווא ט זענע ן אדור ך דע ם טיי ך אי ן אנפאנג ,\nזענען גענומע ן געוואר ן אי ן דע ם מיליטער־לאגע ר אי ן\nאלכאוויץ",
+        "modelQuote": "די פליטים וואט זענען אדורך דעם טייך אין אנפאנג, זענען גענומען געווארן אין דעם מיליטער־לאגער אין אלכאוויץ",
+        "bbox": {
+          "left": 474,
+          "top": 5243,
+          "right": 2240,
+          "bottom": 5537
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n272/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "ed646cb6c7aadefb26435057cbd6b9da5a792354f533df15c878301edab36c7d",
+        "normalizedPassageChecksum": "2e310eea8cd4f40c361bd1114430ccfe10ea199b255bcf6bb60eb6fa6b2be913",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_274bf099feeaa9f2c751b35e",
+      "type": "Event",
+      "title": "Refugees held at the Alchowitz military camp",
+      "relation": "Occurred At",
+      "role": "Witness"
+    },
+    {
+      "id": "mention_5b7a15180ccd23b30908038c",
+      "type": "Place",
+      "title": "River",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

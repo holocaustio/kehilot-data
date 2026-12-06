@@ -1,0 +1,106 @@
+{
+  "id": "mention_2c9c4984748a304248caac3b",
+  "type": "Person",
+  "title": "Unnamed first-person writer",
+  "summary": "Writer states that the text was written at Auschwitz about Auschwitz.",
+  "originalName": "אני",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 113,
+  "printedPage": "99",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "author and Auschwitz prisoner",
+  "uncertaintyNote": "The writer is not named.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_bf909a5ee21073a2ed0e4687",
+      "pageId": "page_nybc313715_0113",
+      "scanIndex": 113,
+      "leafNumber": 112,
+      "printedPage": "99",
+      "passageCharStart": 59,
+      "passageCharEnd": 87,
+      "normalizedPassageCharStart": 59,
+      "normalizedPassageCharEnd": 87,
+      "pageCharStart": 2311,
+      "pageCharEnd": 2339,
+      "quote": "שכתבתי באושביץ , ע ל אושבי ץ",
+      "normalizedQuote": "שכתבתי באושביץ , ע ל אושבי ץ",
+      "modelQuote": "שכתבתי באושביץ, על אושביץ",
+      "bbox": {
+        "left": 1415,
+        "top": 3755,
+        "right": 2151,
+        "bottom": 3837
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n112/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "3fb6dd37fcd72ad933510cc271a0f7f33dd2870ed20deb2f1cd0fd41ad43de69",
+      "normalizedPassageChecksum": "6c849747f240752c6578b0b9a4d7a2f705e05a4c4cf38fe844f853e08a59c1dd",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_dc5ff33c831c392806334f1e",
+      "predicate": "Wrote At",
+      "subjectTitle": "Unnamed first-person writer",
+      "objectTitle": "Auschwitz",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_bf909a5ee21073a2ed0e4687",
+        "pageId": "page_nybc313715_0113",
+        "scanIndex": 113,
+        "leafNumber": 112,
+        "printedPage": "99",
+        "passageCharStart": 59,
+        "passageCharEnd": 73,
+        "normalizedPassageCharStart": 59,
+        "normalizedPassageCharEnd": 73,
+        "pageCharStart": 2311,
+        "pageCharEnd": 2325,
+        "quote": "שכתבתי באושביץ",
+        "normalizedQuote": "שכתבתי באושביץ",
+        "modelQuote": "שכתבתי באושביץ",
+        "bbox": {
+          "left": 1819,
+          "top": 3773,
+          "right": 2151,
+          "bottom": 3837
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n112/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "3fb6dd37fcd72ad933510cc271a0f7f33dd2870ed20deb2f1cd0fd41ad43de69",
+        "normalizedPassageChecksum": "6c849747f240752c6578b0b9a4d7a2f705e05a4c4cf38fe844f853e08a59c1dd",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_3ab8303e35916d45aff19a03",
+      "type": "Place",
+      "title": "Auschwitz",
+      "relation": "Wrote At"
+    },
+    {
+      "id": "mention_d28db677af2be8521d7e17c4",
+      "type": "Place",
+      "title": "Roanne, France",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_6d5729f5b86509045bcf0e67",
+      "type": "Place",
+      "title": "North Pole",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

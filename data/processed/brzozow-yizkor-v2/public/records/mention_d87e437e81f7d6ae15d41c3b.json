@@ -1,0 +1,118 @@
+{
+  "id": "mention_d87e437e81f7d6ae15d41c3b",
+  "type": "Community",
+  "title": "Refugees from the community",
+  "summary": "People from the narrator’s town were among refugees detained and transported.",
+  "originalName": "מבני עירנו",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 101,
+  "printedPage": "87",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "refugees",
+  "uncertaintyNote": "The text does not name the individuals or specify their number.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_6589c528676eff8bfc0d9970",
+      "pageId": "page_nybc313715_0101",
+      "scanIndex": 101,
+      "leafNumber": 100,
+      "printedPage": "87",
+      "passageCharStart": 755,
+      "passageCharEnd": 765,
+      "normalizedPassageCharStart": 755,
+      "normalizedPassageCharEnd": 765,
+      "pageCharStart": 2631,
+      "pageCharEnd": 2641,
+      "quote": "מבני עירנו",
+      "normalizedQuote": "מבני עירנו",
+      "modelQuote": "מבני עירנו",
+      "bbox": {
+        "left": 2003,
+        "top": 648,
+        "right": 2239,
+        "bottom": 696
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n100/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "e74d8325969aa7458718f86f1d09d1413ec97bf127347ad94d6a21ab04f5839e",
+      "normalizedPassageChecksum": "b4c169bdae65626d0ecfc3e78f690ce4f5591b1979e388797466258ab626e73a",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_ae2360588f40f7f3a612c3d2",
+      "predicate": "Deported To",
+      "subjectTitle": "Refugees from the community",
+      "objectTitle": "Brigitki Prison",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_6589c528676eff8bfc0d9970",
+        "pageId": "page_nybc313715_0101",
+        "scanIndex": 101,
+        "leafNumber": 100,
+        "printedPage": "87",
+        "passageCharStart": 777,
+        "passageCharEnd": 837,
+        "normalizedPassageCharStart": 777,
+        "normalizedPassageCharEnd": 837,
+        "pageCharStart": 2653,
+        "pageCharEnd": 2713,
+        "quote": "הובל ו תח ת משמ ר כב ד ללבוב , לבי ת\nהסוהר הגדו ל \"בריגיטקי\"",
+        "normalizedQuote": "הובל ו תח ת משמ ר כב ד ללבוב , לבי ת\nהסוהר הגדו ל \"בריגיטקי\"",
+        "modelQuote": "הובלו תחת משמר כבד ללבוב, לבית הסוהר הגדול \"בריגיטקי\"",
+        "bbox": {
+          "left": 449,
+          "top": 630,
+          "right": 2209,
+          "bottom": 816
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n100/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "e74d8325969aa7458718f86f1d09d1413ec97bf127347ad94d6a21ab04f5839e",
+        "normalizedPassageChecksum": "b4c169bdae65626d0ecfc3e78f690ce4f5591b1979e388797466258ab626e73a",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_670919b95190ab5bebfe2182",
+      "type": "Place",
+      "title": "Brigitki Prison",
+      "relation": "Deported To"
+    },
+    {
+      "id": "mention_817cdeed28017103e8dcaeea",
+      "type": "Place",
+      "title": "Olkhovich Camp",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_83d0081e129b529d92e16623",
+      "type": "Place",
+      "title": "Lviv",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_670919b95190ab5bebfe2182",
+      "type": "Place",
+      "title": "Brigitki Prison",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_46b795cca0f2aa7949dc5fef",
+      "type": "Organization",
+      "title": "NKVD",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

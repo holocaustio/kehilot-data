@@ -1,0 +1,2023 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-06T16:48:46.103Z",
+  "community": {
+    "id": "community_brzozow",
+    "displayName": "brzozow",
+    "canonicalName": "brzozow",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313715",
+    "title": "Sefer zikaron ḳehilat Breziv (Bz'ozuv)"
+  },
+  "source": {
+    "selectedVersion": "brzozow-yizkor-v2",
+    "graphPath": "data/processed/brzozow-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "a00ee61d9bca3f819e1c70581f4ebadf05c791c84bd02240e78294cb66831c52",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Jewish Brzozów through its memorial book",
+    "summary": "Brzozów (Breziv/Bz'ozuv) was a Jewish town whose community included synagogues, study houses, families, businesses, schools, cultural associations, and competing religious and Zionist organizations. The memorial book traces this communal world through war, flight, German occupation, forced labor, deportation, murder, and the survival of some individuals in the Soviet Union, hiding, or escape. It also shows how survivors and descendants reconstructed memory through testimony, photographs, memorial observances, and the memorial book itself. These reading paths help newcomers move from the community’s institutions and everyday life to the destruction of 1942 and the continuing work of remembrance."
+  },
+  "paths": [
+    {
+      "id": "path-community",
+      "theme": "COMMUNITY_LIFE",
+      "title": "What kind of Jewish community was Brzozów?",
+      "description": "Follow the town’s population, institutions, streets, religious life, and civic leadership. By the end, you will understand Brzozów as an organized community with a visible public life, not only as a place later marked by destruction.",
+      "question": "How was Jewish communal life organized before the Holocaust?",
+      "steps": [
+        {
+          "title": "A substantial Jewish community",
+          "summary": "The memorial-book accounts describe Brzozów as a small town with few Jews in one recollection, while another estimates its Jewish community at about 1,300 people and emphasizes its communal institutions. Together, these accounts show a locally rooted community whose scale could be remembered differently by different witnesses.",
+          "recordIds": [
+            "mention_a7fa465d221daf094848d8f0",
+            "mention_a867059aaaa3391db74795b2"
+          ],
+          "records": [
+            {
+              "recordId": "mention_a7fa465d221daf094848d8f0",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Breziv",
+              "summary": "A small town with few Jews, described as the community commemorated by the memorial book.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 161,
+              "printedPage": "147",
+              "passageId": "passage_0a706cc7dedee141513835dd",
+              "quote": "ברעזיו ו אי ז געוועז ן א קליין שטעט ל מי ט ווייני ק יידן"
+            },
+            {
+              "recordId": "mention_a867059aaaa3391db74795b2",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Breziv Jewish Community",
+              "summary": "Jewish community estimated at about 1,300 people.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 163,
+              "printedPage": "149",
+              "passageId": "passage_c81e7e2d886e6e5037ae9f6a",
+              "quote": "ד י יידיש ע קהילה אי ן ברעזיו ו געצייל ט בער ך 1300 נפשו ת"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Synagogues and study",
+          "summary": "Brzozów had several religious spaces, including the Sadygura Kloiz, the Hevra Lina synagogue, the Great Synagogue, and houses of study. The accounts connect these places with prayer, Talmud study, wandering cantors, attendants, political speeches, and public assemblies, showing how religious buildings also served as social centers.",
+          "recordIds": [
+            "mention_cd8c8317f48616706418d671",
+            "mention_12eb092c9d2e64cb8ad11607",
+            "mention_1516656a259bab2b580776a7",
+            "mention_79eb581c91259061c038f93b"
+          ],
+          "records": [
+            {
+              "recordId": "mention_cd8c8317f48616706418d671",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Sadigura Synagogue",
+              "summary": "A synagogue used for political speeches, public assemblies, and study.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 181,
+              "printedPage": "167",
+              "passageId": "passage_d6ba9d06d50eac02d14ec295",
+              "quote": "די סאדעורע ר קלויז"
+            },
+            {
+              "recordId": "mention_12eb092c9d2e64cb8ad11607",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Hevra Lina Synagogue",
+              "summary": "A synagogue where wandering cantors were permitted to lead evening prayers.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 179,
+              "printedPage": "165",
+              "passageId": "passage_1ffceb4c9b372da103c3fcf5",
+              "quote": "\"חבר ה לינ ה קלויז \""
+            },
+            {
+              "recordId": "mention_1516656a259bab2b580776a7",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "The synagogue where Wolf served as attendant.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 335,
+              "printedPage": "321",
+              "passageId": "passage_2e3ee3bdbb668992a76db6d4",
+              "quote": "שמ ש אי ן גרויס ן בי ת המדרש"
+            },
+            {
+              "recordId": "mention_79eb581c91259061c038f93b",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Sadigura Kloiz",
+              "summary": "A kloiz where the narrator's father studied Talmud each evening.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 137,
+              "printedPage": "123",
+              "passageId": "passage_8ebf22d258a49d75b1c0e331",
+              "quote": "בסאדיגורע ר קלויז"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Communal administration and care",
+          "summary": "The community committee renovated and expanded the old bathhouse, while Dr. Shmuel Zelenfreund is remembered as a community leader, lawyer, deputy mayor, and Zionist movement leader. These accounts show communal authority operating through both Jewish institutions and the wider town administration.",
+          "recordIds": [
+            "mention_ca7d009188acc0688b241317",
+            "mention_83e4583cb8720d772ac9e1f7",
+            "mention_17c9719cf371aa2cab0bbc90"
+          ],
+          "records": [
+            {
+              "recordId": "mention_ca7d009188acc0688b241317",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Community Committee",
+              "summary": "The committee renovated and expanded the old bathhouse.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 31,
+              "printedPage": "17",
+              "passageId": "passage_a63ef0032fe86efeb9eecbfa",
+              "quote": "ועד הקהיל ה"
+            },
+            {
+              "recordId": "mention_83e4583cb8720d772ac9e1f7",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Dr. Shmuel Zelenfreund",
+              "summary": "Community leader, deputy mayor, and lawyer who helped secure Rosner’s municipal treasurer position.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 143,
+              "printedPage": "129",
+              "passageId": "passage_5448e19f1d5e59a4c3855f66",
+              "quote": "ד״ ר שמוא ל זעלנפרוינ ד"
+            },
+            {
+              "recordId": "mention_17c9719cf371aa2cab0bbc90",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Dr. Shmuel Zelnfreund",
+              "summary": "Aryeh Zelnfreund’s father and a Zionist movement leader in the town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 75,
+              "printedPage": "61",
+              "passageId": "passage_b5bdeb3dc45e29a0782a6a6d",
+              "quote": "ד״ ר שמוא ל זעלנפרוינ ד"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "A town with recognizable landmarks",
+          "summary": "Memories of Brzozów include the town hall and its tower, the market-square well, the Sadygura Kloiz, and the old oak in the children’s play area. Such details preserve the physical setting in which communal and family life unfolded.",
+          "recordIds": [
+            "mention_24ddea089230b59c8d25b698",
+            "mention_7ca844a1e0a8447d0f0ffa82",
+            "mention_666ef191977c1ee95e5da15b",
+            "mention_0d7531cc0d606abadb1f02fe"
+          ],
+          "records": [
+            {
+              "recordId": "mention_24ddea089230b59c8d25b698",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Town hall",
+              "summary": "The town hall stood in the town center and had a tall tower.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 314,
+              "printedPage": "300",
+              "passageId": "passage_e044db5e482dbb64c0aa22c2",
+              "quote": "ס׳ראטהוי ז מי ט א הויכ ן טור ם"
+            },
+            {
+              "recordId": "mention_7ca844a1e0a8447d0f0ffa82",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Well",
+              "summary": "A well with a large wheel stood in the market square.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 314,
+              "printedPage": "300",
+              "passageId": "passage_e044db5e482dbb64c0aa22c2",
+              "quote": "א ברוני ם מי ט א גרוי ם רא ד"
+            },
+            {
+              "recordId": "mention_666ef191977c1ee95e5da15b",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Sadigurer Kloiz",
+              "summary": "A synagogue mentioned as a landmark behind which the Interner Barg begins.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 36,
+              "printedPage": "22",
+              "passageId": "passage_739f791f9924d48c32fb386e",
+              "quote": "ה״סאדיגורע ר קלויז\""
+            },
+            {
+              "recordId": "mention_0d7531cc0d606abadb1f02fe",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Pike-boim oak tree",
+              "summary": "An old oak tree at the center of the children’s play area, named for its acorns.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 36,
+              "printedPage": "22",
+              "passageId": "passage_582139e55940696d4745d4ed",
+              "quote": "ע ץ אלו ן זקן"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-belief-culture",
+      "theme": "EDUCATION_CULTURE",
+      "title": "How did religion, education, and culture shape town life?",
+      "description": "Explore the schools, libraries, theater, reading, and religious practices that formed Brzozów’s shared culture. You will see how tradition and modern cultural activity existed side by side.",
+      "question": "What did Brzozów’s residents learn, read, perform, and practice?",
+      "steps": [
+        {
+          "title": "Children’s religious and public education",
+          "summary": "One memoir recalls beginning heder at age three and later attending public school in Brzozów. Other accounts refer to the town’s Hebrew school and to a Beit Yaakov girls’ school founded by Agudat Israel, indicating several educational settings within the community.",
+          "recordIds": [
+            "mention_4c14d7dbd07a114df46d657c",
+            "mention_0b67fae3e2ad45582847f81e",
+            "mention_e490ccc8d1d64a1644c71449",
+            "mention_d800740c40e613cf93e11c2d"
+          ],
+          "records": [
+            {
+              "recordId": "mention_4c14d7dbd07a114df46d657c",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Heder",
+              "summary": "Religious school the narrator began attending at age three.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 89,
+              "printedPage": "75",
+              "passageId": "passage_8c3d0a2917d551a4b24f61b5",
+              "quote": "כשהתחלת י ללכ ת ל״חדר\""
+            },
+            {
+              "recordId": "mention_0b67fae3e2ad45582847f81e",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Brzozów",
+              "summary": "Town where the narrator grew up and attended school.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 89,
+              "printedPage": "75",
+              "passageId": "passage_8c3d0a2917d551a4b24f61b5",
+              "quote": "בעייר ה קטנה , בז׳וזוב"
+            },
+            {
+              "recordId": "mention_e490ccc8d1d64a1644c71449",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Brzozów",
+              "summary": "The town named in connection with its Hebrew school.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 332,
+              "printedPage": "318",
+              "passageId": "passage_c6d43394d16069f6048c8ab9",
+              "quote": "אי ן ברעזיוו"
+            },
+            {
+              "recordId": "mention_d800740c40e613cf93e11c2d",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Agudat Yisrael",
+              "summary": "Founded the Beit Yaakov girls' school.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 20,
+              "printedPage": "6",
+              "passageId": "passage_18fe4d8a9fd1ebd3482ebaa6",
+              "quote": "\"אגוד ת ישראל\""
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Books, libraries, and lectures",
+          "summary": "The Beit Yehuda club was founded in 1923 as a center for national cultural activity, lectures, Zionist meetings, and a public Yiddish library. A 1938 lecture on China for several dozen young people shows that organized learning and discussion continued beyond formal schooling.",
+          "recordIds": [
+            "event_candidate_0d86cba5dfd0dad9f45b9ad1",
+            "mention_67f2711419aa1527cdb7268c",
+            "mention_fa599cfe839d7dd5bef6fb28",
+            "event_candidate_f3169788fe762a523ded7f49"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_0d86cba5dfd0dad9f45b9ad1",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Beit Yehuda",
+              "summary": "Professor Friedel Koren founded the association in Bz'ozuv in 1923.",
+              "dateStart": "1923",
+              "dateEnd": "1923",
+              "scanIndex": 25,
+              "printedPage": "11",
+              "passageId": "passage_d8e81112cc4e57eec771f4f3",
+              "quote": "המפנה הגדו ל בפעילו ת הציוני ת בבז׳וזו ב ח ל בשנ ת 1923 , כשהוקמה האגוד ה \"בית-יהודה\""
+            },
+            {
+              "recordId": "mention_67f2711419aa1527cdb7268c",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Beit Yehuda Club",
+              "summary": "A Jewish cultural club in Brzozów that hosted lectures and Zionist meetings.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 26,
+              "printedPage": "12",
+              "passageId": "passage_d88f358281ac162ebea9e66d",
+              "quote": "מועדו ן \"בית-יהודה\""
+            },
+            {
+              "recordId": "mention_fa599cfe839d7dd5bef6fb28",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Beit Yehuda",
+              "summary": "A Zionist association with a public Yiddish library.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 167,
+              "printedPage": "153",
+              "passageId": "passage_09f914f0debb59cadeae1b0a",
+              "quote": "\"בי ת יהודה \""
+            },
+            {
+              "recordId": "event_candidate_f3169788fe762a523ded7f49",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Lecture on China at Beit Yad Oda Club",
+              "summary": "Fenster lectured to several dozen young people during a visit home in 1938.",
+              "dateStart": "1938",
+              "dateEnd": "",
+              "scanIndex": 140,
+              "printedPage": "126",
+              "passageId": "passage_161933020a6250f93976f407",
+              "quote": "הוא במועדו ן \"בי ת יד.ודה\" , והירצ ה לפנ י כמ ה עשרו ת צעירי ם על בעיי ת סין"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Theater and reading in Yiddish and Polish",
+          "summary": "The town hosted or planned Yiddish theater performances, including a production of The Dybbuk, while memoirists recalled reading Pan Tadeusz and other works. These accounts place Jewish cultural life within both Yiddish theater and the broader literary culture of the surrounding society.",
+          "recordIds": [
+            "event_candidate_d5d0cadac62d1dff0d895a16",
+            "mention_298121c43e56912081de4160",
+            "mention_61be65db3fe1252fda3c0ea9",
+            "mention_a2921040ef06743181d0433b"
+          ],
+          "records": [
+            {
+              "recordId": "mention_298121c43e56912081de4160",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "The Dybbuk",
+              "summary": "Play presented by a Yiddish theater troupe visiting the town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 55,
+              "printedPage": "41",
+              "passageId": "passage_35e560e4248b50d1daaab8d3",
+              "quote": "מחז ה \"הדיבוק\""
+            },
+            {
+              "recordId": "mention_a2921040ef06743181d0433b",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Pan Tadeusz",
+              "summary": "A work by Adam Mickiewicz that the memoirist says she loved reading.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 175,
+              "printedPage": "161",
+              "passageId": "passage_05b79c6f8e7f35dbd74b427a",
+              "quote": "\"פא ן טאדעאוש\""
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Religious practice in everyday objects",
+          "summary": "Memorial-book memories preserve a shofar practiced before Rosh Hashanah, Passover dishes, Hanukkah lamps, and a copper Sabbath candlestick. These objects make religious life tangible as household practice passed between generations.",
+          "recordIds": [
+            "mention_643775358f1261257cfeee70",
+            "mention_bf4359e87e18da04f282075d",
+            "mention_916e643cf99b2042bfaf5aea",
+            "mention_c4339a38ee3386edec463f02"
+          ],
+          "records": [
+            {
+              "recordId": "mention_643775358f1261257cfeee70",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Shofar",
+              "summary": "A shofar was stored in an ark and used for practice before Rosh Hashanah.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 54,
+              "printedPage": "40",
+              "passageId": "passage_e6b47b8bedb344b9c7481104",
+              "quote": "מוציאי ם ממנ ו א ת השופר"
+            },
+            {
+              "recordId": "mention_bf4359e87e18da04f282075d",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Passover dishes",
+              "summary": "Special glass and porcelain dishes used during Passover.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 217,
+              "printedPage": "203",
+              "passageId": "passage_151c9635fcdcc38396bdea3e",
+              "quote": "ט׳פטח ־ דיקע געשיר"
+            },
+            {
+              "recordId": "mention_916e643cf99b2042bfaf5aea",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Grandfather’s Hanukkah lamp",
+              "summary": "The narrator received the lamp used by their grandfather.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 118,
+              "printedPage": "104",
+              "passageId": "passage_07695e763f7235b2fb0b1464",
+              "quote": "החנוכי ה ש ל סב י"
+            },
+            {
+              "recordId": "mention_c4339a38ee3386edec463f02",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Copper candlestick",
+              "summary": "Candlestick given to the narrator; a remnant of Sabbath candle wax remained.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 118,
+              "printedPage": "104",
+              "passageId": "passage_07695e763f7235b2fb0b1464",
+              "quote": "פמוט נחוש ת"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-politics-work",
+      "theme": "POLITICS",
+      "title": "How did Brzozów’s Jews engage with politics and work?",
+      "description": "Trace the town’s Zionist, Orthodox, labor, and civic networks alongside its shops, trades, and professional life. By the end, you will understand how political commitments and livelihoods were embedded in ordinary communal relationships.",
+      "question": "What choices, organizations, and occupations shaped Jewish public life?",
+      "steps": [
+        {
+          "title": "Political diversity in the town",
+          "summary": "Beit Yehuda became a center of Zionist activity, while Agudat Israel was organized in Brzozów under leaders including Hershele Rat. The memorial book also records Gordonia as a Zionist pioneering youth movement, showing that political and generational affiliations overlapped but were not identical.",
+          "recordIds": [
+            "mention_e1af7cadd07edfce32a23e45",
+            "mention_2b1514aab49461b842c2c5eb",
+            "mention_b2d09f5230b7ee885304b691"
+          ],
+          "records": [
+            {
+              "recordId": "mention_e1af7cadd07edfce32a23e45",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Beit Yehuda",
+              "summary": "Zionist club described as a center of Zionist activity in town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 224,
+              "printedPage": "210",
+              "passageId": "passage_d5b6c8f862a5f0865167bd73",
+              "quote": "ציוניםטיש ן קלו ב \"בי ת יהודה \""
+            },
+            {
+              "recordId": "mention_2b1514aab49461b842c2c5eb",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Zlmale",
+              "summary": "Attended a Sabbath kiddush at Avrahamale Kornfeld’s home.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 234,
+              "printedPage": "220",
+              "passageId": "passage_e992796a2cd4d363cc4010c1",
+              "quote": "זלמאלע צוויש ן זיי"
+            },
+            {
+              "recordId": "mention_b2d09f5230b7ee885304b691",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Gordonia",
+              "summary": "Identified as a Zionist pioneering youth organization in Brzozów.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 225,
+              "printedPage": "211",
+              "passageId": "passage_23a28b68f3c6f0ec1bb49cd2",
+              "quote": "ציוניסטישע־חלוצישע יוגנ ט ארגאניזאצי ע \"גורדוניה \""
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Youth movements and migration ideals",
+          "summary": "The first Gordonia group was established in 1928, and Yosek Einziger is remembered as its first member to immigrate to the Land of Israel in 1935. Other accounts describe young people and families immigrating during the 1920s and 1930s, linking local activism with decisions to leave Brzozów.",
+          "recordIds": [
+            "event_candidate_0c30d6930bec1db85bd47b32",
+            "event_candidate_ac2c8ca726e3ed1298a6354f",
+            "event_candidate_80ee7e625e0b1447f24f49d3",
+            "event_candidate_59b03315f3319ccb7f6d7e43"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_0c30d6930bec1db85bd47b32",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "First Gordonia group established",
+              "summary": "The first Gordonia group was established in the town in 1928.",
+              "dateStart": "1928",
+              "dateEnd": "",
+              "scanIndex": 67,
+              "printedPage": "53",
+              "passageId": "passage_5e82ea6e24e3b97a2a8ab756",
+              "quote": "בשנ ת 1928 הוקמ ה הקבוצ ה הראשונ ה ש ל \"גורדוניה \""
+            },
+            {
+              "recordId": "event_candidate_ac2c8ca726e3ed1298a6354f",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Yosek Einziger immigrates to the Land of Israel",
+              "summary": "Yosek Einziger is described as the first Gordonia member to immigrate there.",
+              "dateStart": "1935",
+              "dateEnd": "1935",
+              "scanIndex": 226,
+              "printedPage": "212",
+              "passageId": "passage_89dffe9012c4a24a5b2f1f13",
+              "quote": "אין יא ר 1935 הא ט זוכ ה געוועז ן יוסע ק איינציגער , עול ה צו זיי ן דע ר ערשטע ר"
+            },
+            {
+              "recordId": "event_candidate_80ee7e625e0b1447f24f49d3",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Shoshana and a relative immigrate",
+              "summary": "Shoshana and a female relative immigrated in 1925 as the first emigrants from Breziv.",
+              "dateStart": "1925",
+              "dateEnd": "1925",
+              "scanIndex": 306,
+              "printedPage": "292",
+              "passageId": "passage_243b7bdc6af3fc4276ba487c",
+              "quote": "מיין שוועטטע ר שושנ ה או ן אונדוער ם א קרוב ה אי ן אי ר עלטער, האב ן עול ה געוועז ן אי ן יא ר 1925"
+            },
+            {
+              "recordId": "event_candidate_59b03315f3319ccb7f6d7e43",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Moshe and Mina immigrate to the Land of Israel",
+              "summary": "After marrying, the couple immigrated to the Land of Israel in 1936.",
+              "dateStart": "1936",
+              "dateEnd": "1936",
+              "scanIndex": 154,
+              "printedPage": "140",
+              "passageId": "passage_46acc831381b139b913298ae",
+              "quote": "נישא ו ועל ו ארצ ה בשנ ת 1936"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Trades and family businesses",
+          "summary": "Residents worked in bakeries, pharmacies, stationery and schoolbook shops, tobacco shops, haberdashery, and family businesses. The Laufer family, for example, conducted businesses from a large central house, while a bakery supplied bread to both the German army and Jewish residents during the occupation.",
+          "recordIds": [
+            "mention_fa5b7c93341c6653e1c560b6",
+            "mention_91d71ed52778e779d18081c5",
+            "mention_b3e703c1a6c129e55cbaccd6",
+            "mention_f53acf3f2045852463173f26"
+          ],
+          "records": [
+            {
+              "recordId": "mention_fa5b7c93341c6653e1c560b6",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "The pharmacy",
+              "summary": "The town's only pharmacy, described as a distinctive local business.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 186,
+              "printedPage": "172",
+              "passageId": "passage_5043ff1b188babbe85ab77bd",
+              "quote": "ד י איינ ־ ציקע אי ן שטעטל"
+            },
+            {
+              "recordId": "mention_91d71ed52778e779d18081c5",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Marin's shop",
+              "summary": "A large shop selling stationery and schoolbooks.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 37,
+              "printedPage": "23",
+              "passageId": "passage_f0937cf175edf5ce4eb5a6d2",
+              "quote": "חנו ת גדול ה ש ל מכשיר י כתיבה וספר י לימוד"
+            },
+            {
+              "recordId": "mention_b3e703c1a6c129e55cbaccd6",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Shlomo Zissel’s tobacco and cigarette shop",
+              "summary": "A shop selling tobacco and cigarettes, called a trafik.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 327,
+              "printedPage": "313",
+              "passageId": "passage_0bbea957d16af1e1dd9f668e",
+              "quote": "שלמה זיס ל הא ט געהא ט א געשעפ ט פו ן טאבא ק או ן ציגארעטן, ווא ס מע ן הא ט גערופ ן \"טראפיק\""
+            },
+            {
+              "recordId": "mention_f53acf3f2045852463173f26",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Laufer family businesses",
+              "summary": "The Laufer family conducted businesses from their large house in Breziv.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 319,
+              "printedPage": "305",
+              "passageId": "passage_e3d05e3ff9eebc697b08996e",
+              "quote": "זיינ ע געשעפטן"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Civic participation and professional life",
+          "summary": "Dr. Zelenfreund is remembered as a lawyer and deputy mayor who helped David Rozner obtain a municipal cashier position, while another account recalls David singing at Polish national celebrations. These memories show Jewish residents participating in municipal and public life even as communal political differences remained visible.",
+          "recordIds": [
+            "mention_f50bda86e070f786b6371163",
+            "mention_0522f319438d5823a97caefa",
+            "mention_cb3aac3d3f7d734bda79a009"
+          ],
+          "records": [
+            {
+              "recordId": "mention_f50bda86e070f786b6371163",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Dr. Shmuel Zelnfreund",
+              "summary": "Breziv community leader and deputy mayor who helped David Rozner obtain a municipal cashier position.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 333,
+              "printedPage": "319",
+              "passageId": "passage_bf42ee091bf32768bef8bc67",
+              "quote": "דע ר געשעצטע ר אדוואקא ט ד״ ר שמוא ל זעלנפרוינד"
+            },
+            {
+              "recordId": "mention_0522f319438d5823a97caefa",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Beit Midrash",
+              "summary": "The setting for David’s singing during Polish national celebrations.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 334,
+              "printedPage": "320",
+              "passageId": "passage_22cb6c907cfbc4d48ec833c5",
+              "quote": "ר ׳ דו ד געשטאנע ן אי ן בי ת המדרש"
+            },
+            {
+              "recordId": "mention_cb3aac3d3f7d734bda79a009",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Polish national celebrations",
+              "summary": "Annual celebrations on May 3 and November 11, at which David sang.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 334,
+              "printedPage": "320",
+              "passageId": "passage_22cb6c907cfbc4d48ec833c5",
+              "quote": "ביי ד י פויליש ע נאציאנאל ע פייערונגע ן אי ן 3־ט ן מא י און דע ם 11־ט ן נאוועמבער"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-war-destruction",
+      "theme": "DEPORTATION_MURDER",
+      "title": "How did war and occupation destroy the community?",
+      "description": "Read the wartime accounts in sequence: flight, occupation, forced labor, actions, deportation, and liquidation. This path makes clear both the escalating violence and the human consequences remembered by survivors.",
+      "question": "What happened to Brzozów’s Jews during the war?",
+      "steps": [
+        {
+          "title": "War brought flight and separation",
+          "summary": "At the outbreak of World War II in 1939, several families fled Brzozów toward the Soviet zone, Stryi, or Przemyśl. Other accounts describe border crossings, detention, and families being separated by the rapidly changing wartime authorities.",
+          "recordIds": [
+            "event_candidate_16b5b42ebf8c273abf31b637",
+            "event_candidate_64ef9af76602a3751f192328",
+            "event_candidate_a17a3e37d76279faab5f8b57",
+            "event_candidate_0aacd262c4d56d6e3f83c06d"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_64ef9af76602a3751f192328",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Zelenfreund family flight to Stryi",
+              "summary": "The Zelenfreund family fled Brzozów for Stryi at the outbreak of World War II.",
+              "dateStart": "1939",
+              "dateEnd": "1939",
+              "scanIndex": 125,
+              "printedPage": "111",
+              "passageId": "passage_143a7dcda8ed4c809685c999",
+              "quote": "בורח ת משפחת זלנפרוינ ד מבז׳וזו ב לסטרי"
+            },
+            {
+              "recordId": "event_candidate_a17a3e37d76279faab5f8b57",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Korn family flees to Przemyśl",
+              "summary": "Korn fled with his family to Przemyśl after the war broke out in September 1939; the passage does not establish the flight’s precise date.",
+              "dateStart": "1939-09",
+              "dateEnd": "",
+              "scanIndex": 340,
+              "printedPage": "326",
+              "passageId": "passage_c1c925720fbbe21f96292f81",
+              "quote": "דע ר קריג אי ז אויטגעבראכ ן אי ן טעפטעמבע ר 1939"
+            },
+            {
+              "recordId": "event_candidate_0aacd262c4d56d6e3f83c06d",
+              "kind": "event",
+              "type": "ARREST",
+              "title": "Mendel Sheinbach detained at the border",
+              "summary": "Russian authorities caught Mendel while he was crossing the border and detained him because he was a minor.",
+              "dateStart": "1939",
+              "dateEnd": "1939",
+              "scanIndex": 279,
+              "printedPage": "265",
+              "passageId": "passage_547bda4f73dee0370ccdd30b",
+              "quote": "ד י רוט ן האב ן אי ם געכאפט אי ן 1939 בעת ן אריבערגיי ן ד י גרעני ץ"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Occupation and forced labor",
+          "summary": "Photographs and testimony place Brzozów Jews under German occupation, while another account describes young townspeople being transported toward a camp for forced labor. A bakery in the town supplied bread to the German army and Jewish residents, illustrating how work and survival were pressed into the occupation system.",
+          "recordIds": [
+            "mention_3206872c7fc04953fa393485eb646e916f",
+            "event_candidate_181dde8d35250c509a6b412e",
+            "mention_aa70c27af032ba62ef1993e5",
+            "mention_bed57da9fc117d82b6c00009"
+          ],
+          "records": [
+            {
+              "recordId": "mention_aa70c27af032ba62ef1993e5",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Brzeziv",
+              "summary": "Community from which Jewish youths were taken for forced labor.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 256,
+              "printedPage": "242",
+              "passageId": "passage_9085104dbc187c26abd2c359",
+              "quote": "פו ן ברעזיו ו"
+            },
+            {
+              "recordId": "mention_bed57da9fc117d82b6c00009",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Narrator's family bakery",
+              "summary": "Bakery that supplied bread to the German army and Jewish residents.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 90,
+              "printedPage": "76",
+              "passageId": "passage_f6fb2d82473109e70b094a25",
+              "quote": "המאפיה שלנ ו"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "The August 1942 action",
+          "summary": "The memorial book records an action in Brzozów on August 10, 1942, during which residents were deported. Separate testimony identifies August 1942 as the time when Naphtali and his wife died and when Shlomo Greiber’s wife and children were murdered.",
+          "recordIds": [
+            "mention_45409ee170c6200534689f00",
+            "mention_0cdb54f0377e0a37a9c396bf",
+            "mention_f8a4857fb023305a220420d1"
+          ],
+          "records": [
+            {
+              "recordId": "mention_45409ee170c6200534689f00",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Breziv",
+              "summary": "Jewish community whose residents were deported during an action on August 10, 1942.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 247,
+              "printedPage": "233",
+              "passageId": "passage_45b4d00fb122c2da579f6d7a",
+              "quote": "ד י אקצי ע אי ן ברעזיוו"
+            },
+            {
+              "recordId": "mention_0cdb54f0377e0a37a9c396bf",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "August 1942 action",
+              "summary": "An action during which Naphtali and his wife died.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 336,
+              "printedPage": "322",
+              "passageId": "passage_aa014416d9339d7eed5fa7ac",
+              "quote": "בע ת דע ר אקצי ע אי ן אוגוס ט 1942"
+            },
+            {
+              "recordId": "mention_f8a4857fb023305a220420d1",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Shlomo Greiber’s family",
+              "summary": "His wife and children were murdered during an action.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 249,
+              "printedPage": "235",
+              "passageId": "passage_be6ce6c438da85c714a76973",
+              "quote": "פרו י או ן קינדע ר"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Liquidation and the destruction of a town",
+          "summary": "One account states that the Jewish community in Brzozów was liquidated in 1942; another says the town’s Jewish population was nearly completely destroyed. The fate of the Koren family and the Schnitzler family appears in these accounts as part of that communal catastrophe.",
+          "recordIds": [
+            "mention_e197e24315d872759b5a9ab3",
+            "mention_3f18c1dc312cd91aeb3b95bd",
+            "mention_9b6d751a6a782135416257c2",
+            "mention_fb60f25016a5c554782726cd"
+          ],
+          "records": [
+            {
+              "recordId": "mention_e197e24315d872759b5a9ab3",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Brzozów",
+              "summary": "The town where the Jewish community was liquidated in 1942.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 135,
+              "printedPage": "121",
+              "passageId": "passage_33d0629b41b0e8dd30eeac08",
+              "quote": "הקהיל ה היהודי ת בבז׳וזוב"
+            },
+            {
+              "recordId": "mention_3f18c1dc312cd91aeb3b95bd",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Breziv",
+              "summary": "The town’s Jewish population is described as nearly completely destroyed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 265,
+              "printedPage": "251",
+              "passageId": "passage_5ec6e759acf0ff12a28ed812",
+              "quote": "פו ן פויליש ן יידנטו ם אי ן אונדזע ר שטעטל ברעזיו ו"
+            },
+            {
+              "recordId": "mention_9b6d751a6a782135416257c2",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Koren family",
+              "summary": "Professor Koren's family; the passage states that they perished in the Holocaust.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 322,
+              "printedPage": "308",
+              "passageId": "passage_9163bcf490ce3aee1bddcc2f",
+              "quote": "פראפ. קאר ן או ן זיי ן פאמילי ע זענע ן אומגעקומע ן אי ן דע ר שואה"
+            },
+            {
+              "recordId": "mention_fb60f25016a5c554782726cd",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Brzozów",
+              "summary": "Town where members of the Schnitzler family lived and were killed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 335,
+              "printedPage": "321",
+              "passageId": "passage_77d8a777b5c89fa795d72e71",
+              "quote": "אומגעקומע ן אין ברעזיו ו"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-survival",
+      "theme": "HIDING_ESCAPE_RESISTANCE",
+      "title": "Who survived, and how?",
+      "description": "Follow the different routes through which Brzozów Jews endured: escape, deportation east, hiding, camp resistance, and postwar survival. You will learn that survival was not one experience but a set of dangerous, often contingent paths.",
+      "question": "What forms did escape, resistance, and survival take?",
+      "steps": [
+        {
+          "title": "Survival in the Soviet Union",
+          "summary": "The narrator’s family fled Brzozów in 1939, was deported to Siberia, and survived difficult conditions. Other accounts likewise remember family members and individuals surviving in Russia, showing that flight east could become a route to survival despite coercion and hardship.",
+          "recordIds": [
+            "mention_db9e880f07cb17497d1c9a60",
+            "mention_e2da6c334b197b362c397acc",
+            "mention_15e3752f50be22a2b7104c73",
+            "mention_ec8f51f6904d9f539f69505e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_db9e880f07cb17497d1c9a60",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Narrator's family",
+              "summary": "The narrator's family fled, was deported to Siberia, and survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 308,
+              "printedPage": "294",
+              "passageId": "passage_9f907d40fbe2bf5181347b37",
+              "quote": "אונדזע ר פאמילי ע אנטלאפ ן פו ן ברעזיו ו"
+            },
+            {
+              "recordId": "mention_e2da6c334b197b362c397acc",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Family deportation to Siberia",
+              "summary": "The family was sent to Siberia and survived the difficult conditions.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 308,
+              "printedPage": "294",
+              "passageId": "passage_9f907d40fbe2bf5181347b37",
+              "quote": "וואוהי ן זי י זענע ן פארשיק ט געווארן"
+            },
+            {
+              "recordId": "mention_15e3752f50be22a2b7104c73",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Russia",
+              "summary": "Place where Shmuel survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 130,
+              "printedPage": "116",
+              "passageId": "passage_7d9be2b86961cb8d0d16d7ea",
+              "quote": "ניצ ל ברוסיה"
+            },
+            {
+              "recordId": "mention_ec8f51f6904d9f539f69505e",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Russia",
+              "summary": "Country where Atel Warner and the two younger daughters survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 133,
+              "printedPage": "119",
+              "passageId": "passage_3e749410288d8a84a6ef65de",
+              "quote": "ניצל ו ברוסיה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Hiding and help",
+          "summary": "A Skarbek neighbor and his wife sheltered the narrator and others during the war. Another account describes Dr. Zelnfreund helping recover a child from nuns and return him to his parents, preserving family ties under extreme conditions.",
+          "recordIds": [
+            "mention_92d92d1059f8017ddafe88e0",
+            "mention_4a26ae8b14a449ebba5d1b9f",
+            "mention_2660c5a69a5d3a59dd3a5773"
+          ],
+          "records": [
+            {
+              "recordId": "mention_92d92d1059f8017ddafe88e0",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Skarbek family",
+              "summary": "Neighbor and his wife who sheltered the narrator and others.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 176,
+              "printedPage": "162",
+              "passageId": "passage_89ed4c3497d8dbd1cfaebddb",
+              "quote": "סקארבע ק און זיי ן פרוי"
+            },
+            {
+              "recordId": "mention_4a26ae8b14a449ebba5d1b9f",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Dr. Zelnerfreund",
+              "summary": "Community head who helped recover a child from nuns and return him to his parents.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 145,
+              "printedPage": "131",
+              "passageId": "passage_35473e6e2e2ee0aa72647a1a",
+              "quote": "ד״ ר זעלנפרוינד"
+            },
+            {
+              "recordId": "mention_2660c5a69a5d3a59dd3a5773",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Dr. Zelnfreund",
+              "summary": "Head of the community who helped secure the child's return to his parents.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 335,
+              "printedPage": "321",
+              "passageId": "passage_8c189a5f30f8fbdbc4eae9ba",
+              "quote": "דער רא ש הקהל , ד״ ר זעלנפרוינד"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Escape from a camp",
+          "summary": "One survivor recalls deciding, with three companions, to escape from a camp toward the Slovak border. Another account describes four boys jumping from a truck transporting young people toward a camp, acts that reveal the risks taken to resist deportation and forced labor.",
+          "recordIds": [
+            "mention_483528014ae88a53ae602abe",
+            "mention_181dde8d35250c509a6b412e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_483528014ae88a53ae602abe",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Escape from the camp",
+              "summary": "The narrator and three named companions planned an escape toward the Slovak border.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 84,
+              "printedPage": "70",
+              "passageId": "passage_940fc120419287d5162acbf5",
+              "quote": "אנ י מחליטי ם שו ב לברוח"
+            },
+            {
+              "recordId": "mention_181dde8d35250c509a6b412e",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Transport of young townspeople to the camp",
+              "summary": "A truck carried young people from the town toward a camp; four boys jumped from it.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 151,
+              "printedPage": "137",
+              "passageId": "passage_0fede4d9c84807c954494e7e",
+              "quote": "שהוביל ה א ת צעיר י העייר ה למחנ ה"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Survival after liberation",
+          "summary": "Hanina Hennig is remembered as reaching a camp in 1941 and surviving until liberation. The memorial book also records survivors living in Israel and New York, showing how the community’s afterlife extended across several countries.",
+          "recordIds": [
+            "mention_db5015c186216935ad5c5806",
+            "mention_2ebdfdf9654d98321b37d9aa",
+            "mention_d729fcc508a6caa85f06c109"
+          ],
+          "records": [
+            {
+              "recordId": "mention_db5015c186216935ad5c5806",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Hanina Hennig",
+              "summary": "Former townsman who reached the camp in 1941 and survived until liberation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 111,
+              "printedPage": "97",
+              "passageId": "passage_6ad1b93be1457b31025d0007",
+              "quote": "חנינ א העניג"
+            },
+            {
+              "recordId": "mention_2ebdfdf9654d98321b37d9aa",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Israel",
+              "summary": "Several survivors were living there; the unnamed second young man immigrated there.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 257,
+              "printedPage": "243",
+              "passageId": "passage_a898bcdeefaaad3bbe527449",
+              "quote": "עטליכ ע אי ן ישרא ל"
+            },
+            {
+              "recordId": "mention_d729fcc508a6caa85f06c109",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "New York",
+              "summary": "City where Tzvia and her family lived after surviving.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 131,
+              "printedPage": "117",
+              "passageId": "passage_31a667b69faf4b11dd01c9d0",
+              "quote": "חיי ם כע ת בניו־יורק"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-memory",
+      "theme": "MEMORY",
+      "title": "How was Brzozów remembered after the Holocaust?",
+      "description": "Examine the photographs, letters, memorial practices, and community histories that carried Brzozów into the postwar world. By the end, you will understand remembrance as an active effort to recover people, places, voices, and relationships after destruction.",
+      "question": "How did survivors and descendants preserve the community’s memory?",
+      "steps": [
+        {
+          "title": "Photographs as wartime evidence",
+          "summary": "The memorial book includes two photographs of Brzozów Jews during the Holocaust, attributed to underground members, and another photograph of Rabbi Yosele, his sons, and other Jews dated by Polish informants to August 9, 1942. These images preserve faces and relationships within a period otherwise dominated by accounts of persecution and murder.",
+          "recordIds": [
+            "mention_91714ad8a628a388eb5e6646",
+            "mention_437053fa393485eb646e916f"
+          ],
+          "records": [
+            {
+              "recordId": "mention_91714ad8a628a388eb5e6646",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Photographs of Brzozów Jews during the Holocaust",
+              "summary": "Two photographs of Jewish life in Brzozów during the Holocaust, taken by underground members.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 27,
+              "printedPage": "13",
+              "passageId": "passage_de683e09925098d32d8f8aca",
+              "quote": "שת י תמונו ת מחי י יהוד י בז׳וזוב בע ת השואה"
+            },
+            {
+              "recordId": "mention_437053fa393485eb646e916f",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Photograph of Rabbi Yosele, his sons, and other Jews",
+              "summary": "Photograph attributed to the perpetrators and dated by Polish informants to August 9, 1942.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 151,
+              "printedPage": "137",
+              "passageId": "passage_0fede4d9c84807c954494e7e",
+              "quote": "הו א מצול ם ביח ד ע ם אביו , אחי ו ועוד כמ ה יהודי ם ע ל התמונ ה הידועה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Letters and remembered names",
+          "summary": "A memorial letter asks that the names of family friends be recorded, while a postcard sent from Brzozów to New York in August 1939 preserves a final connection between relatives across continents. Such documents make memory personal by carrying names, dates, and family links.",
+          "recordIds": [
+            "mention_2d0d4335f7c7b6b55ff8a0c2",
+            "event_candidate_a9e175a7fec90185302de5f5",
+            "event_candidate_316abcf04460100d96c05d4b"
+          ],
+          "records": [
+            {
+              "recordId": "mention_2d0d4335f7c7b6b55ff8a0c2",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "A letter",
+              "summary": "A letter section includes a request to record family friends' names.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 313,
+              "printedPage": "299",
+              "passageId": "passage_9b907e1100d0768a44e86168",
+              "quote": "א בריו ו"
+            },
+            {
+              "recordId": "event_candidate_a9e175a7fec90185302de5f5",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Postcard sent from Brzozów",
+              "summary": "Jacob Isaac and Sarah Zaltz sent a postcard from Brzozów to their daughter in New York.",
+              "dateStart": "1939-08-09",
+              "dateEnd": "",
+              "scanIndex": 95,
+              "printedPage": "81",
+              "passageId": "passage_a765d8e9e9af873c2d646518",
+              "quote": "נכתב ה ביו ם שלישי, 9 לאוגוס ט 1939"
+            },
+            {
+              "recordId": "event_candidate_316abcf04460100d96c05d4b",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Card sent to New York",
+              "summary": "Jacob Isaac and Sarah Saltz sent a card from Brzozow to their daughter and family in New York.",
+              "dateStart": "1939-08-29",
+              "dateEnd": "",
+              "scanIndex": 263,
+              "printedPage": "249",
+              "passageId": "passage_c5a3787dee7eb855e07190bc",
+              "quote": "דינסטיג דע ם 29־ט ן אוגוס ט 1939"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Memorial observances and survivors’ work",
+          "summary": "Annual memorial observances were organized by Yehoshua, and survivors planned an Auschwitz collection containing poems and impressions. These efforts show survivors creating shared forms through which individual experiences could be placed within a collective history.",
+          "recordIds": [
+            "mention_acdbd804e2408cb4abe0bd42",
+            "mention_05c89636720e0e491272678c",
+            "mention_72feed65405e6e735186c199"
+          ],
+          "records": [
+            {
+              "recordId": "mention_acdbd804e2408cb4abe0bd42",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Annual memorial observances",
+              "summary": "Annual memorial observances organized by Yehoshua.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 346,
+              "printedPage": "332",
+              "passageId": "passage_3d80b9257ce990ca4483f1ff",
+              "quote": "ד י יערליכ ע \"הזכרות \""
+            },
+            {
+              "recordId": "mention_05c89636720e0e491272678c",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Auschwitz collection",
+              "summary": "Collection planned by young men in Auschwitz, containing poems and impressions.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 292,
+              "printedPage": "278",
+              "passageId": "passage_c8d9c3f131d29b29e483c906",
+              "quote": "מי ן זאמלבו ך א״ נ \"אוישוויץ \""
+            },
+            {
+              "recordId": "mention_72feed65405e6e735186c199",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Auschwitz anthology",
+              "summary": "Planned anthology whose introduction is signed by Abraham Levite.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 292,
+              "printedPage": "278",
+              "passageId": "passage_55daa1709c4a18fd3bb7792b",
+              "quote": "זאמלבו ך \"אוישוויץ \""
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The memorial book as a communal return",
+          "summary": "The Sefer zikaron ḳehilat Breziv is identified as a book whose printing contributors helped support, and another record describes it as a memorial book for the town. It gathers accounts of families, institutions, destruction, and survival so that Brzozów’s Jewish history remains accessible after the community’s liquidation.",
+          "recordIds": [
+            "mention_841d7562988a7a225bc77062",
+            "mention_5c63cc81b6ad58022dad76",
+            "mention_c0ae6d58b2c8c9f7c75eec7f"
+          ],
+          "records": [
+            {
+              "recordId": "mention_841d7562988a7a225bc77062",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Sefer zikaron ḳehilat Breziv (Bz'ozuv)",
+              "summary": "The book whose printing the contributors helped support.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 10,
+              "printedPage": null,
+              "passageId": "passage_7ed0d81165b89c2c54c5f43d",
+              "quote": "בהדפס ת ספ ר זה"
+            },
+            {
+              "recordId": "mention_c0ae6d58b2c8c9f7c75eec7f",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Memorial book of Breziv",
+              "summary": "A memorial book for the town is discussed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 313,
+              "printedPage": "299",
+              "passageId": "passage_9b907e1100d0768a44e86168",
+              "quote": "געדענ ק בו ך פו ן אונדזע ר שטעטל"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "1359",
+      "periodEnd": "1359",
+      "dateLabel": "1359",
+      "title": "The village is recorded in a state document",
+      "summary": "A state document from 1359 records the location of the village associated with Brzozów. This provides the earliest dated point in the supplied memorial-book material for the town’s history.",
+      "recordIds": [
+        "event_candidate_12fe42c7dd686f1dc063c5c4"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_12fe42c7dd686f1dc063c5c4",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Documented location of Brzozów village",
+          "summary": "A state document from 1359 records the village’s location.",
+          "dateStart": "1359",
+          "dateEnd": "1359",
+          "scanIndex": 20,
+          "printedPage": "6",
+          "passageId": "passage_945740eb04d3d382cdc5bd35",
+          "quote": "קיים מסמ ך ממלכת י משנ ת 1359 , ע ל מיקו ם הכפ ר בדוזו ב"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1858",
+      "periodEnd": "1882",
+      "dateLabel": "1858–1882",
+      "title": "A generation of Brzozów residents is born",
+      "summary": "The book records the births of Israel Feit in 1858 and Shmuel Zelenfreund in 1882. Their later roles in family, professional, communal, and political life connect nineteenth-century Brzozów to the modern community remembered in the book.",
+      "recordIds": [
+        "event_candidate_8c9da3a360e0cb308e928663",
+        "event_candidate_af88e2826cfed06638c02ede"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_8c9da3a360e0cb308e928663",
+          "kind": "event",
+          "type": "BIRTH",
+          "title": "Birth of Israel Feit",
+          "summary": "Israel Feit was born in Brzozow in 1858.",
+          "dateStart": "1858",
+          "dateEnd": "",
+          "scanIndex": 131,
+          "printedPage": "117",
+          "passageId": "passage_6eee289425e2143aca5c62a2",
+          "quote": "שנול ד בבז׳וזוב, בשנ ת 1858"
+        },
+        {
+          "recordId": "event_candidate_af88e2826cfed06638c02ede",
+          "kind": "event",
+          "type": "BIRTH",
+          "title": "Birth of Samuel Zelenfreund",
+          "summary": "Samuel Zelenfreund was born in 1882.",
+          "dateStart": "1882",
+          "dateEnd": "1882",
+          "scanIndex": 124,
+          "printedPage": "110",
+          "passageId": "passage_23291dfddfec06c454a02882",
+          "quote": "שמוא ל — (אב י ז״ל ) ילי ד 1882"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1880",
+      "periodEnd": "1880",
+      "dateLabel": "1880",
+      "title": "The Laufer family comes to Brzozów",
+      "summary": "Sholom Laufer moved from Medzilaborce to Brzozów in 1880, and the family later lived and worked in a large house in the town center. The account illustrates the movement and rootedness of families within the community’s history.",
+      "recordIds": [
+        "event_candidate_2a7ced7ce4134901d89bc3f1",
+        "mention_7520ad1fc411d351e837b303"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_2a7ced7ce4134901d89bc3f1",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Sholom Laufer moved to Breziv",
+          "summary": "Sholom Laufer came from Medzilaborce to Breziv in 1880.",
+          "dateStart": "1880",
+          "dateEnd": "",
+          "scanIndex": 319,
+          "printedPage": "305",
+          "passageId": "passage_e3d05e3ff9eebc697b08996e",
+          "quote": "אי ז געקומע ן קיי ן ברעזיו ו אין יא ר 1880 פו ן דע ר סלאוואקישע ר שטא ט מעדזשילבורצ ע"
+        },
+        {
+          "recordId": "mention_7520ad1fc411d351e837b303",
+          "kind": "mention",
+          "type": "FAMILY",
+          "title": "Laufer family",
+          "summary": "Extended family lived in a large house in central Breziv and operated businesses there.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 319,
+          "printedPage": "305",
+          "passageId": "passage_e3d05e3ff9eebc697b08996e",
+          "quote": "אונדזער זייד ע שלו ם לויפע ר"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1900",
+      "periodEnd": "1909",
+      "dateLabel": "Early 1900s",
+      "title": "Fire reshapes the town",
+      "summary": "The memorial book recalls a major fire that destroyed many Jewish wooden houses and booths; a separate account dates a major fire to 1906. The rebuilding of homes and businesses became part of the town’s remembered physical history.",
+      "recordIds": [
+        "event_candidate_d889325206d61474a7e6d3b1",
+        "event_candidate_d147381104c074ccb5fe7233"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_d889325206d61474a7e6d3b1",
+          "kind": "event",
+          "type": "FIRE",
+          "title": "Fire in Breziv",
+          "summary": "A major fire destroyed many Jewish wooden houses and booths.",
+          "dateStart": "1900",
+          "dateEnd": "1909",
+          "scanIndex": 331,
+          "printedPage": "317",
+          "passageId": "passage_3c292dafc18ac7d3a0108d17",
+          "quote": "אי ן ברעזיו ו אוים ־ געבראכן א גרויס ע שריפ ה"
+        },
+        {
+          "recordId": "event_candidate_d147381104c074ccb5fe7233",
+          "kind": "event",
+          "type": "FIRE",
+          "title": "Fire of 1906",
+          "summary": "A major fire began where the German Baker lived.",
+          "dateStart": "1906",
+          "dateEnd": "",
+          "scanIndex": 171,
+          "printedPage": "157",
+          "passageId": "passage_aced39c10b7083e988b2cad2",
+          "quote": "ד י גרויס ע שריפ ה אי ן 1906 הא ט זיך אנגעהויבן"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1914",
+      "periodEnd": "1916",
+      "dateLabel": "1914–1916: World War I and return",
+      "title": "Families flee and rebuild",
+      "summary": "At the outbreak of World War I, the narrator’s parents fled advancing Russian forces, became refugees, and left their possessions behind. They returned in 1916 and had to begin again, a pattern of displacement that later reappears in wartime family accounts.",
+      "recordIds": [
+        "event_candidate_23c4aaa8512a6f6af1daeb0b",
+        "event_candidate_3f010ee91c953b468da80f0c"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_23c4aaa8512a6f6af1daeb0b",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Family flees before the Russian army",
+          "summary": "The narrator's parents became refugees, fleeing with their possessions left behind.",
+          "dateStart": "1914",
+          "dateEnd": "",
+          "scanIndex": 142,
+          "printedPage": "128",
+          "passageId": "passage_8441df6110ac577cdcf1f7db",
+          "quote": "ב־1914, אחר י פרו ץ מלחה״ ע הראשונד \" עזב ו הור י א ת כ ל רכושם, והפכ ו פליטים"
+        },
+        {
+          "recordId": "event_candidate_3f010ee91c953b468da80f0c",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Return from flight",
+          "summary": "The family returned from flight in 1916 and had to begin again.",
+          "dateStart": "1916",
+          "dateEnd": "",
+          "scanIndex": 142,
+          "printedPage": "128",
+          "passageId": "passage_8441df6110ac577cdcf1f7db",
+          "quote": "ב־1916 חזרנ ו מ ן הבריחה"
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1918",
+      "periodEnd": "1920",
+      "dateLabel": "1918–1920",
+      "title": "Pogroms and insecurity",
+      "summary": "The supplied accounts place a pogrom in Brzozów in 1918 and describe Polish raiders looting and injuring Jewish residents in another account dated to 1920. These memories show that communal life continued amid serious violence and insecurity.",
+      "recordIds": [
+        "event_candidate_60f8a18b23560570543dd03f",
+        "mention_592e9540437347682ec5e394",
+        "event_candidate_9f3eb3ef65b51cdc58192b78"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_9f3eb3ef65b51cdc58192b78",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Pogrom by Polish raiders",
+          "summary": "The narrator says the pogrom occurred in 1920 and involved Polish raiders from nearby outskirts.",
+          "dateStart": "1920",
+          "dateEnd": "",
+          "scanIndex": 28,
+          "printedPage": "14",
+          "passageId": "passage_18526752afc61f4a245e8b89",
+          "quote": "הפוגרום, שביצע ו פורעי ם פולניי ם צמא י שו ד וביזה"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1923",
+      "periodEnd": "1928",
+      "dateLabel": "1923–1928",
+      "title": "Cultural and Zionist organizations expand",
+      "summary": "Beit Yehuda was founded in 1923, the first Zionist youth organization is remembered as established in 1924, and the first Gordonia group formed in 1928. These organizations created new spaces for cultural activity, youth work, and Zionist commitment.",
+      "recordIds": [
+        "event_candidate_0d86cba5dfd0dad9f45b9ad1",
+        "event_candidate_d9b662afc0731757771a55d0",
+        "event_candidate_0c30d6930bec1db85bd47b32"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_0d86cba5dfd0dad9f45b9ad1",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of Beit Yehuda",
+          "summary": "Professor Friedel Koren founded the association in Bz'ozuv in 1923.",
+          "dateStart": "1923",
+          "dateEnd": "1923",
+          "scanIndex": 25,
+          "printedPage": "11",
+          "passageId": "passage_d8e81112cc4e57eec771f4f3",
+          "quote": "המפנה הגדו ל בפעילו ת הציוני ת בבז׳וזו ב ח ל בשנ ת 1923 , כשהוקמה האגוד ה \"בית-יהודה\""
+        },
+        {
+          "recordId": "event_candidate_d9b662afc0731757771a55d0",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Hashomer Hatzair established in the town",
+          "summary": "The first Zionist youth organization in town was established in 1924 and later disintegrated.",
+          "dateStart": "1924",
+          "dateEnd": "",
+          "scanIndex": 67,
+          "printedPage": "53",
+          "passageId": "passage_5e82ea6e24e3b97a2a8ab756",
+          "quote": "שהוקמ ה בעיירד , עו ד בשנ ת 1924"
+        },
+        {
+          "recordId": "event_candidate_0c30d6930bec1db85bd47b32",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "First Gordonia group established",
+          "summary": "The first Gordonia group was established in the town in 1928.",
+          "dateStart": "1928",
+          "dateEnd": "",
+          "scanIndex": 67,
+          "printedPage": "53",
+          "passageId": "passage_5e82ea6e24e3b97a2a8ab756",
+          "quote": "בשנ ת 1928 הוקמ ה הקבוצ ה הראשונ ה ש ל \"גורדוניה \""
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1928",
+      "periodEnd": "1936",
+      "dateLabel": "1928–1936",
+      "title": "Electricity, education, and emigration",
+      "summary": "Electric power was brought to Brzeziv in 1928, while several residents immigrated to the Land of Israel during the 1920s and 1930s. The period combined local modernization with growing transnational movement among Brzozów’s Jews.",
+      "recordIds": [
+        "event_candidate_65be69cf904bf077bb4e8a32",
+        "event_candidate_80ee7e625e0b1447f24f49d3",
+        "event_candidate_ed3b739ddd5a059c90f014af"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_65be69cf904bf077bb4e8a32",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Electricity introduced to Brzeziv",
+          "summary": "Electric power was brought to Brzeziv in 1928.",
+          "dateStart": "1928",
+          "dateEnd": "1928",
+          "scanIndex": 163,
+          "printedPage": "149",
+          "passageId": "passage_2d51b13cff34034e4973810f",
+          "quote": "אין יא ר 1928 אי ז אריינגעברענג ט געוואר ן קיי ן ברעזיו ו עלעקטרישער שטראם"
+        },
+        {
+          "recordId": "event_candidate_80ee7e625e0b1447f24f49d3",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Shoshana and a relative immigrate",
+          "summary": "Shoshana and a female relative immigrated in 1925 as the first emigrants from Breziv.",
+          "dateStart": "1925",
+          "dateEnd": "1925",
+          "scanIndex": 306,
+          "printedPage": "292",
+          "passageId": "passage_243b7bdc6af3fc4276ba487c",
+          "quote": "מיין שוועטטע ר שושנ ה או ן אונדוער ם א קרוב ה אי ן אי ר עלטער, האב ן עול ה געוועז ן אי ן יא ר 1925"
+        },
+        {
+          "recordId": "event_candidate_ed3b739ddd5a059c90f014af",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Moses and Mina immigrate to Eretz Israel",
+          "summary": "The couple immigrated to Eretz Israel in 1936.",
+          "dateStart": "1936",
+          "dateEnd": "1936",
+          "scanIndex": 347,
+          "printedPage": "333",
+          "passageId": "passage_b86cbcb74ffb78448291f2ff",
+          "quote": "האב ן זי י עול ה געוועז ן אי ן 1936 , קיץ אר ץ ישראל"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1938",
+      "periodEnd": "1938",
+      "dateLabel": "1938",
+      "title": "Political tension reaches communal leaders",
+      "summary": "Police prepared an arrest warrant for Professor Friedl Koren after an accusation that he insulted Christianity; intervention by Dr. Zelenfreund led to the matter being resolved quietly. The episode reveals the vulnerability of Jewish public figures even before the German occupation.",
+      "recordIds": [
+        "event_candidate_07ad04e4cbd41ecb94d6e858",
+        "event_candidate_3655563a99bb2ca4fa724c0e"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_07ad04e4cbd41ecb94d6e858",
+          "kind": "event",
+          "type": "ARREST_WARRANT_PREPARED",
+          "title": "Arrest warrant prepared for Professor Korn",
+          "summary": "Police had prepared an arrest warrant for Professor Korn after an accusation that he insulted Christianity; intervention led to the accusation being removed.",
+          "dateStart": "1938",
+          "dateEnd": "1938",
+          "scanIndex": 222,
+          "printedPage": "208",
+          "passageId": "passage_3d07de89355536cbcf246153",
+          "quote": "אין יא ר 1938 הא ט מי ן פארשפריי ט אי ן ברעזיו ו א בלבו ל"
+        },
+        {
+          "recordId": "event_candidate_3655563a99bb2ca4fa724c0e",
+          "kind": "event",
+          "type": "ARREST_WARRANT_PREPARED",
+          "title": "Prepared arrest warrant for Friedl Koren",
+          "summary": "An arrest warrant for Friedl Koren had already been prepared; intervention by Dr. Zelenfreund resolved the matter quietly.",
+          "dateStart": "1938",
+          "dateEnd": "",
+          "scanIndex": 64,
+          "printedPage": "50",
+          "passageId": "passage_9653b06bd77678044698ccac",
+          "quote": "פקוד ת מעצ ר נג ד פרופ . קור ן היתד , כב ר מוכנה"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "1939",
+      "periodEnd": "1939",
+      "dateLabel": "September 1939",
+      "title": "World War II begins and families flee",
+      "summary": "The supplied account dates the beginning of World War II in Poland to September 1, 1939. Families from Brzozów fled toward the Soviet zone, Stryi, or Przemyśl, while others attempted dangerous border crossings.",
+      "recordIds": [
+        "event_candidate_56bddac7c9950372c0bc7056",
+        "event_candidate_16b5b42ebf8c273abf31b637",
+        "event_candidate_64ef9af76602a3751f192328",
+        "event_candidate_a17a3e37d76279faab5f8b57"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_64ef9af76602a3751f192328",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Zelenfreund family flight to Stryi",
+          "summary": "The Zelenfreund family fled Brzozów for Stryi at the outbreak of World War II.",
+          "dateStart": "1939",
+          "dateEnd": "1939",
+          "scanIndex": 125,
+          "printedPage": "111",
+          "passageId": "passage_143a7dcda8ed4c809685c999",
+          "quote": "בורח ת משפחת זלנפרוינ ד מבז׳וזו ב לסטרי"
+        },
+        {
+          "recordId": "event_candidate_a17a3e37d76279faab5f8b57",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Korn family flees to Przemyśl",
+          "summary": "Korn fled with his family to Przemyśl after the war broke out in September 1939; the passage does not establish the flight’s precise date.",
+          "dateStart": "1939-09",
+          "dateEnd": "",
+          "scanIndex": 340,
+          "printedPage": "326",
+          "passageId": "passage_c1c925720fbbe21f96292f81",
+          "quote": "דע ר קריג אי ז אויטגעבראכ ן אי ן טעפטעמבע ר 1939"
+        }
+      ],
+      "position": 10
+    },
+    {
+      "periodStart": "1941",
+      "periodEnd": "1942",
+      "dateLabel": "1941–1942",
+      "title": "Forced labor, camp deportations, and murder",
+      "summary": "Young Brzozów residents were transported toward a camp for forced labor, and testimony remembers Hanina Hennig reaching a camp in 1941 and surviving until liberation. The community’s liquidation is dated to 1942, when deportation and murder destroyed most of Brzozów’s Jewish population.",
+      "recordIds": [
+        "mention_181dde8d35250c509a6b412e",
+        "mention_db5015c186216935ad5c5806",
+        "mention_e197e24315d872759b5a9ab3",
+        "mention_3f18c1dc312cd91aeb3b95bd"
+      ],
+      "records": [
+        {
+          "recordId": "mention_181dde8d35250c509a6b412e",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Transport of young townspeople to the camp",
+          "summary": "A truck carried young people from the town toward a camp; four boys jumped from it.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 151,
+          "printedPage": "137",
+          "passageId": "passage_0fede4d9c84807c954494e7e",
+          "quote": "שהוביל ה א ת צעיר י העייר ה למחנ ה"
+        },
+        {
+          "recordId": "mention_db5015c186216935ad5c5806",
+          "kind": "mention",
+          "type": "PERSON",
+          "title": "Hanina Hennig",
+          "summary": "Former townsman who reached the camp in 1941 and survived until liberation.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 111,
+          "printedPage": "97",
+          "passageId": "passage_6ad1b93be1457b31025d0007",
+          "quote": "חנינ א העניג"
+        },
+        {
+          "recordId": "mention_e197e24315d872759b5a9ab3",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Brzozów",
+          "summary": "The town where the Jewish community was liquidated in 1942.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 135,
+          "printedPage": "121",
+          "passageId": "passage_33d0629b41b0e8dd30eeac08",
+          "quote": "הקהיל ה היהודי ת בבז׳וזוב"
+        },
+        {
+          "recordId": "mention_3f18c1dc312cd91aeb3b95bd",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Breziv",
+          "summary": "The town’s Jewish population is described as nearly completely destroyed.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 265,
+          "printedPage": "251",
+          "passageId": "passage_5ec6e759acf0ff12a28ed812",
+          "quote": "פו ן פויליש ן יידנטו ם אי ן אונדזע ר שטעטל ברעזיו ו"
+        }
+      ],
+      "position": 11
+    },
+    {
+      "periodStart": "1942-08-10",
+      "periodEnd": "1942-08-10",
+      "dateLabel": "August 10, 1942",
+      "title": "The Brzozów action",
+      "summary": "The memorial-book record identifies August 10, 1942, as the date of an action in which Brzozów residents were deported. Other testimony places the deaths of named families and individuals during the August 1942 action.",
+      "recordIds": [
+        "mention_45409ee170c6200534689f00",
+        "mention_0cdb54f0377e0a37a9c396bf",
+        "mention_f8a4857fb023305a220420d1"
+      ],
+      "records": [
+        {
+          "recordId": "mention_45409ee170c6200534689f00",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Breziv",
+          "summary": "Jewish community whose residents were deported during an action on August 10, 1942.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 247,
+          "printedPage": "233",
+          "passageId": "passage_45b4d00fb122c2da579f6d7a",
+          "quote": "ד י אקצי ע אי ן ברעזיוו"
+        },
+        {
+          "recordId": "mention_0cdb54f0377e0a37a9c396bf",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "August 1942 action",
+          "summary": "An action during which Naphtali and his wife died.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 336,
+          "printedPage": "322",
+          "passageId": "passage_aa014416d9339d7eed5fa7ac",
+          "quote": "בע ת דע ר אקצי ע אי ן אוגוס ט 1942"
+        },
+        {
+          "recordId": "mention_f8a4857fb023305a220420d1",
+          "kind": "mention",
+          "type": "FAMILY",
+          "title": "Shlomo Greiber’s family",
+          "summary": "His wife and children were murdered during an action.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 249,
+          "printedPage": "235",
+          "passageId": "passage_be6ce6c438da85c714a76973",
+          "quote": "פרו י או ן קינדע ר"
+        }
+      ],
+      "position": 12
+    },
+    {
+      "periodStart": "Postwar",
+      "periodEnd": "Postwar",
+      "dateLabel": "After the war",
+      "title": "Survivors rebuild lives across countries",
+      "summary": "The memorial book remembers survivors living in Israel, New York, and elsewhere, while some accounts describe survival in Russia or through hiding and escape. Their dispersed lives became one foundation for the later reconstruction of Brzozów’s history.",
+      "recordIds": [
+        "mention_2ebdfdf9654d98321b37d9aa",
+        "mention_d729fcc508a6caa85f06c109",
+        "mention_ec8f51f6904d9f539f69505e",
+        "mention_92d92d1059f8017ddafe88e0"
+      ],
+      "records": [
+        {
+          "recordId": "mention_2ebdfdf9654d98321b37d9aa",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Israel",
+          "summary": "Several survivors were living there; the unnamed second young man immigrated there.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 257,
+          "printedPage": "243",
+          "passageId": "passage_a898bcdeefaaad3bbe527449",
+          "quote": "עטליכ ע אי ן ישרא ל"
+        },
+        {
+          "recordId": "mention_d729fcc508a6caa85f06c109",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "New York",
+          "summary": "City where Tzvia and her family lived after surviving.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 131,
+          "printedPage": "117",
+          "passageId": "passage_31a667b69faf4b11dd01c9d0",
+          "quote": "חיי ם כע ת בניו־יורק"
+        },
+        {
+          "recordId": "mention_ec8f51f6904d9f539f69505e",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Russia",
+          "summary": "Country where Atel Warner and the two younger daughters survived.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 133,
+          "printedPage": "119",
+          "passageId": "passage_3e749410288d8a84a6ef65de",
+          "quote": "ניצל ו ברוסיה"
+        },
+        {
+          "recordId": "mention_92d92d1059f8017ddafe88e0",
+          "kind": "mention",
+          "type": "FAMILY",
+          "title": "Skarbek family",
+          "summary": "Neighbor and his wife who sheltered the narrator and others.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 176,
+          "printedPage": "162",
+          "passageId": "passage_89ed4c3497d8dbd1cfaebddb",
+          "quote": "סקארבע ק און זיי ן פרוי"
+        }
+      ],
+      "position": 13
+    },
+    {
+      "periodStart": "Postwar",
+      "periodEnd": "Later decades",
+      "dateLabel": "Postwar decades",
+      "title": "Memory is organized and transmitted",
+      "summary": "Survivors organized annual memorial observances, planned collections of Auschwitz writings, preserved photographs and letters, and supported the printing of the Brzozów memorial book. These practices transformed scattered memories into a continuing communal record.",
+      "recordIds": [
+        "mention_acdbd804e2408cb4abe0bd42",
+        "mention_05c89636720e0e491272678c",
+        "mention_841d7562988a7a225bc77062",
+        "mention_c0ae6d58b2c8c9f7c75eec7f"
+      ],
+      "records": [
+        {
+          "recordId": "mention_acdbd804e2408cb4abe0bd42",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Annual memorial observances",
+          "summary": "Annual memorial observances organized by Yehoshua.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 346,
+          "printedPage": "332",
+          "passageId": "passage_3d80b9257ce990ca4483f1ff",
+          "quote": "ד י יערליכ ע \"הזכרות \""
+        },
+        {
+          "recordId": "mention_05c89636720e0e491272678c",
+          "kind": "mention",
+          "type": "WORK",
+          "title": "Auschwitz collection",
+          "summary": "Collection planned by young men in Auschwitz, containing poems and impressions.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 292,
+          "printedPage": "278",
+          "passageId": "passage_c8d9c3f131d29b29e483c906",
+          "quote": "מי ן זאמלבו ך א״ נ \"אוישוויץ \""
+        },
+        {
+          "recordId": "mention_841d7562988a7a225bc77062",
+          "kind": "mention",
+          "type": "WORK",
+          "title": "Sefer zikaron ḳehilat Breziv (Bz'ozuv)",
+          "summary": "The book whose printing the contributors helped support.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 10,
+          "printedPage": null,
+          "passageId": "passage_7ed0d81165b89c2c54c5f43d",
+          "quote": "בהדפס ת ספ ר זה"
+        },
+        {
+          "recordId": "mention_c0ae6d58b2c8c9f7c75eec7f",
+          "kind": "mention",
+          "type": "WORK",
+          "title": "Memorial book of Breziv",
+          "summary": "A memorial book for the town is discussed.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 313,
+          "printedPage": "299",
+          "passageId": "passage_9b907e1100d0768a44e86168",
+          "quote": "געדענ ק בו ך פו ן אונדזע ר שטעטל"
+        }
+      ],
+      "position": 14
+    }
+  ]
+}

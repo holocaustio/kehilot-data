@@ -1,0 +1,119 @@
+{
+  "id": "mention_a096ed33e16ac9791aba4da2",
+  "type": "Person",
+  "title": "Unidentified German soldier",
+  "summary": "German soldier who ordered the narrator to tell three Russian prisoners they would be executed.",
+  "originalName": "חייל גרמני",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 121,
+  "printedPage": "107",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "soldier",
+  "uncertaintyNote": "No personal name is given.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_2cdd9111e377835ea3731d36",
+      "pageId": "page_nybc313715_0121",
+      "scanIndex": 121,
+      "leafNumber": 120,
+      "printedPage": "107",
+      "passageCharStart": 134,
+      "passageCharEnd": 178,
+      "normalizedPassageCharStart": 134,
+      "normalizedPassageCharEnd": 178,
+      "pageCharStart": 1303,
+      "pageCharEnd": 1347,
+      "quote": "חיי ל גרמנ י שא ל אות י א ם אנ י יוד ע רוסית",
+      "normalizedQuote": "חיי ל גרמנ י שא ל אות י א ם אנ י יוד ע רוסית",
+      "modelQuote": "חייל גרמני שאל אותי אם אני יודע רוסית",
+      "bbox": {
+        "left": 475,
+        "top": 1047,
+        "right": 1803,
+        "bottom": 1119
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n120/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "8f2bb2569dcfbc4a5b693a0810495d661f40e0e654362a372e40687ffd9a1042",
+      "normalizedPassageChecksum": "e349dd52a6cc985ea55df4ad0a4cd09dd7024103c482b31d6fa14bf21c36f024",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_3bf0d62bc470ce94d21b6978",
+      "type": "Murder",
+      "title": "Execution of three Russian prisoners",
+      "summary": "Three Russian prisoners were shot in a forest after a German soldier ordered the narrator to inform them.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_2cdd9111e377835ea3731d36",
+        "pageId": "page_nybc313715_0121",
+        "scanIndex": 121,
+        "leafNumber": 120,
+        "printedPage": "107",
+        "passageCharStart": 748,
+        "passageCharEnd": 764,
+        "normalizedPassageCharStart": 748,
+        "normalizedPassageCharEnd": 764,
+        "pageCharStart": 1917,
+        "pageCharEnd": 1933,
+        "quote": "וש ם נור ו למוות",
+        "normalizedQuote": "וש ם נור ו למוות",
+        "modelQuote": "ושם נורו למוות",
+        "bbox": {
+          "left": 1289,
+          "top": 2221,
+          "right": 1879,
+          "bottom": 2293
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n120/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "8f2bb2569dcfbc4a5b693a0810495d661f40e0e654362a372e40687ffd9a1042",
+        "normalizedPassageChecksum": "e349dd52a6cc985ea55df4ad0a4cd09dd7024103c482b31d6fa14bf21c36f024",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_3bf0d62bc470ce94d21b6978",
+      "type": "Event",
+      "title": "Execution of three Russian prisoners",
+      "relation": "Participated In",
+      "role": "Perpetrator"
+    },
+    {
+      "id": "mention_f515956feac8cfa37f9d84be",
+      "type": "Person",
+      "title": "Three Russian prisoners",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_dd0081bcc7e955d3ba8488d0",
+      "type": "Place",
+      "title": "Police building",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b8814a758e0dabab376456b6",
+      "type": "Place",
+      "title": "Forest",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_0a14f9efae030171daf1ac74",
+      "type": "Organization",
+      "title": "German police",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

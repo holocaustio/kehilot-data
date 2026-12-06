@@ -1,0 +1,119 @@
+{
+  "id": "mention_397912699b91450f19025ada",
+  "type": "Person",
+  "title": "Unnamed Polish surgeon",
+  "summary": "A Polish professor and surgeon from Krakow treated the narrator.",
+  "originalName": "כירורג, פרופסור פולני מקראקוב",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 110,
+  "printedPage": "96",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "surgeon",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_4f7569e5c3867efd05fd19af",
+      "pageId": "page_nybc313715_0110",
+      "scanIndex": 110,
+      "leafNumber": 109,
+      "printedPage": "96",
+      "passageCharStart": 631,
+      "passageCharEnd": 663,
+      "normalizedPassageCharStart": 631,
+      "normalizedPassageCharEnd": 663,
+      "pageCharStart": 4393,
+      "pageCharEnd": 4425,
+      "quote": "כירורג , פרופסו ר פולנ י מקראקוב",
+      "normalizedQuote": "כירורג , פרופסו ר פולנ י מקראקוב",
+      "modelQuote": "כירורג, פרופסור פולני מקראקוב",
+      "bbox": {
+        "left": 489,
+        "top": 3958,
+        "right": 1587,
+        "bottom": 4036
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n109/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "610d8611bd1e24733182a511ed89d28bdd755790beee054a83a39f2e5d22636c",
+      "normalizedPassageChecksum": "633c3330bab521dc35028f87cf16d5a77ab4f7adeae278b4d7ac940bc3f345d9",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_a496f2e2cc3d966b5567791b",
+      "type": "Employment",
+      "title": "Treatment by a Polish surgeon",
+      "summary": "The narrator was treated by an unnamed Polish surgeon in the camp hospital.",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The event does not fit the available event types; treatment is not employment.",
+      "evidence": {
+        "passageId": "passage_4f7569e5c3867efd05fd19af",
+        "pageId": "page_nybc313715_0110",
+        "scanIndex": 110,
+        "leafNumber": 109,
+        "printedPage": "96",
+        "passageCharStart": 621,
+        "passageCharEnd": 637,
+        "normalizedPassageCharStart": 621,
+        "normalizedPassageCharEnd": 637,
+        "pageCharStart": 4383,
+        "pageCharEnd": 4399,
+        "quote": "טיפ ל ב י כירורג",
+        "normalizedQuote": "טיפ ל ב י כירורג",
+        "modelQuote": "טיפל בי כירורג",
+        "bbox": {
+          "left": 1321,
+          "top": 3956,
+          "right": 1879,
+          "bottom": 4026
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n109/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "610d8611bd1e24733182a511ed89d28bdd755790beee054a83a39f2e5d22636c",
+        "normalizedPassageChecksum": "633c3330bab521dc35028f87cf16d5a77ab4f7adeae278b4d7ac940bc3f345d9",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_a496f2e2cc3d966b5567791b",
+      "type": "Event",
+      "title": "Treatment by a Polish surgeon",
+      "relation": "Participated In",
+      "role": "Employer"
+    },
+    {
+      "id": "mention_2bd8d0b19193e9473fccd3b6",
+      "type": "Person",
+      "title": "Monja Fidrer",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b4714c7565c96258353e7845",
+      "type": "Place",
+      "title": "Auschwitz",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_c19df71affd0ce186dea86c3",
+      "type": "Institution",
+      "title": "Camp hospital",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_885317aa7660147af40db095",
+      "type": "Place",
+      "title": "Krakow",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

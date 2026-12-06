@@ -1,0 +1,112 @@
+{
+  "id": "mention_3d7d9a4ce6495f28a0bd063c",
+  "type": "Place",
+  "title": "Kraków-Płaszów station",
+  "summary": "Station reached after a day of travel.",
+  "originalName": "קראקע־פלאשאוו",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 245,
+  "printedPage": "231",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "railway station",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_c53287c13f725dddd620e25d",
+      "pageId": "page_nybc313715_0245",
+      "scanIndex": 245,
+      "leafNumber": 244,
+      "printedPage": "231",
+      "passageCharStart": 948,
+      "passageCharEnd": 968,
+      "normalizedPassageCharStart": 948,
+      "normalizedPassageCharEnd": 968,
+      "pageCharStart": 2666,
+      "pageCharEnd": 2686,
+      "quote": "סטאציע קראקע־פלאשאוו",
+      "normalizedQuote": "סטאציע קראקע־פלאשאוו",
+      "modelQuote": "סטאציע קראקע־פלאשאוו",
+      "bbox": {
+        "left": 3711,
+        "top": 5695,
+        "right": 4299,
+        "bottom": 5779
+      },
+      "scanUrl": "https://archive.org/details/nybc313715/page/n244/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+      "passageChecksum": "6b985ba710dd85cac57133ebb283680ecf6735d183b1fe569f1208e57bca2065",
+      "normalizedPassageChecksum": "cd91364360a6ecf795cf0d7918fda549ce06b14d77c45dc2537bb235c84ce0ac",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_1a68b4b05937dc248119eea5",
+      "type": "Migration",
+      "title": "Arrival at Kraków-Płaszów station",
+      "summary": "The speakers arrived at Kraków-Płaszów station at 8 p.m. after traveling all day. The passage does not identify Moshe Fingold as a participant.",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The passage does not state a calendar date; the journey context and participant identification are unclear.",
+      "evidence": {
+        "passageId": "passage_c53287c13f725dddd620e25d",
+        "pageId": "page_nybc313715_0245",
+        "scanIndex": 245,
+        "leafNumber": 244,
+        "printedPage": "231",
+        "passageCharStart": 897,
+        "passageCharEnd": 968,
+        "normalizedPassageCharStart": 897,
+        "normalizedPassageCharEnd": 968,
+        "pageCharStart": 2615,
+        "pageCharEnd": 2686,
+        "quote": "בי ז 8 אוונ ט בי ז מי ר זענע ן אנגעקומע ן צ ו דע ר\nסטאציע קראקע־פלאשאוו",
+        "normalizedQuote": "בי ז 8 אוונ ט בי ז מי ר זענע ן אנגעקומע ן צ ו דע ר\nסטאציע קראקע־פלאשאוו",
+        "modelQuote": "ביז8 אוונט ביז מיר זענען אנגעקומען צו דער סטאציע קראקע־פלאשאוו",
+        "bbox": {
+          "left": 2591,
+          "top": 5601,
+          "right": 4299,
+          "bottom": 5779
+        },
+        "scanUrl": "https://archive.org/details/nybc313715/page/n244/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313715/nybc313715.pdf",
+        "passageChecksum": "6b985ba710dd85cac57133ebb283680ecf6735d183b1fe569f1208e57bca2065",
+        "normalizedPassageChecksum": "cd91364360a6ecf795cf0d7918fda549ce06b14d77c45dc2537bb235c84ce0ac",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_1a68b4b05937dc248119eea5",
+      "type": "Event",
+      "title": "Arrival at Kraków-Płaszów station",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_f1d80b2b96c3be8504e7ae5d",
+      "type": "Person",
+      "title": "Moshe Fingold",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_034ed0cd288e709b7237b37f",
+      "type": "Community",
+      "title": "Breziv Jewish community",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_ab7b4e80b5027172afb23eed",
+      "type": "Organization",
+      "title": "Zionist Youth in Brzozów",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}
