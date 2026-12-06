@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-06T13:44:21.985Z",
+  "community": {
+    "id": "community_przemysl",
+    "displayName": "przemysl",
+    "canonicalName": "przemysl",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313946",
+    "communityId": "community_przemysl",
+    "internetArchiveId": "nybc313946",
+    "title": "Sefer Pshemishel",
+    "alternateTitle": null,
+    "authors": [
+      "Menczer, Arie"
+    ],
+    "publication": "Tel-Aviv : Irgun yotse Pshemishel be-Yiśraʼel",
+    "language": "he",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc313946",
+    "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "6ff183c69a14cfd7da1543136f5f2dec22b5884f0f8a2fb65034e29544bb743f",
+      "djvuXml": "ca901e2cf51eeaac039a591c0f9e10abd692152f2078036b01fe0d2f4738cbfc",
+      "scandataXml": "fda2a1d76ff72f5fadb1200642a9d81f2f97bf27b14ae5c16e88f738611aa233",
+      "pdf": "4a8178a46fa9403efe78b784a67267390b4259feccf669a832691450f836d4dc"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 577,
+    "pagesWithText": 561,
+    "passages": 1406,
+    "words": 201915,
+    "normalizationEdits": 195381,
+    "joinedFragments": 181781,
+    "softLineBreaks": 13600
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

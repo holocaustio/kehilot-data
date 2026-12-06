@@ -1,0 +1,114 @@
+{
+  "id": "mention_7cf27321cb6da8d9fff10f2e",
+  "type": "Person",
+  "title": "Roosevelt",
+  "summary": "The president whose death was announced on the radio.",
+  "originalName": "רוזבלט",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 422,
+  "printedPage": "12",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "president",
+  "uncertaintyNote": "The OCR-rendered surname is given as רוזבלט.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_334bdaad325789fae29d680d",
+      "pageId": "page_nybc313946_0422",
+      "scanIndex": 422,
+      "leafNumber": 421,
+      "printedPage": "12",
+      "passageCharStart": 340,
+      "passageCharEnd": 363,
+      "normalizedPassageCharStart": 340,
+      "normalizedPassageCharEnd": 363,
+      "pageCharStart": 2141,
+      "pageCharEnd": 2164,
+      "quote": "על מותו של הנשיא רוזבלט",
+      "normalizedQuote": "על מותו של הנשיא רוזבלט",
+      "modelQuote": "על מותו של הנשיא רוזבלט",
+      "bbox": {
+        "left": 2026,
+        "top": 3942,
+        "right": 2922,
+        "bottom": 4016
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n421/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "eddaaaa7fa3f14762381fd0998ccfc423f23acd5cdd6f4462efa4447bd5d10a9",
+      "normalizedPassageChecksum": "9e54c65f58a5736d6e1dc035a1b424e033b734f6897d302e57ff9a800c99df18",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_806f345f6427fae5702d9428",
+      "type": "Death",
+      "title": "Death of President Roosevelt",
+      "summary": "Radio announced the president's death.",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The passage reports the announcement but gives no date of death.",
+      "evidence": {
+        "passageId": "passage_334bdaad325789fae29d680d",
+        "pageId": "page_nybc313946_0422",
+        "scanIndex": 422,
+        "leafNumber": 421,
+        "printedPage": "12",
+        "passageCharStart": 319,
+        "passageCharEnd": 363,
+        "normalizedPassageCharStart": 319,
+        "normalizedPassageCharEnd": 363,
+        "pageCharStart": 2120,
+        "pageCharEnd": 2164,
+        "quote": "שידר הרדיו את הידיעה על מותו של הנשיא רוזבלט",
+        "normalizedQuote": "שידר הרדיו את הידיעה על מותו של הנשיא רוזבלט",
+        "modelQuote": "שידר הרדיו את הידיעה על מותו של הנשיא רוזבלט",
+        "bbox": {
+          "left": 2026,
+          "top": 3942,
+          "right": 3733,
+          "bottom": 4016
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n421/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "eddaaaa7fa3f14762381fd0998ccfc423f23acd5cdd6f4462efa4447bd5d10a9",
+        "normalizedPassageChecksum": "9e54c65f58a5736d6e1dc035a1b424e033b734f6897d302e57ff9a800c99df18",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_806f345f6427fae5702d9428",
+      "type": "Event",
+      "title": "Death of President Roosevelt",
+      "relation": "Participated In",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_c75271c734bc1a36463abd14",
+      "type": "Institution",
+      "title": "Hospital",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_383d18bcd330e8884680415f",
+      "type": "Person",
+      "title": "American tank crewman",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_79a0bd26c1d9e4f3f66fde40",
+      "type": "Community",
+      "title": "German women and youth",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

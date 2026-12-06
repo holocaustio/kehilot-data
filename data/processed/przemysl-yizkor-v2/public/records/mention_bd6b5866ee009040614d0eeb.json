@@ -1,0 +1,107 @@
+{
+  "id": "mention_bd6b5866ee009040614d0eeb",
+  "type": "Event",
+  "title": "Aktion",
+  "summary": "A new Aktion began after the ghetto was surrounded.",
+  "originalName": "אקציה",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 408,
+  "printedPage": "98",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Aktion",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_157d07fa961963dd5cdea428",
+      "pageId": "page_nybc313946_0408",
+      "scanIndex": 408,
+      "leafNumber": 407,
+      "printedPage": "98",
+      "passageCharStart": 284,
+      "passageCharEnd": 297,
+      "normalizedPassageCharStart": 284,
+      "normalizedPassageCharEnd": 297,
+      "pageCharStart": 284,
+      "pageCharEnd": 297,
+      "quote": "התחילה האקציה",
+      "normalizedQuote": "התחילה האקציה",
+      "modelQuote": "התחילה האקציה",
+      "bbox": {
+        "left": 1890,
+        "top": 1252,
+        "right": 2408,
+        "bottom": 1329
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n407/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "5d9987330d909a5d32988f55b0d77b6e7ca2913eb48af6aeb0c167b16386c9ff",
+      "normalizedPassageChecksum": "d6984209ed2bcc212a7d1a26bd9fd196420b1507c88b12cc334e8378274823db",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_f308e70fc54e2fce6454a334",
+      "type": "Aktion Or Raid",
+      "title": "Ghetto Aktion of September 2, 1943",
+      "summary": "The ghetto was surrounded, and gunfire and initial casualties followed.",
+      "dateStart": "1943-09-02",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_157d07fa961963dd5cdea428",
+        "pageId": "page_nybc313946_0408",
+        "scanIndex": 408,
+        "leafNumber": 407,
+        "printedPage": "98",
+        "passageCharStart": 146,
+        "passageCharEnd": 170,
+        "normalizedPassageCharStart": 146,
+        "normalizedPassageCharEnd": 170,
+        "pageCharStart": 146,
+        "pageCharEnd": 170,
+        "quote": "גם ב-2.9.1943\nלפנות בוקר",
+        "normalizedQuote": "גם ב-2.9.1943\nלפנות בוקר",
+        "modelQuote": "גם ב-2.9.1943 לפנות בוקר",
+        "bbox": {
+          "left": 1007,
+          "top": 1056,
+          "right": 3917,
+          "bottom": 1225
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n407/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "5d9987330d909a5d32988f55b0d77b6e7ca2913eb48af6aeb0c167b16386c9ff",
+        "normalizedPassageChecksum": "d6984209ed2bcc212a7d1a26bd9fd196420b1507c88b12cc334e8378274823db",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_f308e70fc54e2fce6454a334",
+      "type": "Event",
+      "title": "Ghetto Aktion of September 2, 1943",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_539d073768cde6b737158f85",
+      "type": "Place",
+      "title": "Eastern ghettos",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_3aad2268d02ef3078d6670e7",
+      "type": "Place",
+      "title": "Labor camp",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

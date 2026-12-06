@@ -1,0 +1,111 @@
+{
+  "id": "mention_6e9c9e7f1ded8f25839818f8",
+  "type": "Institution",
+  "title": "Prison",
+  "summary": "Landmark near the execution site.",
+  "originalName": "בית הכלא",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 409,
+  "printedPage": "99",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Prison",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_07cf11675d3a204450a0965a",
+      "pageId": "page_nybc313946_0409",
+      "scanIndex": 409,
+      "leafNumber": 408,
+      "printedPage": "99",
+      "passageCharStart": 272,
+      "passageCharEnd": 286,
+      "normalizedPassageCharStart": 272,
+      "normalizedPassageCharEnd": 286,
+      "pageCharStart": 272,
+      "pageCharEnd": 286,
+      "quote": "על יד בית הכלא",
+      "normalizedQuote": "על יד בית הכלא",
+      "modelQuote": "על יד בית הכלא",
+      "bbox": {
+        "left": 1898,
+        "top": 1301,
+        "right": 2441,
+        "bottom": 1373
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n408/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "e4984a4810ad182cd8f4718a78733002adce1255bc43a0bcca07b350c5bbfba1",
+      "normalizedPassageChecksum": "aa2110b2ae8dc4e619f78d8aebc89229e47cd61408bf1f94d44cb989381e77a2",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_14fc6bc68f841acddca48914",
+      "type": "Murder",
+      "title": "Mass execution of assembled ghetto residents",
+      "summary": "Gestapo members shot assembled people; Antman wished to be first in line.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_07cf11675d3a204450a0965a",
+        "pageId": "page_nybc313946_0409",
+        "scanIndex": 409,
+        "leafNumber": 408,
+        "printedPage": "99",
+        "passageCharStart": 539,
+        "passageCharEnd": 559,
+        "normalizedPassageCharStart": 539,
+        "normalizedPassageCharEnd": 559,
+        "pageCharStart": 539,
+        "pageCharEnd": 559,
+        "quote": "שש שעות נמשכו היריות",
+        "normalizedQuote": "שש שעות נמשכו היריות",
+        "modelQuote": "שש שעות נמשכו היריות",
+        "bbox": {
+          "left": 2918,
+          "top": 1775,
+          "right": 3681,
+          "bottom": 1836
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n408/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "e4984a4810ad182cd8f4718a78733002adce1255bc43a0bcca07b350c5bbfba1",
+        "normalizedPassageChecksum": "aa2110b2ae8dc4e619f78d8aebc89229e47cd61408bf1f94d44cb989381e77a2",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_14fc6bc68f841acddca48914",
+      "type": "Event",
+      "title": "Mass execution of assembled ghetto residents",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_3ea8cf762f48b568ae9195e8",
+      "type": "Person",
+      "title": "Antman",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_7e9b43b3ae36001c0bbe50bc",
+      "type": "Place",
+      "title": "Pikulice",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_33a2eb557296ddb4be677e76",
+      "type": "Place",
+      "title": "Last ghetto",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

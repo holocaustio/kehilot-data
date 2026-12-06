@@ -1,0 +1,63 @@
+{
+  "id": "event_candidate_b4f200645ab21b27b63db761",
+  "type": "Event",
+  "title": "Killing of Mrs. Eisler",
+  "summary": "Mrs. Eisler was killed by a Gestapo man while attempting to sell something near the fence.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 419,
+  "printedPage": "9",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Murder",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_2ef8323cc01d036820ca18df",
+      "pageId": "page_nybc313946_0419",
+      "scanIndex": 419,
+      "leafNumber": 418,
+      "printedPage": "9",
+      "passageCharStart": 438,
+      "passageCharEnd": 484,
+      "normalizedPassageCharStart": 438,
+      "normalizedPassageCharEnd": 484,
+      "pageCharStart": 438,
+      "pageCharEnd": 484,
+      "quote": "גב' אייסלר שגרנו אצלה, שנהרגה\nעל-ידי איש גסטפו",
+      "normalizedQuote": "גב' אייסלר שגרנו אצלה, שנהרגה\nעל-ידי איש גסטפו",
+      "modelQuote": "גב' אייסלר שגרנו אצלה, שנהרגה על-ידי איש גסטפו",
+      "bbox": {
+        "left": 1027,
+        "top": 1625,
+        "right": 3934,
+        "bottom": 1804
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n418/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "f4da78e66ebf2e4b8d3234d70cbeca71e686735f26395cb0bfe35ef075e55a95",
+      "normalizedPassageChecksum": "a390300282e8a82669dabe442340a845f7dbac2e143ceff8199e12b2d6cc6101",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_04a438f24ee25aa7045463e2",
+      "type": "Person",
+      "title": "Mrs. Eisler",
+      "relation": "Participant",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_277c6ed263ba2308138f3fd5",
+      "type": "Organization",
+      "title": "Gestapo",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

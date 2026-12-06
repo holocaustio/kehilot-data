@@ -1,0 +1,2038 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-06T17:11:32.192Z",
+  "community": {
+    "id": "community_przemysl",
+    "displayName": "przemysl",
+    "canonicalName": "przemysl",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313946",
+    "title": "Sefer Pshemishel"
+  },
+  "source": {
+    "selectedVersion": "przemysl-yizkor-v2",
+    "graphPath": "data/processed/przemysl-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "3ac8669c4842bb5409fbab3944e8721f5fc929b97fb071048260a361f7dd950a",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Przemyśl Through Sefer Pshemishel",
+    "summary": "Sefer Pshemishel presents Przemyśl as a Jewish community with deep roots, religious institutions, schools, trades, cultural life, and active political organizations. Its accounts trace the community through war, displacement, Nazi occupation, ghettoization, murder, forced labor, flight, hiding, and the destruction of Jewish Przemyśl. The book also follows survivors, emigrants, and descendants as they rebuilt lives and preserved memory. Exploring these paths will help readers understand both the structures of communal life and the individual choices recorded within catastrophe."
+  },
+  "paths": [
+    {
+      "id": "community-before-destruction",
+      "theme": "COMMUNITY_LIFE",
+      "title": "What made Jewish Przemyśl a community?",
+      "description": "This path introduces the institutions, neighborhoods, occupations, families, and communal networks that shaped Jewish life before the Holocaust. By the end, readers will see Przemyśl as a varied and organized society rather than only as a place of destruction.",
+      "question": "How was Jewish life organized in Przemyśl?",
+      "steps": [
+        {
+          "title": "Long roots and communal authority",
+          "summary": "The memorial book places Przemyśl within a long history of Jewish settlement, including a first synagogue by the fifteenth century and the construction of a stone synagogue in 1594. It also describes the Przemyśl district as one of the twelve districts represented by the Council of Four Lands, showing that local Jewish life was connected to wider structures of Jewish autonomy.",
+          "recordIds": [
+            "mention_2fbb96687a838560c7eb2690",
+            "event_candidate_071071e71916cc0d4a4fe7b6",
+            "mention_fab3515d7738566be8aaa7a0",
+            "mention_f7c6e6796198e0d7b1b5a65f"
+          ],
+          "records": [
+            {
+              "recordId": "mention_2fbb96687a838560c7eb2690",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "First synagogue of Przemyśl",
+              "summary": "The passage says the city’s first synagogue existed by the fifteenth century.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 44,
+              "printedPage": "24",
+              "passageId": "passage_05a7b7456ed6b4c1cecc16db",
+              "quote": "בית הכנסת הראשון של העיר"
+            },
+            {
+              "recordId": "event_candidate_071071e71916cc0d4a4fe7b6",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Construction of the stone synagogue",
+              "summary": "A stone synagogue was built in Przemyśl in 1594.",
+              "dateStart": "1594",
+              "dateEnd": "1594",
+              "scanIndex": 42,
+              "printedPage": "22",
+              "passageId": "passage_385dd5dec7d3d5a6e9da371d",
+              "quote": "בשנת 1594, 29 שנים אחרי הלוסטרציה האחרונה, ניבנה בית הכנסת מאבן"
+            },
+            {
+              "recordId": "mention_fab3515d7738566be8aaa7a0",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Przemyśl district",
+              "summary": "One of the twelve districts of the Council of Four Lands.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 89,
+              "printedPage": "9",
+              "passageId": "passage_576cb865eca8d9926d11f259",
+              "quote": "הגליל פשמישל, אחד מבין 12 הגלילים של ועד ארבע הארצות"
+            },
+            {
+              "recordId": "mention_f7c6e6796198e0d7b1b5a65f",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Council of the Four Lands",
+              "summary": "A Jewish autonomy body described as representing regional districts.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 440,
+              "printedPage": "219",
+              "passageId": "passage_c07a478bb53dd58749ab0870",
+              "quote": "דער ועד ארבע ארצות"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Synagogues, study, and religious leadership",
+          "summary": "Religious life included the Great Synagogue, study houses, a yeshiva, rabbinical courts, and associations such as Dorshei Torah ve-Da'at, which promoted Jewish learning through lectures. The book also records rabbis, scholars, and study-house members whose authority and activity linked worship, education, and communal leadership.",
+          "recordIds": [
+            "mention_0a3f2ce0b3e66027bf12b927",
+            "mention_51382981177008c2cd577367",
+            "mention_2437c3d8d796bdb39495a4b8",
+            "mention_4ad950d35b9ea6a2687d137a"
+          ],
+          "records": [
+            {
+              "recordId": "mention_0a3f2ce0b3e66027bf12b927",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "Synagogue whose construction year is given as 1594.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 144,
+              "printedPage": "64",
+              "passageId": "passage_d34bd021a0018352afe62633",
+              "quote": "שנות בנית בית הכנסת הגדול"
+            },
+            {
+              "recordId": "mention_51382981177008c2cd577367",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Study House",
+              "summary": "Its members were associated with Spodki Bank.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 107,
+              "printedPage": "27",
+              "passageId": "passage_5803438d15b7dd8e8faccb38",
+              "quote": "אנשי בית המדרש הגדול"
+            },
+            {
+              "recordId": "mention_2437c3d8d796bdb39495a4b8",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Przemyśl",
+              "summary": "City where Shmuel Zeinvil reportedly led a yeshiva.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 83,
+              "printedPage": "3",
+              "passageId": "passage_427e257ffa52f4d0b54aa451",
+              "quote": "ישיבה בעיר זו"
+            },
+            {
+              "recordId": "mention_4ad950d35b9ea6a2687d137a",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Dorshei Torah ve-Da'at",
+              "summary": "Association founded by Jacob Ehrlich to promote Jewish studies through lectures.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 188,
+              "printedPage": "108",
+              "passageId": "passage_c956a0d5f301121d7c962972",
+              "quote": "הוא יסד את האגודה הידועה ,דורשי תורה ודעת"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Schools and public education",
+          "summary": "Jewish education extended from elementary classes to government gymnasiums and special courses for Jewish students. A school building on Tarnawski Street began construction in 1928 and expanded in 1934, while the 1919 Volksrat courses served Jewish pupils from two gymnasiums.",
+          "recordIds": [
+            "event_candidate_b0b66a286ae53fda5336f87e",
+            "mention_49cf73301be34a93a34f1431",
+            "event_candidate_5ef439f377c627a453ed4d73",
+            "mention_4d2049e6ccaba47d6f58c971"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_b0b66a286ae53fda5336f87e",
+              "kind": "event",
+              "type": "SCHOOL_ATTENDANCE",
+              "title": "First elementary classes opened",
+              "summary": "The first two classes of the elementary school opened in 1920.",
+              "dateStart": "1920",
+              "dateEnd": "",
+              "scanIndex": 234,
+              "printedPage": "154",
+              "passageId": "passage_be0b71750246732f02ffd8d2",
+              "quote": "נפתחו ב-1920 שתי הכיתות הראשונות של בית הספר העממי"
+            },
+            {
+              "recordId": "mention_49cf73301be34a93a34f1431",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "School building on Tarnawski Street",
+              "summary": "School building whose first floor was established in 1928 and another floor in 1934.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 235,
+              "printedPage": "155",
+              "passageId": "passage_abf0cc4d7b2d4ed6de4624cf",
+              "quote": "בשנת 1928 הוקמה הקומה הראשונה של בנין בית הספר"
+            },
+            {
+              "recordId": "event_candidate_5ef439f377c627a453ed4d73",
+              "kind": "event",
+              "type": "SCHOOL_ATTENDANCE",
+              "title": "Opening of Volksrat Courses",
+              "summary": "The Volksrat opened courses for Jewish students from two gymnasiums on March 28, 1919.",
+              "dateStart": "1919-03-28",
+              "dateEnd": "",
+              "scanIndex": 209,
+              "printedPage": "129",
+              "passageId": "passage_c34c2becd107c77e7a2398bc",
+              "quote": "פתח ביום 28.3.1919, קורסים לתלמידים היהודיים"
+            },
+            {
+              "recordId": "mention_4d2049e6ccaba47d6f58c971",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Volksrat Courses for Jewish Students",
+              "summary": "Courses opened for Jewish students from two gymnasiums in March 1919.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 209,
+              "printedPage": "129",
+              "passageId": "passage_c34c2becd107c77e7a2398bc",
+              "quote": "קורסים לתלמידים היהודיים של שתי הגמנסיות"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Work, families, and mutual support",
+          "summary": "The records show families engaged in banking, printing, leatherwork, timber supply, and other trades, alongside professional work in law, medicine, and municipal institutions. Communal assistance reached occupational groups such as the tailors’ guild, while families and businesses formed visible parts of the city’s economic and social fabric.",
+          "recordIds": [
+            "mention_1fd4597617972a95712949ea",
+            "mention_ce1be64e601cd2fff31c1ef8",
+            "mention_32491dc601ee13518dbbf52c",
+            "mention_1d28b0d6f1868bdb407d9492"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1fd4597617972a95712949ea",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Billig-founded Bank",
+              "summary": "A bank founded by Billig and his brother from Berlin.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 107,
+              "printedPage": "27",
+              "passageId": "passage_5803438d15b7dd8e8faccb38",
+              "quote": "הבנק מיסודו של ביליג"
+            },
+            {
+              "recordId": "mention_ce1be64e601cd2fff31c1ef8",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Ashkenazi and Mintz banking institution",
+              "summary": "A Jewish banking institution operating in Przemyśl.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 107,
+              "printedPage": "27",
+              "passageId": "passage_5803438d15b7dd8e8faccb38",
+              "quote": "המוסד הבנקאי של אשכנזי ומינץ"
+            },
+            {
+              "recordId": "mention_32491dc601ee13518dbbf52c",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Leather shop",
+              "summary": "Salik is identified as the owner of a leather shop.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 416,
+              "printedPage": "106",
+              "passageId": "passage_1a88fb1276656bff0b560e9c",
+              "quote": "בעל חנות עורות"
+            },
+            {
+              "recordId": "mention_1d28b0d6f1868bdb407d9492",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Kerner family",
+              "summary": "Supplied cedar and beech timber to the army and Viennese factories.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 106,
+              "printedPage": "26",
+              "passageId": "passage_886ea918d39727c5e1ed5070",
+              "quote": "משפחת קרנר עסקה בהספקת עץ תדהר לצבא"
+            }
+          ],
+          "position": 4
+        },
+        {
+          "title": "Culture, sport, and politics",
+          "summary": "Jewish residents built cultural and civic organizations ranging from a public library and workers’ choir to sports clubs, Zionist groups, and socialist organizations. Jewish representatives also served on the city council and in community administration, demonstrating participation in both Jewish communal politics and municipal public life.",
+          "recordIds": [
+            "mention_93e8351cca08356d66767e04",
+            "mention_2c72e990a3dbbb18da7bec52",
+            "mention_bf9fe1e37f01c63fe269a1a1",
+            "mention_61be6369b9683f2f8b1da028"
+          ],
+          "records": [
+            {
+              "recordId": "mention_93e8351cca08356d66767e04",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Yehoshua Loibstein",
+              "summary": "Named as a founder and librarian of the public library.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 466,
+              "printedPage": "5",
+              "passageId": "passage_509450f55abedca0cf4d4181",
+              "quote": "יהושע לויבשטיין"
+            },
+            {
+              "recordId": "mention_2c72e990a3dbbb18da7bec52",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Workers' Choir",
+              "summary": "A choir founded by Dr. Joseph Akser.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 136,
+              "printedPage": "56",
+              "passageId": "passage_2abc6a02f771d6cb36e4a98f",
+              "quote": "מקהלת הפועלים"
+            },
+            {
+              "recordId": "mention_bf9fe1e37f01c63fe269a1a1",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hashachar Sports Club",
+              "summary": "A Jewish sports club organized by Zionist gymnasium students before World War I.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 263,
+              "printedPage": "183",
+              "passageId": "passage_df0c95d32671def1dccfa686",
+              "quote": "המועדון הספורטיבי \"השחר\""
+            },
+            {
+              "recordId": "mention_61be6369b9683f2f8b1da028",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "City Council",
+              "summary": "Municipal council on which Shutzman served for the Zionist bloc.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 360,
+              "printedPage": "50",
+              "passageId": "passage_80c1fafe8b3a5dd5b604c69a",
+              "quote": "חבר מועצת העיריה מטעם הגוש הציוני"
+            }
+          ],
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "war-change-rebuilding",
+      "theme": "POLITICS",
+      "title": "How did war and political change reshape Przemyśl?",
+      "description": "This path follows the shocks of World War I, displacement, political upheaval, and postwar reconstruction. It shows how communal institutions were damaged yet rebuilt, and how Jewish political life developed in the years before 1939.",
+      "question": "What changed between the old community and the interwar city?",
+      "steps": [
+        {
+          "title": "World War I reaches the city",
+          "summary": "The book records the bombardment of Przemyśl on October 6, 1914, when Abraham Rabhan’s house was damaged. After the city surrendered to Russian forces in March 1915, a Jewish family account describes travel by train to Sambor and an order requiring Przemyśl Jews to leave.",
+          "recordIds": [
+            "event_candidate_649697efaea5a03b353d31ab",
+            "event_candidate_e4943c224c685b2a2818bbce",
+            "event_candidate_0b404aba913806264730ebc8",
+            "event_candidate_25ca93b3737a18845ab01fe1"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_649697efaea5a03b353d31ab",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Bombardment of Przemyśl",
+              "summary": "The city was shelled on October 6, 1914; Abraham Rabhan's house was damaged.",
+              "dateStart": "1914-10-06",
+              "dateEnd": "1914-10-06",
+              "scanIndex": 192,
+              "printedPage": "112",
+              "passageId": "passage_1841643a9a0750e7885bcb8c",
+              "quote": "רק פעם אחת (6.10.14) הופגזה העיר. ביום זה ניזוק ביתו של מר אברהם רבהן"
+            },
+            {
+              "recordId": "event_candidate_e4943c224c685b2a2818bbce",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "City surrender",
+              "summary": "The city's surrender to Russian forces was officially announced.",
+              "dateStart": "1915-03-22",
+              "dateEnd": "",
+              "scanIndex": 194,
+              "printedPage": "114",
+              "passageId": "passage_30bfa2ad514c88c883fbe284",
+              "quote": "המודיעה על כניעתה של העיר ללא תנאים"
+            },
+            {
+              "recordId": "event_candidate_0b404aba913806264730ebc8",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Narrator's family travels to Sambor",
+              "summary": "The narrator's family traveled by train to Sambor, arriving May 2, 1915.",
+              "dateStart": "1915-05-02",
+              "dateEnd": "1915-05-02",
+              "scanIndex": 195,
+              "printedPage": "115",
+              "passageId": "passage_b65bb1df56860a44eee11042",
+              "quote": "משפחתי נסעה ברכבת לעיר סמבור"
+            },
+            {
+              "recordId": "event_candidate_25ca93b3737a18845ab01fe1",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Order for Przemyśl Jews to leave",
+              "summary": "An order required all Jews of Przemyśl to leave promptly or be forcibly evacuated.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 194,
+              "printedPage": "114",
+              "passageId": "passage_ed3ec2a7b8e9bd7529408a89",
+              "quote": "על כל יהודי פשמישל לעזוב את העיר בהקדם האפשרי"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Displacement and wartime hardship",
+          "summary": "The memorial book describes a collective fine of three million crowns imposed on Przemyśl’s Jewish population in late 1918. It also records Jewish families and individuals moving between cities, showing how war and political change disrupted established homes and livelihoods.",
+          "recordIds": [
+            "event_candidate_e6b9d8493127de2edc73d4f9",
+            "event_candidate_dc37e489015c0fd698401293",
+            "event_candidate_77d6fb1efe77170e64ebdeaf"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_e6b9d8493127de2edc73d4f9",
+              "kind": "event",
+              "type": "COLLECTIVE_FINE",
+              "title": "Collective fine imposed on Jews in Przemyśl",
+              "summary": "The city military commandant imposed a collective fine of three million crowns on the Jewish population.",
+              "dateStart": "1918-11",
+              "dateEnd": "",
+              "scanIndex": 481,
+              "printedPage": "20",
+              "passageId": "passage_5eee631668854ef4bc07360a",
+              "quote": "א קאָלעקטיווע שטראַף פון 3 מיליאַן קראַן"
+            },
+            {
+              "recordId": "event_candidate_dc37e489015c0fd698401293",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Journey from Przemyśl toward Vienna",
+              "summary": "The narrator and companions left in late March 1920 and later reached Vienna.",
+              "dateStart": "1920-03",
+              "dateEnd": "",
+              "scanIndex": 325,
+              "printedPage": "245",
+              "passageId": "passage_b7155d6b720b7cf9e395674c",
+              "quote": "עזבנו את העיר בסוף חודש מרס 1920"
+            },
+            {
+              "recordId": "event_candidate_77d6fb1efe77170e64ebdeaf",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Leib Landau and family move to Lviv",
+              "summary": "Leib Landau moved with his family to Lviv to be near Gabriel, in the late 1920s.",
+              "dateStart": "1926",
+              "dateEnd": "1929",
+              "scanIndex": 337,
+              "printedPage": "257",
+              "passageId": "passage_7547c77e99522305a415346b",
+              "quote": "עבר לייב לנדאו עם משפחתו ללבוב (בסוף שנות העשרים)"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Rebuilding health and education",
+          "summary": "After wartime use by military forces and the Red Cross, the Jewish Hospital returned to the community, was renovated, and reopened on January 13, 1924. The community also reopened educational possibilities through the 1919 courses and the elementary school classes begun in 1920.",
+          "recordIds": [
+            "mention_fd1548890d1c61d84f82ce27",
+            "mention_6633c7814eeefc80df3c92ab",
+            "mention_79374ced44652895bb2b5955",
+            "event_candidate_5ef439f377c627a453ed4d73"
+          ],
+          "records": [
+            {
+              "recordId": "mention_fd1548890d1c61d84f82ce27",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Austrian Red Cross",
+              "summary": "Took charge of the hospital and its equipment at the outbreak of war.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 254,
+              "printedPage": "174",
+              "passageId": "passage_db981d5912be5e34dca8b468",
+              "quote": "לרשותו של הצלב האדום האוסטרי"
+            },
+            {
+              "recordId": "mention_6633c7814eeefc80df3c92ab",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "The Community",
+              "summary": "Community that later received the ruined hospital.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 254,
+              "printedPage": "174",
+              "passageId": "passage_db981d5912be5e34dca8b468",
+              "quote": "עד אשר קיבלה הקהילה לידה את המוסד ההרוס לגמרי"
+            },
+            {
+              "recordId": "mention_79374ced44652895bb2b5955",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Jewish Hospital",
+              "summary": "Hospital returned to the community, renovated, and reopened on January 13, 1924.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 255,
+              "printedPage": "175",
+              "passageId": "passage_78e223d8f97a602227abf79d",
+              "quote": "בית החולים היהודי"
+            },
+            {
+              "recordId": "event_candidate_5ef439f377c627a453ed4d73",
+              "kind": "event",
+              "type": "SCHOOL_ATTENDANCE",
+              "title": "Opening of Volksrat Courses",
+              "summary": "The Volksrat opened courses for Jewish students from two gymnasiums on March 28, 1919.",
+              "dateStart": "1919-03-28",
+              "dateEnd": "",
+              "scanIndex": 209,
+              "printedPage": "129",
+              "passageId": "passage_c34c2becd107c77e7a2398bc",
+              "quote": "פתח ביום 28.3.1919, קורסים לתלמידים היהודיים"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Competing political visions",
+          "summary": "Interwar Przemyśl contained Zionist, socialist, Bundist, and religious political currents, sometimes cooperating in elections and sometimes debating sharply. The records name Jewish representatives in municipal and communal institutions, making politics part of everyday public life rather than a marginal activity.",
+          "recordIds": [
+            "mention_4f789885e4a0a5d6a9c5a32d",
+            "mention_216907449bb43c86100a04cf",
+            "mention_5454157bceaee737b399abb2",
+            "mention_e1cf00e6cb54c22629748fa4"
+          ],
+          "records": [
+            {
+              "recordId": "mention_4f789885e4a0a5d6a9c5a32d",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "United Jewish National Bloc",
+              "summary": "Jewish electoral bloc that entered an electoral agreement and succeeded in the elections.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 220,
+              "printedPage": "140",
+              "passageId": "passage_3706e88a76a87343ed447fd4",
+              "quote": "הגוש היהודי הלאומי המאוחד"
+            },
+            {
+              "recordId": "mention_216907449bb43c86100a04cf",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Polish Socialist Party",
+              "summary": "Party allied with the Bund and Poale Zion Left.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 220,
+              "printedPage": "140",
+              "passageId": "passage_3706e88a76a87343ed447fd4",
+              "quote": "המפלגה הסוציאליסטית הפולנית (פ.פ.ס.)"
+            },
+            {
+              "recordId": "mention_5454157bceaee737b399abb2",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "General Zionists",
+              "summary": "Local branch whose chairmanship Shutzman held repeatedly.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 360,
+              "printedPage": "50",
+              "passageId": "passage_80c1fafe8b3a5dd5b604c69a",
+              "quote": "יושב ראש של הסניף המקומי של הציונים הכלליים"
+            },
+            {
+              "recordId": "mention_e1cf00e6cb54c22629748fa4",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Jewish Representation in the Municipality",
+              "summary": "Jewish representatives in the municipality had influence over matters within its authority.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 104,
+              "printedPage": "24",
+              "passageId": "passage_23433b82652b79cf9f9e0fee",
+              "quote": "לנציגות היהודית בעיריה"
+            }
+          ],
+          "position": 4
+        },
+        {
+          "title": "Culture in the interwar years",
+          "summary": "The Warsaw Jewish Art Theater gave guest performances in Przemyśl in summer 1924, while the Herzl Association resumed activity in 1925 after an interruption. These accounts point to cultural and Zionist renewal after the disruption of war.",
+          "recordIds": [
+            "event_candidate_3a71714879b2aee42ed16699",
+            "event_candidate_1925-04",
+            "event_candidate_77d6fb1efe77170e64ebdeaf"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_3a71714879b2aee42ed16699",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Warsaw Jewish Art Theater guest performances in Przemysl",
+              "summary": "The Warsaw Jewish Art Theater gave guest performances in Przemysl in summer 1924.",
+              "dateStart": "1924",
+              "dateEnd": "1924",
+              "scanIndex": 477,
+              "printedPage": "16",
+              "passageId": "passage_c3c779a95bd5e2292af0588f",
+              "quote": "זומער 1924, איז דאָס ווארשעווער יידישע קונסט-טעאטער (ויקט) געווען מיט גאסטשפילן אין פשעמישל"
+            },
+            {
+              "recordId": "event_candidate_77d6fb1efe77170e64ebdeaf",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Leib Landau and family move to Lviv",
+              "summary": "Leib Landau moved with his family to Lviv to be near Gabriel, in the late 1920s.",
+              "dateStart": "1926",
+              "dateEnd": "1929",
+              "scanIndex": 337,
+              "printedPage": "257",
+              "passageId": "passage_7547c77e99522305a415346b",
+              "quote": "עבר לייב לנדאו עם משפחתו ללבוב (בסוף שנות העשרים)"
+            }
+          ],
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "destruction",
+      "theme": "DEPORTATION_MURDER",
+      "title": "How did persecution become destruction?",
+      "description": "This path traces the progression from forced movement and ghetto administration to selections, deportations, shootings, and murder. It emphasizes the sequence recorded in survivor testimony and the institutions involved in carrying out or managing persecution.",
+      "question": "How did Nazi persecution dismantle Jewish Przemyśl?",
+      "steps": [
+        {
+          "title": "Flight and the beginning of occupation",
+          "summary": "In September 1939, Jewish men fled from Przemyśl toward Lviv or Khyrov, and another account describes a narrator leaving on foot with his wife and fourteen-year-old son. The family reached Mościska after walking east, illustrating the urgency and uncertainty of the first wartime flight.",
+          "recordIds": [
+            "event_candidate_42ab43c55b3b739a5fedbe1e",
+            "event_candidate_eaf674d59d8703b221577a35",
+            "event_candidate_ed81c82d1ea5738db5f201b7"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_42ab43c55b3b739a5fedbe1e",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Flight from Przemyśl",
+              "summary": "Jewish men fled toward Lviv or Khyrov on September 8, 1939.",
+              "dateStart": "1939-09-08",
+              "dateEnd": "",
+              "scanIndex": 392,
+              "printedPage": "82",
+              "passageId": "passage_5307d217682ed2d210183f6f",
+              "quote": "ב-8 בספטמבר, באישון ליל התחילה הבריחה"
+            },
+            {
+              "recordId": "event_candidate_eaf674d59d8703b221577a35",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Flight east from Przemyśl",
+              "summary": "The narrator left Przemyśl on foot with his wife and fourteen-year-old son.",
+              "dateStart": "1939-09",
+              "dateEnd": "",
+              "scanIndex": 414,
+              "printedPage": "104",
+              "passageId": "passage_5cf082bfe309849d26340316",
+              "quote": "החלטתי גם אני ללכת ברגל ונילוו אלי אשתי ובני קרול בן הארבע-עשרה"
+            },
+            {
+              "recordId": "event_candidate_ed81c82d1ea5738db5f201b7",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Arrival at Mościska",
+              "summary": "The narrator, his wife, and his tired son arrived at Mościska in the morning after walking east.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 414,
+              "printedPage": "104",
+              "passageId": "passage_d916fd9bc5009d4968d699ce",
+              "quote": "בהשכמת הבוקר הגענו אמנם למושצ'יסקה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Ghetto confinement and administration",
+          "summary": "The book records a ghetto population of 22,000 Jews and later describes a reduced ghetto enclosed by newly built barbed-wire fences. A Judenrat operated shops, secured supplies, established a kitchen, and maintained a health department, but these administrative structures existed under coercive persecution.",
+          "recordIds": [
+            "mention_df2236f3d152de358428e14b",
+            "mention_e7ecda671896e87f4f5a56c1",
+            "mention_95f56da959036d247f814662",
+            "mention_591a369d467656dda080c0ae"
+          ],
+          "records": [
+            {
+              "recordId": "mention_df2236f3d152de358428e14b",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jews in the ghetto",
+              "summary": "The passage states that 22,000 Jews were in the ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 532,
+              "printedPage": "71",
+              "passageId": "passage_fbb754b2947f9c156b5e0560",
+              "quote": "אין געטא זענעז געווען 22.000 יידן"
+            },
+            {
+              "recordId": "mention_e7ecda671896e87f4f5a56c1",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Reduced Ghetto",
+              "summary": "Its boundaries were marked by newly constructed barbed-wire fences.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 404,
+              "printedPage": "94",
+              "passageId": "passage_da6e8962270fe13c12f34d81",
+              "quote": "בגבולות הגטו המצומצם"
+            },
+            {
+              "recordId": "mention_95f56da959036d247f814662",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Judenrat",
+              "summary": "Jewish council that operated shops, obtained supplies, and established a kitchen in the ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 400,
+              "printedPage": "90",
+              "passageId": "passage_7c702d9ef10a9bf2bf744cc3",
+              "quote": "היודנרט הקים מטבח"
+            },
+            {
+              "recordId": "mention_591a369d467656dda080c0ae",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Judenrat",
+              "summary": "Its health department director requested that some people remain as disinfection workers.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 404,
+              "printedPage": "94",
+              "passageId": "passage_da6e8962270fe13c12f34d81",
+              "quote": "מנהל מחלקת הבריאות של היודנראט"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Selections, labor, and deportation",
+          "summary": "In 1942, a demand for one thousand young, able-bodied people for Janowska camp was accepted after deliberation and a public meeting; the account does not state that deportation occurred then. Other testimony records Jews assembled for a Nazi-ordered selection and deportees told they would travel to Biała Podlaska for work under German police administration.",
+          "recordIds": [
+            "event_candidate_8a0b72e01940f8250aaea90e",
+            "event_candidate_d44c69ff2c8b49d32a169e89",
+            "event_candidate_efc86e19ecff81fdf9a0c6c7"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_8a0b72e01940f8250aaea90e",
+              "kind": "event",
+              "type": "ACCEPTANCE_OF_DEMAND",
+              "title": "Demand for workers for Janowska camp accepted",
+              "summary": "After deliberation and a public meeting, the demand for one thousand young, able-bodied people for Janowska camp was accepted and a committee was selected. The passage does not say that deportation occurred.",
+              "dateStart": "1942-06",
+              "dateEnd": "1942-07",
+              "scanIndex": 530,
+              "printedPage": "69",
+              "passageId": "passage_d9d02395401ea0b58789ab3e",
+              "quote": "איז די פאָדערונג געוואָרן אָנגענומען"
+            },
+            {
+              "recordId": "event_candidate_d44c69ff2c8b49d32a169e89",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Jews gathered for selection",
+              "summary": "Jews gathered at the assembly square for a Nazi-ordered selection.",
+              "dateStart": "1942-08-28",
+              "dateEnd": "",
+              "scanIndex": 540,
+              "printedPage": "19",
+              "passageId": "passage_9862b34b7ffe2e81d69f45cb",
+              "quote": "ווען אלע יידן האָבן לויט א באפעל פון די נאציס זיך פאר- זאמלט אויפן אומשלאג-פלאץ צו א סעלעקציע"
+            },
+            {
+              "recordId": "event_candidate_efc86e19ecff81fdf9a0c6c7",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Deportees sent to Biała Podlaska",
+              "summary": "The assembled deportees were told they would travel to Biała Podlaska to work under German police administration.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 418,
+              "printedPage": "8",
+              "passageId": "passage_99ee27fbb4af8dc451a3cda1",
+              "quote": "הודיעום על נסיעתם לביאלה פודלסקה"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Aktionen and terror",
+          "summary": "The ghetto was surrounded by the Gestapo and Schupo on November 17, 1942, and further Aktionen followed in September and November 1943. Testimony describes people removed from the small ghetto and sent to Szebnie, as well as public terror including the hanging of Meir Krebs.",
+          "recordIds": [
+            "event_candidate_1ac29f58c118672f705ea0e6",
+            "event_candidate_f308e70fc54e2fce6454a334",
+            "event_candidate_fc63a6d01bc438c82e20874e",
+            "event_candidate_06ffe6efc9d5de6b42ae88fd"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_1ac29f58c118672f705ea0e6",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Ghetto surrounded",
+              "summary": "Gestapo and Schupo surrounded the ghetto on the evening of November 17, 1942.",
+              "dateStart": "1942-11-17",
+              "dateEnd": "",
+              "scanIndex": 536,
+              "printedPage": "75",
+              "passageId": "passage_83213e680d39d4c90b62fec1",
+              "quote": "דעם טאָג אין אָוונט, איז דאָס געטאָ ארומגערינגלט געוואָרן דורך געסטאפא און שופאָ"
+            },
+            {
+              "recordId": "event_candidate_f308e70fc54e2fce6454a334",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Ghetto Aktion of September 2, 1943",
+              "summary": "The ghetto was surrounded, and gunfire and initial casualties followed.",
+              "dateStart": "1943-09-02",
+              "dateEnd": "",
+              "scanIndex": 408,
+              "printedPage": "98",
+              "passageId": "passage_157d07fa961963dd5cdea428",
+              "quote": "גם ב-2.9.1943 לפנות בוקר"
+            },
+            {
+              "recordId": "event_candidate_fc63a6d01bc438c82e20874e",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "November Aktion in the small ghetto",
+              "summary": "Gestapo members removed one hundred people from the small ghetto and sent them to Szebnie.",
+              "dateStart": "1943-11-28",
+              "dateEnd": "",
+              "scanIndex": 411,
+              "printedPage": "101",
+              "passageId": "passage_f4c5a454a090c576bec865da",
+              "quote": "ביום 28 לחודש נובמבר נכנסו לגיטו הקטנטן אנשי הגסטאפו והוציאו ממנו מאה איש"
+            },
+            {
+              "recordId": "event_candidate_06ffe6efc9d5de6b42ae88fd",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Hanging of Meir Krebs",
+              "summary": "Meir Krebs was publicly hanged in the ghetto square by order of the Gestapo.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 407,
+              "printedPage": "97",
+              "passageId": "passage_54de89b3dde0609ad01cf8c6",
+              "quote": "קרבס נתלה הראשון"
+            }
+          ],
+          "position": 4
+        },
+        {
+          "title": "Mass murder and the destruction of community",
+          "summary": "The memorial book records shootings of approximately 450 people in a nearby forest and the killing of approximately 600 Jews at three locations. It also states that the Great Synagogue left no trace and describes Jewish Przemyśl’s destruction as the end of a communal era.",
+          "recordIds": [
+            "event_candidate_4252662ad54542d2820174d2",
+            "event_candidate_43d7cb9aeb0d8e4a944c6e12",
+            "mention_54d6ff8c30ba21e28550ba40",
+            "mention_fa64c8ba84eeb1dcdf9ce706"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_4252662ad54542d2820174d2",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Shooting of prisoners at nearby forest",
+              "summary": "Approximately 450 people were taken to a nearby forest and shot; Dr. Oberhard, Mayster, and Dir Mark's wife were among the dead.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 420,
+              "printedPage": "10",
+              "passageId": "passage_4f25fbf39fb268762570fee3",
+              "quote": "כ-450 איש הוצאו מהשורות, הועמסו עֶל מכוניות, הועברו ליער בקרבת המקום ונורו."
+            },
+            {
+              "recordId": "event_candidate_43d7cb9aeb0d8e4a944c6e12",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Killing of Jews at three locations",
+              "summary": "Approximately 600 Jews, including many refugees from western Poland, were killed at three named places.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 523,
+              "printedPage": "62",
+              "passageId": "passage_428492d44a0de21eae8b848f",
+              "quote": "ביי א 600 יידן זענען דאמאַָלט דערהרגעט געוואָרן"
+            },
+            {
+              "recordId": "mention_54d6ff8c30ba21e28550ba40",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "The passage states that no trace remained of the synagogue.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 547,
+              "printedPage": "26",
+              "passageId": "passage_7dd4a1858153c24097e89818",
+              "quote": "דער גרויסער שול"
+            },
+            {
+              "recordId": "mention_fa64c8ba84eeb1dcdf9ce706",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish Przemyśl",
+              "summary": "Jewish community whose destruction marks the end of Ostern's tenure.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 236,
+              "printedPage": "156",
+              "passageId": "passage_80f905e53dce0dd192e6b56e",
+              "quote": "חורבנה של פשמישל היהודית"
+            }
+          ],
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "survival-resistance",
+      "theme": "HIDING_ESCAPE_RESISTANCE",
+      "title": "How did people try to survive?",
+      "description": "This path centers the decisions and acts of care recorded amid flight, forced labor, hiding, and murder. It shows survival not as a single outcome but as a series of constrained choices involving relatives, neighbors, workers, and communal officials.",
+      "question": "What forms did survival, solidarity, and resistance take?",
+      "steps": [
+        {
+          "title": "Flight with family",
+          "summary": "One narrator chose to leave Przemyśl on foot with his wife and fourteen-year-old son, reaching Mościska after walking east. The account makes family movement itself part of the history of survival, while also conveying the physical cost of escape.",
+          "recordIds": [
+            "event_candidate_eaf674d59d8703b221577a35",
+            "event_candidate_ed81c82d1ea5738db5f201b7"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_eaf674d59d8703b221577a35",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Flight east from Przemyśl",
+              "summary": "The narrator left Przemyśl on foot with his wife and fourteen-year-old son.",
+              "dateStart": "1939-09",
+              "dateEnd": "",
+              "scanIndex": 414,
+              "printedPage": "104",
+              "passageId": "passage_5cf082bfe309849d26340316",
+              "quote": "החלטתי גם אני ללכת ברגל ונילוו אלי אשתי ובני קרול בן הארבע-עשרה"
+            },
+            {
+              "recordId": "event_candidate_ed81c82d1ea5738db5f201b7",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Arrival at Mościska",
+              "summary": "The narrator, his wife, and his tired son arrived at Mościska in the morning after walking east.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 414,
+              "printedPage": "104",
+              "passageId": "passage_d916fd9bc5009d4968d699ce",
+              "quote": "בהשכמת הבוקר הגענו אמנם למושצ'יסקה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Protecting children and relatives",
+          "summary": "A younger sister returned from the ghetto gate because she would not leave two orphans in her husband’s care. Another account describes a nephew who escaped an earlier transport, returned to Przemyśl, and hid, showing how family responsibility shaped dangerous choices.",
+          "recordIds": [
+            "mention_87b8ce198f5b1e1efd25f8be",
+            "mention_589e2aedc3ee846d05e05e79",
+            "mention_1a5d053aa46afd928979336d"
+          ],
+          "records": [
+            {
+              "recordId": "mention_87b8ce198f5b1e1efd25f8be",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Narrator's younger sister",
+              "summary": "She returned from the ghetto gate, unwilling to leave two orphans in her husband's care.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 550,
+              "printedPage": "29",
+              "passageId": "passage_7ef2cc765524bd9a0d42558a",
+              "quote": "מיין יונגערע שוועסטער"
+            },
+            {
+              "recordId": "mention_589e2aedc3ee846d05e05e79",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Two orphans",
+              "summary": "The younger sister refused to leave the two orphans behind.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 550,
+              "printedPage": "29",
+              "passageId": "passage_7ef2cc765524bd9a0d42558a",
+              "quote": "די צוויי יתומים"
+            },
+            {
+              "recordId": "mention_1a5d053aa46afd928979336d",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Narrator’s nephew",
+              "summary": "Jumped from an earlier transport, returned to Przemysl, and hid.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 419,
+              "printedPage": "9",
+              "passageId": "passage_f00f35b8bca911db1074254a",
+              "quote": "ובן אחי, שחזר לפשמישל ושם הסתתר"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Hiding and escape assistance",
+          "summary": "The records describe a Polish woman expected to help the narrator’s younger sister escape, and a Jewish woman concealed in a kitchen where the narrator had settled. These accounts document attempts to create protection through personal relationships despite the risks of discovery.",
+          "recordIds": [
+            "mention_e7e1d1075fdc5f8b599a714b",
+            "mention_9b50bafae2e3713911deb09e",
+            "event_candidate_fffa9da24f7442e5bc14db54"
+          ],
+          "records": [
+            {
+              "recordId": "mention_e7e1d1075fdc5f8b599a714b",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Unnamed Polish woman",
+              "summary": "A Polish acquaintance of the narrator's father's apprentice was to help the younger sister escape.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 418,
+              "printedPage": "8",
+              "passageId": "passage_48e196dca4305d383dc05405",
+              "quote": "פולניה אחת ידידה של שוליה"
+            },
+            {
+              "recordId": "mention_9b50bafae2e3713911deb09e",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Mrs. Eisler",
+              "summary": "She lived in the kitchen where the narrator settled.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 550,
+              "printedPage": "29",
+              "passageId": "passage_b5c97d3ae28dacf9ff6cb61e",
+              "quote": "פרוי אייזלער"
+            },
+            {
+              "recordId": "event_candidate_fffa9da24f7442e5bc14db54",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Shooting of Mrs. Eisler",
+              "summary": "Mrs. Eisler was shot by a Gestapo member while living with the narrator in the kitchen.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 551,
+              "printedPage": null,
+              "passageId": "passage_28d31c5b0ae9f18eb3a1bd76",
+              "quote": "דערשאָסן געוואַרן דורך איינעם פון דער געסטאפאָ"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Forced labor and constrained agency",
+          "summary": "In a forced labor camp, Schwamberger organized work departments and workshops, while other prisoners were assigned to burn bodies. The testimony shows how Nazi persecution forced Jewish people into labor that served the camp system, even as individuals continued to organize work and endure under coercion.",
+          "recordIds": [
+            "event_candidate_3752b26b9a70b9d4e02716b4",
+            "event_candidate_7ab14c0c836e2df63fbfd4bb"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_3752b26b9a70b9d4e02716b4",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Work organization in the forced labor camp",
+              "summary": "Schwamberger established work departments and workshops in the forced labor camp.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 538,
+              "printedPage": "77",
+              "passageId": "passage_ed8e6668f02c59bda82b9624",
+              "quote": "האָט אַנגעהויבן איינשטעלן די ארבעט אין צוואנגס-לאגער"
+            },
+            {
+              "recordId": "event_candidate_7ab14c0c836e2df63fbfd4bb",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Assignment to burn victims' bodies",
+              "summary": "Grauren, Welfling, Professor Zilber, and Mr. Rozencweig were assigned to burn bodies.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 543,
+              "printedPage": "22",
+              "passageId": "passage_b688ec087b31b7e971cc556a",
+              "quote": "שוואמבערגער האָט זיי דאָרט אוועקגעפירט צו דער ארבעט"
+            }
+          ],
+          "position": 4
+        },
+        {
+          "title": "Communal efforts under terror",
+          "summary": "The Judenrat arranged an exchange in which older residents went to prison while younger prisoners were released. A Jewish intellectual group also organized a memorial for Jews killed by German forces, preserving mourning and communal responsibility even during persecution.",
+          "recordIds": [
+            "event_candidate_7889db19547b6df495ff0cf1",
+            "event_candidate_8480ab4dcfc907ca7dda219d"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_7889db19547b6df495ff0cf1",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Exchange of imprisoned young people for older residents",
+              "summary": "The Judenrat arranged an exchange in which older residents were sent to prison and young prisoners released.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 407,
+              "printedPage": "97",
+              "passageId": "passage_ef662ffa82abd5fa2a309c41",
+              "quote": "הזקנים הלכו לכלא והצעירים יצאו ממנו"
+            },
+            {
+              "recordId": "event_candidate_8480ab4dcfc907ca7dda219d",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Memorial for Jews killed by Germans",
+              "summary": "Jewish intellectuals organized a memorial for Jews killed by German forces.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 524,
+              "printedPage": "63",
+              "passageId": "passage_1783b5a4e81c53cc9c7005b1",
+              "quote": "א הזכרה פאר די יידן וואָס זענען געהרגעט געוואָרן דורך די דייטשן"
+            }
+          ],
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "memory-afterlife",
+      "theme": "MEMORY",
+      "title": "How did Przemyśl survive in memory?",
+      "description": "This path follows the memorial book’s own creation and the lives remembered after displacement and destruction. Readers will understand how testimony, names, institutions, migration, and publication became ways of carrying Przemyśl forward.",
+      "question": "How was a destroyed community remembered and continued after the Holocaust?",
+      "steps": [
+        {
+          "title": "The book as a communal project",
+          "summary": "The memorial book was promoted through a prospectus issued in Hebrew, Yiddish, and English. The Organization of Przemyśl Emigrants conducted a fundraising campaign, showing that the book emerged from organized efforts by people connected to the former community.",
+          "recordIds": [
+            "mention_d13475c48b73bcf73d922075",
+            "mention_bdbe77704b747042e7d873c2"
+          ],
+          "records": [
+            {
+              "recordId": "mention_d13475c48b73bcf73d922075",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Prospectus for the book",
+              "summary": "A prospectus issued in Hebrew, Yiddish, and English in March 1961.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 19,
+              "printedPage": null,
+              "passageId": "passage_7cf6cdef8a86f27b8b048501",
+              "quote": "פרוספקט בעברית, באידיש ובאנגלית"
+            },
+            {
+              "recordId": "mention_bdbe77704b747042e7d873c2",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Organization of Przemysl Emigrants",
+              "summary": "Conducted a fundraising campaign for the memorial book.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 429,
+              "printedPage": "19",
+              "passageId": "passage_2353fd37fc27284b2072896d",
+              "quote": "דער אירגון יוצאי פשמישל"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Remembering people through institutions and work",
+          "summary": "The book preserves the names of community administrators, teachers, doctors, political activists, business owners, and religious leaders. Its records of the hospital, schools, synagogues, associations, and trades reconstruct the human infrastructure that Nazi persecution sought to destroy.",
+          "recordIds": [
+            "mention_35dc492a694e319299bdcf64",
+            "mention_402c882d76b194a72e49df44",
+            "mention_68e319a11d59201afe62ceab",
+            "mention_4a90ca46ae35e2e881fcdd00"
+          ],
+          "records": [
+            {
+              "recordId": "mention_35dc492a694e319299bdcf64",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Moshe Sheinbach",
+              "summary": "Deputy chairman of the community and head of the assistance committee.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 194,
+              "printedPage": "114",
+              "passageId": "passage_30bfa2ad514c88c883fbe284",
+              "quote": "סגן יו\"ר הקהלה משה שיינבך"
+            },
+            {
+              "recordId": "mention_402c882d76b194a72e49df44",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Rabbi Dr. Levi Freund",
+              "summary": "Attended the school's inauguration from Lviv on October 14, 1928.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 235,
+              "printedPage": "155",
+              "passageId": "passage_abf0cc4d7b2d4ed6de4624cf",
+              "quote": "בנוכחות הרב ד\"ר לוי פרוינד מלבוב"
+            },
+            {
+              "recordId": "mention_68e319a11d59201afe62ceab",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Benjamin Teich",
+              "summary": "Doctor and management member.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 238,
+              "printedPage": "158",
+              "passageId": "passage_0f737369df201d0abf20797b",
+              "quote": "ד\"ר בנימין טייך"
+            },
+            {
+              "recordId": "mention_4a90ca46ae35e2e881fcdd00",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Przemyśl Jewish Community",
+              "summary": "The inscription describes Shmuel Shmelka as its head and leader.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 73,
+              "printedPage": "53",
+              "passageId": "passage_d37af9cc43c766a3c1233c2e",
+              "quote": "ראש ומנהיג הקהילה והמדינה"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Survivors’ dispersed lives",
+          "summary": "After the war and persecution, the memorial accounts place former Przemyśl residents in cities and countries including Tel Aviv, Wrocław, Israel, and elsewhere. The records of survivors, descendants, and people buried far from Przemyśl show that the community continued through dispersed lives rather than through the restoration of the prewar city.",
+          "recordIds": [
+            "mention_4a1ce2ddd8a1eab016bf397f",
+            "mention_79a1235101bcc7c36f21acbe",
+            "mention_ce1c5a5846e5e92be6123de4",
+            "mention_4a67eb51b88e45a94ea6c406"
+          ],
+          "records": [
+            {
+              "recordId": "mention_4a1ce2ddd8a1eab016bf397f",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Zvi Reichman",
+              "summary": "Management member; described as having died in Tel Aviv.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 238,
+              "printedPage": "158",
+              "passageId": "passage_0f737369df201d0abf20797b",
+              "quote": "דייר צבי רייכמן (נפטר בתל-אביב)"
+            },
+            {
+              "recordId": "mention_79a1235101bcc7c36f21acbe",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Alfred Steinhardt",
+              "summary": "Dr. Steinhardt’s son; became known in Israel as a film director.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 364,
+              "printedPage": "54",
+              "passageId": "passage_91226d9d6114a47be494ded1",
+              "quote": "בנו אלפרד התפרסם בארץ כבמאי סרטים"
+            },
+            {
+              "recordId": "mention_ce1c5a5846e5e92be6123de4",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Dr. Steinhardt’s daughter",
+              "summary": "Lived in Israel.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 364,
+              "printedPage": "54",
+              "passageId": "passage_91226d9d6114a47be494ded1",
+              "quote": "בנו ובתו של ד\"ר שטיינהרדט חיים בישראל"
+            },
+            {
+              "recordId": "mention_4a67eb51b88e45a94ea6c406",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Kiryat Shaul Military Cemetery",
+              "summary": "Cemetery where Juda Unger was buried.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 384,
+              "printedPage": "74",
+              "passageId": "passage_fbc21e01b2ad391809ab8c3e",
+              "quote": "נקבר בבית הקברות הצבאי בקרית שאול"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Memory preserves loss and complexity",
+          "summary": "The book records both mass murder and individual deaths, including testimony that Mizis died in Przemyśl in 1942 from tetanus rather than Nazi action. Such distinctions matter because memorial testimony preserves not only the scale of destruction but also the specific circumstances remembered by survivors and descendants.",
+          "recordIds": [
+            "event_candidate_dcbbecfcc3e642435ad13731",
+            "event_candidate_4252662ad54542d2820174d2",
+            "event_candidate_43d7cb9aeb0d8e4a944c6e12"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_dcbbecfcc3e642435ad13731",
+              "kind": "event",
+              "type": "DEATH",
+              "title": "Death of Mizis",
+              "summary": "Mizis died in Przemysl in 1942 from tetanus infection, not Nazi actions.",
+              "dateStart": "1942",
+              "dateEnd": "1942",
+              "scanIndex": 343,
+              "printedPage": "263",
+              "passageId": "passage_caa52b36d5e0bb465210e12b",
+              "quote": "מיזס מת בפשמישל בשנת 1942 -- לא בפעולות הנאצים, כפי שהודיעו בזמנו -- אלא מאינפקציה בטטנוס."
+            },
+            {
+              "recordId": "event_candidate_4252662ad54542d2820174d2",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Shooting of prisoners at nearby forest",
+              "summary": "Approximately 450 people were taken to a nearby forest and shot; Dr. Oberhard, Mayster, and Dir Mark's wife were among the dead.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 420,
+              "printedPage": "10",
+              "passageId": "passage_4f25fbf39fb268762570fee3",
+              "quote": "כ-450 איש הוצאו מהשורות, הועמסו עֶל מכוניות, הועברו ליער בקרבת המקום ונורו."
+            },
+            {
+              "recordId": "event_candidate_43d7cb9aeb0d8e4a944c6e12",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Killing of Jews at three locations",
+              "summary": "Approximately 600 Jews, including many refugees from western Poland, were killed at three named places.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 523,
+              "printedPage": "62",
+              "passageId": "passage_428492d44a0de21eae8b848f",
+              "quote": "ביי א 600 יידן זענען דאמאַָלט דערהרגעט געוואָרן"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "15th century",
+      "periodEnd": "15th century",
+      "dateLabel": "By the fifteenth century",
+      "title": "A first synagogue is recorded",
+      "summary": "The memorial book states that Przemyśl’s first synagogue existed by the fifteenth century, placing organized Jewish religious life deep in the city’s history.",
+      "recordIds": [
+        "mention_2fbb96687a838560c7eb2690"
+      ],
+      "records": [
+        {
+          "recordId": "mention_2fbb96687a838560c7eb2690",
+          "kind": "mention",
+          "type": "INSTITUTION",
+          "title": "First synagogue of Przemyśl",
+          "summary": "The passage says the city’s first synagogue existed by the fifteenth century.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 44,
+          "printedPage": "24",
+          "passageId": "passage_05a7b7456ed6b4c1cecc16db",
+          "quote": "בית הכנסת הראשון של העיר"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1578",
+      "periodEnd": "1594",
+      "dateLabel": "1578–1594",
+      "title": "Jewish work and synagogue building",
+      "summary": "In 1578, Kalman received permission to open a fur workshop. In 1594, a stone synagogue was built in Przemyśl, evidence of both economic activity and established communal institutions.",
+      "recordIds": [
+        "event_candidate_29ae8edc8d36ac183020bdfb",
+        "event_candidate_071071e71916cc0d4a4fe7b6"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_29ae8edc8d36ac183020bdfb",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Kalman receives permission to open a fur workshop",
+          "summary": "King Stephen Bathory granted Kalman a privilege to open a fur workshop after payment to a Christian association.",
+          "dateStart": "1578",
+          "dateEnd": "",
+          "scanIndex": 63,
+          "printedPage": "43",
+          "passageId": "passage_e976e52ee6f5a52956dbeb3f",
+          "quote": "פריבילגיה לפתוח בית מלאכה לפרוונות"
+        },
+        {
+          "recordId": "event_candidate_071071e71916cc0d4a4fe7b6",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Construction of the stone synagogue",
+          "summary": "A stone synagogue was built in Przemyśl in 1594.",
+          "dateStart": "1594",
+          "dateEnd": "1594",
+          "scanIndex": 42,
+          "printedPage": "22",
+          "passageId": "passage_385dd5dec7d3d5a6e9da371d",
+          "quote": "בשנת 1594, 29 שנים אחרי הלוסטרציה האחרונה, ניבנה בית הכנסת מאבן"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1743",
+      "periodEnd": "1757",
+      "dateLabel": "1743–1757",
+      "title": "Restriction, attack, and expanded residence",
+      "summary": "A 1743 episcopal order restricted Jewish freedoms, and the synagogue was attacked in 1746. An agreement reported from 1756 or 1757 permitted Jews to rent homes outside the Jewish quarter.",
+      "recordIds": [
+        "event_candidate_4bec1bf9936c18c63e03780d",
+        "event_candidate_188bd0c3353ea473155c792d",
+        "event_candidate_88cd64db36bcda809ef2adc8"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_4bec1bf9936c18c63e03780d",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Issuance of order restricting local Jews",
+          "summary": "Bishop Wacław Sierakowski issued an order restricting the freedoms of Przemyśl’s Jews.",
+          "dateStart": "1743-07-19",
+          "dateEnd": "",
+          "scanIndex": 442,
+          "printedPage": "221",
+          "passageId": "passage_ad87fde78bd5fef64be6471c",
+          "quote": "דעם 19 יולי 1743, האַט דער בישאֶף פון פשעמישל, וואצלאוו שיראקאָווסקי, ארויסגעגעבן א פאראַרדענונג"
+        },
+        {
+          "recordId": "event_candidate_188bd0c3353ea473155c792d",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Attack on the synagogue",
+          "summary": "The synagogue was attacked in an incident organized by the Jesuits in 1746.",
+          "dateStart": "1746",
+          "dateEnd": "1746",
+          "scanIndex": 55,
+          "printedPage": "35",
+          "passageId": "passage_179258fb8601990c170234de",
+          "quote": "בהתנפלות על בית הכנסת, שאורגנה על-ידי הישועים בשנת 1746"
+        },
+        {
+          "recordId": "event_candidate_88cd64db36bcda809ef2adc8",
+          "kind": "event",
+          "type": "AGREEMENT",
+          "title": "Agreement permitting Jewish residence outside the quarter",
+          "summary": "The magistrate and Jews reportedly agreed in November 1756 or 1757 to permit Jews to rent dwellings in Rinek and other streets outside the Jewish quarter.",
+          "dateStart": "1756-11",
+          "dateEnd": "1757",
+          "scanIndex": 50,
+          "printedPage": "30",
+          "passageId": "passage_d3abb0453663a3a1d863061a",
+          "quote": "ניתנת ליהודים רשות לשכור דירות ברינְָק וברחובות"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1848",
+      "periodEnd": "1848",
+      "dateLabel": "1848",
+      "title": "Revolution reaches Przemyśl",
+      "summary": "The book says that a revolution against absolutism began in Vienna and spread to Galicia and Przemyśl, placing local Jewish life within wider political upheaval.",
+      "recordIds": [
+        "event_candidate_351e00ebebdbb2a516736f98"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_351e00ebebdbb2a516736f98",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "1848 revolution spreads to Galicia and Przemysl",
+          "summary": "A revolution against absolutism began in Vienna and spread to Galicia and Przemysl.",
+          "dateStart": "1848",
+          "dateEnd": "1848",
+          "scanIndex": 447,
+          "printedPage": "226",
+          "passageId": "passage_5bb40105cc39e6616a4d7d3d",
+          "quote": "דאס יאֶר 1848 האָט געברענגט אין ווין א רעוואָלוציע קעגן אבסאַלוטיזם, וואָס האָט זיך אויסגעשפרייט אויך אויף גאליציע -- און פשעמישל."
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1894",
+      "periodEnd": "1912",
+      "dateLabel": "1894–1912",
+      "title": "New political and educational initiatives",
+      "summary": "In 1894, Liberman and others established Przemyśl’s first party cell. Around 1912, Joseph Galeranter organized Safah Berurah to support a Hebrew school, while Agudath Israel held its founding conference in 1912.",
+      "recordIds": [
+        "event_candidate_4cfb2967b714259424b134e8",
+        "event_candidate_084d803984d9fa47c9a508f3",
+        "event_candidate_104dfc3da5dd82c06ff463d5"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_4cfb2967b714259424b134e8",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of Przemyśl’s first party cell",
+          "summary": "Liberman and others established the city’s first party cell.",
+          "dateStart": "1894",
+          "dateEnd": "",
+          "scanIndex": 483,
+          "printedPage": "22",
+          "passageId": "passage_c0338146b9775c8b423f7cd6",
+          "quote": "אין יאָר 1894 האָט ליבערמאן, צוזאמען מיט אנדערע, געגרינדעט דאָס ערשטע פארטיי- קעמערל"
+        },
+        {
+          "recordId": "event_candidate_084d803984d9fa47c9a508f3",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Organization of Safah Berurah",
+          "summary": "Joseph Galeranter organized the association around 1912 to support a Hebrew school.",
+          "dateStart": "1912",
+          "dateEnd": "",
+          "scanIndex": 176,
+          "printedPage": "96",
+          "passageId": "passage_02ac76a7be66eae7c1776725",
+          "quote": "בערך בשנת 1912, אירגן דיר יוסף גלרנטר"
+        },
+        {
+          "recordId": "event_candidate_104dfc3da5dd82c06ff463d5",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Agudath Israel founding conference",
+          "summary": "Agudath Israel's founding conference took place in Katowice.",
+          "dateStart": "1912",
+          "dateEnd": "1912",
+          "scanIndex": 461,
+          "printedPage": "240",
+          "passageId": "passage_92a80fedaca207ae0fd77cc7",
+          "quote": "אויף דער גרינדונגס-קאָנפערענץ פון אגודת ישראל אין קאטאֶוויץ (1912)"
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1914",
+      "periodEnd": "1915",
+      "dateLabel": "October 1914–May 1915",
+      "title": "War, surrender, and displacement",
+      "summary": "Przemyśl was shelled on October 6, 1914, surrendered to Russian forces in March 1915, and saw Jewish families ordered to leave. One family account records travel by train to Sambor, arriving on May 2, 1915.",
+      "recordIds": [
+        "event_candidate_649697efaea5a03b353d31ab",
+        "event_candidate_e4943c224c685b2a2818bbce",
+        "event_candidate_25ca93b3737a18845ab01fe1",
+        "event_candidate_0b404aba913806264730ebc8"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_649697efaea5a03b353d31ab",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Bombardment of Przemyśl",
+          "summary": "The city was shelled on October 6, 1914; Abraham Rabhan's house was damaged.",
+          "dateStart": "1914-10-06",
+          "dateEnd": "1914-10-06",
+          "scanIndex": 192,
+          "printedPage": "112",
+          "passageId": "passage_1841643a9a0750e7885bcb8c",
+          "quote": "רק פעם אחת (6.10.14) הופגזה העיר. ביום זה ניזוק ביתו של מר אברהם רבהן"
+        },
+        {
+          "recordId": "event_candidate_e4943c224c685b2a2818bbce",
+          "kind": "event",
+          "type": "DEPORTATION",
+          "title": "City surrender",
+          "summary": "The city's surrender to Russian forces was officially announced.",
+          "dateStart": "1915-03-22",
+          "dateEnd": "",
+          "scanIndex": 194,
+          "printedPage": "114",
+          "passageId": "passage_30bfa2ad514c88c883fbe284",
+          "quote": "המודיעה על כניעתה של העיר ללא תנאים"
+        },
+        {
+          "recordId": "event_candidate_25ca93b3737a18845ab01fe1",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Order for Przemyśl Jews to leave",
+          "summary": "An order required all Jews of Przemyśl to leave promptly or be forcibly evacuated.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 194,
+          "printedPage": "114",
+          "passageId": "passage_ed3ec2a7b8e9bd7529408a89",
+          "quote": "על כל יהודי פשמישל לעזוב את העיר בהקדם האפשרי"
+        },
+        {
+          "recordId": "event_candidate_0b404aba913806264730ebc8",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Narrator's family travels to Sambor",
+          "summary": "The narrator's family traveled by train to Sambor, arriving May 2, 1915.",
+          "dateStart": "1915-05-02",
+          "dateEnd": "1915-05-02",
+          "scanIndex": 195,
+          "printedPage": "115",
+          "passageId": "passage_b65bb1df56860a44eee11042",
+          "quote": "משפחתי נסעה ברכבת לעיר סמבור"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1919",
+      "periodEnd": "1925",
+      "dateLabel": "1919–1925",
+      "title": "Postwar reconstruction",
+      "summary": "Jewish student courses opened in March 1919, elementary classes began in 1920, and the Jewish Hospital reopened in January 1924 after renovation. The Herzl Association resumed activity in April 1925.",
+      "recordIds": [
+        "event_candidate_5ef439f377c627a453ed4d73",
+        "event_candidate_b0b66a286ae53fda5336f87e",
+        "mention_79374ced44652895bb2b5955",
+        "event_candidate_1925-04"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_5ef439f377c627a453ed4d73",
+          "kind": "event",
+          "type": "SCHOOL_ATTENDANCE",
+          "title": "Opening of Volksrat Courses",
+          "summary": "The Volksrat opened courses for Jewish students from two gymnasiums on March 28, 1919.",
+          "dateStart": "1919-03-28",
+          "dateEnd": "",
+          "scanIndex": 209,
+          "printedPage": "129",
+          "passageId": "passage_c34c2becd107c77e7a2398bc",
+          "quote": "פתח ביום 28.3.1919, קורסים לתלמידים היהודיים"
+        },
+        {
+          "recordId": "event_candidate_b0b66a286ae53fda5336f87e",
+          "kind": "event",
+          "type": "SCHOOL_ATTENDANCE",
+          "title": "First elementary classes opened",
+          "summary": "The first two classes of the elementary school opened in 1920.",
+          "dateStart": "1920",
+          "dateEnd": "",
+          "scanIndex": 234,
+          "printedPage": "154",
+          "passageId": "passage_be0b71750246732f02ffd8d2",
+          "quote": "נפתחו ב-1920 שתי הכיתות הראשונות של בית הספר העממי"
+        },
+        {
+          "recordId": "mention_79374ced44652895bb2b5955",
+          "kind": "mention",
+          "type": "INSTITUTION",
+          "title": "Jewish Hospital",
+          "summary": "Hospital returned to the community, renovated, and reopened on January 13, 1924.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 255,
+          "printedPage": "175",
+          "passageId": "passage_78e223d8f97a602227abf79d",
+          "quote": "בית החולים היהודי"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1924",
+      "periodEnd": "1938",
+      "dateLabel": "1924–1938",
+      "title": "Interwar cultural and civic life",
+      "summary": "The Warsaw Jewish Art Theater performed in Przemyśl in summer 1924, while Jewish political, Zionist, educational, and municipal organizations remained active through the interwar years.",
+      "recordIds": [
+        "event_candidate_3a71714879b2aee42ed16699",
+        "mention_61be6369b9683f2f8b1da028",
+        "mention_741b56069b02712e142a15d6",
+        "mention_5e5e62c660d51bd7867a4823"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_3a71714879b2aee42ed16699",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Warsaw Jewish Art Theater guest performances in Przemysl",
+          "summary": "The Warsaw Jewish Art Theater gave guest performances in Przemysl in summer 1924.",
+          "dateStart": "1924",
+          "dateEnd": "1924",
+          "scanIndex": 477,
+          "printedPage": "16",
+          "passageId": "passage_c3c779a95bd5e2292af0588f",
+          "quote": "זומער 1924, איז דאָס ווארשעווער יידישע קונסט-טעאטער (ויקט) געווען מיט גאסטשפילן אין פשעמישל"
+        },
+        {
+          "recordId": "mention_61be6369b9683f2f8b1da028",
+          "kind": "mention",
+          "type": "INSTITUTION",
+          "title": "City Council",
+          "summary": "Municipal council on which Shutzman served for the Zionist bloc.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 360,
+          "printedPage": "50",
+          "passageId": "passage_80c1fafe8b3a5dd5b604c69a",
+          "quote": "חבר מועצת העיריה מטעם הגוש הציוני"
+        },
+        {
+          "recordId": "mention_741b56069b02712e142a15d6",
+          "kind": "mention",
+          "type": "INSTITUTION",
+          "title": "Przemyśl Jewish community administration",
+          "summary": "Community administration on which Klegsblald served as a representative of the General Zionists.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 361,
+          "printedPage": "51",
+          "passageId": "passage_14b28123a6a1443a04a92c1d",
+          "quote": "היה חבר הנהלת הקהילה מטעם הציונים הכלליים"
+        },
+        {
+          "recordId": "mention_5e5e62c660d51bd7867a4823",
+          "kind": "mention",
+          "type": "PERSON",
+          "title": "Dr. Wilhelm Rosenbach",
+          "summary": "Lawyer and jurist; served on the city council and as an assessor for about thirty years.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 104,
+          "printedPage": "24",
+          "passageId": "passage_0cd80f6ee5f5574eaa88011e",
+          "quote": "ד\"ר וילהלם רוזנבך"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1939-09",
+      "periodEnd": "1939-09",
+      "dateLabel": "September 1939",
+      "title": "Flight east from Przemyśl",
+      "summary": "Jewish men fled toward Lviv or Khyrov, while one narrator left on foot with his wife and fourteen-year-old son and reached Mościska.",
+      "recordIds": [
+        "event_candidate_42ab43c55b3b739a5fedbe1e",
+        "event_candidate_eaf674d59d8703b221577a35",
+        "event_candidate_ed81c82d1ea5738db5f201b7"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_42ab43c55b3b739a5fedbe1e",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Flight from Przemyśl",
+          "summary": "Jewish men fled toward Lviv or Khyrov on September 8, 1939.",
+          "dateStart": "1939-09-08",
+          "dateEnd": "",
+          "scanIndex": 392,
+          "printedPage": "82",
+          "passageId": "passage_5307d217682ed2d210183f6f",
+          "quote": "ב-8 בספטמבר, באישון ליל התחילה הבריחה"
+        },
+        {
+          "recordId": "event_candidate_eaf674d59d8703b221577a35",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Flight east from Przemyśl",
+          "summary": "The narrator left Przemyśl on foot with his wife and fourteen-year-old son.",
+          "dateStart": "1939-09",
+          "dateEnd": "",
+          "scanIndex": 414,
+          "printedPage": "104",
+          "passageId": "passage_5cf082bfe309849d26340316",
+          "quote": "החלטתי גם אני ללכת ברגל ונילוו אלי אשתי ובני קרול בן הארבע-עשרה"
+        },
+        {
+          "recordId": "event_candidate_ed81c82d1ea5738db5f201b7",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Arrival at Mościska",
+          "summary": "The narrator, his wife, and his tired son arrived at Mościska in the morning after walking east.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 414,
+          "printedPage": "104",
+          "passageId": "passage_d916fd9bc5009d4968d699ce",
+          "quote": "בהשכמת הבוקר הגענו אמנם למושצ'יסקה"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "1942",
+      "periodEnd": "1943",
+      "dateLabel": "1942–1943",
+      "title": "Ghetto persecution and Aktionen",
+      "summary": "The records describe ghetto confinement, selections, a demand for workers for Janowska, the surrounding of the ghetto in November 1942, and further Aktionen in September and November 1943.",
+      "recordIds": [
+        "mention_df2236f3d152de358428e14b",
+        "event_candidate_8a0b72e01940f8250aaea90e",
+        "event_candidate_1ac29f58c118672f705ea0e6",
+        "event_candidate_f308e70fc54e2fce6454a334"
+      ],
+      "records": [
+        {
+          "recordId": "mention_df2236f3d152de358428e14b",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Jews in the ghetto",
+          "summary": "The passage states that 22,000 Jews were in the ghetto.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 532,
+          "printedPage": "71",
+          "passageId": "passage_fbb754b2947f9c156b5e0560",
+          "quote": "אין געטא זענעז געווען 22.000 יידן"
+        },
+        {
+          "recordId": "event_candidate_8a0b72e01940f8250aaea90e",
+          "kind": "event",
+          "type": "ACCEPTANCE_OF_DEMAND",
+          "title": "Demand for workers for Janowska camp accepted",
+          "summary": "After deliberation and a public meeting, the demand for one thousand young, able-bodied people for Janowska camp was accepted and a committee was selected. The passage does not say that deportation occurred.",
+          "dateStart": "1942-06",
+          "dateEnd": "1942-07",
+          "scanIndex": 530,
+          "printedPage": "69",
+          "passageId": "passage_d9d02395401ea0b58789ab3e",
+          "quote": "איז די פאָדערונג געוואָרן אָנגענומען"
+        },
+        {
+          "recordId": "event_candidate_1ac29f58c118672f705ea0e6",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Ghetto surrounded",
+          "summary": "Gestapo and Schupo surrounded the ghetto on the evening of November 17, 1942.",
+          "dateStart": "1942-11-17",
+          "dateEnd": "",
+          "scanIndex": 536,
+          "printedPage": "75",
+          "passageId": "passage_83213e680d39d4c90b62fec1",
+          "quote": "דעם טאָג אין אָוונט, איז דאָס געטאָ ארומגערינגלט געוואָרן דורך געסטאפא און שופאָ"
+        },
+        {
+          "recordId": "event_candidate_f308e70fc54e2fce6454a334",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Ghetto Aktion of September 2, 1943",
+          "summary": "The ghetto was surrounded, and gunfire and initial casualties followed.",
+          "dateStart": "1943-09-02",
+          "dateEnd": "",
+          "scanIndex": 408,
+          "printedPage": "98",
+          "passageId": "passage_157d07fa961963dd5cdea428",
+          "quote": "גם ב-2.9.1943 לפנות בוקר"
+        }
+      ],
+      "position": 10
+    },
+    {
+      "periodStart": "1942",
+      "periodEnd": "1943",
+      "dateLabel": "During the destruction of the ghetto",
+      "title": "Mass murder and forced labor",
+      "summary": "The memorial testimonies record shootings of approximately 450 and approximately 600 Jews, forced labor including the burning of bodies, and the killing of people who attempted to hide or escape.",
+      "recordIds": [
+        "event_candidate_4252662ad54542d2820174d2",
+        "event_candidate_43d7cb9aeb0d8e4a944c6e12",
+        "event_candidate_7ab14c0c836e2df63fbfd4bb",
+        "event_candidate_d6209c2a0a812345b511d371"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_4252662ad54542d2820174d2",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Shooting of prisoners at nearby forest",
+          "summary": "Approximately 450 people were taken to a nearby forest and shot; Dr. Oberhard, Mayster, and Dir Mark's wife were among the dead.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 420,
+          "printedPage": "10",
+          "passageId": "passage_4f25fbf39fb268762570fee3",
+          "quote": "כ-450 איש הוצאו מהשורות, הועמסו עֶל מכוניות, הועברו ליער בקרבת המקום ונורו."
+        },
+        {
+          "recordId": "event_candidate_43d7cb9aeb0d8e4a944c6e12",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Killing of Jews at three locations",
+          "summary": "Approximately 600 Jews, including many refugees from western Poland, were killed at three named places.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 523,
+          "printedPage": "62",
+          "passageId": "passage_428492d44a0de21eae8b848f",
+          "quote": "ביי א 600 יידן זענען דאמאַָלט דערהרגעט געוואָרן"
+        },
+        {
+          "recordId": "event_candidate_7ab14c0c836e2df63fbfd4bb",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Assignment to burn victims' bodies",
+          "summary": "Grauren, Welfling, Professor Zilber, and Mr. Rozencweig were assigned to burn bodies.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 543,
+          "printedPage": "22",
+          "passageId": "passage_b688ec087b31b7e971cc556a",
+          "quote": "שוואמבערגער האָט זיי דאָרט אוועקגעפירט צו דער ארבעט"
+        },
+        {
+          "recordId": "event_candidate_d6209c2a0a812345b511d371",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Witek Libel killed",
+          "summary": "Witek and other young Jews hiding with him were eventually killed by Germans.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 412,
+          "printedPage": "102",
+          "passageId": "passage_1ed3330d2c43c0ad495fb4d0",
+          "quote": "עד שלבסוף נהרגו עַל ידי הגרמנים"
+        }
+      ],
+      "position": 11
+    },
+    {
+      "periodStart": "1961",
+      "periodEnd": "1961",
+      "dateLabel": "March 1961",
+      "title": "A memorial book is announced",
+      "summary": "A prospectus for Sefer Pshemishel was issued in Hebrew, Yiddish, and English in March 1961, while the Organization of Przemyśl Emigrants raised funds for the memorial book.",
+      "recordIds": [
+        "mention_d13475c48b73bcf73d922075",
+        "mention_bdbe77704b747042e7d873c2"
+      ],
+      "records": [
+        {
+          "recordId": "mention_d13475c48b73bcf73d922075",
+          "kind": "mention",
+          "type": "DOCUMENT",
+          "title": "Prospectus for the book",
+          "summary": "A prospectus issued in Hebrew, Yiddish, and English in March 1961.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 19,
+          "printedPage": null,
+          "passageId": "passage_7cf6cdef8a86f27b8b048501",
+          "quote": "פרוספקט בעברית, באידיש ובאנגלית"
+        },
+        {
+          "recordId": "mention_bdbe77704b747042e7d873c2",
+          "kind": "mention",
+          "type": "ORGANIZATION",
+          "title": "Organization of Przemysl Emigrants",
+          "summary": "Conducted a fundraising campaign for the memorial book.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 429,
+          "printedPage": "19",
+          "passageId": "passage_2353fd37fc27284b2072896d",
+          "quote": "דער אירגון יוצאי פשמישל"
+        }
+      ],
+      "position": 12
+    }
+  ]
+}

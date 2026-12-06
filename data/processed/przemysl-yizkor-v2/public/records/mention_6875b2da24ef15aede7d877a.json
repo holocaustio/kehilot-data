@@ -1,0 +1,130 @@
+{
+  "id": "mention_6875b2da24ef15aede7d877a",
+  "type": "Person",
+  "title": "Dr. Shishkovsky",
+  "summary": "The former director resigned because of his age and poor health.",
+  "originalName": "דיר שישקובסקי",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 253,
+  "printedPage": "173",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "hospital director",
+  "uncertaintyNote": "The OCR renders the title/name as “דיר”; its intended form is uncertain.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_2d36354b55340b959773f161",
+      "pageId": "page_nybc313946_0253",
+      "scanIndex": 253,
+      "leafNumber": 252,
+      "printedPage": "173",
+      "passageCharStart": 977,
+      "passageCharEnd": 990,
+      "normalizedPassageCharStart": 977,
+      "normalizedPassageCharEnd": 990,
+      "pageCharStart": 1168,
+      "pageCharEnd": 1181,
+      "quote": "דיר שישקובסקי",
+      "normalizedQuote": "דיר שישקובסקי",
+      "modelQuote": "דיר שישקובסקי",
+      "bbox": {
+        "left": 2979,
+        "top": 2574,
+        "right": 3479,
+        "bottom": 2637
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n252/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "a51bcaffdbdabdfe97517c1da9c3d28f8b96fc115643f348bbe15425ec46296c",
+      "normalizedPassageChecksum": "7b621f52dc6bc586f530254959b0442990dcf5401e41bb1db82c8ae15c077890",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_a5f3f9e3ada43fc3503f4781",
+      "predicate": "Worked At",
+      "subjectTitle": "Dr. Shishkovsky",
+      "objectTitle": "Hospital",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_2d36354b55340b959773f161",
+        "pageId": "page_nybc313946_0253",
+        "scanIndex": 253,
+        "leafNumber": 252,
+        "printedPage": "173",
+        "passageCharStart": 960,
+        "passageCharEnd": 990,
+        "normalizedPassageCharStart": 960,
+        "normalizedPassageCharEnd": 990,
+        "pageCharStart": 1151,
+        "pageCharEnd": 1181,
+        "quote": "אחרי\nהתפטרותו של דיר שישקובסקי",
+        "normalizedQuote": "אחרי\nהתפטרותו של דיר שישקובסקי",
+        "modelQuote": "אחרי התפטרותו של דיר שישקובסקי",
+        "bbox": {
+          "left": 1019,
+          "top": 2455,
+          "right": 3925,
+          "bottom": 2637
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n252/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "a51bcaffdbdabdfe97517c1da9c3d28f8b96fc115643f348bbe15425ec46296c",
+        "normalizedPassageChecksum": "7b621f52dc6bc586f530254959b0442990dcf5401e41bb1db82c8ae15c077890",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_c75271c734bc1a36463abd14",
+      "type": "Institution",
+      "title": "Hospital",
+      "relation": "Worked At"
+    },
+    {
+      "id": "mention_2e96347b2d3199485efe7d9b",
+      "type": "Institution",
+      "title": "Municipal General Hospital",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_c75271c734bc1a36463abd14",
+      "type": "Institution",
+      "title": "Hospital",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4001a94300ba71d8eea0c089",
+      "type": "Person",
+      "title": "Margolis",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_99a7a237a251ca1635df196c",
+      "type": "Person",
+      "title": "Dr. Erlich",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_c8d75832b7c67372fbad322e",
+      "type": "Place",
+      "title": "Local cemeteries",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8d9993cf2f707bd13df8a148",
+      "type": "Business",
+      "title": "Gravestone workshop",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

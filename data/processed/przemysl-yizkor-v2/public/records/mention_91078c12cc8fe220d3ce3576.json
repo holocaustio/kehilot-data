@@ -1,0 +1,186 @@
+{
+  "id": "mention_91078c12cc8fe220d3ce3576",
+  "type": "Community",
+  "title": "Hungarian Jews",
+  "summary": "Jewish people brought to Auschwitz around the time the narrator arrived.",
+  "originalName": "אונגארישע יידן",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 554,
+  "printedPage": "3",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Jewish community",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_f4c95e66c4fcfbbaa4047ac0",
+      "pageId": "page_nybc313946_0554",
+      "scanIndex": 554,
+      "leafNumber": 553,
+      "printedPage": "3",
+      "passageCharStart": 75,
+      "passageCharEnd": 89,
+      "normalizedPassageCharStart": 75,
+      "normalizedPassageCharEnd": 89,
+      "pageCharStart": 741,
+      "pageCharEnd": 755,
+      "quote": "אונגארישע יידן",
+      "normalizedQuote": "אונגארישע יידן",
+      "modelQuote": "אונגארישע יידן",
+      "bbox": {
+        "left": 3407,
+        "top": 2171,
+        "right": 3880,
+        "bottom": 2232
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n553/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "789eaf07d730c40c33b71b748fe55ac34e8fa95270aa328e3dceff21d44dcc20",
+      "normalizedPassageChecksum": "d9d6669e2841d5bb3b711bedb25c0d8353b3a8b9d806a984ab641503854b4925",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_11fb992e99ee9d4b6086ffc9",
+      "predicate": "Migrated To",
+      "subjectTitle": "Hungarian Jews",
+      "objectTitle": "Auschwitz",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The passage says they were brought there, without naming the agents.",
+      "evidence": {
+        "passageId": "passage_f4c95e66c4fcfbbaa4047ac0",
+        "pageId": "page_nybc313946_0554",
+        "scanIndex": 554,
+        "leafNumber": 553,
+        "printedPage": "3",
+        "passageCharStart": 75,
+        "passageCharEnd": 89,
+        "normalizedPassageCharStart": 75,
+        "normalizedPassageCharEnd": 89,
+        "pageCharStart": 741,
+        "pageCharEnd": 755,
+        "quote": "אונגארישע יידן",
+        "normalizedQuote": "אונגארישע יידן",
+        "modelQuote": "אונגארישע יידן",
+        "bbox": {
+          "left": 3407,
+          "top": 2171,
+          "right": 3880,
+          "bottom": 2232
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n553/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "789eaf07d730c40c33b71b748fe55ac34e8fa95270aa328e3dceff21d44dcc20",
+        "normalizedPassageChecksum": "d9d6669e2841d5bb3b711bedb25c0d8353b3a8b9d806a984ab641503854b4925",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event_candidate_da7df1f873648971a960a271",
+      "type": "Migration",
+      "title": "Arrival at Auschwitz",
+      "summary": "The narrator and others arrived at Auschwitz as Hungarian Jews were being brought there.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_f4c95e66c4fcfbbaa4047ac0",
+        "pageId": "page_nybc313946_0554",
+        "scanIndex": 554,
+        "leafNumber": 553,
+        "printedPage": "3",
+        "passageCharStart": 0,
+        "passageCharEnd": 34,
+        "normalizedPassageCharStart": 0,
+        "normalizedPassageCharEnd": 34,
+        "pageCharStart": 666,
+        "pageCharEnd": 700,
+        "quote": "מיר זענען אָנגעקומען קיין אוישוויץ",
+        "normalizedQuote": "מיר זענען אָנגעקומען קיין אוישוויץ",
+        "modelQuote": "מיר זענען אָנגעקומען קיין אוישוויץ",
+        "bbox": {
+          "left": 2531,
+          "top": 2070,
+          "right": 3671,
+          "bottom": 2131
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n553/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "789eaf07d730c40c33b71b748fe55ac34e8fa95270aa328e3dceff21d44dcc20",
+        "normalizedPassageChecksum": "d9d6669e2841d5bb3b711bedb25c0d8353b3a8b9d806a984ab641503854b4925",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_e11a9917586a548c38569413",
+      "type": "Place",
+      "title": "Auschwitz",
+      "relation": "Migrated To"
+    },
+    {
+      "id": "event_candidate_da7df1f873648971a960a271",
+      "type": "Event",
+      "title": "Arrival at Auschwitz",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_e11a9917586a548c38569413",
+      "type": "Place",
+      "title": "Auschwitz",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_cb31d96df40deb2333cde864",
+      "type": "Place",
+      "title": "Gliwice",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_1ff7b7449eb945b185cc34dc",
+      "type": "Person",
+      "title": "Unnamed narrator",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4b264a9e4e118b804521c8e0",
+      "type": "Person",
+      "title": "Unnamed son",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_60614e862aed0161c070ac8a",
+      "type": "Person",
+      "title": "Unnamed SS man",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8aed65612b2628263147b66b",
+      "type": "Person",
+      "title": "Unnamed commandant",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_6b48f0f043b699056144fbe8",
+      "type": "Place",
+      "title": "Ropczyce",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_d4ef842580b0200810d4bdf5",
+      "type": "Person",
+      "title": "Unnamed painter's assistant",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

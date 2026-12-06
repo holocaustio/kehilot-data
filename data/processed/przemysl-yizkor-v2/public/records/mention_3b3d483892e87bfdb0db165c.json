@@ -1,0 +1,108 @@
+{
+  "id": "mention_3b3d483892e87bfdb0db165c",
+  "type": "Place",
+  "title": "Bridges connecting the two parts of the city",
+  "summary": "Bridges seized by the Wehrmacht during the action.",
+  "originalName": "הגשרים המחברים את שני חלקי העיר",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 402,
+  "printedPage": "92",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "bridges",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_5c7fadeced84d6e12db0a55f",
+      "pageId": "page_nybc313946_0402",
+      "scanIndex": 402,
+      "leafNumber": 401,
+      "printedPage": "92",
+      "passageCharStart": 144,
+      "passageCharEnd": 175,
+      "normalizedPassageCharStart": 144,
+      "normalizedPassageCharEnd": 175,
+      "pageCharStart": 2766,
+      "pageCharEnd": 2797,
+      "quote": "הגשרים\nהמחברים את שני חלקי העיר",
+      "normalizedQuote": "הגשרים\nהמחברים את שני חלקי העיר",
+      "modelQuote": "הגשרים המחברים את שני חלקי העיר",
+      "bbox": {
+        "left": 1030,
+        "top": 5033,
+        "right": 3943,
+        "bottom": 5199
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n401/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "8e6f18d1b4e5b80b179076ff6cd0409bdd525809b035114a0f7d093ef6e1ed67",
+      "normalizedPassageChecksum": "e288996fdbc9fcd047054aa5aea0994bd6980bda376dbd8618fb710051b754cc",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_45e34488aeebf85957407f12",
+      "predicate": "Seized",
+      "subjectTitle": "Wehrmacht",
+      "objectTitle": "Bridges connecting the two parts of the city",
+      "confidence": "HIGH",
+      "qualifiers": {
+        "action": "seized bridges during the action"
+      },
+      "evidence": {
+        "passageId": "passage_5c7fadeced84d6e12db0a55f",
+        "pageId": "page_nybc313946_0402",
+        "scanIndex": 402,
+        "leafNumber": 401,
+        "printedPage": "92",
+        "passageCharStart": 129,
+        "passageCharEnd": 150,
+        "normalizedPassageCharStart": 129,
+        "normalizedPassageCharEnd": 150,
+        "pageCharStart": 2751,
+        "pageCharEnd": 2772,
+        "quote": "תפס הוורמכט את הגשרים",
+        "normalizedQuote": "תפס הוורמכט את הגשרים",
+        "modelQuote": "תפס הוורמכט את הגשרים",
+        "bbox": {
+          "left": 1030,
+          "top": 5031,
+          "right": 1849,
+          "bottom": 5084
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n401/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "8e6f18d1b4e5b80b179076ff6cd0409bdd525809b035114a0f7d093ef6e1ed67",
+        "normalizedPassageChecksum": "e288996fdbc9fcd047054aa5aea0994bd6980bda376dbd8618fb710051b754cc",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_7522e07c805caa85fa3f2385",
+      "type": "Organization",
+      "title": "Wehrmacht",
+      "relation": "Seized"
+    },
+    {
+      "id": "mention_7522e07c805caa85fa3f2385",
+      "type": "Organization",
+      "title": "Wehrmacht",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_cf0b2774a67aa342e4a5653f",
+      "type": "Person",
+      "title": "Military governor of the city",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

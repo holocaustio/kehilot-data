@@ -1,0 +1,120 @@
+{
+  "id": "mention_cfed1d5f8e7a7593d7c27b06",
+  "type": "Place",
+  "title": "Przemyśl railway station",
+  "summary": "Railway station where Jewish refugees gathered in May 1915.",
+  "originalName": "תחנת הרכבת הפשמישלאית",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 197,
+  "printedPage": "117",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "railway station",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_41f8fa73411e37cfe237609b",
+      "pageId": "page_nybc313946_0197",
+      "scanIndex": 197,
+      "leafNumber": 196,
+      "printedPage": "117",
+      "passageCharStart": 20,
+      "passageCharEnd": 41,
+      "normalizedPassageCharStart": 20,
+      "normalizedPassageCharEnd": 41,
+      "pageCharStart": 2139,
+      "pageCharEnd": 2160,
+      "quote": "תחנת הרכבת הפשמישלאית",
+      "normalizedQuote": "תחנת הרכבת הפשמישלאית",
+      "modelQuote": "תחנת הרכבת הפשמישלאית",
+      "bbox": {
+        "left": 2033,
+        "top": 4252,
+        "right": 2869,
+        "bottom": 4319
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n196/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "35788f6dfb4641eede8d0e7b1881f76e329a1dc40c8bf8f360dbd6e91749117a",
+      "normalizedPassageChecksum": "2035027b24a66907b92022f804e35417490b35bd73da4c21dcbba0b52f914e5c",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_661e78083ec59d1ee062b0e9",
+      "type": "Migration",
+      "title": "Jewish refugees leave the city",
+      "summary": "Jewish people are leaving the city by carriage and on foot. The passage does not establish that they are refugees or describe railway crowding.",
+      "dateStart": "1915-05",
+      "dateEnd": "1915-05",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_41f8fa73411e37cfe237609b",
+        "pageId": "page_nybc313946_0197",
+        "scanIndex": 197,
+        "leafNumber": 196,
+        "printedPage": "117",
+        "passageCharStart": 624,
+        "passageCharEnd": 666,
+        "normalizedPassageCharStart": 624,
+        "normalizedPassageCharEnd": 666,
+        "pageCharStart": 2743,
+        "pageCharEnd": 2785,
+        "quote": "אלה הם היהודים העוזבים את העיר ברכב וברגל.",
+        "normalizedQuote": "אלה הם היהודים העוזבים את העיר ברכב וברגל.",
+        "modelQuote": "אלה הם היהודים העוזבים את העיר ברכב וברגל.",
+        "bbox": {
+          "left": 2409,
+          "top": 5202,
+          "right": 3915,
+          "bottom": 5283
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n196/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "35788f6dfb4641eede8d0e7b1881f76e329a1dc40c8bf8f360dbd6e91749117a",
+        "normalizedPassageChecksum": "2035027b24a66907b92022f804e35417490b35bd73da4c21dcbba0b52f914e5c",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_661e78083ec59d1ee062b0e9",
+      "type": "Event",
+      "title": "Jewish refugees leave the city",
+      "relation": "Occurred At",
+      "role": "Witness"
+    },
+    {
+      "id": "mention_ba35b03e4db4c2646aee4a4d",
+      "type": "Place",
+      "title": "Lviv",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_7c879eb97a4226d6c3013120",
+      "type": "Place",
+      "title": "Leipzig",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_237d03e59a52cbc935cc2ff8",
+      "type": "Work",
+      "title": "Aime Bealergarten Pshemishl",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_f20f60933ddf4c51ba970790",
+      "type": "Person",
+      "title": "J. Altbauer",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

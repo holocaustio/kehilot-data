@@ -1,0 +1,171 @@
+{
+  "id": "mention_0c2eb7b2919d002b9354e81f",
+  "type": "Place",
+  "title": "Dobromilsky Street",
+  "summary": "A street where Teich built houses; later called Slovatskygo.",
+  "originalName": "רחוב דוברומילסקי",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 108,
+  "printedPage": "28",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "street",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_2d226a15843d6856a6a56ed0",
+      "pageId": "page_nybc313946_0108",
+      "scanIndex": 108,
+      "leafNumber": 107,
+      "printedPage": "28",
+      "passageCharStart": 277,
+      "passageCharEnd": 294,
+      "normalizedPassageCharStart": 277,
+      "normalizedPassageCharEnd": 294,
+      "pageCharStart": 277,
+      "pageCharEnd": 294,
+      "quote": "ברחוב דוברומילסקי",
+      "normalizedQuote": "ברחוב דוברומילסקי",
+      "modelQuote": "ברחוב דוברומילסקי",
+      "bbox": {
+        "left": 2205,
+        "top": 1269,
+        "right": 2811,
+        "bottom": 1342
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n107/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "daf0dc048c67882979aaae7bd356f372c444ad3379e04aebffce4f2d6b637606",
+      "normalizedPassageChecksum": "d25678d205569c7400e335571872f57e7e4488e4eed4575230d291fd1d13ff17",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_d62561e9cd4950c463610961",
+      "predicate": "Built Houses On",
+      "subjectTitle": "Teich",
+      "objectTitle": "Dobromilsky Street",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_2d226a15843d6856a6a56ed0",
+        "pageId": "page_nybc313946_0108",
+        "scanIndex": 108,
+        "leafNumber": 107,
+        "printedPage": "28",
+        "passageCharStart": 265,
+        "passageCharEnd": 294,
+        "normalizedPassageCharStart": 265,
+        "normalizedPassageCharEnd": 294,
+        "pageCharStart": 265,
+        "pageCharEnd": 294,
+        "quote": "על ידי טייך ברחוב דוברומילסקי",
+        "normalizedQuote": "על ידי טייך ברחוב דוברומילסקי",
+        "modelQuote": "על ידי טייך ברחוב דוברומילסקי",
+        "bbox": {
+          "left": 2205,
+          "top": 1267,
+          "right": 3229,
+          "bottom": 1344
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n107/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "daf0dc048c67882979aaae7bd356f372c444ad3379e04aebffce4f2d6b637606",
+        "normalizedPassageChecksum": "d25678d205569c7400e335571872f57e7e4488e4eed4575230d291fd1d13ff17",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    },
+    {
+      "id": "claim_candidate_b4ba9923b1ccd1cd1cd45e19",
+      "predicate": "Formerly Named",
+      "subjectTitle": "Dobromilsky Street",
+      "objectTitle": "Slovatskygo Street",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_2d226a15843d6856a6a56ed0",
+        "pageId": "page_nybc313946_0108",
+        "scanIndex": 108,
+        "leafNumber": 107,
+        "printedPage": "28",
+        "passageCharStart": 296,
+        "passageCharEnd": 314,
+        "normalizedPassageCharStart": 296,
+        "normalizedPassageCharEnd": 314,
+        "pageCharStart": 296,
+        "pageCharEnd": 314,
+        "quote": "אחרי כן סלובצק'יגו",
+        "normalizedQuote": "אחרי כן סלובצק'יגו",
+        "modelQuote": "אחרי כן סלובצק'יגו",
+        "bbox": {
+          "left": 1503,
+          "top": 1270,
+          "right": 2159,
+          "bottom": 1344
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n107/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "daf0dc048c67882979aaae7bd356f372c444ad3379e04aebffce4f2d6b637606",
+        "normalizedPassageChecksum": "d25678d205569c7400e335571872f57e7e4488e4eed4575230d291fd1d13ff17",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_42b703eddbfebab86044c3bc",
+      "type": "Person",
+      "title": "Teich",
+      "relation": "Built Houses On"
+    },
+    {
+      "id": "mention_e7c187a74e9c1e0beff16f5c",
+      "type": "Place",
+      "title": "Slovatskygo Street",
+      "relation": "Formerly Named"
+    },
+    {
+      "id": "mention_9cd28172d896754b6962c026",
+      "type": "Person",
+      "title": "Shifer",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_3b3f0cc5413d7c41c628ffc6",
+      "type": "Place",
+      "title": "Dlugha Street",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_77b0bf87250f7482da8d98ff",
+      "type": "Place",
+      "title": "Dvorskygo Street",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_42b703eddbfebab86044c3bc",
+      "type": "Person",
+      "title": "Teich",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e7c187a74e9c1e0beff16f5c",
+      "type": "Place",
+      "title": "Slovatskygo Street",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_54de9b019d8555fd702b348a",
+      "type": "Person",
+      "title": "Dampf",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

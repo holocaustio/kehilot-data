@@ -1,0 +1,102 @@
+{
+  "id": "mention_09864ea2a38b76ae96eff793",
+  "type": "Place",
+  "title": "Charnietskiego Street",
+  "summary": "A street whose Jewish residents were called to the deportation site.",
+  "originalName": "טשארניעצקיעגאָ",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 535,
+  "printedPage": "74",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "street",
+  "uncertaintyNote": "The OCR spelling may be imperfect.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_fa36a35916946c627532e19c",
+      "pageId": "page_nybc313946_0535",
+      "scanIndex": 535,
+      "leafNumber": 534,
+      "printedPage": "74",
+      "passageCharStart": 495,
+      "passageCharEnd": 514,
+      "normalizedPassageCharStart": 495,
+      "normalizedPassageCharEnd": 514,
+      "pageCharStart": 495,
+      "pageCharEnd": 514,
+      "quote": "גאסן טשארניעצקיעגאָ",
+      "normalizedQuote": "גאסן טשארניעצקיעגאָ",
+      "modelQuote": "גאסן טשארניעצקיעגאָ",
+      "bbox": {
+        "left": 3233,
+        "top": 1672,
+        "right": 3891,
+        "bottom": 1734
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n534/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "34aefce2a5d0df6563f2c368e9a680a02eaba8a1849c3bf04ff792d2cb1f8db7",
+      "normalizedPassageChecksum": "d3df5e5b8b3b223891d6891188392b29a203d9fe0c4b010fc17e4275fbf1c6f8",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_8348ce8d3c44c0aecde08c2e",
+      "type": "Deportation",
+      "title": "First action deportation round",
+      "summary": "Jewish residents were summoned to an expulsion site during the first action.",
+      "dateStart": "1942-07-31",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_fa36a35916946c627532e19c",
+        "pageId": "page_nybc313946_0535",
+        "scanIndex": 535,
+        "leafNumber": 534,
+        "printedPage": "74",
+        "passageCharStart": 418,
+        "passageCharEnd": 478,
+        "normalizedPassageCharStart": 418,
+        "normalizedPassageCharEnd": 478,
+        "pageCharStart": 418,
+        "pageCharEnd": 478,
+        "quote": "דער המשך פון דער ערשטער אקציע איז געווען דעם 31-טן יולי 1942",
+        "normalizedQuote": "דער המשך פון דער ערשטער אקציע איז געווען דעם 31-טן יולי 1942",
+        "modelQuote": "דער המשך פון דער ערשטער אקציע איז געווען דעם 31-טן יולי 1942",
+        "bbox": {
+          "left": 1530,
+          "top": 1559,
+          "right": 3679,
+          "bottom": 1632
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n534/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "34aefce2a5d0df6563f2c368e9a680a02eaba8a1849c3bf04ff792d2cb1f8db7",
+        "normalizedPassageChecksum": "d3df5e5b8b3b223891d6891188392b29a203d9fe0c4b010fc17e4275fbf1c6f8",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_8348ce8d3c44c0aecde08c2e",
+      "type": "Event",
+      "title": "First action deportation round",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_e8ffd10e7a7dc55d52112785",
+      "type": "Place",
+      "title": "Kopernika Street",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

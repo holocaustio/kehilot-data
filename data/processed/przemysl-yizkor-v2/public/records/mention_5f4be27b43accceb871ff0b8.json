@@ -1,0 +1,157 @@
+{
+  "id": "mention_5f4be27b43accceb871ff0b8",
+  "type": "Person",
+  "title": "Unnamed father and narrator",
+  "summary": "A father recounts imprisonment and his son's illness and death.",
+  "originalName": "אני",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 422,
+  "printedPage": "12",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "narrator",
+  "uncertaintyNote": "The narrator is not named in these passages.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_021591b135560b198a5c413e",
+      "pageId": "page_nybc313946_0422",
+      "scanIndex": 422,
+      "leafNumber": 421,
+      "printedPage": "12",
+      "passageCharStart": 27,
+      "passageCharEnd": 35,
+      "normalizedPassageCharStart": 27,
+      "normalizedPassageCharEnd": 35,
+      "pageCharStart": 27,
+      "pageCharEnd": 35,
+      "quote": "אני ובני",
+      "normalizedQuote": "אני ובני",
+      "modelQuote": "אני ובני",
+      "bbox": {
+        "left": 2658,
+        "top": 956,
+        "right": 2915,
+        "bottom": 1011
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n421/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "805694bb4484ab470c158f2c4eff60a8bc13ca0895217e8080a81b09d6ed6302",
+      "normalizedPassageChecksum": "7dc0954c8a8d0e2c1e80c03d9fd4f58c4fdc72afc2d43c93e38b5fa2663f3688",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_fcde328df0d409baad5060c2",
+      "predicate": "Parent Of",
+      "subjectTitle": "Unnamed father and narrator",
+      "objectTitle": "Unnamed son",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_021591b135560b198a5c413e",
+        "pageId": "page_nybc313946_0422",
+        "scanIndex": 422,
+        "leafNumber": 421,
+        "printedPage": "12",
+        "passageCharStart": 27,
+        "passageCharEnd": 35,
+        "normalizedPassageCharStart": 27,
+        "normalizedPassageCharEnd": 35,
+        "pageCharStart": 27,
+        "pageCharEnd": 35,
+        "quote": "אני ובני",
+        "normalizedQuote": "אני ובני",
+        "modelQuote": "אני ובני",
+        "bbox": {
+          "left": 2658,
+          "top": 956,
+          "right": 2915,
+          "bottom": 1011
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n421/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "805694bb4484ab470c158f2c4eff60a8bc13ca0895217e8080a81b09d6ed6302",
+        "normalizedPassageChecksum": "7dc0954c8a8d0e2c1e80c03d9fd4f58c4fdc72afc2d43c93e38b5fa2663f3688",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event_candidate_0ba29120b7b0d6efc6e1aa96",
+      "type": "Death",
+      "title": "Death of the narrator's son",
+      "summary": "The narrator received news of his son's death five days after his son was taken to the infirmary for treatment; the place of death is not stated.",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The location of death is not stated; the infirmary is only where he was taken for treatment.",
+      "evidence": {
+        "passageId": "passage_a5f813968c80ab1570bc96b1",
+        "pageId": "page_nybc313946_0422",
+        "scanIndex": 422,
+        "leafNumber": 421,
+        "printedPage": "12",
+        "passageCharStart": 63,
+        "passageCharEnd": 94,
+        "normalizedPassageCharStart": 63,
+        "normalizedPassageCharEnd": 94,
+        "pageCharStart": 823,
+        "pageCharEnd": 854,
+        "quote": "הגיעתני הידיעה\nהאיומה על פטירתו",
+        "normalizedQuote": "הגיעתני הידיעה\nהאיומה על פטירתו",
+        "modelQuote": "הגיעתני הידיעה\nהאיומה על פטירתו",
+        "bbox": {
+          "left": 1023,
+          "top": 2042,
+          "right": 3933,
+          "bottom": 2209
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n421/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "1e150efb704bde54a1c2f3a22d4536efee8017cbb3e93729dacc84c11bc3f394",
+        "normalizedPassageChecksum": "cf772af1ecfb7b5a4069066f343797bc597ed9c8cc5585cdefccb958d97c80c1",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_0c90c80056e0952d4d09f29c",
+      "type": "Person",
+      "title": "Unnamed son",
+      "relation": "Parent Of"
+    },
+    {
+      "id": "event_candidate_0ba29120b7b0d6efc6e1aa96",
+      "type": "Event",
+      "title": "Death of the narrator's son",
+      "relation": "Participated In",
+      "role": "Witness"
+    },
+    {
+      "id": "mention_0c90c80056e0952d4d09f29c",
+      "type": "Person",
+      "title": "Unnamed son",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e342c2b9279fa17208b50e1e",
+      "type": "Person",
+      "title": "Unnamed SS man",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_09cef1631d494d3e0d23c1d7",
+      "type": "Person",
+      "title": "Unnamed Polish prisoner of war",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

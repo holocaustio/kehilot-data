@@ -1,0 +1,150 @@
+{
+  "id": "mention_1c40fa2a8b359f46ca8987ec",
+  "type": "Person",
+  "title": "Dr. Libel’s wife",
+  "summary": "Taken out with Dr. Libel and shot behind the hospital.",
+  "originalName": "אשתו",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 412,
+  "printedPage": "102",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "spouse",
+  "uncertaintyNote": "Her personal name is not given.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_1ed3330d2c43c0ad495fb4d0",
+      "pageId": "page_nybc313946_0412",
+      "scanIndex": 412,
+      "leafNumber": 411,
+      "printedPage": "102",
+      "passageCharStart": 582,
+      "passageCharEnd": 599,
+      "normalizedPassageCharStart": 582,
+      "normalizedPassageCharEnd": 599,
+      "pageCharStart": 582,
+      "pageCharEnd": 599,
+      "quote": "דייר ליבל עם אשתו",
+      "normalizedQuote": "דייר ליבל עם אשתו",
+      "modelQuote": "דייר ליבל עם אשתו",
+      "bbox": {
+        "left": 2121,
+        "top": 1708,
+        "right": 2728,
+        "bottom": 1783
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n411/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "22fee8ce1c0791c1f53323f9354852622cbbda8632003de358c225596e9cdc0a",
+      "normalizedPassageChecksum": "3b8f9b434b74d4e83f44caa9c9b3119cf755a0978a7a540bc90331c544712fb6",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_f8e23a7286f07dd5292ab05c",
+      "predicate": "Spouse Of",
+      "subjectTitle": "Dr. Libel’s wife",
+      "objectTitle": "Dr. Henrik Libel",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_1ed3330d2c43c0ad495fb4d0",
+        "pageId": "page_nybc313946_0412",
+        "scanIndex": 412,
+        "leafNumber": 411,
+        "printedPage": "102",
+        "passageCharStart": 582,
+        "passageCharEnd": 599,
+        "normalizedPassageCharStart": 582,
+        "normalizedPassageCharEnd": 599,
+        "pageCharStart": 582,
+        "pageCharEnd": 599,
+        "quote": "דייר ליבל עם אשתו",
+        "normalizedQuote": "דייר ליבל עם אשתו",
+        "modelQuote": "דייר ליבל עם אשתו",
+        "bbox": {
+          "left": 2121,
+          "top": 1708,
+          "right": 2728,
+          "bottom": 1783
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n411/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "22fee8ce1c0791c1f53323f9354852622cbbda8632003de358c225596e9cdc0a",
+        "normalizedPassageChecksum": "3b8f9b434b74d4e83f44caa9c9b3119cf755a0978a7a540bc90331c544712fb6",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event_candidate_8197febd24f3e91571daf5b0",
+      "type": "Murder",
+      "title": "Dr. Libel and his wife shot",
+      "summary": "Dr. Libel and his wife were taken behind the hospital and shot.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_1ed3330d2c43c0ad495fb4d0",
+        "pageId": "page_nybc313946_0412",
+        "scanIndex": 412,
+        "leafNumber": 411,
+        "printedPage": "102",
+        "passageCharStart": 577,
+        "passageCharEnd": 626,
+        "normalizedPassageCharStart": 577,
+        "normalizedPassageCharEnd": 626,
+        "pageCharStart": 577,
+        "pageCharEnd": 626,
+        "quote": "הוצא דייר ליבל עם אשתו לאחורי בית החולים ונורה שם",
+        "normalizedQuote": "הוצא דייר ליבל עם אשתו לאחורי בית החולים ונורה שם",
+        "modelQuote": "הוצא דייר ליבל עם אשתו לאחורי בית החולים ונורה שם",
+        "bbox": {
+          "left": 1157,
+          "top": 1708,
+          "right": 2911,
+          "bottom": 1783
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n411/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "22fee8ce1c0791c1f53323f9354852622cbbda8632003de358c225596e9cdc0a",
+        "normalizedPassageChecksum": "3b8f9b434b74d4e83f44caa9c9b3119cf755a0978a7a540bc90331c544712fb6",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_ad438ea47a736c8dbb025c1c",
+      "type": "Person",
+      "title": "Dr. Henrik Libel",
+      "relation": "Spouse Of"
+    },
+    {
+      "id": "event_candidate_8197febd24f3e91571daf5b0",
+      "type": "Event",
+      "title": "Dr. Libel and his wife shot",
+      "relation": "Participated In",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_d72ee4802695c661b97b6a75",
+      "type": "Person",
+      "title": "Witek Libel",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_9f019593ba8889f6ce850bb0",
+      "type": "Institution",
+      "title": "Hospital in Przemyśl",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

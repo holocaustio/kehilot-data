@@ -1,0 +1,130 @@
+{
+  "id": "mention_99a7a237a251ca1635df196c",
+  "type": "Person",
+  "title": "Dr. Erlich",
+  "summary": "The new director came from Rzeszów and made no changes to the hospital's procedures.",
+  "originalName": "דיר ארליך",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 253,
+  "printedPage": "173",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "hospital director",
+  "uncertaintyNote": "The source spelling of the place name is unclear.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_2d36354b55340b959773f161",
+      "pageId": "page_nybc313946_0253",
+      "scanIndex": 253,
+      "leafNumber": 252,
+      "printedPage": "173",
+      "passageCharStart": 1048,
+      "passageCharEnd": 1064,
+      "normalizedPassageCharStart": 1048,
+      "normalizedPassageCharEnd": 1064,
+      "pageCharStart": 1239,
+      "pageCharEnd": 1255,
+      "quote": "דיר ארליך מז'שוב",
+      "normalizedQuote": "דיר ארליך מז'שוב",
+      "modelQuote": "דיר ארליך מז'שוב",
+      "bbox": {
+        "left": 3318,
+        "top": 2672,
+        "right": 3924,
+        "bottom": 2747
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n252/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "a51bcaffdbdabdfe97517c1da9c3d28f8b96fc115643f348bbe15425ec46296c",
+      "normalizedPassageChecksum": "7b621f52dc6bc586f530254959b0442990dcf5401e41bb1db82c8ae15c077890",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_b8dc10ec459f53530b6dfa47",
+      "predicate": "Worked At",
+      "subjectTitle": "Dr. Erlich",
+      "objectTitle": "Hospital",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_2d36354b55340b959773f161",
+        "pageId": "page_nybc313946_0253",
+        "scanIndex": 253,
+        "leafNumber": 252,
+        "printedPage": "173",
+        "passageCharStart": 1036,
+        "passageCharEnd": 1057,
+        "normalizedPassageCharStart": 1036,
+        "normalizedPassageCharEnd": 1057,
+        "pageCharStart": 1227,
+        "pageCharEnd": 1248,
+        "quote": "בא מנהל חדש\nדיר ארליך",
+        "normalizedQuote": "בא מנהל חדש\nדיר ארליך",
+        "modelQuote": "בא מנהל חדש דיר ארליך",
+        "bbox": {
+          "left": 1018,
+          "top": 2545,
+          "right": 3924,
+          "bottom": 2747
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n252/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "a51bcaffdbdabdfe97517c1da9c3d28f8b96fc115643f348bbe15425ec46296c",
+        "normalizedPassageChecksum": "7b621f52dc6bc586f530254959b0442990dcf5401e41bb1db82c8ae15c077890",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_c75271c734bc1a36463abd14",
+      "type": "Institution",
+      "title": "Hospital",
+      "relation": "Worked At"
+    },
+    {
+      "id": "mention_2e96347b2d3199485efe7d9b",
+      "type": "Institution",
+      "title": "Municipal General Hospital",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_c75271c734bc1a36463abd14",
+      "type": "Institution",
+      "title": "Hospital",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4001a94300ba71d8eea0c089",
+      "type": "Person",
+      "title": "Margolis",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_6875b2da24ef15aede7d877a",
+      "type": "Person",
+      "title": "Dr. Shishkovsky",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_c8d75832b7c67372fbad322e",
+      "type": "Place",
+      "title": "Local cemeteries",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8d9993cf2f707bd13df8a148",
+      "type": "Business",
+      "title": "Gravestone workshop",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

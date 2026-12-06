@@ -1,0 +1,111 @@
+{
+  "id": "mention_71a01bb9e9e75ad8f0d42df3",
+  "type": "Place",
+  "title": "Buchenwald camp",
+  "summary": "Destination of the prisoners’ rail transport.",
+  "originalName": "בוכנוולד",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 421,
+  "printedPage": "11",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "concentration camp",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_76e46490826744e7269aca25",
+      "pageId": "page_nybc313946_0421",
+      "scanIndex": 421,
+      "leafNumber": 420,
+      "printedPage": "11",
+      "passageCharStart": 421,
+      "passageCharEnd": 429,
+      "normalizedPassageCharStart": 421,
+      "normalizedPassageCharEnd": 429,
+      "pageCharStart": 2773,
+      "pageCharEnd": 2781,
+      "quote": "בוכנוולד",
+      "normalizedQuote": "בוכנוולד",
+      "modelQuote": "בוכנוולד",
+      "bbox": {
+        "left": 2444,
+        "top": 4565,
+        "right": 2713,
+        "bottom": 4633
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n420/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "97cd6c56741c61cf7b0296e4697ff489538521cba01f1d8757af2df2ddd973cb",
+      "normalizedPassageChecksum": "ace2d039d7a4ec03d465631ce3b04a04dd27c5894f4cffa8bdda2d1c5ee916c7",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_c770113ca4911dc2595ab8a7",
+      "type": "Migration",
+      "title": "Rail transport toward Buchenwald",
+      "summary": "Prisoners were transported for four days in open rail cars without food or sleep.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_76e46490826744e7269aca25",
+        "pageId": "page_nybc313946_0421",
+        "scanIndex": 421,
+        "leafNumber": 420,
+        "printedPage": "11",
+        "passageCharStart": 404,
+        "passageCharEnd": 429,
+        "normalizedPassageCharStart": 404,
+        "normalizedPassageCharEnd": 429,
+        "pageCharStart": 2756,
+        "pageCharEnd": 2781,
+        "quote": "כיוון הנסיעה היה בוכנוולד",
+        "normalizedQuote": "כיוון הנסיעה היה בוכנוולד",
+        "modelQuote": "כיוון הנסיעה היה בוכנוולד",
+        "bbox": {
+          "left": 2444,
+          "top": 4565,
+          "right": 3296,
+          "bottom": 4642
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n420/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "97cd6c56741c61cf7b0296e4697ff489538521cba01f1d8757af2df2ddd973cb",
+        "normalizedPassageChecksum": "ace2d039d7a4ec03d465631ce3b04a04dd27c5894f4cffa8bdda2d1c5ee916c7",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_c770113ca4911dc2595ab8a7",
+      "type": "Event",
+      "title": "Rail transport toward Buchenwald",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_519c01a70e64e859ff56e199",
+      "type": "Place",
+      "title": "Gross-Rosen camp",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_0c90c80056e0952d4d09f29c",
+      "type": "Person",
+      "title": "The narrator’s son",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_d987a3649f43df1e1f42547d",
+      "type": "Person",
+      "title": "Young Tuchman",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

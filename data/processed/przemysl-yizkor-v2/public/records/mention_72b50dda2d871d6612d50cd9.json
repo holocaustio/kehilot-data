@@ -1,0 +1,101 @@
+{
+  "id": "mention_72b50dda2d871d6612d50cd9",
+  "type": "Place",
+  "title": "Large lecture hall in the city",
+  "summary": "Venue where Gadalia listened to Adolf Stand in 1910.",
+  "originalName": "אולם ההרצאות הגדול בעיר",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 158,
+  "printedPage": "78",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "lecture hall",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_3fd09ed448ee809d73f48fe8",
+      "pageId": "page_nybc313946_0158",
+      "scanIndex": 158,
+      "leafNumber": 157,
+      "printedPage": "78",
+      "passageCharStart": 90,
+      "passageCharEnd": 113,
+      "normalizedPassageCharStart": 90,
+      "normalizedPassageCharEnd": 113,
+      "pageCharStart": 2673,
+      "pageCharEnd": 2696,
+      "quote": "אולם ההרצאות הגדול בעיר",
+      "normalizedQuote": "אולם ההרצאות הגדול בעיר",
+      "modelQuote": "אולם ההרצאות הגדול בעיר",
+      "bbox": {
+        "left": 2504,
+        "top": 5134,
+        "right": 3408,
+        "bottom": 5208
+      },
+      "scanUrl": "https://archive.org/details/nybc313946/page/n157/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+      "passageChecksum": "39a3b65d143f9efe4ab13773b2cc4036bb7a2b1c876fd722b8b6e360b895d507",
+      "normalizedPassageChecksum": "de665c4e417feb216cd692ef33d501dcf9f450093b2e6e93ec8ac3515970c85d",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_4345716d2245940acc38700d",
+      "type": "Lecture Attendance",
+      "title": "Gadalia attends Adolf Stand's lecture",
+      "summary": "Gadalia went to the city’s large lecture hall in 1910 to listen to Adolf Stand.",
+      "dateStart": "1910",
+      "dateEnd": "1910",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_3fd09ed448ee809d73f48fe8",
+        "pageId": "page_nybc313946_0158",
+        "scanIndex": 158,
+        "leafNumber": 157,
+        "printedPage": "78",
+        "passageCharStart": 115,
+        "passageCharEnd": 143,
+        "normalizedPassageCharStart": 115,
+        "normalizedPassageCharEnd": 143,
+        "pageCharStart": 2698,
+        "pageCharEnd": 2726,
+        "quote": "כדי להאזין לדברי אדולף שטאנד",
+        "normalizedQuote": "כדי להאזין לדברי אדולף שטאנד",
+        "modelQuote": "כדי להאזין לדברי אדולף שטאנד",
+        "bbox": {
+          "left": 1435,
+          "top": 5135,
+          "right": 2463,
+          "bottom": 5208
+        },
+        "scanUrl": "https://archive.org/details/nybc313946/page/n157/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313946/nybc313946.pdf",
+        "passageChecksum": "39a3b65d143f9efe4ab13773b2cc4036bb7a2b1c876fd722b8b6e360b895d507",
+        "normalizedPassageChecksum": "de665c4e417feb216cd692ef33d501dcf9f450093b2e6e93ec8ac3515970c85d",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_4345716d2245940acc38700d",
+      "type": "Event",
+      "title": "Gadalia attends Adolf Stand's lecture",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_e1b2d51a748c4e9d3336d52c",
+      "type": "Person",
+      "title": "Adolf Stand",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}
