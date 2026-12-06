@@ -1,0 +1,125 @@
+{
+  "id": "mention_fe7baf07504cdba04b109586",
+  "type": "Place",
+  "title": "Berehyi",
+  "summary": "Village near woodland where refugees were buried.",
+  "originalName": "בערעהי",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 235,
+  "printedPage": "221",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "village",
+  "uncertaintyNote": "The place-name transliteration is uncertain.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d626fe339b5606055ba7bd28",
+      "pageId": "page_nybc314211_0235",
+      "scanIndex": 235,
+      "leafNumber": 234,
+      "printedPage": "221",
+      "passageCharStart": 466,
+      "passageCharEnd": 491,
+      "normalizedPassageCharStart": 466,
+      "normalizedPassageCharEnd": 491,
+      "pageCharStart": 1408,
+      "pageCharEnd": 1433,
+      "quote": "אונטע ר דע ם דאר ף בערעהי",
+      "normalizedQuote": "אונטע ר דע ם דאר ף בערעהי",
+      "modelQuote": "אונטער דעם דארף בערעהי",
+      "bbox": {
+        "left": 2120,
+        "top": 3190,
+        "right": 3108,
+        "bottom": 3274
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n234/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "29fa134106518b13c877474ec6387bd86cbcb30c1f159f4415d112cf96882e3c",
+      "normalizedPassageChecksum": "f44d4758b55daf1ddc44b76bbc01ff6430b1fd64d3d5feb8316c3bc2a95dfcd1",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_1b21d4fb434a32f9e7671b05",
+      "type": "Murder",
+      "title": "Murder of Jewish refugees near Berehyi",
+      "summary": "German forces tortured, shot, and buried 46 Jewish refugees in woodland near Berehyi.",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The exact Gregorian date is not stated.",
+      "evidence": {
+        "passageId": "passage_d626fe339b5606055ba7bd28",
+        "pageId": "page_nybc314211_0235",
+        "scanIndex": 235,
+        "leafNumber": 234,
+        "printedPage": "221",
+        "passageCharStart": 358,
+        "passageCharEnd": 437,
+        "normalizedPassageCharStart": 358,
+        "normalizedPassageCharEnd": 437,
+        "pageCharStart": 1300,
+        "pageCharEnd": 1379,
+        "quote": "זי י האב ן ד י אל ע פליטים , 46 יידן , שטאר ק געפייניקט , שפעטע ר זי י דערשאס ן",
+        "normalizedQuote": "זי י האב ן ד י אל ע פליטים , 46 יידן , שטאר ק געפייניקט , שפעטע ר זי י דערשאס ן",
+        "modelQuote": "זיי האבן די אלע פליטים,46 יידן, שטארק געפייניקט, שפעטער זיי דערשאסן",
+        "bbox": {
+          "left": 1108,
+          "top": 3064,
+          "right": 3788,
+          "bottom": 3152
+        },
+        "scanUrl": "https://archive.org/details/nybc314211/page/n234/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+        "passageChecksum": "29fa134106518b13c877474ec6387bd86cbcb30c1f159f4415d112cf96882e3c",
+        "normalizedPassageChecksum": "f44d4758b55daf1ddc44b76bbc01ff6430b1fd64d3d5feb8316c3bc2a95dfcd1",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_1b21d4fb434a32f9e7671b05",
+      "type": "Event",
+      "title": "Murder of Jewish refugees near Berehyi",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_3ad54f4acf069a4a847db03b",
+      "type": "Person",
+      "title": "Moshe Horowitz",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_f7f94082e01fc7fd73121d1d",
+      "type": "Person",
+      "title": "Mordechai Yamner",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_79936f81b376f5b824554983",
+      "type": "Place",
+      "title": "Istrik cemetery",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_0d04407b72b41045f01dd596",
+      "type": "Community",
+      "title": "Jewish refugees",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_25b5337bbfc9aff8a2504278",
+      "type": "Community",
+      "title": "Jews of Sanik",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

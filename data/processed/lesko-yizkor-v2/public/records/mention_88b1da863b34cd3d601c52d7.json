@@ -1,0 +1,110 @@
+{
+  "id": "mention_88b1da863b34cd3d601c52d7",
+  "type": "Person",
+  "title": "Dr. Turteltaub",
+  "summary": "Identified as the Jewish doctor in the town who joined the military at the beginning of the war.",
+  "originalName": "ד״ר טורטעלטויב",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 186,
+  "printedPage": "172",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "physician",
+  "uncertaintyNote": "The OCR gives a variant spelling later in the passage.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_c31b853681f21b251d88f119",
+      "pageId": "page_nybc314211_0186",
+      "scanIndex": 186,
+      "leafNumber": 185,
+      "printedPage": "172",
+      "passageCharStart": 877,
+      "passageCharEnd": 892,
+      "normalizedPassageCharStart": 877,
+      "normalizedPassageCharEnd": 892,
+      "pageCharStart": 2185,
+      "pageCharEnd": 2200,
+      "quote": "ד״ ר\nטורטעלטויב",
+      "normalizedQuote": "ד״ ר\nטורטעלטויב",
+      "modelQuote": "ד״ר טורטעלטויב",
+      "bbox": {
+        "left": 1077,
+        "top": 5006,
+        "right": 3503,
+        "bottom": 5184
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n185/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "09e6db7cb69911b45503a77231c84601bfe5d280b1455f42ce6934f92f3e2181",
+      "normalizedPassageChecksum": "2806154d6fb85f28995b5e1bfd0177042d662c68a98e6342ffd4e761fcde66ae",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_a56c9d58880ffdcd0da0c313",
+      "predicate": "Worked At",
+      "subjectTitle": "Dr. Turteltaub",
+      "objectTitle": "Austrian military",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The exact doctor-name spelling varies in OCR.",
+      "qualifiers": {
+        "role": "military service"
+      },
+      "evidence": {
+        "passageId": "passage_c31b853681f21b251d88f119",
+        "pageId": "page_nybc314211_0186",
+        "scanIndex": 186,
+        "leafNumber": 185,
+        "printedPage": "172",
+        "passageCharStart": 956,
+        "passageCharEnd": 1021,
+        "normalizedPassageCharStart": 956,
+        "normalizedPassageCharEnd": 1021,
+        "pageCharStart": 2264,
+        "pageCharEnd": 2329,
+        "quote": "ד״ ר טורטעל -\nטויב אי ז גליי ך אנפאנ ג קרי ג אווע ק צו ם מיליטע ר",
+        "normalizedQuote": "ד״ ר טורטעל -\nטויב אי ז גליי ך אנפאנ ג קרי ג אווע ק צו ם מיליטע ר",
+        "modelQuote": "ד״ר טורטעל- טויב איז גלייך אנפאנג קריג אוועק צום מיליטער",
+        "bbox": {
+          "left": 1081,
+          "top": 5110,
+          "right": 3735,
+          "bottom": 5320
+        },
+        "scanUrl": "https://archive.org/details/nybc314211/page/n185/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+        "passageChecksum": "09e6db7cb69911b45503a77231c84601bfe5d280b1455f42ce6934f92f3e2181",
+        "normalizedPassageChecksum": "2806154d6fb85f28995b5e1bfd0177042d662c68a98e6342ffd4e761fcde66ae",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_6bbc8a6f470f7e248cbfba92",
+      "type": "Organization",
+      "title": "Austrian military",
+      "relation": "Worked At"
+    },
+    {
+      "id": "mention_77eef3ec3d68021bfd260c99",
+      "type": "Person",
+      "title": "Dr. Parayevsky",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_7f65a813ab0191d09a36cc79",
+      "type": "Place",
+      "title": "Market square",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

@@ -1,0 +1,111 @@
+{
+  "id": "mention_013f442fcea5e8f1d6910fbf",
+  "type": "Place",
+  "title": "Ancient Cemetery",
+  "summary": "The old cemetery where the council members and other residents were shot.",
+  "originalName": "בית הקברות העתיק",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 412,
+  "printedPage": "398",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "cemetery",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_fccc0245b0f7601db1570a4a",
+      "pageId": "page_nybc314211_0412",
+      "scanIndex": 412,
+      "leafNumber": 411,
+      "printedPage": "398",
+      "passageCharStart": 861,
+      "passageCharEnd": 894,
+      "normalizedPassageCharStart": 861,
+      "normalizedPassageCharEnd": 894,
+      "pageCharStart": 861,
+      "pageCharEnd": 894,
+      "quote": "הוביל ו\nאותם לבי ת הקברו ת העתי ק",
+      "normalizedQuote": "הוביל ו\nאותם לבי ת הקברו ת העתי ק",
+      "modelQuote": "הובילו אותם לבית הקברות העתיק",
+      "bbox": {
+        "left": 1084,
+        "top": 2192,
+        "right": 3724,
+        "bottom": 2388
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n411/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "2eb99a6f8cf08073079b2c845983ab7b0a8a826937ab73d1eaafda1082d83d9b",
+      "normalizedPassageChecksum": "2ba31e64aedb8413c479e8997c7cb8c8b2f1e9ea29d56351033366f58e6cb570",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_fe5a06c303c2860c91689416",
+      "type": "Murder",
+      "title": "Shooting at the Ancient Cemetery",
+      "summary": "Judenrat members and other local dignitaries, 60–70 people, were shot beside the sacred grave.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_fccc0245b0f7601db1570a4a",
+        "pageId": "page_nybc314211_0412",
+        "scanIndex": 412,
+        "leafNumber": 411,
+        "printedPage": "398",
+        "passageCharStart": 836,
+        "passageCharEnd": 907,
+        "normalizedPassageCharStart": 836,
+        "normalizedPassageCharEnd": 907,
+        "pageCharStart": 836,
+        "pageCharEnd": 907,
+        "quote": "ביח ד 70— 60 אי ש ואשה , הוביל ו\nאותם לבי ת הקברו ת העתי ק ויר ו בכול ם",
+        "normalizedQuote": "ביח ד 70— 60 אי ש ואשה , הוביל ו\nאותם לבי ת הקברו ת העתי ק ויר ו בכול ם",
+        "modelQuote": "ביחד 70—60 איש ואשה, הובילו אותם לבית הקברות העתיק וירו בכולם",
+        "bbox": {
+          "left": 1084,
+          "top": 2192,
+          "right": 3724,
+          "bottom": 2388
+        },
+        "scanUrl": "https://archive.org/details/nybc314211/page/n411/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+        "passageChecksum": "2eb99a6f8cf08073079b2c845983ab7b0a8a826937ab73d1eaafda1082d83d9b",
+        "normalizedPassageChecksum": "2ba31e64aedb8413c479e8997c7cb8c8b2f1e9ea29d56351033366f58e6cb570",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_fe5a06c303c2860c91689416",
+      "type": "Event",
+      "title": "Shooting at the Ancient Cemetery",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_8369d83c58fb7c81d7adef98",
+      "type": "Person",
+      "title": "Moydel the Sexton",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_38ceb94a1f3bb1d4dc6beb98",
+      "type": "Organization",
+      "title": "Judenrat",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_f7b66d3c6fbe26a11e8e43ec",
+      "type": "Place",
+      "title": "Belzec",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

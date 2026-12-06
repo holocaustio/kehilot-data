@@ -1,0 +1,63 @@
+{
+  "id": "event_candidate_6b790a856681c75913a257a7",
+  "type": "Event",
+  "title": "Russian occupation of the area",
+  "summary": "After German forces withdrew, Russian forces occupied the area.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 301,
+  "printedPage": "287",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Military Service",
+  "uncertaintyNote": "Occupation is not an allowed event type, so no event is emitted.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_fd64958d0e0bd5427b9ab80e",
+      "pageId": "page_nybc314211_0301",
+      "scanIndex": 301,
+      "leafNumber": 300,
+      "printedPage": "287",
+      "passageCharStart": 413,
+      "passageCharEnd": 429,
+      "normalizedPassageCharStart": 413,
+      "normalizedPassageCharEnd": 429,
+      "pageCharStart": 1217,
+      "pageCharEnd": 1233,
+      "quote": "ד י גאנצ ע געגנט",
+      "normalizedQuote": "ד י גאנצ ע געגנט",
+      "modelQuote": "די גאנצע געגנט",
+      "bbox": {
+        "left": 1479,
+        "top": 2609,
+        "right": 2057,
+        "bottom": 2661
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n300/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "554a41dacc6a700949d9ae01dbf4d5e895563c790f15bbf68fea0301d5e88152",
+      "normalizedPassageChecksum": "a956bac719598cdacdf8e4e8c2b755ff21673cf641bbbb124eabe8f7079012a8",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_f178eca12639783c346f24a3",
+      "type": "Place",
+      "title": "The area",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_e7c1ee4753427912defd46fe",
+      "type": "Organization",
+      "title": "Russian military",
+      "relation": "Participant",
+      "role": "Participant"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

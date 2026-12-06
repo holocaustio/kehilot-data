@@ -1,0 +1,121 @@
+{
+  "id": "mention_2c6461827b3968e817d8e84d",
+  "type": "Place",
+  "title": "Sokol Hall",
+  "summary": "Place where refugees were taken and questioned.",
+  "originalName": "סוקול זאל",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 221,
+  "printedPage": "207",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "hall",
+  "uncertaintyNote": "The text names a hall but does not clarify whether it was an institution or building.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d0645f566dd0a478c898d09a",
+      "pageId": "page_nybc314211_0221",
+      "scanIndex": 221,
+      "leafNumber": 220,
+      "printedPage": "207",
+      "passageCharStart": 601,
+      "passageCharEnd": 616,
+      "normalizedPassageCharStart": 601,
+      "normalizedPassageCharEnd": 616,
+      "pageCharStart": 1929,
+      "pageCharEnd": 1944,
+      "quote": "אי ן סוקו ל\nזאל",
+      "normalizedQuote": "אי ן סוקו ל\nזאל",
+      "modelQuote": "אין סוקול זאל",
+      "bbox": {
+        "left": 1112,
+        "top": 3586,
+        "right": 3754,
+        "bottom": 3786
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n220/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "71f6f556dde2b47234fda5c2f715b72d335215000ed019c913e4f2bd1aa9ec0f",
+      "normalizedPassageChecksum": "199365ed071812aa1bed7b66df31c9eeee3c0f24809de3d4a4304b4323ed3f4f",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_caaf56ea71698f461fb6752f",
+      "predicate": "Participated In",
+      "subjectTitle": "Gestapo",
+      "objectTitle": "Sokol Hall",
+      "confidence": "HIGH",
+      "qualifiers": {
+        "action": "took and questioned Jewish refugees"
+      },
+      "evidence": {
+        "passageId": "passage_d0645f566dd0a478c898d09a",
+        "pageId": "page_nybc314211_0221",
+        "scanIndex": 221,
+        "leafNumber": 220,
+        "printedPage": "207",
+        "passageCharStart": 520,
+        "passageCharEnd": 616,
+        "normalizedPassageCharStart": 520,
+        "normalizedPassageCharEnd": 616,
+        "pageCharStart": 1848,
+        "pageCharEnd": 1944,
+        "quote": "ד י\nגעסטאפו מי ט דע ר היל ף פו ן ד י ארטיק ע אוקראאינע ר האב ן זי י אריינגעפיר ט אי ן סוקו ל\nזאל",
+        "normalizedQuote": "ד י\nגעסטאפו מי ט דע ר היל ף פו ן ד י ארטיק ע אוקראאינע ר האב ן זי י אריינגעפיר ט אי ן סוקו ל\nזאל",
+        "modelQuote": "די געסטאפו מיט דער הילף פון די ארטיקע אוקראאינער האבן זיי אריינגעפירט אין סוקול זאל",
+        "bbox": {
+          "left": 1112,
+          "top": 3482,
+          "right": 3754,
+          "bottom": 3786
+        },
+        "scanUrl": "https://archive.org/details/nybc314211/page/n220/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+        "passageChecksum": "71f6f556dde2b47234fda5c2f715b72d335215000ed019c913e4f2bd1aa9ec0f",
+        "normalizedPassageChecksum": "199365ed071812aa1bed7b66df31c9eeee3c0f24809de3d4a4304b4323ed3f4f",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_83a903c5a8001708c9a95168",
+      "type": "Organization",
+      "title": "Gestapo",
+      "relation": "Participated In"
+    },
+    {
+      "id": "mention_d916e2e30059339645828652",
+      "type": "Place",
+      "title": "Istrik",
+      "relation": "Located In"
+    },
+    {
+      "id": "mention_d916e2e30059339645828652",
+      "type": "Place",
+      "title": "Istrik",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_83a903c5a8001708c9a95168",
+      "type": "Organization",
+      "title": "Gestapo",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_a3a6177735779dfd9d96ad33",
+      "type": "Place",
+      "title": "Bridge",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

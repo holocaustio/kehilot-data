@@ -1,0 +1,113 @@
+{
+  "id": "mention_a3a6177735779dfd9d96ad33",
+  "type": "Place",
+  "title": "Bridge",
+  "summary": "Bridge from which Jewish refugees were thrown and murdered.",
+  "originalName": "דער בריק",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 221,
+  "printedPage": "207",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "bridge",
+  "uncertaintyNote": "No specific bridge name is given.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d0645f566dd0a478c898d09a",
+      "pageId": "page_nybc314211_0221",
+      "scanIndex": 221,
+      "leafNumber": 220,
+      "printedPage": "207",
+      "passageCharStart": 705,
+      "passageCharEnd": 719,
+      "normalizedPassageCharStart": 705,
+      "normalizedPassageCharEnd": 719,
+      "pageCharStart": 2033,
+      "pageCharEnd": 2047,
+      "quote": "פון דע ר ברי ק",
+      "normalizedQuote": "פון דע ר ברי ק",
+      "modelQuote": "פון דער בריק",
+      "bbox": {
+        "left": 3316,
+        "top": 3850,
+        "right": 3796,
+        "bottom": 3912
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n220/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "71f6f556dde2b47234fda5c2f715b72d335215000ed019c913e4f2bd1aa9ec0f",
+      "normalizedPassageChecksum": "199365ed071812aa1bed7b66df31c9eeee3c0f24809de3d4a4304b4323ed3f4f",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_74ba9154d6403dec0c1e63cd",
+      "type": "Murder",
+      "title": "Murder of Jewish refugees",
+      "summary": "About sixty Jewish refugees were thrown from a bridge and murdered after being questioned.",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The passage gives an unclear OCR rendering of the number as “עטלעכע60” (about sixty).",
+      "evidence": {
+        "passageId": "passage_d0645f566dd0a478c898d09a",
+        "pageId": "page_nybc314211_0221",
+        "scanIndex": 221,
+        "leafNumber": 220,
+        "printedPage": "207",
+        "passageCharStart": 655,
+        "passageCharEnd": 739,
+        "normalizedPassageCharStart": 655,
+        "normalizedPassageCharEnd": 739,
+        "pageCharStart": 1983,
+        "pageCharEnd": 2067,
+        "quote": "זיי , עטלעכ ע 60 יידן , פליכטלינג ע אראפגעווארפ ן\nפון דע ר ברי ק או ן זי י דערמארדעט",
+        "normalizedQuote": "זיי , עטלעכ ע 60 יידן , פליכטלינג ע אראפגעווארפ ן\nפון דע ר ברי ק או ן זי י דערמארדעט",
+        "modelQuote": "זיי, עטלעכע60 יידן, פליכטלינגע אראפגעווארפן פון דער בריק און זיי דערמארדעט",
+        "bbox": {
+          "left": 1110,
+          "top": 3708,
+          "right": 3796,
+          "bottom": 3912
+        },
+        "scanUrl": "https://archive.org/details/nybc314211/page/n220/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+        "passageChecksum": "71f6f556dde2b47234fda5c2f715b72d335215000ed019c913e4f2bd1aa9ec0f",
+        "normalizedPassageChecksum": "199365ed071812aa1bed7b66df31c9eeee3c0f24809de3d4a4304b4323ed3f4f",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_74ba9154d6403dec0c1e63cd",
+      "type": "Event",
+      "title": "Murder of Jewish refugees",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_d916e2e30059339645828652",
+      "type": "Place",
+      "title": "Istrik",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_83a903c5a8001708c9a95168",
+      "type": "Organization",
+      "title": "Gestapo",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2c6461827b3968e817d8e84d",
+      "type": "Place",
+      "title": "Sokol Hall",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

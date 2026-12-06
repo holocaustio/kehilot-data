@@ -1,0 +1,112 @@
+{
+  "id": "mention_58106724d84ce4b2b3aa482b",
+  "type": "Person",
+  "title": "Yasale",
+  "summary": "Identified as the rabbi's beadle, who slaughtered kapparot with Moshe Zelig.",
+  "originalName": "יאסאלע",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 153,
+  "printedPage": "139",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_c70dee71d3bbe22cf438f041",
+      "pageId": "page_nybc314211_0153",
+      "scanIndex": 153,
+      "leafNumber": 152,
+      "printedPage": "139",
+      "passageCharStart": 963,
+      "passageCharEnd": 985,
+      "normalizedPassageCharStart": 963,
+      "normalizedPassageCharEnd": 985,
+      "pageCharStart": 1936,
+      "pageCharEnd": 1958,
+      "quote": "יאסאלע , דע ם\nרב׳ס שמש",
+      "normalizedQuote": "יאסאלע , דע ם\nרב׳ס שמש",
+      "modelQuote": "יאסאלע, דעם רב׳ס שמש",
+      "bbox": {
+        "left": 1090,
+        "top": 4155,
+        "right": 3740,
+        "bottom": 4339
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n152/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "f9306e5201b2e7a62903cd2886796e0f55a5fb49abce4daf585dc70010d0aae2",
+      "normalizedPassageChecksum": "43c9889e0af3417c2f772e1fd741d23cc74b0c160a989c26ae8d6f5d8ae8876f",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_9d27ace429e23757445abdf2",
+      "type": "Murder",
+      "title": "Slaughtering of kapparot",
+      "summary": "Moshe Zelig and Yasale slaughtered chickens for kapparot on the eve of Yom Kippur.",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The allowed event types do not include ritual slaughter; MURDER is not applicable.",
+      "evidence": {
+        "passageId": "passage_c70dee71d3bbe22cf438f041",
+        "pageId": "page_nybc314211_0153",
+        "scanIndex": 153,
+        "leafNumber": 152,
+        "printedPage": "139",
+        "passageCharStart": 1057,
+        "passageCharEnd": 1074,
+        "normalizedPassageCharStart": 1057,
+        "normalizedPassageCharEnd": 1074,
+        "pageCharStart": 2030,
+        "pageCharEnd": 2047,
+        "quote": "שעכט ן\nדי \"כפרות\"",
+        "normalizedQuote": "שעכט ן\nדי \"כפרות\"",
+        "modelQuote": "שעכטן די \"כפרות\"",
+        "bbox": {
+          "left": 1090,
+          "top": 4299,
+          "right": 3802,
+          "bottom": 4473
+        },
+        "scanUrl": "https://archive.org/details/nybc314211/page/n152/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+        "passageChecksum": "f9306e5201b2e7a62903cd2886796e0f55a5fb49abce4daf585dc70010d0aae2",
+        "normalizedPassageChecksum": "43c9889e0af3417c2f772e1fd741d23cc74b0c160a989c26ae8d6f5d8ae8876f",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_9d27ace429e23757445abdf2",
+      "type": "Event",
+      "title": "Slaughtering of kapparot",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_f1baba32fac629074b6fe753",
+      "type": "Person",
+      "title": "Moshe Zelig",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_82a526555f54bc78557554c8",
+      "type": "Person",
+      "title": "Lozer Grafel",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b8729a0642ad9d2d3eb3ad60",
+      "type": "Institution",
+      "title": "Sandzer kloiz",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

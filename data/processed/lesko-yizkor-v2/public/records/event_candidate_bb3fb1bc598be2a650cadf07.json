@@ -1,0 +1,63 @@
+{
+  "id": "event_candidate_bb3fb1bc598be2a650cadf07",
+  "type": "Event",
+  "title": "Reported mass shooting near Lshnitz",
+  "summary": "A rumor said Jews from the surrounding area were gathered by a forest and shot with machine guns.",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 326,
+  "printedPage": "312",
+  "reviewStatus": "MACHINE_ADJUDICATED",
+  "kind": "event",
+  "subtype": "Murder",
+  "uncertaintyNote": "The passage explicitly presents this as a rumor.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_3b3c7e8c651539e2ed576a26",
+      "pageId": "page_nybc314211_0326",
+      "scanIndex": 326,
+      "leafNumber": 325,
+      "printedPage": "312",
+      "passageCharStart": 208,
+      "passageCharEnd": 279,
+      "normalizedPassageCharStart": 208,
+      "normalizedPassageCharEnd": 279,
+      "pageCharStart": 1554,
+      "pageCharEnd": 1625,
+      "quote": "רכז ו אות ם ע״ י היע ר בסביב ת הכפ ר לשניט ץ ורצח ו\nאותם ביריו ת מקלעים",
+      "normalizedQuote": "רכז ו אות ם ע״ י היע ר בסביב ת הכפ ר לשניט ץ ורצח ו\nאותם ביריו ת מקלעים",
+      "modelQuote": "רכזו אותם ע״י היער בסביבת הכפר לשניטץ ורצחו אותם ביריות מקלעים",
+      "bbox": {
+        "left": 1125,
+        "top": 3467,
+        "right": 3767,
+        "bottom": 3671
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n325/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "26aa9a6302867444faa868e31d45f77fe3cb76592e18dc538d8dcc1d7e2a52ae",
+      "normalizedPassageChecksum": "22083ae2aa030f5f5d95004861495692b02e496a3fae8fda8d1d8f2d414e3b23",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_e474dc4d967ce91e7e0d58b8",
+      "type": "Place",
+      "title": "Forest near Lshnitz",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_83a903c5a8001708c9a95168",
+      "type": "Organization",
+      "title": "Gestapo",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

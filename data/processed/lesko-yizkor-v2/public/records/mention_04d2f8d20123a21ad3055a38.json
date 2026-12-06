@@ -1,0 +1,117 @@
+{
+  "id": "mention_04d2f8d20123a21ad3055a38",
+  "type": "Place",
+  "title": "Town cemetery",
+  "summary": "Cemetery where graves of the righteous and recent victims are referenced.",
+  "originalName": "בית הקברות העירוני",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 102,
+  "printedPage": "88",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "cemetery",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_9e55d33bed54ab74220f3f02",
+      "pageId": "page_nybc314211_0102",
+      "scanIndex": 102,
+      "leafNumber": 101,
+      "printedPage": "88",
+      "passageCharStart": 1023,
+      "passageCharEnd": 1045,
+      "normalizedPassageCharStart": 1023,
+      "normalizedPassageCharEnd": 1045,
+      "pageCharStart": 1023,
+      "pageCharEnd": 1045,
+      "quote": "בבי ת הקברו ת העירונ י",
+      "normalizedQuote": "בבי ת הקברו ת העירונ י",
+      "modelQuote": "בבית הקברות העירוני",
+      "bbox": {
+        "left": 2173,
+        "top": 3419,
+        "right": 3213,
+        "bottom": 3483
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n101/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "ece10fd696c46e3e7c5298c2b7e03aacc1e3335ccb544475a7e7953d7a5cac6b",
+      "normalizedPassageChecksum": "c32d755f6adbab549b6cf6eed5ba1af06485b1416c8e7722b5f7022552343ef3",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_63fdbd96450d6f210d3f36f3",
+      "type": "Marriage",
+      "title": "Marriage of two impoverished orphans",
+      "summary": "Two impoverished orphans were married during the epidemic, with the canopy set at recent graves.",
+      "confidence": "MEDIUM",
+      "evidence": {
+        "passageId": "passage_9e55d33bed54ab74220f3f02",
+        "pageId": "page_nybc314211_0102",
+        "scanIndex": 102,
+        "leafNumber": 101,
+        "printedPage": "88",
+        "passageCharStart": 1111,
+        "passageCharEnd": 1174,
+        "normalizedPassageCharStart": 1111,
+        "normalizedPassageCharEnd": 1174,
+        "pageCharStart": 1111,
+        "pageCharEnd": 1174,
+        "quote": "חתנ ו שנ י יתומי ם עניים ; א ת \"גורשן \" וא ת \"פריד ה הקראפעכי \"",
+        "normalizedQuote": "חתנ ו שנ י יתומי ם עניים ; א ת \"גורשן \" וא ת \"פריד ה הקראפעכי \"",
+        "modelQuote": "חתנו שני יתומים עניים; את \"גורשן\" ואת \"פרידה הקראפעכי\"",
+        "bbox": {
+          "left": 1039,
+          "top": 3541,
+          "right": 3165,
+          "bottom": 3607
+        },
+        "scanUrl": "https://archive.org/details/nybc314211/page/n101/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+        "passageChecksum": "ece10fd696c46e3e7c5298c2b7e03aacc1e3335ccb544475a7e7953d7a5cac6b",
+        "normalizedPassageChecksum": "c32d755f6adbab549b6cf6eed5ba1af06485b1416c8e7722b5f7022552343ef3",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_63fdbd96450d6f210d3f36f3",
+      "type": "Event",
+      "title": "Marriage of two impoverished orphans",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_8fde4b00f0dbef9ba8e51393",
+      "type": "Person",
+      "title": "Sima Friedlander",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_0226b4b68db3d40bb997008b",
+      "type": "Person",
+      "title": "Moshe ben Zvi Lerner",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_23ab4605741581e3a03ca8fa",
+      "type": "Place",
+      "title": "Lesko",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_5ee1bf724d6af6ed2c6c70ee",
+      "type": "Institution",
+      "title": "Great Synagogue",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

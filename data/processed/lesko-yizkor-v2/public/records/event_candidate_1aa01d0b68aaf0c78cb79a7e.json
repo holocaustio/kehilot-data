@@ -1,0 +1,64 @@
+{
+  "id": "event_candidate_1aa01d0b68aaf0c78cb79a7e",
+  "type": "Event",
+  "title": "Rabbi Michael purchases merchandise",
+  "summary": "Rabbi Michael traveled to buy leather goods for his father-in-law’s business, but received cement instead.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 115,
+  "printedPage": "101",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Business Opening",
+  "uncertaintyNote": "The purchase is not an opening of a business; no allowed event type directly fits, so this event should not be included.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_6c7f9c8792c9543004620354",
+      "pageId": "page_nybc314211_0115",
+      "scanIndex": 115,
+      "leafNumber": 114,
+      "printedPage": "101",
+      "passageCharStart": 449,
+      "passageCharEnd": 488,
+      "normalizedPassageCharStart": 449,
+      "normalizedPassageCharEnd": 488,
+      "pageCharStart": 1799,
+      "pageCharEnd": 1838,
+      "quote": "הו א קנ ה א ת הסחור ה\nהדרושה בכס ף מל א",
+      "normalizedQuote": "הו א קנ ה א ת הסחור ה\nהדרושה בכס ף מל א",
+      "modelQuote": "הוא קנה את הסחורה הדרושה בכסף מלא",
+      "bbox": {
+        "left": 1153,
+        "top": 3839,
+        "right": 3707,
+        "bottom": 4037
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n114/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "d33b310925f557258456c46a44656201d01e1a200fabd35761ac315ec007af0c",
+      "normalizedPassageChecksum": "c18dd3f4f64c99cbe18aa1876a86e2da5605332a186a33e30852ffa4b917f01f",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_da0afada9972eefe4d742189",
+      "type": "Person",
+      "title": "Rabbi Michael",
+      "relation": "Participant",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_25b7488491149aea6eef1d6d",
+      "type": "Person",
+      "title": "Rabbi Elazar Grafel",
+      "relation": "Participant",
+      "role": "Employer"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

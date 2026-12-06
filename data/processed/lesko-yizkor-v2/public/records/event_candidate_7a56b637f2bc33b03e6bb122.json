@@ -1,0 +1,77 @@
+{
+  "id": "event_candidate_7a56b637f2bc33b03e6bb122",
+  "type": "Event",
+  "title": "Birth of the couple's first child",
+  "summary": "The couple's first child was born before they divorced.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 24,
+  "printedPage": "10",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Birth",
+  "uncertaintyNote": "Date and place of birth are not specified.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_fec8f8abe873654fbad4be94",
+      "pageId": "page_nybc314211_0024",
+      "scanIndex": 24,
+      "leafNumber": 23,
+      "printedPage": "10",
+      "passageCharStart": 925,
+      "passageCharEnd": 958,
+      "normalizedPassageCharStart": 925,
+      "normalizedPassageCharEnd": 958,
+      "pageCharStart": 925,
+      "pageCharEnd": 958,
+      "quote": "אחר י שנול ד היל ד הראשו ן התגרשו",
+      "normalizedQuote": "אחר י שנול ד היל ד הראשו ן התגרשו",
+      "modelQuote": "אחרי שנולד הילד הראשון התגרשו",
+      "bbox": {
+        "left": 1721,
+        "top": 2334,
+        "right": 2897,
+        "bottom": 2414
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n23/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "7adc3435907a3102672148d9b632dc0d36ab88da2c5228b342f026c79ee8d753",
+      "normalizedPassageChecksum": "49979266bd186f9053c544d7845777be591561f67cc380c1ecefb97944286105",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_26dae01f6ae9d78609f09407",
+      "type": "Place",
+      "title": "Lesko",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_fb5b9921ed18053fb2d8656a",
+      "type": "Person",
+      "title": "First child",
+      "relation": "Participant",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_4ae98c0c89fcea7e89054d7f",
+      "type": "Person",
+      "title": "Unnamed Belz Hasidic man",
+      "relation": "Participant",
+      "role": "Parent"
+    },
+    {
+      "id": "mention_3cfad584b1504a4adf32f65d",
+      "type": "Person",
+      "title": "Unnamed woman from the New Kloiz",
+      "relation": "Participant",
+      "role": "Parent"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

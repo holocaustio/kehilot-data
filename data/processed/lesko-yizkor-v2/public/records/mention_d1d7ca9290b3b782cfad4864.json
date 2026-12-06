@@ -1,0 +1,116 @@
+{
+  "id": "mention_d1d7ca9290b3b782cfad4864",
+  "type": "Place",
+  "title": "Gush Etzion",
+  "summary": "Area containing four besieged Jewish settlements mentioned in the passage.",
+  "originalName": "גוש עציוך",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 468,
+  "printedPage": "454",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Settlement bloc",
+  "uncertaintyNote": "The place name contains OCR uncertainty.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_61242916cbd45b6475968f18",
+      "pageId": "page_nybc314211_0468",
+      "scanIndex": 468,
+      "leafNumber": 467,
+      "printedPage": "454",
+      "passageCharStart": 973,
+      "passageCharEnd": 990,
+      "normalizedPassageCharStart": 973,
+      "normalizedPassageCharEnd": 990,
+      "pageCharStart": 2114,
+      "pageCharEnd": 2131,
+      "quote": "אי ן ״גו ש עציו ך",
+      "normalizedQuote": "אי ן ״גו ש עציו ך",
+      "modelQuote": "אין ״גוש עציוך",
+      "bbox": {
+        "left": 2727,
+        "top": 4470,
+        "right": 3377,
+        "bottom": 4532
+      },
+      "scanUrl": "https://archive.org/details/nybc314211/page/n467/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+      "passageChecksum": "47bdfb2152304a2ed92d891eea743f0a543a5eec9c39a430c18ac880255ff26e",
+      "normalizedPassageChecksum": "51cbfb6116321e94e2f0727c611311c5d31c2addd2564accb79a1b5b87582472",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_becc09cc9b8ffc19864f40bc",
+      "type": "Military Service",
+      "title": "Jewish fighters depart Jerusalem",
+      "summary": "Thirty-five Jewish fighters left Jerusalem to aid four besieged settlements in Gush Etzion and all fell in the hills.",
+      "dateStart": "1948-01-16",
+      "dateEnd": "1948-01-16",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "OCR joins the number 35 to the Jerusalem reference; the passage reports the fighters fell in the hills.",
+      "evidence": {
+        "passageId": "passage_61242916cbd45b6475968f18",
+        "pageId": "page_nybc314211_0468",
+        "scanIndex": 468,
+        "leafNumber": 467,
+        "printedPage": "454",
+        "passageCharStart": 789,
+        "passageCharEnd": 857,
+        "normalizedPassageCharStart": 789,
+        "normalizedPassageCharEnd": 857,
+        "pageCharStart": 1930,
+        "pageCharEnd": 1998,
+        "quote": "דעם 16ט ן יאנוא ר 48 , זענע ן ארוי ם פו ן ירושלי ם 35 יידיש ע קעמפער",
+        "normalizedQuote": "דעם 16ט ן יאנוא ר 48 , זענע ן ארוי ם פו ן ירושלי ם 35 יידיש ע קעמפער",
+        "modelQuote": "דעם 16טן יאנואר 48, זענען ארוים פון ירושלים35 יידישע קעמפער",
+        "bbox": {
+          "left": 1357,
+          "top": 4208,
+          "right": 3637,
+          "bottom": 4292
+        },
+        "scanUrl": "https://archive.org/details/nybc314211/page/n467/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314211/nybc314211.pdf",
+        "passageChecksum": "47bdfb2152304a2ed92d891eea743f0a543a5eec9c39a430c18ac880255ff26e",
+        "normalizedPassageChecksum": "51cbfb6116321e94e2f0727c611311c5d31c2addd2564accb79a1b5b87582472",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_becc09cc9b8ffc19864f40bc",
+      "type": "Event",
+      "title": "Jewish fighters depart Jerusalem",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_66e38486c1e1d2070450510f",
+      "type": "Organization",
+      "title": "Etzel",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_9275aa305d6f6b3ba8c1c114",
+      "type": "Organization",
+      "title": "Lehi",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_751412e435767130b9b1550a",
+      "type": "Place",
+      "title": "Jerusalem",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}
