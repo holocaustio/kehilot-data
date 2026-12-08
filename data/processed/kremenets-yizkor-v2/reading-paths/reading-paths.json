@@ -1,0 +1,1671 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-02T20:35:51.021Z",
+  "community": {
+    "id": "community_kremenets",
+    "displayName": "kremenets",
+    "canonicalName": "kremenets",
+    "country": "Ukraine"
+  },
+  "book": {
+    "id": "book_nybc313838",
+    "title": "Ḳremenits, Ṿizshgorodeḳ, un Poṭshayeṿ : yizker-bukh"
+  },
+  "source": {
+    "selectedVersion": "kremenets-yizkor-v2",
+    "graphPath": "data/processed/kremenets-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "f99b6da48c641541713f1f94643797e0a82785a92be1a5cc4d8475af030a9847",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Jewish Kremenets through its memorial book",
+    "summary": "Kremenets was a Jewish community with religious institutions, schools, trades, political movements, cultural life, and families whose histories reached across generations. The memorial book follows this community from earlier centuries and modern communal development through war, occupation, ghettoization, murder, flight, and survival. It also shows how survivors and descendants rebuilt connections and preserved the memory of Kremenets after the destruction. By exploring these paths, readers can understand both the richness of communal life and the human consequences of its destruction."
+  },
+  "paths": [
+    {
+      "id": "path-community",
+      "theme": "COMMUNITY_LIFE",
+      "title": "What kind of Jewish community was Kremenets?",
+      "description": "This path introduces Kremenets as a settled Jewish community with a long institutional and family history. By the end, readers will see that the town was not only a site of wartime destruction but also a place of continuity, work, worship, and belonging.",
+      "question": "How did Jewish life take shape in Kremenets before the Holocaust?",
+      "steps": [
+        {
+          "title": "A community with deep roots",
+          "summary": "The memorial book records Jewish representation at a regional assembly in 1595 and identifies Jewish families living in Kremenets across later centuries. It also preserves evidence of older religious memory, including the tombstone inscription of Rabbi David Tzvi, who died in 1791. This matters because Kremenets Jewish life had a history extending well before the twentieth century.",
+          "recordIds": [
+            "event_candidate_3fbe1f63f1d2c3acfd797d76",
+            "mention_2bdb584b7453cdf1141c65a2",
+            "mention_abb1cd03f48c3b0295814310"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_3fbe1f63f1d2c3acfd797d76",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Assembly in Gramnitz",
+              "summary": "Abraham Shrentzel represented Kremenets at an assembly in 1595.",
+              "dateStart": "1595",
+              "dateEnd": "",
+              "scanIndex": 32,
+              "printedPage": null,
+              "passageId": "passage_c608683364d53240d2f19f2a",
+              "quote": "(אי ן 1595 ) טרעפ ן מי ר אינע ט וע ד דע ם פארטרעטע ר פו ן קרעמעניץ , ר ׳ אברה ם שרענצל"
+            },
+            {
+              "recordId": "mention_2bdb584b7453cdf1141c65a2",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Kremenets Jewish community",
+              "summary": "The community had representatives at a 1595 assembly in Gramnitz.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 32,
+              "printedPage": null,
+              "passageId": "passage_c608683364d53240d2f19f2a",
+              "quote": "פו ן קרעמעניץ"
+            },
+            {
+              "recordId": "mention_abb1cd03f48c3b0295814310",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Tombstone inscription of Rabbi David Tzvi",
+              "summary": "Inscription reports his death on 24 Tishrei 5551 (1791).",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 30,
+              "printedPage": null,
+              "passageId": "passage_8f81e97916f38820c43dc665",
+              "quote": "נפט ר כ״ ד תשר י תקנ״ א ( 1791 )"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Religious life and communal care",
+          "summary": "The book describes a Great Synagogue, smaller prayer spaces, a Talmud Torah, cheders, and an orphanage. Children learned Hebrew letters and biblical passages, while communal institutions cared for children who lacked parents. These details show religion and education functioning together as everyday structures of Jewish communal life.",
+          "recordIds": [
+            "mention_f06be260a82a710087ba8869",
+            "mention_84a1f2bc694caba8b420a9a9",
+            "mention_1d4344c3420589463351fa73",
+            "mention_12aaad6ef0702ab8c74ecab9"
+          ],
+          "records": [
+            {
+              "recordId": "mention_f06be260a82a710087ba8869",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "Synagogue containing the community tailor's small synagogue in its vestibule.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 149,
+              "printedPage": null,
+              "passageId": "passage_899359b04e5392a3390b5e9e",
+              "quote": "גרויסע ר שי ל"
+            },
+            {
+              "recordId": "mention_84a1f2bc694caba8b420a9a9",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Talmud Torah at Zuckerman’s courtyard",
+              "summary": "The town’s only Talmud Torah, located in Zuckerman’s courtyard.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 124,
+              "printedPage": null,
+              "passageId": "passage_c57acb99050d43a1bdc78971",
+              "quote": "ד י אײנציק ע תל ־ מוד־תורה"
+            },
+            {
+              "recordId": "mention_1d4344c3420589463351fa73",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Cheder",
+              "summary": "A school where children learned the Hebrew alphabet.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 77,
+              "printedPage": null,
+              "passageId": "passage_0eff7fca539b170395ad60d5",
+              "quote": "װינטע ר אי ז דע ר חד ר"
+            },
+            {
+              "recordId": "mention_12aaad6ef0702ab8c74ecab9",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Orphanage",
+              "summary": "The passage names an orphanage and lists its administration and members.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 248,
+              "printedPage": null,
+              "passageId": "passage_daf40cac8eb0aad801ea7fbe",
+              "quote": "דע ר בית־יתומים"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Families, celebrations, and belonging",
+          "summary": "Testimonies recall households with several children, established family names, weddings, Sukkot, gift-giving, dancing, and week-long celebrations. The book also remembers families whose roots remained in Kremenets into the twentieth century. Together, these accounts show a community sustained through family ties, ritual, and shared celebration.",
+          "recordIds": [
+            "mention_e2c71bfc35e877ee613a72f3",
+            "mention_1a798949a477e3a7e283dc72",
+            "mention_f586607d7ee7ace30a11408a",
+            "mention_710b80552c6985b082451d47"
+          ],
+          "records": [
+            {
+              "recordId": "mention_e2c71bfc35e877ee613a72f3",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Ite and Tzadok's family",
+              "summary": "The household had two daughters and three sons.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 311,
+              "printedPage": null,
+              "passageId": "passage_aab21ca70bcd0875a049980b",
+              "quote": "געהא ט הא ט מע ן א משפח ה פו ן צװ ײ טעכטע ר או ן דרי י זין"
+            },
+            {
+              "recordId": "mention_1a798949a477e3a7e283dc72",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Kremenets Jewish community",
+              "summary": "Jewish residents of Kremenets are described celebrating Sukkot and weddings.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 326,
+              "printedPage": null,
+              "passageId": "passage_0be346a53544cec6e1d45084",
+              "quote": "אי ן קרעמעני ץ הא ט קינ ד"
+            },
+            {
+              "recordId": "mention_f586607d7ee7ace30a11408a",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Wedding celebrations",
+              "summary": "Descriptions of wedding gift-giving, dancing, and week-long celebrations among Jews.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 327,
+              "printedPage": null,
+              "passageId": "passage_7649f998ab9c486a2c4a9167",
+              "quote": "א גאנצ ע װאך־לאנ ג אי ז ד י חתונ ה ניש ט ארוי ס פו ן מויל ."
+            },
+            {
+              "recordId": "mention_710b80552c6985b082451d47",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Mardush family",
+              "summary": "The family is said to have lived in Kremenets into the twentieth century.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 30,
+              "printedPage": null,
+              "passageId": "passage_3f991b90856c94fc44a9f9fb",
+              "quote": "ד י משפח ה מארדו ש"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Work and local economy",
+          "summary": "Accounts describe Kremenets as a town of Jewish artisans, merchants, labor unions, and businesses connected to cloth, printing, bookbinding, furniture, and other trades. A bookbinding cooperative was founded in 1901, while a printing house produced modern works in Yiddish and Hebrew. This economic history helps explain how communal institutions were supported and how work shaped social identity.",
+          "recordIds": [
+            "mention_915846e6ee09dfaca37632cc",
+            "event_candidate_bbca50314026f5f5dda558b3",
+            "mention_e3994ab96d296c0ac51e9acd"
+          ],
+          "records": [
+            {
+              "recordId": "mention_915846e6ee09dfaca37632cc",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Kremenets Jewish community",
+              "summary": "A Jewish community with artisans, labor unions, political parties, and children's homes.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 175,
+              "printedPage": null,
+              "passageId": "passage_54eb9f418eda9f7b6c0c45ad",
+              "quote": "קרעמעני ץ אי ז געװע ן א שטא ט פו ן ױדיש ע בעלי ־"
+            },
+            {
+              "recordId": "event_candidate_bbca50314026f5f5dda558b3",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of the Bookbinding Cooperative",
+              "summary": "The bookbinding artel was founded on November 1, 1901, by Dr. M. Litvak.",
+              "dateStart": "1901-11-01",
+              "dateEnd": "",
+              "scanIndex": 41,
+              "printedPage": null,
+              "passageId": "passage_1ada1ee4d85e8b587cfe61ef",
+              "quote": "אי ז דע ם 1 ט ן נאװעמבע ר 1901 דע ר אײנבינדער־ארטע ל געגרינדע ט געװארן"
+            },
+            {
+              "recordId": "mention_e3994ab96d296c0ac51e9acd",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Printing house",
+              "summary": "Printing house with a Yiddish department producing modern works in Yiddish and Hebrew.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 263,
+              "printedPage": null,
+              "passageId": "passage_4fa20bfd9aee0a0e25b58c33",
+              "quote": "אי ן דע ר דרוקער ײ ד י אפטײלונ ג פו ן ילדיש"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-education-politics",
+      "theme": "EDUCATION_CULTURE",
+      "title": "How did Kremenets Jews educate themselves and debate their future?",
+      "description": "This path follows the interaction of schools, Hebrew and Yiddish culture, Zionism, socialism, and civic participation. Readers will understand that Kremenets Jewish life contained vigorous debate and organized efforts to shape education, labor, and public affairs.",
+      "question": "How did education, culture, and politics influence communal life?",
+      "steps": [
+        {
+          "title": "Schools adapted to changing needs",
+          "summary": "The community developed traditional cheders, a reformed cheder divided into three classes, the Kroyn School, a commercial middle school, and a Hebrew school opened in 1907. The Kroyn School also added training in metalwork and locksmithing in 1880. These institutions joined Jewish learning with general and vocational education.",
+          "recordIds": [
+            "event_candidate_d18f4b065c24ad51187bb47b",
+            "event_candidate_4b6357f5125eee3892e7243a",
+            "event_candidate_2331e6157ceac3fa3ef9df61",
+            "event_candidate_0bea62c1fee0991205ac9ed9"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_d18f4b065c24ad51187bb47b",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Opening of a reformed cheder in Kremenets",
+              "summary": "A reformed cheder divided into three classes opened in Kremenets, according to a 1894 report.",
+              "dateStart": "1894",
+              "dateEnd": "",
+              "scanIndex": 82,
+              "printedPage": null,
+              "passageId": "passage_1f2bab202299c52668fe1a51",
+              "quote": "אי ן קרעמעני ץ אי ז געעפנ ט געװאר ן א חד ר מתוקן"
+            },
+            {
+              "recordId": "event_candidate_4b6357f5125eee3892e7243a",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Opening of vocational department",
+              "summary": "A metalworking and locksmithing department opened at the Kroyn School.",
+              "dateStart": "1880",
+              "dateEnd": "",
+              "scanIndex": 84,
+              "printedPage": null,
+              "passageId": "passage_f3ac19ba684f197c88f212f0",
+              "quote": "אי ן 1880 הא ט מע ן ב ײ דע ר קרוינשו ל געעפנ ט א ן אפטײלונ ג פא ר לערנע ן םטאלער ײ או ן שלאםערײ"
+            },
+            {
+              "recordId": "event_candidate_2331e6157ceac3fa3ef9df61",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of the commercial middle school",
+              "summary": "The commercial middle school was established in 1906 or 1907.",
+              "dateStart": "1906",
+              "dateEnd": "1907",
+              "scanIndex": 95,
+              "printedPage": null,
+              "passageId": "passage_8fc627ed5a38f11ea05158d6",
+              "quote": "געגרינדע ט געװאר ן אי ן 1906 , אדע ר 1907"
+            },
+            {
+              "recordId": "event_candidate_0bea62c1fee0991205ac9ed9",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Opening of a Hebrew school",
+              "summary": "Teacher Burstein opened a Hebrew school in Kremenets in 1907.",
+              "dateStart": "1907",
+              "dateEnd": "1907",
+              "scanIndex": 116,
+              "printedPage": null,
+              "passageId": "passage_2b660362f4fa7f49e5fae498",
+              "quote": "אי ן 1907 הא ט דע ר לערע ר בורשטײ ן געעפנ ט אי ן קרעמעני ץ א העברעלש ע שול"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Culture moved through print and music",
+          "summary": "Kremenets residents read and circulated Yiddish, Hebrew, and Russian-Jewish publications, including the journal Lebn un Visnshaft and the newspaper Kremenitser Stimme. The memorial book also remembers musician and composer Jacob Sheifer, born in Kremenets in 1888, whose work included the oratorio Church Bells. These accounts show cultural life extending from local reading circles to wider Jewish and immigrant audiences.",
+          "recordIds": [
+            "mention_41524c29dd48aae38221169f",
+            "mention_f52c6dff48f2add82a9d65d8",
+            "event_candidate_d0bb3a54e3e84c20490c9d93",
+            "mention_35173d71309f7cf1eb20fc24"
+          ],
+          "records": [
+            {
+              "recordId": "mention_41524c29dd48aae38221169f",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Lebn un Visnshaft",
+              "summary": "A journal distributed in Kremenets in a print run of 34 copies.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 277,
+              "printedPage": null,
+              "passageId": "passage_40c87c8c7e60cae0aac620f8",
+              "quote": "דע ר זשורנא ל ״לעב ן או ן װיסנשאפט ״"
+            },
+            {
+              "recordId": "mention_f52c6dff48f2add82a9d65d8",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Kremenets Stimme",
+              "summary": "Weekly newspaper with a national orientation, edited by Meir Galdring.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 132,
+              "printedPage": null,
+              "passageId": "passage_a95a43e9870f97e76a7bee28",
+              "quote": "קרעמעניצע ר שטימע"
+            },
+            {
+              "recordId": "event_candidate_d0bb3a54e3e84c20490c9d93",
+              "kind": "event",
+              "type": "BIRTH",
+              "title": "Yaakov Sheifer's birth",
+              "summary": "Yaakov Sheifer was born in Kremenets in 1888.",
+              "dateStart": "1888",
+              "dateEnd": "1888",
+              "scanIndex": 237,
+              "printedPage": null,
+              "passageId": "passage_462fb894247a10d1e5d14622",
+              "quote": "געבויר ן אי ן קרעמעני ץ אי ן 1888 סט ן יאר"
+            },
+            {
+              "recordId": "mention_35173d71309f7cf1eb20fc24",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Church Bells",
+              "summary": "Work featuring piano and a dramatic tenor solo.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 234,
+              "printedPage": null,
+              "passageId": "passage_f34c450614f45664595eb2f9",
+              "quote": "אי ן ״קירכן־גלאקן ״ באנוצ ט ד י פיאנא"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Political movements organized publicly",
+          "summary": "The Bund organized workers and meetings in Kremenets, while Zionists led by Dr. Meir Litvak held a public gathering in the Great Synagogue during the 1905 Revolution. The book also records Bund and Poale Zion activity and later renewed professional-union activity in 1925. Political life therefore connected local institutions to wider arguments about socialism, Zionism, labor, and Jewish public action.",
+          "recordIds": [
+            "mention_6d88a51e4696a06b6a454327",
+            "event_candidate_115235b0d9acf9fe692b3be8",
+            "mention_06467f6e65c0840461427872",
+            "event_candidate_3a09c91974947b9b830019ec"
+          ],
+          "records": [
+            {
+              "recordId": "mention_6d88a51e4696a06b6a454327",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "The Bund",
+              "summary": "The Bund organized workers and held meetings in Kremenets.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 67,
+              "printedPage": null,
+              "passageId": "passage_5c391c956f461a6f34d5e0ae",
+              "quote": "דע ר ״בונד ״ הא ט געצײל ט אי ן קרעמעני ץ"
+            },
+            {
+              "recordId": "event_candidate_115235b0d9acf9fe692b3be8",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Zionist public meeting",
+              "summary": "Zionists held a public meeting in the Great Synagogue during the 1905 revolution.",
+              "dateStart": "1905",
+              "dateEnd": "1905",
+              "scanIndex": 66,
+              "printedPage": null,
+              "passageId": "passage_6816b793df174dd755a1a39a",
+              "quote": "האב ן ד י צױניסטן , אנגעפיר ט פו ן ד״ ר ליטװאק , ד י ערשט ע אפגעהאלט ן א פאלקס־פארזאמלונ ג אי ן דע ר גרויסע ר שול"
+            },
+            {
+              "recordId": "mention_06467f6e65c0840461427872",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Poale Zion",
+              "summary": "Political organization whose left-wing leaders in Kremenets included Bezdiezski.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 279,
+              "printedPage": null,
+              "passageId": "passage_a44515ac35c8dce1598930e3",
+              "quote": "ק ע ״פועלי־צױן״־פירע ר"
+            },
+            {
+              "recordId": "event_candidate_3a09c91974947b9b830019ec",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Renewed activity of professional unions",
+              "summary": "Professional unions resumed their activity in 1925.",
+              "dateStart": "1925",
+              "dateEnd": "",
+              "scanIndex": 175,
+              "printedPage": null,
+              "passageId": "passage_47e606471e2e82f189080504",
+              "quote": "אי ן 1925 אי ז באנײ ט געװאר ן ד י טעטיקײ ט פו ן ד י פראפעםיאנעל ע פאראײנען"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Civic participation and communal leadership",
+          "summary": "Jewish residents participated in city-council elections, and the municipal body included Jewish representatives. Dr. Meir Litvak is described as a physician, social activist, educator, and representative in the municipal governing body. These records show Jews acting not only within communal institutions but also in the civic life of the town.",
+          "recordIds": [
+            "mention_43de15251e9fac9c665c3736",
+            "mention_86be65cf5034096fcd1d2124",
+            "mention_2d864f9b5a9a16a4c9e9cde5",
+            "mention_4259810c31e959dc02b838d7"
+          ],
+          "records": [
+            {
+              "recordId": "mention_43de15251e9fac9c665c3736",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "City council",
+              "summary": "The passage says people participated in elections to the city council.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 175,
+              "printedPage": null,
+              "passageId": "passage_54eb9f418eda9f7b6c0c45ad",
+              "quote": "וואל ן צו ם שטאטרא ט"
+            },
+            {
+              "recordId": "mention_86be65cf5034096fcd1d2124",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "City Council",
+              "summary": "The city council included a representative of the Jewish population.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 250,
+              "printedPage": null,
+              "passageId": "passage_820743cf6b3db0a59824d343",
+              "quote": "אי ן שטאטראט"
+            },
+            {
+              "recordId": "mention_2d864f9b5a9a16a4c9e9cde5",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Dr. Litvak",
+              "summary": "Physician active in social affairs, education, and improving Jewish life locally.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 64,
+              "printedPage": null,
+              "passageId": "passage_2d71430f86725a449f92cc1c",
+              "quote": "ד״ ר ליטװא ק"
+            },
+            {
+              "recordId": "mention_4259810c31e959dc02b838d7",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Dr. Meir Litvak",
+              "summary": "Named as a representative in the municipal governing body.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 289,
+              "printedPage": null,
+              "passageId": "passage_54a169379a58d997627fab1f",
+              "quote": "דע ר ד״ ר מאי ר ליטװאק"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-war-displacement",
+      "theme": "POLITICS",
+      "title": "How did war and political upheaval change Kremenets?",
+      "description": "This path traces the shocks of the First World War, revolution, pogroms, and changing military control. By the end, readers will understand how displacement and violence disrupted community life before the German occupation.",
+      "question": "What happened to Kremenets during the wars and revolutions before 1941?",
+      "steps": [
+        {
+          "title": "Evacuation during the First World War",
+          "summary": "In July 1915, Jewish residents of Kremenets evacuated with municipal administrative organs toward an area deep in southern Russia. The book describes this as the beginning of months of exile. This episode shows that large-scale displacement had already entered communal memory before the later destruction.",
+          "recordIds": [
+            "event_candidate_30e518034e66d8760d7602f3",
+            "mention_883803acf67362c846f769fd"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_30e518034e66d8760d7602f3",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Kremenets Jewish residents evacuated",
+              "summary": "Kremenets Jews evacuated with the municipal administrative organs toward an area deep in southern Russia; the passage does not specify the evacuation date.",
+              "dateStart": "1915-07",
+              "dateEnd": "",
+              "scanIndex": 52,
+              "printedPage": null,
+              "passageId": "passage_e81ebc189d8e8b745351b009",
+              "quote": "אי ן יול י 1915 זײנע ן ד י זיב ן פעט ע חדשי ם אויםגע ־ רונע ן געװאר ן או ן ס׳האב ן זי ך אנגעהויב ן ד י חדשי ם פו ן גלות"
+            },
+            {
+              "recordId": "mention_883803acf67362c846f769fd",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Kremenitz Jewish community",
+              "summary": "The Jewish residents of Kremenitz experienced occupation, bombing, and a temporary period under Soviet control.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 121,
+              "printedPage": null,
+              "passageId": "passage_327c5ecbe06d3d173d51e33b",
+              "quote": "אי ן קרעמעני ץ אנגעקומע ן ד י פויליש ע מאכ ט"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Revolution brought both hope and danger",
+          "summary": "The February Revolution of 1917 renewed activity among Jewish parties, and some Kremenets youth voluntarily joined the Red Army at mass meetings. Yet in December 1917 soldiers’ bands looted shops, burned houses, and killed two Jews in a Kremenets pogrom. The same period therefore brought political mobilization alongside immediate physical danger.",
+          "recordIds": [
+            "event_candidate_fd1567bd439d8a9e503c3f58",
+            "mention_b8a1a4df00ca50e9d3b8a1e7",
+            "event_candidate_19e1857e9cbe51e22f07acb5"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_fd1567bd439d8a9e503c3f58",
+              "kind": "event",
+              "type": "REVOLUTION",
+              "title": "February Revolution of 1917",
+              "summary": "The February Revolution of 1917 brought renewed activity for the various Jewish parties.",
+              "dateStart": "1917",
+              "dateEnd": "1917",
+              "scanIndex": 284,
+              "printedPage": null,
+              "passageId": "passage_561e48299fbf2251a39dfaab",
+              "quote": "ד י פעברואר־רעװאלוצי ע פו ן 1917 ט ן יאר"
+            },
+            {
+              "recordId": "mention_b8a1a4df00ca50e9d3b8a1e7",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Red Army",
+              "summary": "Kremenets youth voluntarily joined the Red Army at mass meetings.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 105,
+              "printedPage": null,
+              "passageId": "passage_46c7c542c7614bcf49697d9a",
+              "quote": "אי ן דע ר רויטער ־ ארמײ"
+            },
+            {
+              "recordId": "event_candidate_19e1857e9cbe51e22f07acb5",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Kremenets pogrom",
+              "summary": "Soldiers' bands looted shops, burned houses, and killed two Jewish people.",
+              "dateStart": "1917-12",
+              "dateEnd": "",
+              "scanIndex": 118,
+              "printedPage": null,
+              "passageId": "passage_764912515a3041fa9e983ba5",
+              "quote": "אי ן דעצעמבע ר 1917 אי ז אי ן קרעמעני ץ דורכגעפיר ט געװאר ן א פאגראם"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Competing armies crossed the town",
+          "summary": "Red Army scouts entered Kremenets in 1918, Red detachments and the Communist administration withdrew in 1919, and Budyonny’s horsemen entered during the Polish retreat in spring 1920. The book also records killings during the upheaval, including the shooting of a group containing Jewish Red Army soldiers and Kremenets youths. Repeated changes of power made ordinary life vulnerable to military and political violence.",
+          "recordIds": [
+            "event_candidate_2fbeaf209a2fbf1e648133c8",
+            "event_candidate_602f9974d7c5c89c095ac143",
+            "event_candidate_1b5367d1b61885317a923f9b",
+            "event_candidate_f94dc1996ad361de02f2bdcc"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_2fbeaf209a2fbf1e648133c8",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Red Army scouts enter Kremenets",
+              "summary": "The first Red Army scouts entered Kremenets; Kapl-Leib cheered their arrival.",
+              "dateStart": "1918",
+              "dateEnd": "1918",
+              "scanIndex": 163,
+              "printedPage": null,
+              "passageId": "passage_f5baaee24936db1d2c41ae10",
+              "quote": "ד י ערשט ע אויסשפי ־ רע ר פו ן דע ר רויטע ר ארמ ײ זײנע ן ארײ ן צ ו אונד ז קײ ן קיעמעניץ"
+            },
+            {
+              "recordId": "event_candidate_602f9974d7c5c89c095ac143",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Red withdrawal from Kremenets",
+              "summary": "Red detachments and the Communist administration withdrew from Kremenets under pressure from a peasant uprising.",
+              "dateStart": "1919",
+              "dateEnd": "1919",
+              "scanIndex": 280,
+              "printedPage": null,
+              "passageId": "passage_bb66c314a408be6cd53e980b",
+              "quote": "םו ף זומע ר 1919 האב ן ד י רויט ע אפטײלונגען"
+            },
+            {
+              "recordId": "event_candidate_1b5367d1b61885317a923f9b",
+              "kind": "event",
+              "type": "MILITARY_ACTION",
+              "title": "Budyonny's horsemen enter Kremenets",
+              "summary": "In spring 1920, Budyonny's horsemen stormed into Kremenets as the Polish military retreated.",
+              "dateStart": "1920",
+              "dateEnd": "1920",
+              "scanIndex": 280,
+              "printedPage": null,
+              "passageId": "passage_511927a533a9f3eeae9535fa",
+              "quote": "רײסע ר זי ך מי ט שטורע ם ארײנגעריס ן קײ ן קרעמעניץ"
+            },
+            {
+              "recordId": "event_candidate_f94dc1996ad361de02f2bdcc",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Shooting of Red Army soldiers and others",
+              "summary": "Peasants surrounded and shot a group including Jewish Red Army soldiers, Russian Bolsheviks, and Kremenets youths.",
+              "dateStart": "1919",
+              "dateEnd": "1919",
+              "scanIndex": 280,
+              "printedPage": null,
+              "passageId": "passage_bb66c314a408be6cd53e980b",
+              "quote": "זײנע ן ז ײ דערשאם ן געװארן"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Leaving became part of communal experience",
+          "summary": "One narrator recalls leaving Kremenets with his elder brother in 1921, while another account records departure in December 1936. Other Kremenets natives later lived in places including Warsaw, Argentina, and the United States. These departures show how war, political conditions, and migration dispersed families while preserving ties to the hometown.",
+          "recordIds": [
+            "event_candidate_741bd6cd1daba59569e64a88",
+            "event_candidate_e42b28f69bd4a67be8d01cba",
+            "mention_45540d2dbc372cc6c1be248e",
+            "event_candidate_020be69a745470492bbaf833"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_741bd6cd1daba59569e64a88",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Departure from Kremenets",
+              "summary": "The narrator and elder brother Yankl left Kremenets in 1921.",
+              "dateStart": "1921",
+              "dateEnd": "1921",
+              "scanIndex": 107,
+              "printedPage": null,
+              "passageId": "passage_c1c61db0bb397675afbefd2d",
+              "quote": "אי ן 1921 הא ב אי ך צוזאמע ן מי ט מײ ן עלטער ן ברו ־ דע ר יאנק ל פארלאז ן קרעמעניץ"
+            },
+            {
+              "recordId": "event_candidate_e42b28f69bd4a67be8d01cba",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Departure from Kremenets",
+              "summary": "The writer says they left Kremenets in December 1936.",
+              "dateStart": "1936-12",
+              "dateEnd": "",
+              "scanIndex": 171,
+              "printedPage": null,
+              "passageId": "passage_084dc9d75bf8f20c7f14ce2b",
+              "quote": "אי ך הא ב פארלאז ט קרעמעני ץ אי ן דעצעמבע ר 1936"
+            },
+            {
+              "recordId": "mention_45540d2dbc372cc6c1be248e",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Kremenets Jewish community",
+              "summary": "People originating from Kremenets are described as living around the world.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 13,
+              "printedPage": null,
+              "passageId": "passage_39f4649e30272f389cd55d59",
+              "quote": "קרעמעניצע ד לאנדסלײ ט"
+            },
+            {
+              "recordId": "event_candidate_020be69a745470492bbaf833",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Jacob Sheifer comes to the United States",
+              "summary": "Jacob Sheifer came to the United States in 1910 and settled in Chicago.",
+              "dateStart": "1910",
+              "dateEnd": "1910",
+              "scanIndex": 235,
+              "printedPage": null,
+              "passageId": "passage_24f829bd7307e84f42d8215f",
+              "quote": "יעק ב שײפע ר אי ז געקומע ן אי ן ד י פאר ־ אײניקט ע שטאט ן אי ן 1910 ט ן יא ר"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-destruction-resistance",
+      "theme": "DEPORTATION_MURDER",
+      "title": "How was the community destroyed—and how did people resist?",
+      "description": "This path moves from the German invasion to ghetto persecution, murder, resistance, and escape. It presents the memorial book’s testimony as a record of both systematic destruction and individual and collective efforts to survive.",
+      "question": "What did occupation mean for Kremenets Jews, and what forms of resistance were possible?",
+      "steps": [
+        {
+          "title": "German occupation began in 1941",
+          "summary": "The German Army entered Kremenitz on July 3, 1941, after German aircraft had bombed the city in September 1939. The memorial book places the Jewish community’s wartime destruction within this sequence of military attack and occupation. These accounts mark the transition from earlier political upheavals to Nazi rule.",
+          "recordIds": [
+            "event_candidate_db0543eae4268dd13a7414ae",
+            "event_candidate_c5ab4174fbb95aeffcbafe"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_db0543eae4268dd13a7414ae",
+              "kind": "event",
+              "type": "BOMBING",
+              "title": "German bombing of the city",
+              "summary": "German aircraft bombed the city in September 1939; the passage reports forty casualties, not all Jewish.",
+              "dateStart": "1939-09",
+              "dateEnd": "",
+              "scanIndex": 343,
+              "printedPage": null,
+              "passageId": "passage_a2d88d12ee794e37a00aec82",
+              "quote": "אי ן א װירקלע ך שײנע ם פרימארג ן האב ן זי ך איבע ר דע ר שטא ט א שא ט געטא ן ד י דײטש ע לופט־באמבעם"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "The ghetto imposed hunger and terror",
+          "summary": "The book describes German gendarmes and a Ukrainian battalion entering the Kremenets ghetto amid reports of resistance. It also recounts the killing of a Jewish girl who tried to cross the fence for food and the shooting of ten people accused of being communists. Such testimony shows how confinement exposed civilians to starvation, arbitrary violence, and murder.",
+          "recordIds": [
+            "event_candidate_61d98a4229a1589d584f993a",
+            "event_candidate_83dfa351f97805ebabeba6df",
+            "event_candidate_b5fdb75d280f278ce58e2d45"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_61d98a4229a1589d584f993a",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Entry into the ghetto",
+              "summary": "German gendarmes and a Ukrainian battalion entered the ghetto amid reports of resistance.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 365,
+              "printedPage": null,
+              "passageId": "passage_c2106b9da5f0e334468a941f",
+              "quote": "זעכצי ק דײ ־ טש ע זשאנדאר ן צוזאמע ן מיט ן אוקראיניש ן ם״ם־בא ־ טאליא ן פו ן ביעלאקריניצ ע האב ן זי ך ארײנגעלאז ן אי ן געטא"
+            },
+            {
+              "recordId": "event_candidate_83dfa351f97805ebabeba6df",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Killing of a Jewish girl",
+              "summary": "A Ukrainian man killed a young Jewish girl after she attempted to cross the ghetto fence for food.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 361,
+              "printedPage": null,
+              "passageId": "passage_2c3a1ba9075faa1fece2785f",
+              "quote": "דע ר אוקראינע ר װא ם הא ט געהרגע ט דא ם יונג ע יידי ־ ש ע קינ ד"
+            },
+            {
+              "recordId": "event_candidate_b5fdb75d280f278ce58e2d45",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Shooting and burial of ten people",
+              "summary": "Ten people described as supposed communists were shot in the community yard and buried in a grove.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 408,
+              "printedPage": null,
+              "passageId": "passage_3b0738ca6abb433aa893f2a0",
+              "quote": "אויפ ן הוי ף פו ן דע ר גמינ ע זײנע ן ד י 10 דערשאם ן"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "The destruction reached families and sacred places",
+          "summary": "Testimony records that Yasl Sramkhnkher’s father, mother, and sisters perished in the Kremenets ghetto, while another account names younger brothers Itzik and Leybush among those killed. The synagogue was set on fire, and people trying to escape were shot. These accounts connect the destruction of communal institutions to the murder of individual families.",
+          "recordIds": [
+            "event_candidate_3dbcf024b06dc9ac503b000e",
+            "event_candidate_fc7e70858ad42dc7e17157d",
+            "event_candidate_3115aa38eb6ea67db2fa831e"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_3dbcf024b06dc9ac503b000e",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Perishing in the Kremenets ghetto",
+              "summary": "Yasl Sramkhnkher's father, mother, and sisters perished in the Kremenets ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 463,
+              "printedPage": null,
+              "passageId": "passage_e1894a6f0cabc70954f14f0a",
+              "quote": "אל ע אומגעקומע ן אי ן געט א פו ן קרעמעניץ ."
+            },
+            {
+              "recordId": "event_candidate_3115aa38eb6ea67db2fa831e",
+              "kind": "event",
+              "type": "FIRE",
+              "title": "Synagogue set on fire",
+              "summary": "The synagogue was set alight during the attack; people trying to escape were shot.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 385,
+              "printedPage": null,
+              "passageId": "passage_9a0901ab159e280456d29315",
+              "quote": "ד י שו ל אי ז דערװײ ל אונטערגעצונד ן געװאר ן"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Resistance and escape remained possible, though perilous",
+          "summary": "The book recounts that Kremenets residents fought the Germans for several days and that survivors set fire to the city from all sides. It also remembers a youth group led by Yonah Bernstein that escaped into the forests and waged partisan warfare. These accounts do not lessen the scale of destruction, but they preserve evidence of armed resistance and escape.",
+          "recordIds": [
+            "event_candidate_3448cfdaf61f300f09ceffa0",
+            "event_candidate_b81aec1eae4c1cf123adb906"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_3448cfdaf61f300f09ceffa0",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Kremenets residents' armed uprising and city fire",
+              "summary": "Residents fought the Germans for several days, then survivors set fire to the city from all sides.",
+              "dateStart": "1942",
+              "dateEnd": "1942",
+              "scanIndex": 146,
+              "printedPage": null,
+              "passageId": "passage_357b3cb7d0a05fc72a706eeb",
+              "quote": "ד י קרעמעניצע ר אײנװוינע ר אדיפגעחויב ן מי ט !;ןעװע ר"
+            },
+            {
+              "recordId": "event_candidate_b81aec1eae4c1cf123adb906",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Youth group escapes into the forests",
+              "summary": "A small group of youths led by Yonah Bernstein escaped into the forests and waged partisan warfare.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 121,
+              "printedPage": null,
+              "passageId": "passage_4575b02dae10fb43c929d0cc",
+              "quote": "הא ט אפגעגליק ט צ ו אנטלויפ ן אי ן ד י װעלדער"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-afterlife-memory",
+      "theme": "SURVIVAL_AFTERLIFE",
+      "title": "How did Kremenets survive after the destruction?",
+      "description": "This path follows survivors’ relief efforts, diaspora connections, memorial gatherings, and the making of the 1965 book. Readers will understand memory as an active communal responsibility carried by people who rebuilt relationships across countries and generations.",
+      "question": "How did survivors and descendants preserve Kremenets after the Holocaust?",
+      "steps": [
+        {
+          "title": "Survivors organized help",
+          "summary": "In 1943, a relief committee formed in America to seek and assist Kremenets survivors. After the war, the first association meeting on October 11, 1946, elected an administration and launched a fundraising campaign. These efforts show survivors turning loss into organized mutual aid.",
+          "recordIds": [
+            "event_candidate_96701774cba61cc2480727c1",
+            "event_candidate_24223991ed6ec9755283f084",
+            "event_candidate_79deac61d0e38e44f92327f5"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_96701774cba61cc2480727c1",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Formation of the Relief Committee",
+              "summary": "A relief committee was formed in America to seek and assist Kremenets survivors.",
+              "dateStart": "1943",
+              "dateEnd": "",
+              "scanIndex": 129,
+              "printedPage": null,
+              "passageId": "passage_83d39d9ddc1c6adb964394fc",
+              "quote": "אי ן 1943 קײ ן אמעריקע , הא ט זי ך געשאפ ן דע ר אזו י גערופענע ר הילפס־קאמיטע ט"
+            },
+            {
+              "recordId": "event_candidate_24223991ed6ec9755283f084",
+              "kind": "event",
+              "type": "ORGANIZATION_MEETING",
+              "title": "First association meeting",
+              "summary": "The first association meeting took place on October 11, 1946, with representatives present and a fundraising campaign for survivors.",
+              "dateStart": "1946-10-11",
+              "dateEnd": "",
+              "scanIndex": 398,
+              "printedPage": null,
+              "passageId": "passage_c9f7994862b87321c1fdd2e3",
+              "quote": "דע ם 11 ט ן אקטאבע ר 1946 , װע ן ע ס אי ז צושטאנ ד געקומע ן דע ר ערשטע ר צוזאמענקום"
+            },
+            {
+              "recordId": "event_candidate_79deac61d0e38e44f92327f5",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Organization of an administration and fundraising campaign",
+              "summary": "A gathering elected an administration and launched a fundraising campaign.",
+              "dateStart": "1946-10-11",
+              "dateEnd": "",
+              "scanIndex": 418,
+              "printedPage": null,
+              "passageId": "passage_43843c18df70c7262c7fcba4",
+              "quote": "דע ר צוזאמענקו ם קומ ט פא ר דע ם 11 ט ן אקטאבע ר 1946"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "The hometown continued across borders",
+          "summary": "The memorial book describes people originating from Kremenets as living around the world and records associations formed by Kremenets natives. A 1965 photograph identifies the commission of an association representing Kremenets, Vyshgorodek, and Pochayev. The community therefore continued as a network of survivors and descendants rather than only as a place left behind.",
+          "recordIds": [
+            "mention_45540d2dbc372cc6c1be248e",
+            "mention_7d71d133e343626348610412",
+            "mention_9db651277ffab7e71d915fe7"
+          ],
+          "records": [
+            {
+              "recordId": "mention_45540d2dbc372cc6c1be248e",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Kremenets Jewish community",
+              "summary": "People originating from Kremenets are described as living around the world.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 13,
+              "printedPage": null,
+              "passageId": "passage_39f4649e30272f389cd55d59",
+              "quote": "קרעמעניצע ד לאנדסלײ ט"
+            },
+            {
+              "recordId": "mention_7d71d133e343626348610412",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Beit Abraham",
+              "summary": "Association organized by Kremenits natives; it did not last long.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 429,
+              "printedPage": null,
+              "passageId": "passage_d8009ada1fe68c199bbca9e0",
+              "quote": "מיט ן נאמע ן ״בי ת אברהם״"
+            },
+            {
+              "recordId": "mention_9db651277ffab7e71d915fe7",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Commission of the Association, 1965",
+              "summary": "Photograph caption identifies seated and standing commission members.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 422,
+              "printedPage": null,
+              "passageId": "passage_457c8f8923629471505bdb7e",
+              "quote": "ד י קאמיסי ע פו ן פאראײ ן פו ן קרעמעניץ , װיזשעראדי ק או ן פאטשאיע װ אי ן יא ר 1965"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Memorial practices kept the dead present",
+          "summary": "A photograph records a visit to the Kremenets martyrs’ grave in 1961, while a thirtieth-day memorial for Rabbi David Shichman was held in Buenos Aires in December 1964. The book also describes a cultural gathering organized for the Yizkor volume. These practices linked mourning, communal identity, and public remembrance across different countries.",
+          "recordIds": [
+            "mention_8bb8894c8bab9068faa98fa4",
+            "event_candidate_f039fc83e93a5460a8bee7ad",
+            "mention_7cfa4aeab7069820355e2a4c"
+          ],
+          "records": [
+            {
+              "recordId": "mention_8bb8894c8bab9068faa98fa4",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Photograph at the Kremenets martyrs’ grave, 1961",
+              "summary": "Caption describes a photograph taken at the Kremenets martyrs’ brethren’s grave in 1961.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 337,
+              "printedPage": null,
+              "passageId": "passage_4404715c368bf70e9cf79e4c",
+              "quote": "א באזו ך אויפ ן ברידער־קב ר פו ן ד י קרעמעניצע ר קדושי ם אי ן 1961"
+            },
+            {
+              "recordId": "event_candidate_f039fc83e93a5460a8bee7ad",
+              "kind": "event",
+              "type": "MEMORIAL",
+              "title": "Thirtieth-day memorial for Rabbi David Shichman",
+              "summary": "A thirtieth-day memorial for Rabbi David Shichman was held at the temple in Buenos Aires in December 1964.",
+              "dateStart": "1964-12",
+              "dateEnd": "1964-12",
+              "scanIndex": 425,
+              "printedPage": null,
+              "passageId": "passage_691dbf762c6200a25309ab86",
+              "quote": "צ ו ד י שלושי ם פו ן ר ׳ דו ד שיכמא ן ע״ה , אי ן דעצעמבע ר 1964 אי ן בוענאס־אײרעס"
+            },
+            {
+              "recordId": "mention_7cfa4aeab7069820355e2a4c",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Cultural gathering for the Yizkor book",
+              "summary": "A caption describes a cultural gathering organized for the Yizkor book, with a lecturer and event leader.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 426,
+              "printedPage": null,
+              "passageId": "passage_39011e56afa7ee816a993313",
+              "quote": "א קולטור־מםיבר , פו ן קרעיןעניצע ר ל״ל־פאראײ ן לטוב ת דע ם יזכור־בוך"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The memorial book became a communal home",
+          "summary": "The memorial work Kremenets appeared in 1965, after the association was reorganized and acquired a building for cooperative and cultural activities. Its pages gather accounts of institutions, families, wartime destruction, survivors, and remembrance. Reading it means encountering testimony shaped by survivors and descendants who worked to preserve a destroyed community’s history.",
+          "recordIds": [
+            "event_candidate_85da04d8667a3d1cd9903944",
+            "event_candidate_47aa9044657bd808a5b9ca37",
+            "event_candidate_c2502d750cc1d763b7948212"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_85da04d8667a3d1cd9903944",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Association administration reorganization",
+              "summary": "A special commission formed in 1964 was transformed into the association administration.",
+              "dateStart": "1964",
+              "dateEnd": "1964",
+              "scanIndex": 421,
+              "printedPage": null,
+              "passageId": "passage_045ad45c54169c93784329da",
+              "quote": "אי ן 1964 הא ט זי ך װידע ר געשאפ ן א ספעציעל ע קאמיסיע , װעלכ ע אי ז פארװאנדל ט געװאר ן אי ן דע ר פארװאלטונ ג פונע ם פאראײן"
+            },
+            {
+              "recordId": "event_candidate_47aa9044657bd808a5b9ca37",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Purchase of a cooperative building",
+              "summary": "A building was purchased for the cooperative and cultural home.",
+              "dateStart": "1965-08",
+              "dateEnd": "1965-08",
+              "scanIndex": 420,
+              "printedPage": null,
+              "passageId": "passage_326963054aea43c71ad8044e",
+              "quote": "אי ן מאנא ט אויגוס ט פו ן 1965 , װער ט געקויפ ט א ן אײג ן הויז"
+            },
+            {
+              "recordId": "event_candidate_c2502d750cc1d763b7948212",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Publication of the Kremenets memorial book",
+              "summary": "The memorial work titled Kremenets appeared in 1965.",
+              "dateStart": "1965",
+              "dateEnd": "1965",
+              "scanIndex": 421,
+              "printedPage": null,
+              "passageId": "passage_f9ae310483f1b5be8362cc14",
+              "quote": "אי ן יא ר 1965 דער ־ שײנ ט דא ם מאנומענטאל ע װער ק ״קרעמעניץ״"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "1595",
+      "periodEnd": "1595",
+      "dateLabel": "1595",
+      "title": "Kremenets represented at a Jewish assembly",
+      "summary": "Abraham Shrentzel represented Kremenets at an assembly in Gramnitz. This record places the community within an organized regional Jewish framework.",
+      "recordIds": [
+        "event_candidate_3fbe1f63f1d2c3acfd797d76"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_3fbe1f63f1d2c3acfd797d76",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Assembly in Gramnitz",
+          "summary": "Abraham Shrentzel represented Kremenets at an assembly in 1595.",
+          "dateStart": "1595",
+          "dateEnd": "",
+          "scanIndex": 32,
+          "printedPage": null,
+          "passageId": "passage_c608683364d53240d2f19f2a",
+          "quote": "(אי ן 1595 ) טרעפ ן מי ר אינע ט וע ד דע ם פארטרעטע ר פו ן קרעמעניץ , ר ׳ אברה ם שרענצל"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1573",
+      "periodEnd": "1597",
+      "dateLabel": "1573–1597",
+      "title": "Religious scholarship and communal representation",
+      "summary": "The book records Torah teaching to children at a yeshiva in 1573, Kremenets representation at an assembly in 1595, and completion of Chiburei Leket in 1597. These accounts reflect religious learning and communal intellectual life in the early modern period.",
+      "recordIds": [
+        "event_candidate_d0eb6e732315e152f975614c",
+        "event_candidate_3fbe1f63f1d2c3acfd797d76",
+        "event_candidate_9d277c496e41b33f467cf541"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_d0eb6e732315e152f975614c",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Yitzhak son of David the Cohen taught at a yeshiva",
+          "summary": "He taught Torah to children at a yeshiva in 1573.",
+          "dateStart": "1573",
+          "dateEnd": "1573",
+          "scanIndex": 28,
+          "printedPage": null,
+          "passageId": "passage_9dee2474bcac680acd0aa99f",
+          "quote": "הא ט מרבי ץ תור ה געװע ן אי ן א ישיב ה פא ר ילדיש ע קינדע ר (אי ן 1573 )"
+        },
+        {
+          "recordId": "event_candidate_3fbe1f63f1d2c3acfd797d76",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Assembly in Gramnitz",
+          "summary": "Abraham Shrentzel represented Kremenets at an assembly in 1595.",
+          "dateStart": "1595",
+          "dateEnd": "",
+          "scanIndex": 32,
+          "printedPage": null,
+          "passageId": "passage_c608683364d53240d2f19f2a",
+          "quote": "(אי ן 1595 ) טרעפ ן מי ר אינע ט וע ד דע ם פארטרעטע ר פו ן קרעמעניץ , ר ׳ אברה ם שרענצל"
+        },
+        {
+          "recordId": "event_candidate_9d277c496e41b33f467cf541",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Completion of Chiburei Leket",
+          "summary": "Abraham son of Judah Shatz completed the book in 1597.",
+          "dateStart": "1597",
+          "dateEnd": "1597",
+          "scanIndex": 29,
+          "printedPage": null,
+          "passageId": "passage_c4e9d8423f1afcaf0324ee7f",
+          "quote": "דע ם חי ־ בו ר פארענדיק ט אי ן חוד ש שנ״ ז ( 1597 )"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1880",
+      "periodEnd": "1907",
+      "dateLabel": "1880–1907",
+      "title": "Expansion of Jewish education",
+      "summary": "Kremenets saw vocational training at the Kroyn School, a reformed cheder, a commercial middle school, and a Hebrew school. These institutions connected Jewish learning with practical and modern education.",
+      "recordIds": [
+        "event_candidate_4b6357f5125eee3892e7243a",
+        "event_candidate_d18f4b065c24ad51187bb47b",
+        "event_candidate_2331e6157ceac3fa3ef9df61",
+        "event_candidate_0bea62c1fee0991205ac9ed9"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_4b6357f5125eee3892e7243a",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Opening of vocational department",
+          "summary": "A metalworking and locksmithing department opened at the Kroyn School.",
+          "dateStart": "1880",
+          "dateEnd": "",
+          "scanIndex": 84,
+          "printedPage": null,
+          "passageId": "passage_f3ac19ba684f197c88f212f0",
+          "quote": "אי ן 1880 הא ט מע ן ב ײ דע ר קרוינשו ל געעפנ ט א ן אפטײלונ ג פא ר לערנע ן םטאלער ײ או ן שלאםערײ"
+        },
+        {
+          "recordId": "event_candidate_d18f4b065c24ad51187bb47b",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Opening of a reformed cheder in Kremenets",
+          "summary": "A reformed cheder divided into three classes opened in Kremenets, according to a 1894 report.",
+          "dateStart": "1894",
+          "dateEnd": "",
+          "scanIndex": 82,
+          "printedPage": null,
+          "passageId": "passage_1f2bab202299c52668fe1a51",
+          "quote": "אי ן קרעמעני ץ אי ז געעפנ ט געװאר ן א חד ר מתוקן"
+        },
+        {
+          "recordId": "event_candidate_2331e6157ceac3fa3ef9df61",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of the commercial middle school",
+          "summary": "The commercial middle school was established in 1906 or 1907.",
+          "dateStart": "1906",
+          "dateEnd": "1907",
+          "scanIndex": 95,
+          "printedPage": null,
+          "passageId": "passage_8fc627ed5a38f11ea05158d6",
+          "quote": "געגרינדע ט געװאר ן אי ן 1906 , אדע ר 1907"
+        },
+        {
+          "recordId": "event_candidate_0bea62c1fee0991205ac9ed9",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Opening of a Hebrew school",
+          "summary": "Teacher Burstein opened a Hebrew school in Kremenets in 1907.",
+          "dateStart": "1907",
+          "dateEnd": "1907",
+          "scanIndex": 116,
+          "printedPage": null,
+          "passageId": "passage_2b660362f4fa7f49e5fae498",
+          "quote": "אי ן 1907 הא ט דע ר לערע ר בורשטײ ן געעפנ ט אי ן קרעמעני ץ א העברעלש ע שול"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1890",
+      "periodEnd": "1905",
+      "dateLabel": "1890–1905",
+      "title": "Public service and political mobilization",
+      "summary": "Dr. Meir Litvak is credited in the memorial accounts with saving hundreds of lives during a cholera epidemic. During the 1905 Revolution, Zionists led by Litvak held a public meeting in the Great Synagogue.",
+      "recordIds": [
+        "event_candidate_cb7d8183d9bec4458378582d",
+        "event_candidate_115235b0d9acf9fe692b3be8"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_cb7d8183d9bec4458378582d",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Meir Litvak's cholera response",
+          "summary": "In 1890, Dr. Meir Litvak staffed the medical team alone and saved hundreds of lives during a cholera epidemic.",
+          "dateStart": "1890",
+          "dateEnd": "1890",
+          "scanIndex": 221,
+          "printedPage": null,
+          "passageId": "passage_4f18ecafcb72d67822874d79",
+          "quote": "אי ן 1890 אי ז ד י שטא ט געװע ן פארפעם ־ טע ט מי ט א כאלערע־מגיפה"
+        },
+        {
+          "recordId": "event_candidate_115235b0d9acf9fe692b3be8",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Zionist public meeting",
+          "summary": "Zionists held a public meeting in the Great Synagogue during the 1905 revolution.",
+          "dateStart": "1905",
+          "dateEnd": "1905",
+          "scanIndex": 66,
+          "printedPage": null,
+          "passageId": "passage_6816b793df174dd755a1a39a",
+          "quote": "האב ן ד י צױניסטן , אנגעפיר ט פו ן ד״ ר ליטװאק , ד י ערשט ע אפגעהאלט ן א פאלקס־פארזאמלונ ג אי ן דע ר גרויסע ר שול"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1901",
+      "periodEnd": "1925",
+      "dateLabel": "1901–1925",
+      "title": "Cooperatives, labor, and political life",
+      "summary": "A bookbinding cooperative was founded in 1901, workers struck over Saturday-night labor in 1903, and Jewish political movements organized in Kremenets. Professional unions resumed activity in 1925 after the upheavals of war and revolution.",
+      "recordIds": [
+        "event_candidate_bbca50314026f5f5dda558b3",
+        "event_candidate_e246dcb1c8229975f64d7dc4",
+        "mention_6d88a51e4696a06b6a454327",
+        "event_candidate_3a09c91974947b9b830019ec"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_bbca50314026f5f5dda558b3",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of the Bookbinding Cooperative",
+          "summary": "The bookbinding artel was founded on November 1, 1901, by Dr. M. Litvak.",
+          "dateStart": "1901-11-01",
+          "dateEnd": "",
+          "scanIndex": 41,
+          "printedPage": null,
+          "passageId": "passage_1ada1ee4d85e8b587cfe61ef",
+          "quote": "אי ז דע ם 1 ט ן נאװעמבע ר 1901 דע ר אײנבינדער־ארטע ל געגרינדע ט געװארן"
+        },
+        {
+          "recordId": "event_candidate_e246dcb1c8229975f64d7dc4",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Carpenters' strike over Saturday-night work",
+          "summary": "Workers carried out a strike in 1903 to end work on Saturday nights.",
+          "dateStart": "1903",
+          "dateEnd": "",
+          "scanIndex": 66,
+          "printedPage": null,
+          "passageId": "passage_2ee9b0f6a3dce92a1babca32",
+          "quote": "אי ן 1903 א סטאלאר־שטרײ ק"
+        },
+        {
+          "recordId": "mention_6d88a51e4696a06b6a454327",
+          "kind": "mention",
+          "type": "ORGANIZATION",
+          "title": "The Bund",
+          "summary": "The Bund organized workers and held meetings in Kremenets.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 67,
+          "printedPage": null,
+          "passageId": "passage_5c391c956f461a6f34d5e0ae",
+          "quote": "דע ר ״בונד ״ הא ט געצײל ט אי ן קרעמעני ץ"
+        },
+        {
+          "recordId": "event_candidate_3a09c91974947b9b830019ec",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Renewed activity of professional unions",
+          "summary": "Professional unions resumed their activity in 1925.",
+          "dateStart": "1925",
+          "dateEnd": "",
+          "scanIndex": 175,
+          "printedPage": null,
+          "passageId": "passage_47e606471e2e82f189080504",
+          "quote": "אי ן 1925 אי ז באנײ ט געװאר ן ד י טעטיקײ ט פו ן ד י פראפעםיאנעל ע פאראײנען"
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1915",
+      "periodEnd": "1920",
+      "dateLabel": "1915–1920",
+      "title": "War, evacuation, and political violence",
+      "summary": "Jewish residents evacuated Kremenets in 1915, while revolutionary and military changes brought Red Army forces, withdrawals, killings, and Budyonny’s horsemen in 1920. The period shows how war repeatedly disrupted communal security.",
+      "recordIds": [
+        "event_candidate_30e518034e66d8760d7602f3",
+        "event_candidate_2fbeaf209a2fbf1e648133c8",
+        "event_candidate_602f9974d7c5c89c095ac143",
+        "event_candidate_1b5367d1b61885317a923f9b"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_30e518034e66d8760d7602f3",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Kremenets Jewish residents evacuated",
+          "summary": "Kremenets Jews evacuated with the municipal administrative organs toward an area deep in southern Russia; the passage does not specify the evacuation date.",
+          "dateStart": "1915-07",
+          "dateEnd": "",
+          "scanIndex": 52,
+          "printedPage": null,
+          "passageId": "passage_e81ebc189d8e8b745351b009",
+          "quote": "אי ן יול י 1915 זײנע ן ד י זיב ן פעט ע חדשי ם אויםגע ־ רונע ן געװאר ן או ן ס׳האב ן זי ך אנגעהויב ן ד י חדשי ם פו ן גלות"
+        },
+        {
+          "recordId": "event_candidate_2fbeaf209a2fbf1e648133c8",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Red Army scouts enter Kremenets",
+          "summary": "The first Red Army scouts entered Kremenets; Kapl-Leib cheered their arrival.",
+          "dateStart": "1918",
+          "dateEnd": "1918",
+          "scanIndex": 163,
+          "printedPage": null,
+          "passageId": "passage_f5baaee24936db1d2c41ae10",
+          "quote": "ד י ערשט ע אויסשפי ־ רע ר פו ן דע ר רויטע ר ארמ ײ זײנע ן ארײ ן צ ו אונד ז קײ ן קיעמעניץ"
+        },
+        {
+          "recordId": "event_candidate_602f9974d7c5c89c095ac143",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Red withdrawal from Kremenets",
+          "summary": "Red detachments and the Communist administration withdrew from Kremenets under pressure from a peasant uprising.",
+          "dateStart": "1919",
+          "dateEnd": "1919",
+          "scanIndex": 280,
+          "printedPage": null,
+          "passageId": "passage_bb66c314a408be6cd53e980b",
+          "quote": "םו ף זומע ר 1919 האב ן ד י רויט ע אפטײלונגען"
+        },
+        {
+          "recordId": "event_candidate_1b5367d1b61885317a923f9b",
+          "kind": "event",
+          "type": "MILITARY_ACTION",
+          "title": "Budyonny's horsemen enter Kremenets",
+          "summary": "In spring 1920, Budyonny's horsemen stormed into Kremenets as the Polish military retreated.",
+          "dateStart": "1920",
+          "dateEnd": "1920",
+          "scanIndex": 280,
+          "printedPage": null,
+          "passageId": "passage_511927a533a9f3eeae9535fa",
+          "quote": "רײסע ר זי ך מי ט שטורע ם ארײנגעריס ן קײ ן קרעמעניץ"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1939",
+      "periodEnd": "1941",
+      "dateLabel": "1939–July 1941",
+      "title": "Bombing and German occupation",
+      "summary": "German aircraft bombed Kremenets in September 1939, and the German Army entered on July 3, 1941. These events mark the beginning of the occupation period described in the memorial accounts.",
+      "recordIds": [
+        "event_candidate_db0543eae4268dd13a7414ae",
+        "event_candidate_c5ab4174fbb95aeffcbafe"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_db0543eae4268dd13a7414ae",
+          "kind": "event",
+          "type": "BOMBING",
+          "title": "German bombing of the city",
+          "summary": "German aircraft bombed the city in September 1939; the passage reports forty casualties, not all Jewish.",
+          "dateStart": "1939-09",
+          "dateEnd": "",
+          "scanIndex": 343,
+          "printedPage": null,
+          "passageId": "passage_a2d88d12ee794e37a00aec82",
+          "quote": "אי ן א װירקלע ך שײנע ם פרימארג ן האב ן זי ך איבע ר דע ר שטא ט א שא ט געטא ן ד י דײטש ע לופט־באמבעם"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1941",
+      "periodEnd": "1942",
+      "dateLabel": "1941–1942",
+      "title": "Ghetto persecution, murder, and resistance",
+      "summary": "The accounts describe ghetto confinement, killings, the burning of the synagogue, armed fighting by residents, and a youth group’s escape into the forests. The community faced destruction while some people resisted or sought escape.",
+      "recordIds": [
+        "event_candidate_61d98a4229a1589d584f993a",
+        "event_candidate_3115aa38eb6ea67db2fa831e",
+        "event_candidate_3448cfdaf61f300f09ceffa0",
+        "event_candidate_b81aec1eae4c1cf123adb906"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_61d98a4229a1589d584f993a",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Entry into the ghetto",
+          "summary": "German gendarmes and a Ukrainian battalion entered the ghetto amid reports of resistance.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 365,
+          "printedPage": null,
+          "passageId": "passage_c2106b9da5f0e334468a941f",
+          "quote": "זעכצי ק דײ ־ טש ע זשאנדאר ן צוזאמע ן מיט ן אוקראיניש ן ם״ם־בא ־ טאליא ן פו ן ביעלאקריניצ ע האב ן זי ך ארײנגעלאז ן אי ן געטא"
+        },
+        {
+          "recordId": "event_candidate_3115aa38eb6ea67db2fa831e",
+          "kind": "event",
+          "type": "FIRE",
+          "title": "Synagogue set on fire",
+          "summary": "The synagogue was set alight during the attack; people trying to escape were shot.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 385,
+          "printedPage": null,
+          "passageId": "passage_9a0901ab159e280456d29315",
+          "quote": "ד י שו ל אי ז דערװײ ל אונטערגעצונד ן געװאר ן"
+        },
+        {
+          "recordId": "event_candidate_3448cfdaf61f300f09ceffa0",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Kremenets residents' armed uprising and city fire",
+          "summary": "Residents fought the Germans for several days, then survivors set fire to the city from all sides.",
+          "dateStart": "1942",
+          "dateEnd": "1942",
+          "scanIndex": 146,
+          "printedPage": null,
+          "passageId": "passage_357b3cb7d0a05fc72a706eeb",
+          "quote": "ד י קרעמעניצע ר אײנװוינע ר אדיפגעחויב ן מי ט !;ןעװע ר"
+        },
+        {
+          "recordId": "event_candidate_b81aec1eae4c1cf123adb906",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Youth group escapes into the forests",
+          "summary": "A small group of youths led by Yonah Bernstein escaped into the forests and waged partisan warfare.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 121,
+          "printedPage": null,
+          "passageId": "passage_4575b02dae10fb43c929d0cc",
+          "quote": "הא ט אפגעגליק ט צ ו אנטלויפ ן אי ן ד י װעלדער"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1943",
+      "periodEnd": "1946",
+      "dateLabel": "1943–1946",
+      "title": "Relief and survivor organization",
+      "summary": "A relief committee formed in America in 1943, followed by an association meeting and fundraising campaign in October 1946. Survivors began rebuilding communal support across borders.",
+      "recordIds": [
+        "event_candidate_96701774cba61cc2480727c1",
+        "event_candidate_24223991ed6ec9755283f084",
+        "event_candidate_79deac61d0e38e44f92327f5"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_96701774cba61cc2480727c1",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Formation of the Relief Committee",
+          "summary": "A relief committee was formed in America to seek and assist Kremenets survivors.",
+          "dateStart": "1943",
+          "dateEnd": "",
+          "scanIndex": 129,
+          "printedPage": null,
+          "passageId": "passage_83d39d9ddc1c6adb964394fc",
+          "quote": "אי ן 1943 קײ ן אמעריקע , הא ט זי ך געשאפ ן דע ר אזו י גערופענע ר הילפס־קאמיטע ט"
+        },
+        {
+          "recordId": "event_candidate_24223991ed6ec9755283f084",
+          "kind": "event",
+          "type": "ORGANIZATION_MEETING",
+          "title": "First association meeting",
+          "summary": "The first association meeting took place on October 11, 1946, with representatives present and a fundraising campaign for survivors.",
+          "dateStart": "1946-10-11",
+          "dateEnd": "",
+          "scanIndex": 398,
+          "printedPage": null,
+          "passageId": "passage_c9f7994862b87321c1fdd2e3",
+          "quote": "דע ם 11 ט ן אקטאבע ר 1946 , װע ן ע ס אי ז צושטאנ ד געקומע ן דע ר ערשטע ר צוזאמענקום"
+        },
+        {
+          "recordId": "event_candidate_79deac61d0e38e44f92327f5",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Organization of an administration and fundraising campaign",
+          "summary": "A gathering elected an administration and launched a fundraising campaign.",
+          "dateStart": "1946-10-11",
+          "dateEnd": "",
+          "scanIndex": 418,
+          "printedPage": null,
+          "passageId": "passage_43843c18df70c7262c7fcba4",
+          "quote": "דע ר צוזאמענקו ם קומ ט פא ר דע ם 11 ט ן אקטאבע ר 1946"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "1961",
+      "periodEnd": "1965",
+      "dateLabel": "1961–1965",
+      "title": "Graves, associations, and the memorial book",
+      "summary": "Survivors visited the Kremenets martyrs’ grave in 1961, reorganized their association in 1964, and published the memorial work Kremenets in 1965. The book itself became part of the community’s continuing work of remembrance.",
+      "recordIds": [
+        "mention_8bb8894c8bab9068faa98fa4",
+        "event_candidate_85da04d8667a3d1cd9903944",
+        "event_candidate_c2502d750cc1d763b7948212"
+      ],
+      "records": [
+        {
+          "recordId": "mention_8bb8894c8bab9068faa98fa4",
+          "kind": "mention",
+          "type": "PHOTOGRAPH",
+          "title": "Photograph at the Kremenets martyrs’ grave, 1961",
+          "summary": "Caption describes a photograph taken at the Kremenets martyrs’ brethren’s grave in 1961.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 337,
+          "printedPage": null,
+          "passageId": "passage_4404715c368bf70e9cf79e4c",
+          "quote": "א באזו ך אויפ ן ברידער־קב ר פו ן ד י קרעמעניצע ר קדושי ם אי ן 1961"
+        },
+        {
+          "recordId": "event_candidate_85da04d8667a3d1cd9903944",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Association administration reorganization",
+          "summary": "A special commission formed in 1964 was transformed into the association administration.",
+          "dateStart": "1964",
+          "dateEnd": "1964",
+          "scanIndex": 421,
+          "printedPage": null,
+          "passageId": "passage_045ad45c54169c93784329da",
+          "quote": "אי ן 1964 הא ט זי ך װידע ר געשאפ ן א ספעציעל ע קאמיסיע , װעלכ ע אי ז פארװאנדל ט געװאר ן אי ן דע ר פארװאלטונ ג פונע ם פאראײן"
+        },
+        {
+          "recordId": "event_candidate_c2502d750cc1d763b7948212",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Publication of the Kremenets memorial book",
+          "summary": "The memorial work titled Kremenets appeared in 1965.",
+          "dateStart": "1965",
+          "dateEnd": "1965",
+          "scanIndex": 421,
+          "printedPage": null,
+          "passageId": "passage_f9ae310483f1b5be8362cc14",
+          "quote": "אי ן יא ר 1965 דער ־ שײנ ט דא ם מאנומענטאל ע װער ק ״קרעמעניץ״"
+        }
+      ],
+      "position": 10
+    }
+  ]
+}

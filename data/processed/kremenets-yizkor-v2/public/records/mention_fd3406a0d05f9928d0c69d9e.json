@@ -1,0 +1,166 @@
+{
+  "id": "mention_fd3406a0d05f9928d0c69d9e",
+  "type": "Place",
+  "title": "Krawiecki Street",
+  "summary": "A street or locality named as the starting point of a route through Kremenets.",
+  "originalName": "קראװעצקי",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 153,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "street",
+  "uncertaintyNote": "The OCR does not clarify whether this denotes a street or another locality.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_1f230c69b3a4ea158366d5bb",
+      "pageId": "page_nybc313838_0153",
+      "scanIndex": 153,
+      "leafNumber": 152,
+      "printedPage": null,
+      "passageCharStart": 129,
+      "passageCharEnd": 138,
+      "normalizedPassageCharStart": 129,
+      "normalizedPassageCharEnd": 138,
+      "pageCharStart": 3507,
+      "pageCharEnd": 3516,
+      "quote": "קראװעצק י",
+      "normalizedQuote": "קראװעצק י",
+      "modelQuote": "קראװעצקי",
+      "bbox": {
+        "left": 1464,
+        "top": 5024,
+        "right": 1782,
+        "bottom": 5088
+      },
+      "scanUrl": "https://archive.org/details/nybc313838/page/n152/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+      "passageChecksum": "7c776572cdef869c3ffe116a6c035bbd4fdf39b693b7e1b0282a6f0699a13e1b",
+      "normalizedPassageChecksum": "bd2aec95a59898711c7781e76995e0c0007d3e7507bdddb0e655d610538a127e",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    },
+    {
+      "passageId": "passage_7d3e5bce7b3d6d381b2a42ad",
+      "pageId": "page_nybc313838_0298",
+      "scanIndex": 298,
+      "leafNumber": 297,
+      "printedPage": null,
+      "passageCharStart": 1000,
+      "passageCharEnd": 1012,
+      "normalizedPassageCharStart": 1000,
+      "normalizedPassageCharEnd": 1012,
+      "pageCharStart": 1000,
+      "pageCharEnd": 1012,
+      "quote": "קראװעצקי־גאס",
+      "normalizedQuote": "קראװעצקי־גאס",
+      "modelQuote": "קראװעצקי־גאס",
+      "bbox": {
+        "left": 3710,
+        "top": 3698,
+        "right": 4160,
+        "bottom": 3764
+      },
+      "scanUrl": "https://archive.org/details/nybc313838/page/n297/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+      "passageChecksum": "48d529add5b97cee3f90561644b57eea051ccc1114c888621aa54fcb670c9411",
+      "normalizedPassageChecksum": "ada34b66f10e5379512793733fce986d9b23ad89772ef4743d31b5d9f3e97d96",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_9c2dc9de8a30840cc838cff4",
+      "predicate": "Route From To",
+      "subjectTitle": "Krawiecki Street",
+      "objectTitle": "Sherake",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The text gives a route or extent but does not define the exact spatial relationship.",
+      "evidence": {
+        "passageId": "passage_1f230c69b3a4ea158366d5bb",
+        "pageId": "page_nybc313838_0153",
+        "scanIndex": 153,
+        "leafNumber": 152,
+        "printedPage": null,
+        "passageCharStart": 118,
+        "passageCharEnd": 157,
+        "normalizedPassageCharStart": 118,
+        "normalizedPassageCharEnd": 157,
+        "pageCharStart": 3496,
+        "pageCharEnd": 3535,
+        "quote": "פו ן דיע ר קראװעצק י בי ז דע ר ״שעראקע״",
+        "normalizedQuote": "פו ן דיע ר קראװעצק י בי ז דע ר ״שעראקע״",
+        "modelQuote": "פון דיער קראװעצקי ביז דער ״שעראקע״",
+        "bbox": {
+          "left": 802,
+          "top": 5020,
+          "right": 2064,
+          "bottom": 5088
+        },
+        "scanUrl": "https://archive.org/details/nybc313838/page/n152/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+        "passageChecksum": "7c776572cdef869c3ffe116a6c035bbd4fdf39b693b7e1b0282a6f0699a13e1b",
+        "normalizedPassageChecksum": "bd2aec95a59898711c7781e76995e0c0007d3e7507bdddb0e655d610538a127e",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_f4af6504f1dde24ab6cb649c",
+      "type": "Place",
+      "title": "Sherake Street",
+      "relation": "Route From To"
+    },
+    {
+      "id": "mention_0974a4e56b16b4e283e3660b",
+      "type": "Place",
+      "title": "Kremenets",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_f4af6504f1dde24ab6cb649c",
+      "type": "Place",
+      "title": "Sherake Street",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_97e449a0dc532e4594581da6",
+      "type": "Institution",
+      "title": "Libraries",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_387317b5cef95581ccdc4af9",
+      "type": "Organization",
+      "title": "Dramatic circles",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_396566fe4205eabffbdacd9a",
+      "type": "Organization",
+      "title": "Kibbutzim",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e1cfd62c28ec41e86a33dfb7",
+      "type": "Person",
+      "title": "Mordechai Katz",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8eb742e5a5d7f29a004fbea5",
+      "type": "Place",
+      "title": "Old Market",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

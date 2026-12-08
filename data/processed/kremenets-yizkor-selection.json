@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "kehilot-yizkor-selected-release-v1",
+  "selectedVersion": "kremenets-yizkor-v2",
+  "selectedAt": "2026-12-02T20:35:05.127Z",
+  "community": "kremenets",
+  "bookId": "book_nybc313838",
+  "publicGraphPath": "data/processed/kremenets-yizkor-v2/adjudication/resolved-graph.json",
+  "sourcePassagesPath": "data/processed/kremenets-yizkor-v1/source/passages.jsonl",
+  "graphSha256": "85274004e7cdbd2acf4100cc069213216359fa4f12c5edca6f080838e3198852",
+  "sourceSha256": "a3f405066ba5a354eb3963a85c4cc2864c579ae3ed624c92e915f5811d485af9",
+  "checks": {
+    "allStagesCompleted": false,
+    "structuralValidationPassed": true,
+    "provenanceValidationPassed": true,
+    "resolutionComplete": true
+  },
+  "allowedIncompleteStages": [
+    "extraction"
+  ],
+  "provenance": {
+    "observations": 11861,
+    "missingEvidence": 0,
+    "invalidRawRanges": 0
+  },
+  "counts": {
+    "passages": 1537,
+    "mentions": 8370,
+    "claims": 2950,
+    "events": 541,
+    "quarantinedAtExtraction": 552,
+    "adjudicationReviewQueue": 231,
+    "publicSourceLinkedObservations": 8306
+  },
+  "models": {
+    "inventory": {
+      "model": "gpt-5.6-luna",
+      "serviceTier": "flex",
+      "reasoningEffort": "none",
+      "promptVersion": "yizkor-routing-prompt-v3"
+    },
+    "extraction": {
+      "model": "gpt-6-luna",
+      "serviceTier": "default",
+      "reasoningEffort": "none",
+      "promptVersion": "yizkor-extraction-prompt-v6",
+      "validatorVersion": "yizkor-provenance-validator-v6"
+    },
+    "luna": {
+      "model": "gpt-6-luna",
+      "serviceTier": "default",
+      "reasoningEffort": "low",
+      "promptVersion": "yizkor-adjudication-prompt-v1"
+    },
+    "terra": {
+      "model": "gpt-5.6-terra",
+      "serviceTier": "flex",
+      "reasoningEffort": "medium",
+      "promptVersion": "yizkor-adjudication-prompt-v1"
+    }
+  },
+  "costsUsd": {
+    "inventory": 0.128758,
+    "extraction": 0.888718,
+    "luna": 0.50683,
+    "terra": 0.692124,
+    "total": 2.21643
+  },
+  "publicationPolicy": {
+    "humanReviewComplete": false,
+    "excludedStatuses": [
+      "REJECTED",
+      "NEEDS_HUMAN_REVIEW",
+      "REJECT",
+      "HUMAN_REVIEW"
+    ],
+    "note": "Selected for the public evidence portal after structural, provenance, and two-stage machine review. It is not represented as human-verified scholarship."
+  }
+}

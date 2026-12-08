@@ -1,0 +1,107 @@
+{
+  "id": "mention_abd6f361257c324759e316bc",
+  "type": "Person",
+  "title": "Nazi murderer",
+  "summary": "A Nazi perpetrator is blamed for murdering Toibe the Kneader.",
+  "originalName": "דער נאצישער רוצח",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 302,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "perpetrator",
+  "uncertaintyNote": "The text does not identify the perpetrator by name.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_5da382a4983a8810d0cd21d5",
+      "pageId": "page_nybc313838_0302",
+      "scanIndex": 302,
+      "leafNumber": 301,
+      "printedPage": null,
+      "passageCharStart": 1210,
+      "passageCharEnd": 1229,
+      "normalizedPassageCharStart": 1210,
+      "normalizedPassageCharEnd": 1229,
+      "pageCharStart": 1210,
+      "pageCharEnd": 1229,
+      "quote": "דע ר נאצישע ר רוצ ח",
+      "normalizedQuote": "דע ר נאצישע ר רוצ ח",
+      "modelQuote": "דער נאצישער רוצח",
+      "bbox": {
+        "left": 2534,
+        "top": 3390,
+        "right": 3142,
+        "bottom": 3446
+      },
+      "scanUrl": "https://archive.org/details/nybc313838/page/n301/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+      "passageChecksum": "4d9abe726bb23537947664fb2384be1d7a2e203395535b8cf553d81d06c83bc0",
+      "normalizedPassageChecksum": "d5ca8bc01f7b79166c77e75801538c57af5097fe6f8f1300cb2fae28c7afa19b",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_6a6dcbdc7d318de8047b58fd",
+      "type": "Murder",
+      "title": "Murder of Toibe the Kneader",
+      "summary": "The account says a Nazi perpetrator murdered Toibe the Kneader.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_5da382a4983a8810d0cd21d5",
+        "pageId": "page_nybc313838_0302",
+        "scanIndex": 302,
+        "leafNumber": 301,
+        "printedPage": null,
+        "passageCharStart": 1210,
+        "passageCharEnd": 1255,
+        "normalizedPassageCharStart": 1210,
+        "normalizedPassageCharEnd": 1255,
+        "pageCharStart": 1210,
+        "pageCharEnd": 1255,
+        "quote": "דע ר נאצישע ר רוצ ח\nאומגעבראכ ט אזו י גרזיזאם",
+        "normalizedQuote": "דע ר נאצישע ר רוצ ח\nאומגעבראכ ט אזו י גרזיזאם",
+        "modelQuote": "דער נאצישער רוצח אומגעבראכט אזוי גרזיזאם",
+        "bbox": {
+          "left": 2534,
+          "top": 3390,
+          "right": 4178,
+          "bottom": 3556
+        },
+        "scanUrl": "https://archive.org/details/nybc313838/page/n301/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+        "passageChecksum": "4d9abe726bb23537947664fb2384be1d7a2e203395535b8cf553d81d06c83bc0",
+        "normalizedPassageChecksum": "d5ca8bc01f7b79166c77e75801538c57af5097fe6f8f1300cb2fae28c7afa19b",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_6a6dcbdc7d318de8047b58fd",
+      "type": "Event",
+      "title": "Murder of Toibe the Kneader",
+      "relation": "Participated In",
+      "role": "Perpetrator"
+    },
+    {
+      "id": "mention_fa153f9346191e445a0a96a0",
+      "type": "Person",
+      "title": "Abraham",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4100b74974c495216e9294dc",
+      "type": "Person",
+      "title": "Chaya-Freide the Shamashte",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

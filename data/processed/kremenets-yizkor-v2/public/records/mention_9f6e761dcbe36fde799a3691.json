@@ -1,0 +1,111 @@
+{
+  "id": "mention_9f6e761dcbe36fde799a3691",
+  "type": "Institution",
+  "title": "Community Tailors' Synagogue",
+  "summary": "Small synagogue located in the vestibule of the Great Synagogue.",
+  "originalName": "קהלשע שנײדערשע שילכל",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 149,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "synagogue",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_899359b04e5392a3390b5e9e",
+      "pageId": "page_nybc313838_0149",
+      "scanIndex": 149,
+      "leafNumber": 148,
+      "printedPage": null,
+      "passageCharStart": 53,
+      "passageCharEnd": 75,
+      "normalizedPassageCharStart": 53,
+      "normalizedPassageCharEnd": 75,
+      "pageCharStart": 3251,
+      "pageCharEnd": 3273,
+      "quote": "קהלש ע שנײדערש ע שילכל",
+      "normalizedQuote": "קהלש ע שנײדערש ע שילכל",
+      "modelQuote": "קהלשע שנײדערשע שילכל",
+      "bbox": {
+        "left": 1588,
+        "top": 2558,
+        "right": 2406,
+        "bottom": 2632
+      },
+      "scanUrl": "https://archive.org/details/nybc313838/page/n148/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+      "passageChecksum": "98720670f1a1176bbeb996b26c4c78d75c873330153b4ce453cc361e9b297e13",
+      "normalizedPassageChecksum": "3a5c779ee4e0ed6f0604856ff61d85e9cdc45b20e3084ecf4ecb61d61034bdbc",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_a310eba32831256e671ecc04",
+      "type": "Marriage",
+      "title": "Levirate marriage ceremony",
+      "summary": "A levirate marriage ceremony took place in the tailors' synagogue in the early twentieth century.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_899359b04e5392a3390b5e9e",
+        "pageId": "page_nybc313838_0149",
+        "scanIndex": 149,
+        "leafNumber": 148,
+        "printedPage": null,
+        "passageCharStart": 170,
+        "passageCharEnd": 239,
+        "normalizedPassageCharStart": 170,
+        "normalizedPassageCharEnd": 239,
+        "pageCharStart": 3368,
+        "pageCharEnd": 3437,
+        "quote": "אז א חליצה־פא ל אי ז פארגעקומע ן אי ן אנהײ ב\nפו ן הײנטיק ן יארהונדערט",
+        "normalizedQuote": "אז א חליצה־פא ל אי ז פארגעקומע ן אי ן אנהײ ב\nפו ן הײנטיק ן יארהונדערט",
+        "modelQuote": "אזא חליצה־פאל איז פארגעקומען אין אנהײב\nפון הײנטיקן יארהונדערט",
+        "bbox": {
+          "left": 686,
+          "top": 2778,
+          "right": 2410,
+          "bottom": 2964
+        },
+        "scanUrl": "https://archive.org/details/nybc313838/page/n148/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+        "passageChecksum": "98720670f1a1176bbeb996b26c4c78d75c873330153b4ce453cc361e9b297e13",
+        "normalizedPassageChecksum": "3a5c779ee4e0ed6f0604856ff61d85e9cdc45b20e3084ecf4ecb61d61034bdbc",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_c98341813e652a58325f3927",
+      "type": "Institution",
+      "title": "Great Synagogue",
+      "relation": "Located In"
+    },
+    {
+      "id": "event_candidate_a310eba32831256e671ecc04",
+      "type": "Event",
+      "title": "Levirate marriage ceremony",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_c98341813e652a58325f3927",
+      "type": "Institution",
+      "title": "Great Synagogue",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b068c2319c17767a7ff4b6b9",
+      "type": "Person",
+      "title": "Rabbi Herzele",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

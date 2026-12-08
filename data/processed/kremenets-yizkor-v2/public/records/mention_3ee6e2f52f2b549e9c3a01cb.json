@@ -1,0 +1,107 @@
+{
+  "id": "mention_3ee6e2f52f2b549e9c3a01cb",
+  "type": "Person",
+  "title": "Meir",
+  "summary": "The narrator’s uncle, mobilized during the First World War and later killed by a German bullet near Lublin.",
+  "originalName": "מאיר",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 101,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "person",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_7fa2a71f8707ec54267e9536",
+      "pageId": "page_nybc313838_0101",
+      "scanIndex": 101,
+      "leafNumber": 100,
+      "printedPage": null,
+      "passageCharStart": 495,
+      "passageCharEnd": 519,
+      "normalizedPassageCharStart": 495,
+      "normalizedPassageCharEnd": 519,
+      "pageCharStart": 1478,
+      "pageCharEnd": 1502,
+      "quote": "מיי ן גוט ן פעטע ד מאי ר",
+      "normalizedQuote": "מיי ן גוט ן פעטע ד מאי ר",
+      "modelQuote": "מיין גוטן פעטעד מאיר",
+      "bbox": {
+        "left": 2986,
+        "top": 4300,
+        "right": 3738,
+        "bottom": 4368
+      },
+      "scanUrl": "https://archive.org/details/nybc313838/page/n100/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+      "passageChecksum": "e6519546f21a096903804e56178590ec2f80c7dbb7dfa75c097aa4df787fca50",
+      "normalizedPassageChecksum": "b488fd7c9e8d67b6001b42942e3d57613113df2fd0d5d785dde281bb38f549fe",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_398103c9aabd362e4f29e927",
+      "type": "Military Service",
+      "title": "Meir mobilized",
+      "summary": "Meir was taken in the first wave of mobilization and sent to military service.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_7fa2a71f8707ec54267e9536",
+        "pageId": "page_nybc313838_0101",
+        "scanIndex": 101,
+        "leafNumber": 100,
+        "printedPage": null,
+        "passageCharStart": 438,
+        "passageCharEnd": 519,
+        "normalizedPassageCharStart": 438,
+        "normalizedPassageCharEnd": 519,
+        "pageCharStart": 1421,
+        "pageCharEnd": 1502,
+        "quote": "ד י ערשט ע כװאלי ע מאביליזירט ע הא ט אוי ך\nאײנגעשלונגע ן מיי ן גוט ן פעטע ד מאי ר",
+        "normalizedQuote": "ד י ערשט ע כװאלי ע מאביליזירט ע הא ט אוי ך\nאײנגעשלונגע ן מיי ן גוט ן פעטע ד מאי ר",
+        "modelQuote": "די ערשטע כװאליע מאביליזירטע האט אויך אײנגעשלונגען מיין גוטן פעטעד מאיר",
+        "bbox": {
+          "left": 2496,
+          "top": 4176,
+          "right": 4242,
+          "bottom": 4372
+        },
+        "scanUrl": "https://archive.org/details/nybc313838/page/n100/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+        "passageChecksum": "e6519546f21a096903804e56178590ec2f80c7dbb7dfa75c097aa4df787fca50",
+        "normalizedPassageChecksum": "b488fd7c9e8d67b6001b42942e3d57613113df2fd0d5d785dde281bb38f549fe",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_398103c9aabd362e4f29e927",
+      "type": "Event",
+      "title": "Meir mobilized",
+      "relation": "Participated In",
+      "role": "Subject"
+    },
+    {
+      "id": "event_candidate_ab803723a1ff2b8a8cb468d9",
+      "type": "Event",
+      "title": "Meir killed near Lublin",
+      "relation": "Participated In",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_3f38b2cb4ebea511ea6a8b1a",
+      "type": "Place",
+      "title": "Dubno Ragatka",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

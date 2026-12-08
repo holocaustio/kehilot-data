@@ -1,0 +1,107 @@
+{
+  "id": "mention_b068948c981dee0297b4d204",
+  "type": "Organization",
+  "title": "Russian forces",
+  "summary": "Russian forces entered the Ukrainian region after the German-Polish war.",
+  "originalName": "רוסן",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 380,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "military force",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_b56e77cf519be488d62960ab",
+      "pageId": "page_nybc313838_0380",
+      "scanIndex": 380,
+      "leafNumber": 379,
+      "printedPage": null,
+      "passageCharStart": 1002,
+      "passageCharEnd": 1011,
+      "normalizedPassageCharStart": 1002,
+      "normalizedPassageCharEnd": 1011,
+      "pageCharStart": 2259,
+      "pageCharEnd": 2268,
+      "quote": "ד י רוס ן",
+      "normalizedQuote": "ד י רוס ן",
+      "modelQuote": "די רוסן",
+      "bbox": {
+        "left": 2194,
+        "top": 845,
+        "right": 2428,
+        "bottom": 905
+      },
+      "scanUrl": "https://archive.org/details/nybc313838/page/n379/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+      "passageChecksum": "6229eae0360c9771940af563c4965f9c9990f5e00ec26072ae6147abdc3c75f6",
+      "normalizedPassageChecksum": "52f11240c7dcb7bc3c5f4934806c098707a4b6f50730a4c2bfb1b060fc9e8191",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_27ff48f833d650ecadd1b138",
+      "type": "Migration",
+      "title": "Russian forces enter the Ukrainian region",
+      "summary": "Russian forces entered the Ukrainian part within two weeks after the German-Polish war.",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The OCR passage does not clearly identify the exact location.",
+      "evidence": {
+        "passageId": "passage_b56e77cf519be488d62960ab",
+        "pageId": "page_nybc313838_0380",
+        "scanIndex": 380,
+        "leafNumber": 379,
+        "printedPage": null,
+        "passageCharStart": 962,
+        "passageCharEnd": 1011,
+        "normalizedPassageCharStart": 962,
+        "normalizedPassageCharEnd": 1011,
+        "pageCharStart": 2219,
+        "pageCharEnd": 2268,
+        "quote": "אי ן צװ ײ װאכ ן נא ך דע ר מלחמ ה ארײ ן\n\nד י רוס ן",
+        "normalizedQuote": "אי ן צװ ײ װאכ ן נא ך דע ר מלחמ ה ארײ ן\n\nד י רוס ן",
+        "modelQuote": "אין צװײ װאכן נאך דער מלחמה ארײן\n\nדי רוסן",
+        "bbox": {
+          "left": 2194,
+          "top": 845,
+          "right": 3739,
+          "bottom": 5626
+        },
+        "scanUrl": "https://archive.org/details/nybc313838/page/n379/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+        "passageChecksum": "6229eae0360c9771940af563c4965f9c9990f5e00ec26072ae6147abdc3c75f6",
+        "normalizedPassageChecksum": "52f11240c7dcb7bc3c5f4934806c098707a4b6f50730a4c2bfb1b060fc9e8191",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_27ff48f833d650ecadd1b138",
+      "type": "Event",
+      "title": "Russian forces enter the Ukrainian region",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_0974a4e56b16b4e283e3660b",
+      "type": "Place",
+      "title": "Kremenets",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_0699face46430b6be47aad4d",
+      "type": "Place",
+      "title": "Kuzin",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

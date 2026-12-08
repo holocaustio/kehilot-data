@@ -1,0 +1,70 @@
+{
+  "id": "event_candidate_d453e7ec27c86d273d0d7b6e",
+  "type": "Event",
+  "title": "Kibbutz buys a cow",
+  "summary": "The kibbutz collected money and sent Zelig the butcher to buy a cow for milk for the sick.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 156,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Business Opening",
+  "uncertaintyNote": "Buying a cow does not clearly fit the allowed event types; event omitted in strict extraction.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_3b069d07acd267dd86d7f649",
+      "pageId": "page_nybc313838_0156",
+      "scanIndex": 156,
+      "leafNumber": 155,
+      "printedPage": null,
+      "passageCharStart": 91,
+      "passageCharEnd": 133,
+      "normalizedPassageCharStart": 91,
+      "normalizedPassageCharEnd": 133,
+      "pageCharStart": 4128,
+      "pageCharEnd": 4170,
+      "quote": "דע ר קיבו ץ\nהא ט באשלאס ן צ ו קוי.פ ן א קו",
+      "normalizedQuote": "דע ר קיבו ץ\nהא ט באשלאס ן צ ו קוי.פ ן א קו",
+      "modelQuote": "דער קיבו ץ\nהא ט באשלאס ן צ ו קוי.פ ן א קו",
+      "bbox": {
+        "left": 776,
+        "top": 4266,
+        "right": 2418,
+        "bottom": 4426
+      },
+      "scanUrl": "https://archive.org/details/nybc313838/page/n155/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+      "passageChecksum": "f31bd076b8972d0f9f8d7e1c7791da6d3eb8612070798fda26e106b24e7347f1",
+      "normalizedPassageChecksum": "0c4c55b49dfa8f0c3b6f5f82fd9820fdfd0a92ec3a1a07a29d0bfd8c180ef588",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_b2beb59cf6b61c1e79778613",
+      "type": "Community",
+      "title": "Kibbutz",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_b2beb59cf6b61c1e79778613",
+      "type": "Community",
+      "title": "Kibbutz",
+      "relation": "Participant",
+      "role": "Organizer"
+    },
+    {
+      "id": "mention_ed58c7c34d90a565242c1042",
+      "type": "Person",
+      "title": "Zelig the butcher",
+      "relation": "Participant",
+      "role": "Participant"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

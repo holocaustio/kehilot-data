@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-02T19:32:01.569Z",
+  "community": {
+    "id": "community_kremenets",
+    "displayName": "kremenets",
+    "canonicalName": "kremenets",
+    "country": "Ukraine"
+  },
+  "book": {
+    "id": "book_nybc313838",
+    "communityId": "community_kremenets",
+    "internetArchiveId": "nybc313838",
+    "title": "Ḳremenits, Ṿizshgorodeḳ, un Poṭshayeṿ : yizker-bukh",
+    "alternateTitle": null,
+    "authors": [],
+    "publication": "‏בוענאס־אײרעס :‏ ‏ארױסגעגעבן דורך דעם לאנדסלײט־פאראײן פון קרעמעניץ און אומגעגנט אין ארגענטינע, ‏- ‏1965.",
+    "language": "he-yi",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc313838",
+    "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "0a586160681d65f4a97cf37595c417c04c7ff766bdcc167dc7f85fb3c08ca40a",
+      "djvuXml": "c0b4490591e0608f0dd6c53145285e2f8a7a67126bc6c7336a2a317be482ef69",
+      "scandataXml": "23c50cab4ffe9ab2fd776d2c0e937da3277e671d9a801331ab816e0170e56215",
+      "pdf": "675a1254960df3e296d25bd79d27da1989abea6d90e60c0abbcf5aa948646e86"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 478,
+    "pagesWithText": 453,
+    "passages": 1537,
+    "words": 464912,
+    "normalizationEdits": 458751,
+    "joinedFragments": 433495,
+    "softLineBreaks": 25256
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

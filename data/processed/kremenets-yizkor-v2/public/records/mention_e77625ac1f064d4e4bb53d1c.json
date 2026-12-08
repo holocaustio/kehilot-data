@@ -1,0 +1,184 @@
+{
+  "id": "mention_e77625ac1f064d4e4bb53d1c",
+  "type": "Person",
+  "title": "Yekutiel",
+  "summary": "A learned and wealthy man who lived in Kremenets and later moved to Ostroh.",
+  "originalName": "יקותיאל",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 193,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "person",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_1f9e656897fa51dbd428b1b3",
+      "pageId": "page_nybc313838_0193",
+      "scanIndex": 193,
+      "leafNumber": 192,
+      "printedPage": null,
+      "passageCharStart": 11,
+      "passageCharEnd": 18,
+      "normalizedPassageCharStart": 11,
+      "normalizedPassageCharEnd": 18,
+      "pageCharStart": 1869,
+      "pageCharEnd": 1876,
+      "quote": "יקותיאל",
+      "normalizedQuote": "יקותיאל",
+      "modelQuote": "יקותיאל",
+      "bbox": {
+        "left": 1766,
+        "top": 2537,
+        "right": 2008,
+        "bottom": 2613
+      },
+      "scanUrl": "https://archive.org/details/nybc313838/page/n192/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+      "passageChecksum": "aa351da08ed97b91b8c8af688e2b15e43b0d384ed8c43d9ed3deb91028f36160",
+      "normalizedPassageChecksum": "23d13fa054479b43bb23732170a9b566ab6ecca3fda80001bbd28160ecabc8ae",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_7ed54e8e571e9d9bbec73269",
+      "predicate": "Lived At",
+      "subjectTitle": "Yekutiel",
+      "objectTitle": "Ostroh",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The passage says Yekutiel later moved to Ostroh; the claim expresses his destination.",
+      "evidence": {
+        "passageId": "passage_1f9e656897fa51dbd428b1b3",
+        "pageId": "page_nybc313838_0193",
+        "scanIndex": 193,
+        "leafNumber": 192,
+        "printedPage": null,
+        "passageCharStart": 107,
+        "passageCharEnd": 118,
+        "normalizedPassageCharStart": 107,
+        "normalizedPassageCharEnd": 118,
+        "pageCharStart": 1965,
+        "pageCharEnd": 1976,
+        "quote": "קײ ן אסטראה",
+        "normalizedQuote": "קײ ן אסטראה",
+        "modelQuote": "קײן אסטראה",
+        "bbox": {
+          "left": 1984,
+          "top": 2769,
+          "right": 2376,
+          "bottom": 2831
+        },
+        "scanUrl": "https://archive.org/details/nybc313838/page/n192/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+        "passageChecksum": "aa351da08ed97b91b8c8af688e2b15e43b0d384ed8c43d9ed3deb91028f36160",
+        "normalizedPassageChecksum": "23d13fa054479b43bb23732170a9b566ab6ecca3fda80001bbd28160ecabc8ae",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    },
+    {
+      "id": "claim_candidate_7e92b66be52aa889b331dd3b",
+      "predicate": "Parent Of",
+      "subjectTitle": "Yekutiel",
+      "objectTitle": "Isaac",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_1f9e656897fa51dbd428b1b3",
+        "pageId": "page_nybc313838_0193",
+        "scanIndex": 193,
+        "leafNumber": 192,
+        "printedPage": null,
+        "passageCharStart": 212,
+        "passageCharEnd": 234,
+        "normalizedPassageCharStart": 212,
+        "normalizedPassageCharEnd": 234,
+        "pageCharStart": 2070,
+        "pageCharEnd": 2092,
+        "quote": "דע ר זו ן\nזײנער , יצחק",
+        "normalizedQuote": "דע ר זו ן\nזײנער , יצחק",
+        "modelQuote": "דער זון זײנער, יצחק",
+        "bbox": {
+          "left": 676,
+          "top": 2885,
+          "right": 2380,
+          "bottom": 3053
+        },
+        "scanUrl": "https://archive.org/details/nybc313838/page/n192/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+        "passageChecksum": "aa351da08ed97b91b8c8af688e2b15e43b0d384ed8c43d9ed3deb91028f36160",
+        "normalizedPassageChecksum": "23d13fa054479b43bb23732170a9b566ab6ecca3fda80001bbd28160ecabc8ae",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_5968be74c404d7ccc46320d9",
+      "type": "Place",
+      "title": "Ostroh",
+      "relation": "Lived At"
+    },
+    {
+      "id": "mention_28e1775c7513a407c550be88",
+      "type": "Person",
+      "title": "Isaac",
+      "relation": "Parent Of"
+    },
+    {
+      "id": "mention_5968be74c404d7ccc46320d9",
+      "type": "Place",
+      "title": "Ostroh",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_0974a4e56b16b4e283e3660b",
+      "type": "Place",
+      "title": "Kremenets",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_28e1775c7513a407c550be88",
+      "type": "Person",
+      "title": "Isaac",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_af540a751092da150d4cdfdb",
+      "type": "Person",
+      "title": "Chaim",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4162748982a781a117701b13",
+      "type": "Person",
+      "title": "Judah",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_ab88506820c4cb630829143b",
+      "type": "Person",
+      "title": "Itzik-Ber",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_74c00472726f9084e3bf9c4a",
+      "type": "Person",
+      "title": "Rachel",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e8336c5dddabc8a0b0c6cb9b",
+      "type": "Person",
+      "title": "Levinson",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

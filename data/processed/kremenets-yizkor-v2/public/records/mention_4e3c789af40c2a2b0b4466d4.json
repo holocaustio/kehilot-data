@@ -1,0 +1,111 @@
+{
+  "id": "mention_4e3c789af40c2a2b0b4466d4",
+  "type": "Place",
+  "title": "Sheraka Street",
+  "summary": "The street where the court was located.",
+  "originalName": "שעראקא־גאס",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 170,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "street",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_758bfbc35153d1978d787a59",
+      "pageId": "page_nybc313838_0170",
+      "scanIndex": 170,
+      "leafNumber": 169,
+      "printedPage": null,
+      "passageCharStart": 263,
+      "passageCharEnd": 274,
+      "normalizedPassageCharStart": 263,
+      "normalizedPassageCharEnd": 274,
+      "pageCharStart": 2756,
+      "pageCharEnd": 2767,
+      "quote": "שעראקא־גא ס",
+      "normalizedQuote": "שעראקא־גא ס",
+      "modelQuote": "שעראקא־גאס",
+      "bbox": {
+        "left": 1805,
+        "top": 4075,
+        "right": 2199,
+        "bottom": 4135
+      },
+      "scanUrl": "https://archive.org/details/nybc313838/page/n169/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+      "passageChecksum": "63e95ddcf8fea4d8127161fbab85d93bcffdea50b6271f2c351d168287a8f5f5",
+      "normalizedPassageChecksum": "3274d932a0b27c32bcbf39de6db0254930fcf99219d7ac63a2a7e7714a88e4e5",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_ccad72a100fb3b8ce022fa02",
+      "predicate": "Located In",
+      "subjectTitle": "Sheraka Street",
+      "objectTitle": "Grand Hotel",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_758bfbc35153d1978d787a59",
+        "pageId": "page_nybc313838_0170",
+        "scanIndex": 170,
+        "leafNumber": 169,
+        "printedPage": null,
+        "passageCharStart": 258,
+        "passageCharEnd": 296,
+        "normalizedPassageCharStart": 258,
+        "normalizedPassageCharEnd": 296,
+        "pageCharStart": 2751,
+        "pageCharEnd": 2789,
+        "quote": "דע ר שעראקא־גא ס (אי ן ״גראנ ד האטעל״)",
+        "normalizedQuote": "דע ר שעראקא־גא ס (אי ן ״גראנ ד האטעל״)",
+        "modelQuote": "דער שעראקא־גאס (אין ״גראנד האטעל״)",
+        "bbox": {
+          "left": 1073,
+          "top": 4057,
+          "right": 2367,
+          "bottom": 4135
+        },
+        "scanUrl": "https://archive.org/details/nybc313838/page/n169/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+        "passageChecksum": "63e95ddcf8fea4d8127161fbab85d93bcffdea50b6271f2c351d168287a8f5f5",
+        "normalizedPassageChecksum": "3274d932a0b27c32bcbf39de6db0254930fcf99219d7ac63a2a7e7714a88e4e5",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_f1f664c5418187898830126e",
+      "type": "Place",
+      "title": "Grand Hotel",
+      "relation": "Located In"
+    },
+    {
+      "id": "mention_87f4318fe60c9d683551aff8",
+      "type": "Community",
+      "title": "Kremenets community",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_082fdac0f602c43c6a129eac",
+      "type": "Place",
+      "title": "Dubner Gate",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_f1f664c5418187898830126e",
+      "type": "Place",
+      "title": "Grand Hotel",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

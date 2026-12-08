@@ -1,0 +1,106 @@
+{
+  "id": "mention_c9b76abfdb44d7a58e964ed6",
+  "type": "Place",
+  "title": "The house",
+  "summary": "The home where S. Isakovna performed household work.",
+  "originalName": "דער הײם",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 249,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "house",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_06cc6dfee5b5d02fd1a6ec94",
+      "pageId": "page_nybc313838_0249",
+      "scanIndex": 249,
+      "leafNumber": 248,
+      "printedPage": null,
+      "passageCharStart": 483,
+      "passageCharEnd": 497,
+      "normalizedPassageCharStart": 483,
+      "normalizedPassageCharEnd": 497,
+      "pageCharStart": 4084,
+      "pageCharEnd": 4098,
+      "quote": "אי ן דע ר הײ ם",
+      "normalizedQuote": "אי ן דע ר הײ ם",
+      "modelQuote": "אין דער הײם",
+      "bbox": {
+        "left": 1216,
+        "top": 5414,
+        "right": 1652,
+        "bottom": 5478
+      },
+      "scanUrl": "https://archive.org/details/nybc313838/page/n248/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+      "passageChecksum": "072520d94f707719511069c3c4c04f1fc484c7bb9191d2cc4d9434b58dd12657",
+      "normalizedPassageChecksum": "a72e40856a90509a7b8d32ace7cc516fda381bd6b96bfed171102ce4175a080c",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_dc04235b8007eeaca475c5af",
+      "type": "Business Opening",
+      "title": "Two rooms rented for orphaned children",
+      "summary": "Two private rooms were rented for orphaned children in Abraham Brick's house.",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The event type does not precisely fit a room rental.",
+      "evidence": {
+        "passageId": "passage_068a1d01ad4729c464d3fda1",
+        "pageId": "page_nybc313838_0249",
+        "scanIndex": 249,
+        "leafNumber": 248,
+        "printedPage": null,
+        "passageCharStart": 687,
+        "passageCharEnd": 729,
+        "normalizedPassageCharStart": 687,
+        "normalizedPassageCharEnd": 729,
+        "pageCharStart": 3260,
+        "pageCharEnd": 3302,
+        "quote": "געדונגע ן גע ־\nװאר ן צװ ײ פריװאט ע צימער ן",
+        "normalizedQuote": "געדונגע ן גע ־\nװאר ן צװ ײ פריװאט ע צימער ן",
+        "modelQuote": "געדונגען גע־\nװארן צװײ פריװאטע צימערן",
+        "bbox": {
+          "left": 706,
+          "top": 3494,
+          "right": 2400,
+          "bottom": 3674
+        },
+        "scanUrl": "https://archive.org/details/nybc313838/page/n248/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313838/nybc313838.pdf",
+        "passageChecksum": "c2e354c4aae1880632e227bb191773866ca3a701cf5ee4692b35dec926a2a16c",
+        "normalizedPassageChecksum": "a2f65b7e5119c022f837a306d1af225760a54c1f01b2411f07943481eb977b3f",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_dc04235b8007eeaca475c5af",
+      "type": "Event",
+      "title": "Two rooms rented for orphaned children",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_246f0e5f30303e297bff5860",
+      "type": "Organization",
+      "title": "The Joint",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_9a743584aa20a6aaa46afb46",
+      "type": "Person",
+      "title": "S. Isakovna",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}
