@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-08T10:02:18.093Z",
+  "community": {
+    "id": "community_saloniki",
+    "displayName": "saloniki",
+    "canonicalName": "saloniki",
+    "country": "Unknown"
+  },
+  "book": {
+    "id": "book_nybc313976",
+    "communityId": "community_saloniki",
+    "internetArchiveId": "nybc313976",
+    "title": "Śaloniḳi : ʻir ṿa-ʼem be-Yiśraʼel",
+    "alternateTitle": null,
+    "authors": [
+      "Makhon le-ḥeḳer Yahadut Śaloniḳi (Tel Aviv, Israel)"
+    ],
+    "publication": "Yerushalayim : ha-Makhon le-ḥeḳer Yahadut Śaloniḳi",
+    "language": "he",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc313976",
+    "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "a790d7d41c9aa401982954ef81c5fc3ad821562f1d7d7f1b722fca5b2d7be564",
+      "djvuXml": "8acbaf6dab404afc24b8d7b0360ca7bfc6b820d651520ca79e01a46b8ee6e2d8",
+      "scandataXml": "0da8ec77048f04315ac3bac717cfa18e2562ec8e2d15c82ac40072e2a7437eac",
+      "pdf": "b107aa1d846666949c9c5a06138e7dea21fba0b70f3bf449a7c211f7943f2d51"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 400,
+    "pagesWithText": 387,
+    "passages": 1604,
+    "words": 511813,
+    "normalizationEdits": 502674,
+    "joinedFragments": 478792,
+    "softLineBreaks": 23882
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

@@ -1,0 +1,1810 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-08T10:59:13.753Z",
+  "community": {
+    "id": "community_saloniki",
+    "displayName": "saloniki",
+    "canonicalName": "saloniki",
+    "country": "Unknown"
+  },
+  "book": {
+    "id": "book_nybc313976",
+    "title": "Śaloniḳi : ʻir ṿa-ʼem be-Yiśraʼel"
+  },
+  "source": {
+    "selectedVersion": "saloniki-yizkor-v2",
+    "graphPath": "data/processed/saloniki-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "529f4ae55ed1376d9b60fb9c16d93d9a1d8745f58347929864805510f9db1762",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Salonika Through Its Memorial Book",
+    "summary": "Salonika was a major Jewish community shaped by Sephardic culture, religious learning, schools, congregations, families, commerce, publishing, and political organizations. The memorial book traces this life across centuries, then follows the pressures of fire, antisemitism, emigration, Nazi occupation, forced labor, deportation, and murder. It also preserves testimony about survivors, return, community rebuilding, and the work of remembrance. By exploring these paths, readers can move from institutions and everyday life to destruction and the ways Salonikan Jews carried memory forward."
+  },
+  "paths": [
+    {
+      "id": "community-foundations",
+      "theme": "COMMUNITY_LIFE",
+      "title": "What made Salonika a Jewish city?",
+      "description": "This path introduces the community’s religious institutions, congregations, families, and communal organization. By the end, readers will understand Salonika as a structured and diverse Jewish society rather than only as a place later defined by catastrophe.",
+      "question": "How was Jewish life organized in Salonika before the Holocaust?",
+      "steps": [
+        {
+          "title": "A large and established community",
+          "summary": "The memorial book describes Salonika as a Jewish community with more than thirty synagogues and extensive religious institutions. It also reports that nearly 60,000 Jews were still living there before the Holocaust, conveying the community’s considerable scale. [mention_3585db4d2bd4ccfcf77fbcce, mention_06b56fad24c8e1e6373e035c]",
+          "recordIds": [
+            "mention_3585db4d2bd4ccfcf77fbcce",
+            "mention_06b56fad24c8e1e6373e035c"
+          ],
+          "records": [
+            {
+              "recordId": "mention_3585db4d2bd4ccfcf77fbcce",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Saloniki",
+              "summary": "City discussed in accounts of its Jewish institutions and the 1912 Greek occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 43,
+              "printedPage": null,
+              "passageId": "passage_b1acd2bc15b7e41510859ee4",
+              "quote": "בעי ר הי ו יות ר משלושי ם בתי־כנס ת"
+            },
+            {
+              "recordId": "mention_06b56fad24c8e1e6373e035c",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Saloniki Jewish community",
+              "summary": "Jewish community in Saloniki, numbering nearly 60,000 before the Holocaust.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 255,
+              "printedPage": null,
+              "passageId": "passage_1f3051e4c0c8f0f41fa0fb58",
+              "quote": "בער ב השוא ה עו ד הי ו בשאלוניק י קרו ב ל־ 60 אל ף יהודי ם"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Congregations shaped by migration",
+          "summary": "The book records congregations founded by Jews arriving from Majorca, Sicily, North Africa, and other regions. These origins show how Salonika’s Jewish society was built through migration and maintained distinct communal traditions within the city. [event_candidate_0cb4541aa17a02ed1bd43a3c, event_candidate_e5ed95f2d96a61f343321c99, event_candidate_84b9bacefb3a867da5140a1a, event_candidate_7ba6a8c07fbbb6899da2c202]",
+          "recordIds": [
+            "event_candidate_0cb4541aa17a02ed1bd43a3c",
+            "event_candidate_e5ed95f2d96a61f343321c99",
+            "event_candidate_84b9bacefb3a867da5140a1a",
+            "event_candidate_7ba6a8c07fbbb6899da2c202"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_0cb4541aa17a02ed1bd43a3c",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Migration from Majorca to Salonika",
+              "summary": "Some Jews from Majorca migrated to Salonika and founded a synagogue.",
+              "dateStart": "1391",
+              "dateEnd": "",
+              "scanIndex": 200,
+              "printedPage": null,
+              "passageId": "passage_14d56b633ce1e1588b18e47f",
+              "quote": "אחדי ם מה ם נדד ו לשאלוניק י ויסד ו בי ת כנס ת"
+            },
+            {
+              "recordId": "event_candidate_e5ed95f2d96a61f343321c99",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Arrival of Sicilian Jews in Salonika",
+              "summary": "Jews from Sicily arrived in Salonika with Venetians in the 16th century.",
+              "dateStart": "1501",
+              "dateEnd": "1600",
+              "scanIndex": 201,
+              "printedPage": null,
+              "passageId": "passage_5463af1fa95845906af5a6f3",
+              "quote": "יהודי ם מהא י סיצילי ה הגיע ו לשאלוניק י ע ם הויניציאני ם במא ה הט״ ז"
+            },
+            {
+              "recordId": "event_candidate_84b9bacefb3a867da5140a1a",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "North African Jews migrate to Salonika",
+              "summary": "Many Jews from North Africa migrated to Salonika in 1578, reportedly because of persecution.",
+              "dateStart": "1578",
+              "dateEnd": "1578",
+              "scanIndex": 32,
+              "printedPage": null,
+              "passageId": "passage_285a08d8a551f1930b56b2df",
+              "quote": "רבי ם מיהוד י צפון־אפריק ה הגר ו לשאלוניק י מחמ ת רדיפו ת פילי פ השנ י מל ך ספרד"
+            },
+            {
+              "recordId": "event_candidate_7ba6a8c07fbbb6899da2c202",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Kahal Shalom",
+              "summary": "Kahal Shalom was founded in the first half of the 16th century by immigrants from varied regions.",
+              "dateStart": "1501",
+              "dateEnd": "1550",
+              "scanIndex": 196,
+              "printedPage": null,
+              "passageId": "passage_6aa63407b9f0c3c7d1f7a7b7",
+              "quote": "נוס ד במחצי ת הראשונ ה ש ל המא ה הט״ ז ע״ י מהגרי ם"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Religious authority and communal governance",
+          "summary": "Salonika’s rabbis, yeshivot, and religious scholars are presented as central to communal life, while later Greek law defined the legal status of Jewish communities and their councils. The evidence shows both internal religious leadership and changing relationships with governing authorities. [mention_b8301a91c4a0a376e0444938, mention_c8919135752540d9dbb3f245, mention_6f177003bb3f0f8ef7c5520b, mention_4d4dc6da60cfcb59478da57c]",
+          "recordIds": [
+            "mention_b8301a91c4a0a376e0444938",
+            "mention_c8919135752540d9dbb3f245",
+            "mention_6f177003bb3f0f8ef7c5520b",
+            "mention_4d4dc6da60cfcb59478da57c"
+          ],
+          "records": [
+            {
+              "recordId": "mention_b8301a91c4a0a376e0444938",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Saloniki",
+              "summary": "Jewish community whose rabbis and religious scholars are discussed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 78,
+              "printedPage": null,
+              "passageId": "passage_7078520adafa3557b646399c",
+              "quote": "רבנ י שאלוניקי"
+            },
+            {
+              "recordId": "mention_c8919135752540d9dbb3f245",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Saloniki",
+              "summary": "The Jewish community whose yeshivot and religious studies are described.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 79,
+              "printedPage": null,
+              "passageId": "passage_e6b1d0436e5200764662d984",
+              "quote": "שאלוניק י שעמדד , בצומ ת דרכי ם"
+            },
+            {
+              "recordId": "mention_6f177003bb3f0f8ef7c5520b",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Greek Law 2456",
+              "summary": "Law dated 27 July 1920 defining legal status of Jewish communities.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 229,
+              "printedPage": null,
+              "passageId": "passage_9ef3b4589d296e9505af1665",
+              "quote": "ע ל יד י החו ק היוונ י 2456 מיו ם 27 ביול י 1920"
+            },
+            {
+              "recordId": "mention_4d4dc6da60cfcb59478da57c",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Law 2456",
+              "summary": "Law regulating the Jewish community’s councils, religious authority, and public status.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 230,
+              "printedPage": null,
+              "passageId": "passage_f9df3c616ac8c24cc9be5fd9",
+              "quote": "החו ק 2456 נש א א ת חתימ ת המל ך אלכסנדר"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Families within communal life",
+          "summary": "Families such as the Alatini, Modiliano, Gatiniyo, Beracha, and others appear as religious, philanthropic, commercial, or congregational actors. Their stories show how family networks connected institutions, economic activity, and communal leadership. [mention_595797a3ca635b589b317f53, mention_eb4da6c9c178712d57373ebd, mention_c4a8ddf4668792ff165250eb, mention_a126cc87c76f6cd572f17bd2]",
+          "recordIds": [
+            "mention_595797a3ca635b589b317f53",
+            "mention_eb4da6c9c178712d57373ebd",
+            "mention_c4a8ddf4668792ff165250eb",
+            "mention_a126cc87c76f6cd572f17bd2"
+          ],
+          "records": [
+            {
+              "recordId": "mention_595797a3ca635b589b317f53",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Alatini Families",
+              "summary": "A family group named among the community's leaders.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 227,
+              "printedPage": null,
+              "passageId": "passage_35f65861f181750ea6c74823",
+              "quote": "משפחו ת מודילייאנ ו ואלאטינ י"
+            },
+            {
+              "recordId": "mention_eb4da6c9c178712d57373ebd",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Modiliano Families",
+              "summary": "A family group named among the community's leaders.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 227,
+              "printedPage": null,
+              "passageId": "passage_35f65861f181750ea6c74823",
+              "quote": "ראש י משפחו ת מודילייאנ ו ואלאטינ י"
+            },
+            {
+              "recordId": "mention_c4a8ddf4668792ff165250eb",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Gatiniyo family",
+              "summary": "Family associated with finishing a synagogue building and the Kol Nidrei honor.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 199,
+              "printedPage": null,
+              "passageId": "passage_7315fe79505a28908f9e2657",
+              "quote": "בנ י משפח ת גאטיני ו"
+            },
+            {
+              "recordId": "mention_a126cc87c76f6cd572f17bd2",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Beracha Family",
+              "summary": "A rabbinical family affiliated with the synagogue and represented among its judges.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 266,
+              "printedPage": null,
+              "passageId": "passage_b6a7cfaeb323d196bc460cf1",
+              "quote": "כגו ן משפח ת ברכה"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "learning-and-expression",
+      "theme": "EDUCATION_CULTURE",
+      "title": "How did Salonikan Jews educate and express themselves?",
+      "description": "This path follows schools, printing, newspapers, language, music, and youth activity. It shows how education and culture transmitted Jewish knowledge while adapting to modern communal and political life.",
+      "question": "What did Salonikan Jews teach, publish, read, and celebrate?",
+      "steps": [
+        {
+          "title": "The Talmud Torah network",
+          "summary": "The Talmud Torah was a major community educational institution with different levels of study, religious teaching, student support, and an associated yeshiva. The evidence also links it to workshops, a printing press, and a loan fund, showing education joined to welfare and economic life. [mention_9c022fc254a0fbacbaa2866b, mention_865b8fa1158b5a56bf3b77da, mention_36897801c0fd1c292520803e, mention_532eeb5d1d5013992e22b43d]",
+          "recordIds": [
+            "mention_9c022fc254a0fbacbaa2866b",
+            "mention_865b8fa1158b5a56bf3b77da",
+            "mention_36897801c0fd1c292520803e",
+            "mention_532eeb5d1d5013992e22b43d"
+          ],
+          "records": [
+            {
+              "recordId": "mention_9c022fc254a0fbacbaa2866b",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Talmud Torah",
+              "summary": "The community's larger school, called the third stage of learning.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 105,
+              "printedPage": null,
+              "passageId": "passage_71a3923ff0e8aa36eeac1ad4",
+              "quote": "בי ת האולפנ ה ש ל הקהילה : \"תלמו ד התורה\""
+            },
+            {
+              "recordId": "mention_865b8fa1158b5a56bf3b77da",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Talmud Torah",
+              "summary": "A Torah school in Saloniki with an associated yeshiva.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 80,
+              "printedPage": null,
+              "passageId": "passage_ac721f01271326684ed7ec66",
+              "quote": "אולפ ן ת״ ת"
+            },
+            {
+              "recordId": "mention_36897801c0fd1c292520803e",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Talmud Torah",
+              "summary": "Institution connected to a weaving workshop, dyehouse, and printing press.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 84,
+              "printedPage": null,
+              "passageId": "passage_5348aa2d57b3435cf80a9cf6",
+              "quote": "בי ת דפו ס ת״ ת"
+            },
+            {
+              "recordId": "mention_532eeb5d1d5013992e22b43d",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Talmud Torah",
+              "summary": "Institution that operated a loan fund and had a building and storage room.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 84,
+              "printedPage": null,
+              "passageId": "passage_05f0a85d21833dc5aaf13067",
+              "quote": "במוס ד ת״ת"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Educational reform and new schools",
+          "summary": "Moshe Alatini initiated reforms at the Great Talmud Torah and helped establish the first Alliance school in 1873. Other schools, including the Alshich School, expanded the educational landscape before the Nazi occupation ended the Alshich institution’s operation in 1941. [mention_7872b4909859752242510323, mention_349fd1827cd6cc2385204351, mention_9de24eee33539cadb993b4f9, mention_c932729dc66faedf269386ca]",
+          "recordIds": [
+            "mention_7872b4909859752242510323",
+            "mention_349fd1827cd6cc2385204351",
+            "mention_9de24eee33539cadb993b4f9",
+            "mention_c932729dc66faedf269386ca"
+          ],
+          "records": [
+            {
+              "recordId": "mention_7872b4909859752242510323",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Moshe Alatini",
+              "summary": "Physician who helped establish the first Alliance school in 1873.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 41,
+              "printedPage": null,
+              "passageId": "passage_3e616c7a10a87e0d20969c82",
+              "quote": "הרופ א מש ה אלאטינ י"
+            },
+            {
+              "recordId": "mention_349fd1827cd6cc2385204351",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Talmud Torah school",
+              "summary": "A community school where Moshe Alatini initiated educational reforms.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 81,
+              "printedPage": null,
+              "passageId": "passage_edcbd58fb517a0b94597c385",
+              "quote": "בבי ת החנו ך העממ י ת״ ת הגדול"
+            },
+            {
+              "recordId": "mention_9de24eee33539cadb993b4f9",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Alshich School",
+              "summary": "A school founded in 1898, later merged with Gatnio School, and operating until 1935.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 97,
+              "printedPage": null,
+              "passageId": "passage_e833ddb05d0afc61d48a7d3a",
+              "quote": "בי ת הספ ר אלשי ך"
+            },
+            {
+              "recordId": "mention_c932729dc66faedf269386ca",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Nazi occupation of Salonika",
+              "summary": "The school continued until the city’s occupation by the Nazis in 1941.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 97,
+              "printedPage": null,
+              "passageId": "passage_0c694d19e6d551c3be768608",
+              "quote": "כיבו ש העי ר ע ל יד י הנאצי ם ( 1941 )"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Print, press, and Judeo-Spanish culture",
+          "summary": "Salonika supported Hebrew and Judeo-Spanish printing, including prayer books and works published by local presses. Newspapers such as La Epoka and Il Avinir made Judeo-Spanish public culture visible and connected local readers to wider debates. [event_candidate_2cffa0ebc83a6b72bea9e5e5, event_candidate_e365f80f1aeee847678dbcd4, mention_3c6d6bcb75e25f59b16a051e, mention_c5903e88d6ee22204ba90f88]",
+          "recordIds": [
+            "event_candidate_2cffa0ebc83a6b72bea9e5e5",
+            "event_candidate_e365f80f1aeee847678dbcd4",
+            "mention_3c6d6bcb75e25f59b16a051e",
+            "mention_c5903e88d6ee22204ba90f88"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_2cffa0ebc83a6b72bea9e5e5",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of the Great Talmud Torah Press",
+              "summary": "A press near the Great Talmud Torah was founded around 1643 during the reigns of the named sultans.",
+              "dateStart": "1643",
+              "dateEnd": "1643",
+              "scanIndex": 73,
+              "printedPage": null,
+              "passageId": "passage_5741b3343f6bb245572ec90d",
+              "quote": "נוס ד בער ך בשנ ת הת״ג"
+            },
+            {
+              "recordId": "event_candidate_e365f80f1aeee847678dbcd4",
+              "kind": "event",
+              "type": "PUBLICATION",
+              "title": "Publication of Regimiento de la vida",
+              "summary": "The printing of Regimiento de la vida began in Salonika in Elul 1564; the Ladino work appeared in 1565.",
+              "dateStart": "1564-08",
+              "dateEnd": "1565",
+              "scanIndex": 119,
+              "printedPage": null,
+              "passageId": "passage_95981372a131a7df469a102f",
+              "quote": "ההדפס ה שהצטיינ ה בהידור ה התחיל ה באלו ל שכ״ ד ( 1564 )"
+            },
+            {
+              "recordId": "mention_3c6d6bcb75e25f59b16a051e",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "La Epoka",
+              "summary": "Saloniki newspaper founded by Saadiya Halevi; its first issue appeared in 1875.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 277,
+              "printedPage": null,
+              "passageId": "passage_0d08212f9767abd2f4b659d4",
+              "quote": "ביסו ד העתו ן \"ל ה איפוקה״"
+            },
+            {
+              "recordId": "mention_c5903e88d6ee22204ba90f88",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Il Avenir",
+              "summary": "A weekly founded in 1897 that became a daily after the Turkish constitutional proclamation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 123,
+              "printedPage": null,
+              "passageId": "passage_0954b666d182c1dc74128788",
+              "quote": "השבועו ן \"אי ל א ב ׳ י ני ר"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Youth, performance, and public culture",
+          "summary": "The Maccabi Scouts provided aid, took part in public events, and distinguished themselves at a 1921 gathering in Athens. Students also performed Esther, while Zionist clubs offered lectures, debates, and gymnastics, revealing an active youth and cultural sphere. [mention_bfc964a7151e9fabe9bcf615, mention_f6f4e9aff84f425cde048501, mention_1c04ed14d4c43e7f7435e23f, mention_405f5d76fdc5a1bb4fc83902]",
+          "recordIds": [
+            "mention_bfc964a7151e9fabe9bcf615",
+            "mention_f6f4e9aff84f425cde048501",
+            "mention_1c04ed14d4c43e7f7435e23f",
+            "mention_405f5d76fdc5a1bb4fc83902"
+          ],
+          "records": [
+            {
+              "recordId": "mention_bfc964a7151e9fabe9bcf615",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Tsofei Maccabi",
+              "summary": "Jewish scouts active in Salonika, providing aid and participating in public events.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 138,
+              "printedPage": null,
+              "passageId": "passage_8c27a159785bf180a014029e",
+              "quote": "צופי־מכב י הי ו לגור ם חשו ב ופעי ל בעירנו"
+            },
+            {
+              "recordId": "mention_f6f4e9aff84f425cde048501",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "General Scouts jamboree in Athens",
+              "summary": "The Maccabi Scouts distinguished themselves at a general Scouts jamboree in Athens in 1921.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 138,
+              "printedPage": null,
+              "passageId": "passage_513769e993f6e6a77dfc0a7f",
+              "quote": "בג׳מבור י הכלל י ש ל הצופים , באתונ ה בשנ ת 1921"
+            },
+            {
+              "recordId": "mention_1c04ed14d4c43e7f7435e23f",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Esther",
+              "summary": "Biblical drama adapted by Kubo from the French Racine and performed by his students.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 282,
+              "printedPage": null,
+              "passageId": "passage_8f65993131e92add4601a04f",
+              "quote": "אח ת מאל ה \"אסתר\""
+            },
+            {
+              "recordId": "mention_405f5d76fdc5a1bb4fc83902",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Bnei Zion",
+              "summary": "Zionist club that provided its hall for gymnastics lessons.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 136,
+              "printedPage": null,
+              "passageId": "passage_df20c046f9cfec860c3036ba",
+              "quote": "המועדו ן הציונ י \"בני־ציון \""
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "work-politics-and-change",
+      "theme": "POLITICS",
+      "title": "How did work and politics shape the community?",
+      "description": "This path examines commerce, port trades, Zionism, religious politics, and antisemitic pressure. Readers will see how Salonikan Jews participated in the city’s economy and public life while confronting political change and insecurity.",
+      "question": "How did Salonikan Jews work, organize, and respond to a changing society?",
+      "steps": [
+        {
+          "title": "Commerce and skilled trades",
+          "summary": "The book associates Jewish families and businesses with tobacco, mills, banking, breweries, shipping, fishing, and port work. These accounts place Jews across Salonika’s economic life, from family enterprises to maritime labor. [mention_920022912c25d4844e6b9b3b, mention_20df446d12a72240c6d5ff03, mention_d593d0da296dcbb7c9fb5516, mention_343b77ca9a882b81871d248d]",
+          "recordIds": [
+            "mention_920022912c25d4844e6b9b3b",
+            "mention_20df446d12c25d4844e6b9b3b",
+            "mention_d593d0da296dcbb7c9fb5516",
+            "mention_343b77ca9a882b81871d248d"
+          ],
+          "records": [
+            {
+              "recordId": "mention_920022912c25d4844e6b9b3b",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Alatini family",
+              "summary": "Family prominent in large commercial enterprises, including tobacco trade, mills, a bank, and a brick factory.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 89,
+              "printedPage": null,
+              "passageId": "passage_4e7a183cb38aaae0799432b4",
+              "quote": "משפח ת אלאטינ י עומד ת מעת ה ברא ש מפעלי ם מסחריי ם גדולים"
+            },
+            {
+              "recordId": "mention_d593d0da296dcbb7c9fb5516",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Olympus Brewery",
+              "summary": "Brewery of the Alatini family, competing with Naoussa.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 148,
+              "printedPage": null,
+              "passageId": "passage_c89c38561f3431b2c8b6e9bf",
+              "quote": "לז ה ש ל משפח ת אלאטינ י \"אולימפוס \""
+            },
+            {
+              "recordId": "mention_343b77ca9a882b81871d248d",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Salonika",
+              "summary": "The city where Jewish fishing and shipping trades are described.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 266,
+              "printedPage": null,
+              "passageId": "passage_b6a7cfaeb323d196bc460cf1",
+              "quote": "הדיגו ת והספנו ת בשאלוניק י"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Zionist associations and competing visions",
+          "summary": "Bnei Zion, Mizrachi, and other organizations held meetings, sent delegates to Zionist congresses, supported youth activity, and debated Jewish political futures. The 1918 Balfour Declaration demonstration shows that these questions were publicly important in Salonika. [mention_9531ea31ec5764abf18dbf50, mention_29c9798c9306b53f6c59a92f, mention_ce8bb8328b63e1c0dfedb21e, mention_5ba70618478af237d8b6025c]",
+          "recordIds": [
+            "mention_9531ea31ec5764abf18dbf50",
+            "mention_29c9798c9306b53f6c59a92f",
+            "mention_ce8bb8328b63e1c0dfedb21e",
+            "mention_5ba70618478af237d8b6025c"
+          ],
+          "records": [
+            {
+              "recordId": "mention_9531ea31ec5764abf18dbf50",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Bnei Zion",
+              "summary": "The first Zionist association founded in Saloniki after the Young Turks revolution.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 129,
+              "printedPage": null,
+              "passageId": "passage_8cde88cfeb4f6ccc3f668862",
+              "quote": "נוסד ה האגוד ה הציוני ת הראשונ ה בש ם \"בני־ציון\""
+            },
+            {
+              "recordId": "mention_29c9798c9306b53f6c59a92f",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Zionist Congresses",
+              "summary": "Congresses to which the association sent delegates before World War II.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 133,
+              "printedPage": null,
+              "passageId": "passage_34bb784367b196bfab24f67f",
+              "quote": "לקונגרסי ם הציוניים"
+            },
+            {
+              "recordId": "mention_ce8bb8328b63e1c0dfedb21e",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Mizrachi Association",
+              "summary": "Religious Zionist association founded in 1918 and later organized independently.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 133,
+              "printedPage": null,
+              "passageId": "passage_452ccd538c315cad84514af9",
+              "quote": "אגוד ה ציוני ת דתי ת בש ם \"המזרחי\""
+            },
+            {
+              "recordId": "mention_5ba70618478af237d8b6025c",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Demonstration on the first anniversary of the Balfour Declaration",
+              "summary": "A large demonstration was held in Salonika on 2 November 1918.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 133,
+              "printedPage": null,
+              "passageId": "passage_99b3fcad9bb126100560814b",
+              "quote": "ההפגנ ה הענקי ת ביו ם השנ ה הראשו ן להצהר ת בלפו ר ב־ 2 בנובמב ר 1918"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Fire, displacement, and antisemitism",
+          "summary": "The 1917 fire destroyed much of Salonika, religious buildings, and homes, leaving 50,000 Jews homeless according to the memorial-book account. The Campbell events of 1931 are described as a cause of mass emigration from Salonika to Palestine, showing that displacement preceded the Nazi occupation. [mention_1c8c8d5f5f8f2c917d7ce21b, mention_558b745f01ac81e70d04ae4e, mention_e9914818a74aff4474e9e7d4]",
+          "recordIds": [
+            "mention_1c8c8d5f5f8f2c917d7ce21b",
+            "mention_558b745f01ac81e70d04ae4e",
+            "mention_e9914818a74aff4474e9e7d4"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1c8c8d5f5f8f2c917d7ce21b",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Great Fire of Saloniki",
+              "summary": "A major fire destroyed thousands of homes and many religious buildings and manuscripts.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 56,
+              "printedPage": null,
+              "passageId": "passage_2af3201ba3feba37802a8de0",
+              "quote": "\"אי ל חואיג ו גראנדי \""
+            },
+            {
+              "recordId": "mention_558b745f01ac81e70d04ae4e",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Salonika fire of 1917",
+              "summary": "A major fire in Salonika left 50,000 Jews homeless and destitute.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 138,
+              "printedPage": null,
+              "passageId": "passage_8c27a159785bf180a014029e",
+              "quote": "בשריפ ה הגדול ה"
+            },
+            {
+              "recordId": "mention_e9914818a74aff4474e9e7d4",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Campbell events",
+              "summary": "Anti-Jewish attacks in 1931, described as a cause of mass emigration from Saloniki to Palestine.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 76,
+              "printedPage": null,
+              "passageId": "passage_9ab76f7934897c13ecbd2bbd",
+              "quote": "מאורעו ת קמפבל"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Religious and civic tensions",
+          "summary": "Mizrachi activity included efforts to preserve Sabbath observance, charitable work, kosher-meat assistance, and immigration aid. The book also records public disputes involving Jewish organizations and Greek political authorities, indicating that communal life was shaped by both solidarity and conflict. [mention_278c194c19270bdbf3e8c4a7, mention_ced5ce1ae8a0359e706a4b18, mention_d8e54b7ec1a619a5e5576b26, mention_234e17d89c8e38e3694e2e23]",
+          "recordIds": [
+            "mention_278c194c19270bdbf3e8c4a7",
+            "mention_ced5ce1ae8a0359e706a4b18",
+            "mention_d8e54b7ec1a619a5e5576b26",
+            "mention_234e17d89c8e38e3694e2e23"
+          ],
+          "records": [
+            {
+              "recordId": "mention_278c194c19270bdbf3e8c4a7",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Mizrachi",
+              "summary": "Organization that campaigned to preserve Sabbath observance.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 150,
+              "printedPage": null,
+              "passageId": "passage_09a45165d0429e76b889adf2",
+              "quote": "הסתדרו ת המזרח י"
+            },
+            {
+              "recordId": "mention_ced5ce1ae8a0359e706a4b18",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Mizrachi in Saloniki",
+              "summary": "Organization credited with charitable, kosher-meat, and immigration assistance activities.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 151,
+              "printedPage": null,
+              "passageId": "passage_43264991b3862d7b659b1b7f",
+              "quote": "לזכו ת המזרח י בשאלוניק י"
+            },
+            {
+              "recordId": "mention_d8e54b7ec1a619a5e5576b26",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Makedonia",
+              "summary": "Newspaper whose editor published an article accusing Maccabi of treason.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 248,
+              "printedPage": null,
+              "passageId": "passage_2119c2c59d772dfaf6d32641",
+              "quote": "העתו ן \"מקדוניאה\""
+            },
+            {
+              "recordId": "mention_234e17d89c8e38e3694e2e23",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Makedonia",
+              "summary": "Newspaper whose editor was sued for incitement.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 248,
+              "printedPage": null,
+              "passageId": "passage_f105b6d12298be48d1d06c07",
+              "quote": "העתו ן \"מקדוניאה \""
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "occupation-and-destruction",
+      "theme": "DEPORTATION_MURDER",
+      "title": "What happened when the Nazis occupied Salonika?",
+      "description": "This path moves from occupation and the destruction of communal structures to forced labor, deportation, and murder. It teaches how the Nazi assault attacked both people and the institutions that had sustained Jewish life.",
+      "question": "How did Nazi persecution dismantle Salonika’s Jewish community?",
+      "steps": [
+        {
+          "title": "Occupation ends communal life",
+          "summary": "The memorial book describes the Nazi occupation as ending community life and identifies the occupation of Salonika in 1941. Schools and medical institutions that had served the community ceased operating under German rule. [mention_5e940d03960b9ab071df4544, mention_c932729dc66faedf269386ca, mention_d5d7767bb78385fb5ee7eb67]",
+          "recordIds": [
+            "mention_5e940d03960b9ab071df4544",
+            "mention_c932729dc66faedf269386ca",
+            "mention_d5d7767bb78385fb5ee7eb67"
+          ],
+          "records": [
+            {
+              "recordId": "mention_5e940d03960b9ab071df4544",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Nazi occupation",
+              "summary": "Occupation described as ending community life.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 135,
+              "printedPage": null,
+              "passageId": "passage_5ce610c4ba950127aeb1608a",
+              "quote": "הכיבו ש הנאצ י"
+            },
+            {
+              "recordId": "mention_c932729dc66faedf269386ca",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Nazi occupation of Salonika",
+              "summary": "The school continued until the city’s occupation by the Nazis in 1941.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 97,
+              "printedPage": null,
+              "passageId": "passage_0c694d19e6d551c3be768608",
+              "quote": "כיבו ש העי ר ע ל יד י הנאצי ם ( 1941 )"
+            },
+            {
+              "recordId": "mention_d5d7767bb78385fb5ee7eb67",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "German occupation",
+              "summary": "The German occupation and deportations ended the medical institution's activity.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 239,
+              "printedPage": null,
+              "passageId": "passage_e574f1beeebde3fa2bec7709",
+              "quote": "הכיבו ש הגרמנ י"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Forced labor and confiscation",
+          "summary": "Jewish workers from Salonika were assigned to forced labor, while the community archive was confiscated during the occupation. These acts targeted both the physical freedom of Jews and the records through which communal history could be preserved. [mention_1d30c79c3d6e64fec6a020f4, mention_6f5b8001d08ec635d544fc9a]",
+          "recordIds": [
+            "mention_1d30c79c3d6e64fec6a020f4",
+            "mention_6f5b8001d08ec635d544fc9a"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1d30c79c3d6e64fec6a020f4",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Saloniki Jewish community",
+              "summary": "Jewish community whose members were assigned to forced labor.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 298,
+              "printedPage": null,
+              "passageId": "passage_4f2ae07159384006eff3b14f",
+              "quote": "פועל י שאלוניק י"
+            },
+            {
+              "recordId": "mention_6f5b8001d08ec635d544fc9a",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Jewish community archive",
+              "summary": "The community archive was confiscated during the occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 296,
+              "printedPage": null,
+              "passageId": "passage_86691df63a496e8d2f7acf35",
+              "quote": "הפקע ת הארכיו ן ש ל הקהיל ה"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Deportation transports",
+          "summary": "The book identifies Salonika as the departure point for deportation transports and preserves documentation concerning the handover of Jews to German authorities. References to ships carrying hundreds or more than a thousand people show the organized movement of deported Jews through the region. [mention_23bae89dc8fd59d91e2b798d, mention_323d166d16b9f2c89c60ef2e, mention_de90a09dd3acfd8f84762c83, mention_45e9eb27687011ae72dd1ddc]",
+          "recordIds": [
+            "mention_23bae89dc8fd59d91e2b798d",
+            "mention_323d166d16b9f2c89c60ef2e",
+            "mention_de90a09dd3acfd8f84762c83",
+            "mention_45e9eb27687011ae72dd1ddc"
+          ],
+          "records": [
+            {
+              "recordId": "mention_23bae89dc8fd59d91e2b798d",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Salonika",
+              "summary": "The city from which Jewish deportation transports departed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 332,
+              "printedPage": null,
+              "passageId": "passage_e4a794ebbf7abbc949e3fdd3",
+              "quote": "יהוד י שאלוניק י"
+            },
+            {
+              "recordId": "mention_323d166d16b9f2c89c60ef2e",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Handover and receipt protocols",
+              "summary": "Protocols establishing that Jews were handed over to German authorities at Lom-Palanka.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 322,
+              "printedPage": null,
+              "passageId": "passage_d4b102c192dac9d2e0f85dd4",
+              "quote": "פרוטוקולי ם ש ל המסיר ה והקבלה"
+            },
+            {
+              "recordId": "mention_de90a09dd3acfd8f84762c83",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Tsar Dushan",
+              "summary": "Ship that departed the next day carrying 980 people.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 321,
+              "printedPage": null,
+              "passageId": "passage_855c8e49f03cbc29d536ee90",
+              "quote": "״צא ר דושאן״ , ע ם 980 נפש"
+            },
+            {
+              "recordId": "mention_45e9eb27687011ae72dd1ddc",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Kara-Georgi",
+              "summary": "Ship that departed Lom on March 20 carrying 1,100 people.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 321,
+              "printedPage": null,
+              "passageId": "passage_855c8e49f03cbc29d536ee90",
+              "quote": "״קארה־גיאורגי״ , ע ם 1100 נפ ש"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Murder and the loss of families",
+          "summary": "The memorial account refers to tens of thousands of Greek Jews taken to gas chambers and names Salonikan families among those sent to extermination camps. The later list of Salonika rabbis who perished emphasizes that the destruction reached religious leadership as well as families and ordinary residents. [mention_e97e0c959dde466687c935ce, mention_f7377aa0f8c5bebed3b49737, mention_9f3bf87383d000ea72fa8938]",
+          "recordIds": [
+            "mention_e97e0c959dde466687c935ce",
+            "mention_f7377aa0f8c5bebed3b49737",
+            "mention_9f3bf87383d000ea72fa8938"
+          ],
+          "records": [
+            {
+              "recordId": "mention_e97e0c959dde466687c935ce",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Murder of Greek Jews during the Holocaust",
+              "summary": "The account refers to tens of thousands of victims taken to gas chambers.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 355,
+              "printedPage": null,
+              "passageId": "passage_bf16124f60a89b7ed4de53e8",
+              "quote": "לרבבותיה ם שלוקח ו כצא ן לטבח ה א ל כבשנ י הגזי ם"
+            },
+            {
+              "recordId": "mention_f7377aa0f8c5bebed3b49737",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Pinto family",
+              "summary": "Meir Pinto and his family were sent to extermination camps with Salonika’s Jews.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 97,
+              "printedPage": null,
+              "passageId": "passage_0c694d19e6d551c3be768608",
+              "quote": "מאי ר פינט ו ובנ י משפחת ו"
+            },
+            {
+              "recordId": "mention_9f3bf87383d000ea72fa8938",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "List of Saloniki Rabbis Who Perished in the Holocaust",
+              "summary": "List of Saloniki rabbis who perished in the Holocaust, mentioned as included later in the volume.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 314,
+              "printedPage": null,
+              "passageId": "passage_0388df2af25bf3faa002aa41",
+              "quote": "רשימ ה ע ל רבנ י שאלוניק י שנספ ו בשואה"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "survival-and-rebuilding",
+      "theme": "SURVIVAL_AFTERLIFE",
+      "title": "What remained after destruction?",
+      "description": "This path follows the fragmentary survival of individuals, return to Salonika, diaspora life, and organized rebuilding. It helps readers understand survival not as a simple continuation, but as a difficult reconstruction of community and identity.",
+      "question": "How did survivors and descendants carry Salonika forward?",
+      "steps": [
+        {
+          "title": "Survivors in the camps and beyond",
+          "summary": "The book refers to Jewish survivors from Salonika in the camps and to photographs made to document camp life, some of which survived. These records preserve evidence of people whose experiences might otherwise have disappeared with the destroyed community. [mention_7b491c10ae98cd150d65ab0c, mention_665ed73a2d879258bb5e36be]",
+          "recordIds": [
+            "mention_7b491c10ae98cd150d65ab0c",
+            "mention_665ed73a2d879258bb5e36be"
+          ],
+          "records": [
+            {
+              "recordId": "mention_7b491c10ae98cd150d65ab0c",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Saloniki Jewish community",
+              "summary": "Jewish survivors from Saloniki are described in the camps.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 330,
+              "printedPage": null,
+              "passageId": "passage_851a77ad2cc476d6c4532226",
+              "quote": "כמ ה עשרו ת יהודי ם משאלוניקי"
+            },
+            {
+              "recordId": "mention_665ed73a2d879258bb5e36be",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Camp Photographs",
+              "summary": "Photographs ordered by a visitor to document the camp and some of which survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 321,
+              "printedPage": null,
+              "passageId": "passage_1f4263d4e8490285bd53303b",
+              "quote": "צילומי ם"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Return to a changed city",
+          "summary": "The memorial book records that a few survivors returned to Salonika after the Holocaust, while some surviving Jews lived in Thessaloniki. The wording underscores both continued attachment to the city and the smallness of the surviving presence. [mention_11144a2a78b005fe42cccbf3, mention_04340495a808405a08db3aef]",
+          "recordIds": [
+            "mention_11144a2a78b005fe42cccbf3",
+            "mention_04340495a808405a08db3aef"
+          ],
+          "records": [
+            {
+              "recordId": "mention_11144a2a78b005fe42cccbf3",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Salonika",
+              "summary": "The city to which a few survivors returned after the Holocaust.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 234,
+              "printedPage": null,
+              "passageId": "passage_c5c443e73600574e498c6352",
+              "quote": "חזר ו לשאלוניק י לאח ר השואה"
+            },
+            {
+              "recordId": "mention_04340495a808405a08db3aef",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Thessaloniki",
+              "summary": "City in Greece where some surviving Jews lived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 355,
+              "printedPage": null,
+              "passageId": "passage_1c61c2abdb09d07f67e9fb51",
+              "quote": "בשאלוניק י"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Migration and new communal networks",
+          "summary": "Salonikan Jews also appear in diaspora communities, and early residents went to the Land of Israel. A later account connects Salonikan survivors with organized activity in Israel, showing how community ties were rebuilt beyond the city. [mention_0e2c75d582d2725d9e82db3f, mention_1a8665f3527984ad42add5ed, mention_4e21869d88d184fcbd733cca]",
+          "recordIds": [
+            "mention_0e2c75d582d2725d9e82db3f",
+            "mention_1a8665f3527984ad42add5ed",
+            "mention_4e21869d88d184fcbd733cca"
+          ],
+          "records": [
+            {
+              "recordId": "mention_0e2c75d582d2725d9e82db3f",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Saloniki Jewish community",
+              "summary": "People from Saloniki living in diaspora communities.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 118,
+              "printedPage": null,
+              "passageId": "passage_57cff95375eb5f4a02d6c8f9",
+              "quote": "בנדח י \"שאלוניקי \" אל ה"
+            },
+            {
+              "recordId": "mention_1a8665f3527984ad42add5ed",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Early Saloniki immigrants to the Land of Israel",
+              "summary": "Photograph caption identifies a group of early Saloniki residents who went to the Land of Israel.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 154,
+              "printedPage": null,
+              "passageId": "passage_0df79e3f2e9bdbc2f04193e4",
+              "quote": "קבוצ ה מבנ י שאלוניק י הראשוני ם שעל ו לאר ץ ישרא ל"
+            },
+            {
+              "recordId": "mention_4e21869d88d184fcbd733cca",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Founding of the survivors’ organization",
+              "summary": "The organization was founded in 1953 by a group of activists.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 378,
+              "printedPage": null,
+              "passageId": "passage_b4706af1c85991db90a4ccf8",
+              "quote": "וכ ך נוס ד ארגוננ ו — ארגו ן ניצול י מחנו ת ההשמד ה — יוצא י יוו ן בישראל"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Work and memory after Salonika",
+          "summary": "A photograph and account of the first Salonikan stevedores at Haifa port link migration with new work and public remembrance. The memorial-book record therefore preserves not only loss, but also the practical and communal lives built after displacement. [mention_9476758187f1c88354878769, mention_49c6155b4334047eda94721b]",
+          "recordIds": [
+            "mention_9476758187f1c88354878769",
+            "mention_49c6155b4334047eda94721b"
+          ],
+          "records": [
+            {
+              "recordId": "mention_9476758187f1c88354878769",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Photograph of the first Salonikan stevedores at Haifa port",
+              "summary": "Photograph associated with the listed stevedores; supplied by the maritime museum.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 369,
+              "printedPage": null,
+              "passageId": "passage_0906778867d116113392fe62",
+              "quote": "התמונ ה נמסר ה לנ ו"
+            },
+            {
+              "recordId": "mention_49c6155b4334047eda94721b",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Book of the Haifa Chamber of Commerce and Industry",
+              "summary": "A jubilee book that reprinted the narrator's memorandum for remembrance.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 369,
+              "printedPage": null,
+              "passageId": "passage_2cfe02d4c20597bc32446ef3",
+              "quote": "ספ ר לשכ ת המסח ר והתעשי ה בחיפ ה"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "remembering-salonika",
+      "theme": "MEMORY",
+      "title": "How does the memorial book remember Salonika?",
+      "description": "This path explores testimony, archival loss, photographs, scholarship, and survivor organization. By the end, readers will understand the book as a memorial source that gathers many forms of evidence while preserving the voices and names of a destroyed community.",
+      "question": "How was Salonika’s history preserved after the Holocaust?",
+      "steps": [
+        {
+          "title": "Testimony as a historical source",
+          "summary": "Yom-Tov Yakuel’s diary recorded in detail what Salonika’s Jews experienced under Nazi rule. The memorial book presents such testimony alongside documentary references, allowing readers to encounter persecution through a survivor-era account while remembering that it remains a source account. [mention_84eb7163d9640f6c65f41dc7]",
+          "recordIds": [
+            "mention_84eb7163d9640f6c65f41dc7"
+          ],
+          "records": [
+            {
+              "recordId": "mention_84eb7163d9640f6c65f41dc7",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Yom-Tov Yakuel's diary",
+              "summary": "Detailed diary Yakuel wrote about what Salonika's Jews experienced under Nazi rule.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 295,
+              "printedPage": null,
+              "passageId": "passage_d5a5d5727dcbec016474e0a2",
+              "quote": "הו א הספי ק לכתו ב יומ ן מפור ט"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Archives lost and records recovered",
+          "summary": "The community archive was confiscated during the occupation, making the preservation of other documents especially significant. The book cites deportation agreements, handover protocols, diaries, photographs, and communal records as traces of what happened. [mention_6f5b8001d08ec635d544fc9a, mention_ea83c3cb66f44b2a64557944, mention_323d166d16b9f2c89c60ef2e, mention_84eb7163d9640f6c65f41dc7]",
+          "recordIds": [
+            "mention_6f5b8001d08ec635d544fc9a",
+            "mention_ea83c3cb66f44b2a64557944",
+            "mention_323d166d16b9f2c89c60ef2e",
+            "mention_84eb7163d9640f6c65f41dc7"
+          ],
+          "records": [
+            {
+              "recordId": "mention_6f5b8001d08ec635d544fc9a",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Jewish community archive",
+              "summary": "The community archive was confiscated during the occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 296,
+              "printedPage": null,
+              "passageId": "passage_86691df63a496e8d2f7acf35",
+              "quote": "הפקע ת הארכיו ן ש ל הקהיל ה"
+            },
+            {
+              "recordId": "mention_ea83c3cb66f44b2a64557944",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Deportation agreement",
+              "summary": "Agreement approved by Bulgaria on 2 February 1943, covering the status and return of deported Jews.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 322,
+              "printedPage": null,
+              "passageId": "passage_42b3be4afa43bc27a8a2dee7",
+              "quote": "ממשל ת בולגרי ה אישר ה אות ו ב־ 2 לפברוא ר 1943"
+            },
+            {
+              "recordId": "mention_323d166d16b9f2c89c60ef2e",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Handover and receipt protocols",
+              "summary": "Protocols establishing that Jews were handed over to German authorities at Lom-Palanka.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 322,
+              "printedPage": null,
+              "passageId": "passage_d4b102c192dac9d2e0f85dd4",
+              "quote": "פרוטוקולי ם ש ל המסיר ה והקבלה"
+            },
+            {
+              "recordId": "mention_84eb7163d9640f6c65f41dc7",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Yom-Tov Yakuel's diary",
+              "summary": "Detailed diary Yakuel wrote about what Salonika's Jews experienced under Nazi rule.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 295,
+              "printedPage": null,
+              "passageId": "passage_d5a5d5727dcbec016474e0a2",
+              "quote": "הו א הספי ק לכתו ב יומ ן מפור ט"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Names, photographs, and scholarly memory",
+          "summary": "The volume includes a list of Salonika rabbis who perished, photographs identifying individuals, and a historical study of the Jewish community. These forms of remembrance restore people, roles, and communal structure to a history that could otherwise be reduced to numbers. [mention_9f3bf87383d000ea72fa8938, mention_f1a26872d0d79cdebcce28f6, mention_e9917e51565acf81c6187f09]",
+          "recordIds": [
+            "mention_9f3bf87383d000ea72fa8938",
+            "mention_f1a26872d0d79cdebcce28f6",
+            "mention_e9917e51565acf81c6187f09"
+          ],
+          "records": [
+            {
+              "recordId": "mention_9f3bf87383d000ea72fa8938",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "List of Saloniki Rabbis Who Perished in the Holocaust",
+              "summary": "List of Saloniki rabbis who perished in the Holocaust, mentioned as included later in the volume.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 314,
+              "printedPage": null,
+              "passageId": "passage_0388df2af25bf3faa002aa41",
+              "quote": "רשימ ה ע ל רבנ י שאלוניק י שנספ ו בשואה"
+            },
+            {
+              "recordId": "mention_f1a26872d0d79cdebcce28f6",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Photograph of four men",
+              "summary": "Caption identifies Moshe Versano, Raphael Habib, Moshe Barzilai, and Rabbi Zvi Harkabi.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 347,
+              "printedPage": null,
+              "passageId": "passage_a0d31d5581fb3bf1034d9ddf",
+              "quote": "עומדי ם מימי ן לשמאל : מש ה ורסאנ ו הי״ד"
+            },
+            {
+              "recordId": "mention_e9917e51565acf81c6187f09",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "History of the Jewish Community in Salonika",
+              "summary": "A study by Baruch about the history of Salonika's Jewish community.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 347,
+              "printedPage": null,
+              "passageId": "passage_5697732ab2a951fdf3caec30",
+              "quote": "\"לתולדו ת הקהיל ה היהודי ת בשאלוניקי \""
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Survivors organize remembrance",
+          "summary": "In 1953, activists founded an organization of survivors of the extermination camps from Greece in Israel. Its creation shows survivors turning shared experience into an enduring communal responsibility to remember Salonika and its people. [mention_4e21869d88d184fcbd733cca]",
+          "recordIds": [
+            "mention_4e21869d88d184fcbd733cca"
+          ],
+          "records": [
+            {
+              "recordId": "mention_4e21869d88d184fcbd733cca",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Founding of the survivors’ organization",
+              "summary": "The organization was founded in 1953 by a group of activists.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 378,
+              "printedPage": null,
+              "passageId": "passage_b4706af1c85991db90a4ccf8",
+              "quote": "וכ ך נוס ד ארגוננ ו — ארגו ן ניצול י מחנו ת ההשמד ה — יוצא י יוו ן בישראל"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "1391",
+      "periodEnd": "1493",
+      "dateLabel": "Late 14th–15th centuries",
+      "title": "Jewish migration toward Salonika",
+      "summary": "The memorial book records Jewish migration to Salonika from Majorca and the settlement of Jews expelled from Provincia. These movements form part of the community’s later diversity. [event_candidate_0cb4541aa17a02ed1bd43a3c, event_candidate_f5ad727422fe53ea50826a19, event_candidate_1493]",
+      "recordIds": [
+        "event_candidate_0cb4541aa17a02ed1bd43a3c",
+        "event_candidate_f5ad727422fe53ea50826a19"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_0cb4541aa17a02ed1bd43a3c",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Migration from Majorca to Salonika",
+          "summary": "Some Jews from Majorca migrated to Salonika and founded a synagogue.",
+          "dateStart": "1391",
+          "dateEnd": "",
+          "scanIndex": 200,
+          "printedPage": null,
+          "passageId": "passage_14d56b633ce1e1588b18e47f",
+          "quote": "אחדי ם מה ם נדד ו לשאלוניק י ויסד ו בי ת כנס ת"
+        },
+        {
+          "recordId": "event_candidate_f5ad727422fe53ea50826a19",
+          "kind": "event",
+          "type": "DEPORTATION",
+          "title": "Expulsion of Jews from Provincia",
+          "summary": "Jews from Provincia were expelled by Charles VIII of France in 1493; some settled in Saloniki.",
+          "dateStart": "1493",
+          "dateEnd": "1493",
+          "scanIndex": 195,
+          "printedPage": null,
+          "passageId": "passage_a8ff60f066cfb497fa2538fb",
+          "quote": "יהוד י פרוב׳יגצי ה גורש ו ע ל יד י מל ך צרפ ת קרל ו השמיני , בשנ ת 1493"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1492",
+      "periodEnd": "1578",
+      "dateLabel": "16th century",
+      "title": "Sephardic and regional communities take shape",
+      "summary": "The book describes the arrival of Jews from Sicily and North Africa, the founding of congregations, and the growth of printing and religious learning in Salonika. [event_candidate_39518ca3120874d74b8a84f2, event_candidate_e5ed95f2d96a61f343321c99, event_candidate_84b9bacefb3a867da5140a1a, event_candidate_e365f80f1aeee847678dbcd4]",
+      "recordIds": [
+        "event_candidate_39518ca3120874d74b8a84f2",
+        "event_candidate_e5ed95f2d96a61f343321c99",
+        "event_candidate_84b9bacefb3a867da5140a1a",
+        "event_candidate_e365f80f1aeee847678dbcd4"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_39518ca3120874d74b8a84f2",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Expulsion of Jews from Castile",
+          "summary": "Ferdinand and Isabella expelled Jews from Castile in 1492.",
+          "dateStart": "1492",
+          "dateEnd": "",
+          "scanIndex": 73,
+          "printedPage": null,
+          "passageId": "passage_26c416dad296dbff89846d82",
+          "quote": "כשגרש ו פרדיננ ד ואיזבל ה מקשטיליר ."
+        },
+        {
+          "recordId": "event_candidate_e5ed95f2d96a61f343321c99",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Arrival of Sicilian Jews in Salonika",
+          "summary": "Jews from Sicily arrived in Salonika with Venetians in the 16th century.",
+          "dateStart": "1501",
+          "dateEnd": "1600",
+          "scanIndex": 201,
+          "printedPage": null,
+          "passageId": "passage_5463af1fa95845906af5a6f3",
+          "quote": "יהודי ם מהא י סיצילי ה הגיע ו לשאלוניק י ע ם הויניציאני ם במא ה הט״ ז"
+        },
+        {
+          "recordId": "event_candidate_84b9bacefb3a867da5140a1a",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "North African Jews migrate to Salonika",
+          "summary": "Many Jews from North Africa migrated to Salonika in 1578, reportedly because of persecution.",
+          "dateStart": "1578",
+          "dateEnd": "1578",
+          "scanIndex": 32,
+          "printedPage": null,
+          "passageId": "passage_285a08d8a551f1930b56b2df",
+          "quote": "רבי ם מיהוד י צפון־אפריק ה הגר ו לשאלוניק י מחמ ת רדיפו ת פילי פ השנ י מל ך ספרד"
+        },
+        {
+          "recordId": "event_candidate_e365f80f1aeee847678dbcd4",
+          "kind": "event",
+          "type": "PUBLICATION",
+          "title": "Publication of Regimiento de la vida",
+          "summary": "The printing of Regimiento de la vida began in Salonika in Elul 1564; the Ladino work appeared in 1565.",
+          "dateStart": "1564-08",
+          "dateEnd": "1565",
+          "scanIndex": 119,
+          "printedPage": null,
+          "passageId": "passage_95981372a131a7df469a102f",
+          "quote": "ההדפס ה שהצטיינ ה בהידור ה התחיל ה באלו ל שכ״ ד ( 1564 )"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1655",
+      "periodEnd": "1655",
+      "dateLabel": "1655",
+      "title": "Shabbetai Tzvi appears in Salonika",
+      "summary": "The chronology records Shabbetai Tzvi’s appearance in the city, while other passages describe his preaching and the effects of his movement on religious life. [event_candidate_3264f00f17b80d04a66fef35, mention_14031954c4b59f7b5f0d8a4a, mention_ab5d496d42bdd972fecad40a]",
+      "recordIds": [
+        "event_candidate_3264f00f17b80d04a66fef35",
+        "mention_14031954c4b59f7b5f0d8a4a",
+        "mention_ab5d496d42bdd972fecad40a"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_3264f00f17b80d04a66fef35",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Shabbetai Tzvi appeared in the city",
+          "summary": "The chronology records Shabbetai Tzvi's appearance in the city in 1655.",
+          "dateStart": "1655",
+          "dateEnd": "1655",
+          "scanIndex": 23,
+          "printedPage": null,
+          "passageId": "passage_a7a7400a86e2c8cab0702974",
+          "quote": "1655 — שבת י צב י הופי ע בעיר"
+        },
+        {
+          "recordId": "mention_14031954c4b59f7b5f0d8a4a",
+          "kind": "mention",
+          "type": "PERSON",
+          "title": "Shabtai Tzvi",
+          "summary": "Visited Salonika in Nisan 1659 and preached at Kahal Shalom.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 196,
+          "printedPage": null,
+          "passageId": "passage_6aa63407b9f0c3c7d1f7a7b7",
+          "quote": "בחוד ש ניס ן 1659 הי ה רגי ל שבת י צב י בבוא ו לשאלוניק י לדרו ש בק״ ק שלום"
+        },
+        {
+          "recordId": "mention_ab5d496d42bdd972fecad40a",
+          "kind": "mention",
+          "type": "PERSON",
+          "title": "Sabbatai Zevi",
+          "summary": "The passage says his actions harmed religious life in Salonika.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 156,
+          "printedPage": null,
+          "passageId": "passage_fb6a94905fcfdee95063b909",
+          "quote": "שבת י צב י"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1873",
+      "periodEnd": "1875",
+      "dateLabel": "1873–1875",
+      "title": "Educational reform and Jewish press",
+      "summary": "Moshe Alatini helped establish the first Alliance school in 1873, and La Epoka began publication in 1875. Together these records point to expanding education and public print culture. [mention_7872b4909859752242510323, mention_3c6d6bcb75e25f59b16a051e]",
+      "recordIds": [
+        "mention_7872b4909859752242510323",
+        "mention_3c6d6bcb75e25f59b16a051e"
+      ],
+      "records": [
+        {
+          "recordId": "mention_7872b4909859752242510323",
+          "kind": "mention",
+          "type": "PERSON",
+          "title": "Moshe Alatini",
+          "summary": "Physician who helped establish the first Alliance school in 1873.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 41,
+          "printedPage": null,
+          "passageId": "passage_3e616c7a10a87e0d20969c82",
+          "quote": "הרופ א מש ה אלאטינ י"
+        },
+        {
+          "recordId": "mention_3c6d6bcb75e25f59b16a051e",
+          "kind": "mention",
+          "type": "PUBLICATION",
+          "title": "La Epoka",
+          "summary": "Saloniki newspaper founded by Saadiya Halevi; its first issue appeared in 1875.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 277,
+          "printedPage": null,
+          "passageId": "passage_0d08212f9767abd2f4b659d4",
+          "quote": "ביסו ד העתו ן \"ל ה איפוקה״"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1917",
+      "periodEnd": "1917",
+      "dateLabel": "1917",
+      "title": "The Great Fire of Salonika",
+      "summary": "The fire destroyed much of the city, including synagogues and homes; the memorial book says that 50,000 Jews were left homeless and destitute. [mention_1c8c8d5f5f8f2c917d7ce21b, mention_558b745f01ac81e70d04ae4e]",
+      "recordIds": [
+        "mention_1c8c8d5f5f8f2c917d7ce21b",
+        "mention_558b745f01ac81e70d04ae4e"
+      ],
+      "records": [
+        {
+          "recordId": "mention_1c8c8d5f5f8f2c917d7ce21b",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Great Fire of Saloniki",
+          "summary": "A major fire destroyed thousands of homes and many religious buildings and manuscripts.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 56,
+          "printedPage": null,
+          "passageId": "passage_2af3201ba3feba37802a8de0",
+          "quote": "\"אי ל חואיג ו גראנדי \""
+        },
+        {
+          "recordId": "mention_558b745f01ac81e70d04ae4e",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Salonika fire of 1917",
+          "summary": "A major fire in Salonika left 50,000 Jews homeless and destitute.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 138,
+          "printedPage": null,
+          "passageId": "passage_8c27a159785bf180a014029e",
+          "quote": "בשריפ ה הגדול ה"
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1918",
+      "periodEnd": "1918",
+      "dateLabel": "2 November 1918",
+      "title": "Balfour Declaration demonstration",
+      "summary": "A large demonstration was held in Salonika on the first anniversary of the Balfour Declaration, reflecting the public force of Zionist politics in the city. [mention_5ba70618478af237d8b6025c]",
+      "recordIds": [
+        "mention_5ba70618478af237d8b6025c"
+      ],
+      "records": [
+        {
+          "recordId": "mention_5ba70618478af237d8b6025c",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Demonstration on the first anniversary of the Balfour Declaration",
+          "summary": "A large demonstration was held in Salonika on 2 November 1918.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 133,
+          "printedPage": null,
+          "passageId": "passage_99b3fcad9bb126100560814b",
+          "quote": "ההפגנ ה הענקי ת ביו ם השנ ה הראשו ן להצהר ת בלפו ר ב־ 2 בנובמב ר 1918"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1931",
+      "periodEnd": "1931",
+      "dateLabel": "1931",
+      "title": "Campbell events and emigration",
+      "summary": "The memorial-book account describes anti-Jewish attacks known as the Campbell events as a cause of mass emigration from Salonika to Palestine. [mention_e9914818a74aff4474e9e7d4]",
+      "recordIds": [
+        "mention_e9914818a74aff4474e9e7d4"
+      ],
+      "records": [
+        {
+          "recordId": "mention_e9914818a74aff4474e9e7d4",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Campbell events",
+          "summary": "Anti-Jewish attacks in 1931, described as a cause of mass emigration from Saloniki to Palestine.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 76,
+          "printedPage": null,
+          "passageId": "passage_9ab76f7934897c13ecbd2bbd",
+          "quote": "מאורעו ת קמפבל"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1941",
+      "periodEnd": "1941",
+      "dateLabel": "1941",
+      "title": "Nazi occupation of Salonika",
+      "summary": "The Nazi occupation began the period in which schools and other communal institutions ceased functioning and community life was described as ended. [mention_c932729dc66faedf269386ca, mention_5e940d03960b9ab071df4544]",
+      "recordIds": [
+        "mention_c932729dc66faedf269386ca",
+        "mention_5e940d03960b9ab071df4544"
+      ],
+      "records": [
+        {
+          "recordId": "mention_c932729dc66faedf269386ca",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Nazi occupation of Salonika",
+          "summary": "The school continued until the city’s occupation by the Nazis in 1941.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 97,
+          "printedPage": null,
+          "passageId": "passage_0c694d19e6d551c3be768608",
+          "quote": "כיבו ש העי ר ע ל יד י הנאצי ם ( 1941 )"
+        },
+        {
+          "recordId": "mention_5e940d03960b9ab071df4544",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Nazi occupation",
+          "summary": "Occupation described as ending community life.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 135,
+          "printedPage": null,
+          "passageId": "passage_5ce610c4ba950127aeb1608a",
+          "quote": "הכיבו ש הנאצ י"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1941",
+      "periodEnd": "1945",
+      "dateLabel": "The Holocaust",
+      "title": "Forced labor, deportation, and murder",
+      "summary": "Jewish workers from Salonika were assigned to forced labor; transports departed from the city, and the memorial account refers to tens of thousands of Greek Jews taken to gas chambers. [mention_1d30c79c3d6e64fec6a020f4, mention_23bae89dc8fd59d91e2b798d, mention_e97e0c959dde466687c935ce]",
+      "recordIds": [
+        "mention_1d30c79c3d6e64fec6a020f4",
+        "mention_23bae89dc8fd59d91e2b798d",
+        "mention_e97e0c959dde466687c935ce"
+      ],
+      "records": [
+        {
+          "recordId": "mention_1d30c79c3d6e64fec6a020f4",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Saloniki Jewish community",
+          "summary": "Jewish community whose members were assigned to forced labor.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 298,
+          "printedPage": null,
+          "passageId": "passage_4f2ae07159384006eff3b14f",
+          "quote": "פועל י שאלוניק י"
+        },
+        {
+          "recordId": "mention_23bae89dc8fd59d91e2b798d",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Salonika",
+          "summary": "The city from which Jewish deportation transports departed.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 332,
+          "printedPage": null,
+          "passageId": "passage_e4a794ebbf7abbc949e3fdd3",
+          "quote": "יהוד י שאלוניק י"
+        },
+        {
+          "recordId": "mention_e97e0c959dde466687c935ce",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Murder of Greek Jews during the Holocaust",
+          "summary": "The account refers to tens of thousands of victims taken to gas chambers.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 355,
+          "printedPage": null,
+          "passageId": "passage_bf16124f60a89b7ed4de53e8",
+          "quote": "לרבבותיה ם שלוקח ו כצא ן לטבח ה א ל כבשנ י הגזי ם"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "1945",
+      "periodEnd": "1952",
+      "dateLabel": "After the Holocaust",
+      "title": "Return, diaspora, and survival",
+      "summary": "The book records that a few survivors returned to Salonika, while others lived in Thessaloniki or rebuilt their lives in diaspora communities and Israel. [mention_11144a2a78b005fe42cccbf3, mention_04340495a808405a08db3aef, mention_0e2c75d582d2725d9e82db3f]",
+      "recordIds": [
+        "mention_11144a2a78b005fe42cccbf3",
+        "mention_04340495a808405a08db3aef",
+        "mention_0e2c75d582d2725d9e82db3f"
+      ],
+      "records": [
+        {
+          "recordId": "mention_11144a2a78b005fe42cccbf3",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Salonika",
+          "summary": "The city to which a few survivors returned after the Holocaust.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 234,
+          "printedPage": null,
+          "passageId": "passage_c5c443e73600574e498c6352",
+          "quote": "חזר ו לשאלוניק י לאח ר השואה"
+        },
+        {
+          "recordId": "mention_04340495a808405a08db3aef",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Thessaloniki",
+          "summary": "City in Greece where some surviving Jews lived.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 355,
+          "printedPage": null,
+          "passageId": "passage_1c61c2abdb09d07f67e9fb51",
+          "quote": "בשאלוניק י"
+        },
+        {
+          "recordId": "mention_0e2c75d582d2725d9e82db3f",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Saloniki Jewish community",
+          "summary": "People from Saloniki living in diaspora communities.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 118,
+          "printedPage": null,
+          "passageId": "passage_57cff95375eb5f4a02d6c8f9",
+          "quote": "בנדח י \"שאלוניקי \" אל ה"
+        }
+      ],
+      "position": 10
+    },
+    {
+      "periodStart": "1953",
+      "periodEnd": "1953",
+      "dateLabel": "1953",
+      "title": "Survivors establish an organization",
+      "summary": "A group of activists founded an organization of survivors of the extermination camps from Greece in Israel. [mention_4e21869d88d184fcbd733cca]",
+      "recordIds": [
+        "mention_4e21869d88d184fcbd733cca"
+      ],
+      "records": [
+        {
+          "recordId": "mention_4e21869d88d184fcbd733cca",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Founding of the survivors’ organization",
+          "summary": "The organization was founded in 1953 by a group of activists.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 378,
+          "printedPage": null,
+          "passageId": "passage_b4706af1c85991db90a4ccf8",
+          "quote": "וכ ך נוס ד ארגוננ ו — ארגו ן ניצול י מחנו ת ההשמד ה — יוצא י יוו ן בישראל"
+        }
+      ],
+      "position": 11
+    }
+  ]
+}

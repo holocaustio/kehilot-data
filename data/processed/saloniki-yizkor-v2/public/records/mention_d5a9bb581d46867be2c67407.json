@@ -1,0 +1,108 @@
+{
+  "id": "mention_d5a9bb581d46867be2c67407",
+  "type": "Organization",
+  "title": "Shupo",
+  "summary": "Police personnel associated with a special railcar and roundup operations.",
+  "originalName": "שופו",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 312,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "police force",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_a78e219e948f6388a1f37c1c",
+      "pageId": "page_nybc313976_0312",
+      "scanIndex": 312,
+      "leafNumber": 311,
+      "printedPage": null,
+      "passageCharStart": 200,
+      "passageCharEnd": 212,
+      "normalizedPassageCharStart": 200,
+      "normalizedPassageCharEnd": 212,
+      "pageCharStart": 200,
+      "pageCharEnd": 212,
+      "quote": "אנש י \"שופו\"",
+      "normalizedQuote": "אנש י \"שופו\"",
+      "modelQuote": "אנשי \"שופו\"",
+      "bbox": {
+        "left": 3804,
+        "top": 965,
+        "right": 4226,
+        "bottom": 1035
+      },
+      "scanUrl": "https://archive.org/details/nybc313976/page/n311/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+      "passageChecksum": "28235158cd077830004c08f9edae783e9d03de42632d4e6371e9e4a0cf9b5cfe",
+      "normalizedPassageChecksum": "681eeceb8c2a9856ff6a33514c7feeddabe4301134a63b8e8ce27370745a8529",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_c062a274b3376bf85621ec6f",
+      "type": "Aktion Or Raid",
+      "title": "Roundup and evacuation of Ai A Paraskvi",
+      "summary": "The suburb was surrounded and residents were given twenty minutes to leave their homes.",
+      "dateStart": "1943-03-15",
+      "dateEnd": "1943-03-15",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_a78e219e948f6388a1f37c1c",
+        "pageId": "page_nybc313976_0312",
+        "scanIndex": 312,
+        "leafNumber": 311,
+        "printedPage": null,
+        "passageCharStart": 639,
+        "passageCharEnd": 693,
+        "normalizedPassageCharStart": 639,
+        "normalizedPassageCharEnd": 693,
+        "pageCharStart": 639,
+        "pageCharEnd": 693,
+        "quote": "ב ו ביום , ב- 15 במארס , הוק ף הפרב ר איי א פאראסקוו י",
+        "normalizedQuote": "ב ו ביום , ב- 15 במארס , הוק ף הפרב ר איי א פאראסקוו י",
+        "modelQuote": "בו ביום, ב-15 במארס, הוקף הפרבר איי א פאראסקווי",
+        "bbox": {
+          "left": 2770,
+          "top": 1825,
+          "right": 4358,
+          "bottom": 1893
+        },
+        "scanUrl": "https://archive.org/details/nybc313976/page/n311/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+        "passageChecksum": "28235158cd077830004c08f9edae783e9d03de42632d4e6371e9e4a0cf9b5cfe",
+        "normalizedPassageChecksum": "681eeceb8c2a9856ff6a33514c7feeddabe4301134a63b8e8ce27370745a8529",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_c062a274b3376bf85621ec6f",
+      "type": "Event",
+      "title": "Roundup and evacuation of Ai A Paraskvi",
+      "relation": "Participated In",
+      "role": "Perpetrator"
+    },
+    {
+      "id": "mention_4f354eacfac9ce0bb39884f0",
+      "type": "Person",
+      "title": "Rabbi Kurtz",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_c0c86f644f77e535e85c3deb",
+      "type": "Place",
+      "title": "Ai A Paraskvi",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

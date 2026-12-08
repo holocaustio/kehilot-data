@@ -1,0 +1,117 @@
+{
+  "id": "mention_ec20640d1cc1b5b40b2a1883",
+  "type": "Institution",
+  "title": "Church",
+  "summary": "The priest confined his son there as punishment.",
+  "originalName": "בכנסיה",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 275,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "church",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_a774a094153073ef24245792",
+      "pageId": "page_nybc313976_0275",
+      "scanIndex": 275,
+      "leafNumber": 274,
+      "printedPage": null,
+      "passageCharStart": 604,
+      "passageCharEnd": 628,
+      "normalizedPassageCharStart": 604,
+      "normalizedPassageCharEnd": 628,
+      "pageCharStart": 4162,
+      "pageCharEnd": 4186,
+      "quote": "סג ר אות ו הכומ ר\nבכנסיה",
+      "normalizedQuote": "סג ר אות ו הכומ ר\nבכנסיה",
+      "modelQuote": "סגר אותו הכומר בכנסיה",
+      "bbox": {
+        "left": 584,
+        "top": 3433,
+        "right": 2416,
+        "bottom": 3587
+      },
+      "scanUrl": "https://archive.org/details/nybc313976/page/n274/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+      "passageChecksum": "136b9056e2b6a9cebc4129505633a37b571d25e0c73522f8e585390781cb17f3",
+      "normalizedPassageChecksum": "db5b354197d8688a09be6c13e397b0cac48d36cb867e51974374db9a07daf7eb",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_b8ad0e631bc56c3d051d9587",
+      "type": "Imprisonment",
+      "title": "Confinement in a church",
+      "summary": "His father confined the young man in a church to force him to read religious books.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_a774a094153073ef24245792",
+        "pageId": "page_nybc313976_0275",
+        "scanIndex": 275,
+        "leafNumber": 274,
+        "printedPage": null,
+        "passageCharStart": 604,
+        "passageCharEnd": 628,
+        "normalizedPassageCharStart": 604,
+        "normalizedPassageCharEnd": 628,
+        "pageCharStart": 4162,
+        "pageCharEnd": 4186,
+        "quote": "סג ר אות ו הכומ ר\nבכנסיה",
+        "normalizedQuote": "סג ר אות ו הכומ ר\nבכנסיה",
+        "modelQuote": "סגר אותו הכומר בכנסיה",
+        "bbox": {
+          "left": 584,
+          "top": 3433,
+          "right": 2416,
+          "bottom": 3587
+        },
+        "scanUrl": "https://archive.org/details/nybc313976/page/n274/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+        "passageChecksum": "136b9056e2b6a9cebc4129505633a37b571d25e0c73522f8e585390781cb17f3",
+        "normalizedPassageChecksum": "db5b354197d8688a09be6c13e397b0cac48d36cb867e51974374db9a07daf7eb",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_b8ad0e631bc56c3d051d9587",
+      "type": "Event",
+      "title": "Confinement in a church",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_15cf003ec207d8d4ecf05c17",
+      "type": "Person",
+      "title": "Unnamed young man",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_72613bb428efee7eb5085d6e",
+      "type": "Person",
+      "title": "Unnamed priest, father of the young man",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_98c5ae80417dd774883cc95a",
+      "type": "Place",
+      "title": "Mytilene",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_54c5fb24f56efd036d8d92dc",
+      "type": "Place",
+      "title": "Izmir",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

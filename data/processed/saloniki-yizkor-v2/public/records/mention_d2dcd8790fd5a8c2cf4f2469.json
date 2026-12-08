@@ -1,0 +1,117 @@
+{
+  "id": "mention_d2dcd8790fd5a8c2cf4f2469",
+  "type": "Publication",
+  "title": "L'Humanité",
+  "summary": "Paris newspaper in which the cited report was reprinted.",
+  "originalName": "״לאומניטד,״",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 326,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "newspaper",
+  "uncertaintyNote": "Newspaper name contains OCR corruption.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_bc76dd7b2b312fc05e411cd4",
+      "pageId": "page_nybc313976_0326",
+      "scanIndex": 326,
+      "leafNumber": 325,
+      "printedPage": null,
+      "passageCharStart": 1056,
+      "passageCharEnd": 1083,
+      "normalizedPassageCharStart": 1056,
+      "normalizedPassageCharEnd": 1083,
+      "pageCharStart": 3381,
+      "pageCharEnd": 3408,
+      "quote": "לעיתו ן ״לאומניטד, ״ בפרי ז",
+      "normalizedQuote": "לעיתו ן ״לאומניטד, ״ בפרי ז",
+      "modelQuote": "לעיתון ״לאומניטד,״ בפריז",
+      "bbox": {
+        "left": 1322,
+        "top": 1817,
+        "right": 2116,
+        "bottom": 1897
+      },
+      "scanUrl": "https://archive.org/details/nybc313976/page/n325/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+      "passageChecksum": "ef52f241ca16530a18921e33fd811c15b334619f0607299920e78c850200cf46",
+      "normalizedPassageChecksum": "0690123a00122eeb2ad13eeb84d61330ac852fbfdf28c054aa9768fd8a0ff856",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_37ddde2842de1f491a35fc47",
+      "predicate": "Published In",
+      "subjectTitle": "Pravda",
+      "objectTitle": "L'Humanité",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "Both newspaper names are OCR-corrupted.",
+      "qualifiers": {
+        "reprint_date": "9 May 1954",
+        "reprint_city": "Paris"
+      },
+      "evidence": {
+        "passageId": "passage_bc76dd7b2b312fc05e411cd4",
+        "pageId": "page_nybc313976_0326",
+        "scanIndex": 326,
+        "leafNumber": 325,
+        "printedPage": null,
+        "passageCharStart": 1010,
+        "passageCharEnd": 1099,
+        "normalizedPassageCharStart": 1010,
+        "normalizedPassageCharEnd": 1099,
+        "pageCharStart": 3335,
+        "pageCharEnd": 3424,
+        "quote": "דבר י העיתו ן \"פראבדד, \" המוסקובא י\nושד,ועת ק לעיתו ן ״לאומניטד, ״ בפרי ז ב־ 9 במא י 1954",
+        "normalizedQuote": "דבר י העיתו ן \"פראבדד, \" המוסקובא י\nושד,ועת ק לעיתו ן ״לאומניטד, ״ בפרי ז ב־ 9 במא י 1954",
+        "modelQuote": "דברי העיתון \"פראבדד,\" המוסקובאי\nושד,ועתק לעיתון ״לאומניטד,״ בפריז ב־9 במאי 1954",
+        "bbox": {
+          "left": 518,
+          "top": 1729,
+          "right": 2422,
+          "bottom": 1899
+        },
+        "scanUrl": "https://archive.org/details/nybc313976/page/n325/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+        "passageChecksum": "ef52f241ca16530a18921e33fd811c15b334619f0607299920e78c850200cf46",
+        "normalizedPassageChecksum": "0690123a00122eeb2ad13eeb84d61330ac852fbfdf28c054aa9768fd8a0ff856",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_8760c39c726dca8180ebd49f",
+      "type": "Publication",
+      "title": "Pravda",
+      "relation": "Published In"
+    },
+    {
+      "id": "mention_6d1ef75be82d6fc3ce277bd3",
+      "type": "Place",
+      "title": "Auschwitz",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8760c39c726dca8180ebd49f",
+      "type": "Publication",
+      "title": "Pravda",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4809d9b6495093e41a63b3f4",
+      "type": "Place",
+      "title": "Paris",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

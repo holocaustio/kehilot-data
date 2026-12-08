@@ -1,0 +1,69 @@
+{
+  "id": "event_candidate_a1cd8225912a626ca6c23b4f",
+  "type": "Event",
+  "title": "Attack and arson at Romano's home",
+  "summary": "Attackers broke into Romano's home, assaulted him, took silverware, and set curtains alight.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 250,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Aktion Or Raid",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_24c81b55306129b712d5c8af",
+      "pageId": "page_nybc313976_0250",
+      "scanIndex": 250,
+      "leafNumber": 249,
+      "printedPage": null,
+      "passageCharStart": 551,
+      "passageCharEnd": 570,
+      "normalizedPassageCharStart": 551,
+      "normalizedPassageCharEnd": 570,
+      "pageCharStart": 551,
+      "pageCharEnd": 570,
+      "quote": "דל ת הכניס ה נפרצ ה",
+      "normalizedQuote": "דל ת הכניס ה נפרצ ה",
+      "modelQuote": "דלת הכניסה נפרצה",
+      "bbox": {
+        "left": 3149,
+        "top": 1607,
+        "right": 3735,
+        "bottom": 1679
+      },
+      "scanUrl": "https://archive.org/details/nybc313976/page/n249/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+      "passageChecksum": "fad60a02a0c75ffd2dd90f96b90f9416f3e29bb8d81518350577486e3fb38f34",
+      "normalizedPassageChecksum": "c3739795f4b502244f7e2046fa69e553ba9e3ece6aecbd16ca28b326801a7d18",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_70b01d9ad094fd86ae253c13",
+      "type": "Place",
+      "title": "The suburb",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_ef919872b282ac5dedc7787f",
+      "type": "Person",
+      "title": "Romano",
+      "relation": "Participant",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_38b16cfab7eebc4392158d72",
+      "type": "Person",
+      "title": "Romano's son",
+      "relation": "Participant",
+      "role": "Victim"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

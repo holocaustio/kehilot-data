@@ -1,0 +1,112 @@
+{
+  "id": "mention_5b0aec79d7d2c6ed39933ca2",
+  "type": "Business",
+  "title": "Ashkenazi butcher shop",
+  "summary": "A separate butcher shop near the Ashkenazi synagogue supplied meat slaughtered there.",
+  "originalName": "אטליז מיוחד",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 49,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Butcher shop",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_e7ec02595d26ce22d761137c",
+      "pageId": "page_nybc313976_0049",
+      "scanIndex": 49,
+      "leafNumber": 48,
+      "printedPage": null,
+      "passageCharStart": 800,
+      "passageCharEnd": 847,
+      "normalizedPassageCharStart": 800,
+      "normalizedPassageCharEnd": 847,
+      "pageCharStart": 4626,
+      "pageCharEnd": 4673,
+      "quote": "הי ה לאשכנזי ם אטלי ז\nמיוח ד לי ד ביד,״ כ שלה ם",
+      "normalizedQuote": "הי ה לאשכנזי ם אטלי ז\nמיוח ד לי ד ביד,״ כ שלה ם",
+      "modelQuote": "היה לאשכנזים אטליז\nמיוחד ליד ביד,״כ שלהם",
+      "bbox": {
+        "left": 638,
+        "top": 3712,
+        "right": 2432,
+        "bottom": 3882
+      },
+      "scanUrl": "https://archive.org/details/nybc313976/page/n48/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+      "passageChecksum": "a5533da30c1609a1ebea3398d18f8fa9214f07b69fc5401d436bc29ce9ef9285",
+      "normalizedPassageChecksum": "84d7fd1833729cbafb52e9230009a66df226067487b6f141badb645d5e951b0f",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_7a46389903062dd8d836338f",
+      "predicate": "Near",
+      "subjectTitle": "Ashkenazi butcher shop",
+      "objectTitle": "Ashkenazi synagogue",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The OCR abbreviation for synagogue is unclear.",
+      "evidence": {
+        "passageId": "passage_e7ec02595d26ce22d761137c",
+        "pageId": "page_nybc313976_0049",
+        "scanIndex": 49,
+        "leafNumber": 48,
+        "printedPage": null,
+        "passageCharStart": 815,
+        "passageCharEnd": 847,
+        "normalizedPassageCharStart": 815,
+        "normalizedPassageCharEnd": 847,
+        "pageCharStart": 4641,
+        "pageCharEnd": 4673,
+        "quote": "אטלי ז\nמיוח ד לי ד ביד,״ כ שלה ם",
+        "normalizedQuote": "אטלי ז\nמיוח ד לי ד ביד,״ כ שלה ם",
+        "modelQuote": "אטליז\nמיוחד ליד ביד,״כ שלהם",
+        "bbox": {
+          "left": 638,
+          "top": 3716,
+          "right": 2432,
+          "bottom": 3882
+        },
+        "scanUrl": "https://archive.org/details/nybc313976/page/n48/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+        "passageChecksum": "a5533da30c1609a1ebea3398d18f8fa9214f07b69fc5401d436bc29ce9ef9285",
+        "normalizedPassageChecksum": "84d7fd1833729cbafb52e9230009a66df226067487b6f141badb645d5e951b0f",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_c782f33fc753215082f328b9",
+      "type": "Institution",
+      "title": "Ashkenazi synagogue",
+      "relation": "Near"
+    },
+    {
+      "id": "mention_839964ef6847eba785678d44",
+      "type": "Community",
+      "title": "Sephardi community",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_c782f33fc753215082f328b9",
+      "type": "Institution",
+      "title": "Ashkenazi synagogue",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_3cf48083339042df7a360d43",
+      "type": "Person",
+      "title": "Rabbeinu Gershom",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

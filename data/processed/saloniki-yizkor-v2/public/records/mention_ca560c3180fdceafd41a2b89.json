@@ -1,0 +1,122 @@
+{
+  "id": "mention_ca560c3180fdceafd41a2b89",
+  "type": "Publication",
+  "title": "Il Raleyo",
+  "summary": "A humorous weekly founded in 1931; it ceased publication after Nazi forces entered the city in April 1941.",
+  "originalName": "איל ראליי ו",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 127,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Humorous weekly newspaper",
+  "uncertaintyNote": "The OCR spelling of the publication name is unclear.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_a6a7f79cbdc2d7ef1c8cdbb8",
+      "pageId": "page_nybc313976_0127",
+      "scanIndex": 127,
+      "leafNumber": 126,
+      "printedPage": null,
+      "passageCharStart": 5,
+      "passageCharEnd": 47,
+      "normalizedPassageCharStart": 5,
+      "normalizedPassageCharEnd": 47,
+      "pageCharStart": 3451,
+      "pageCharEnd": 3493,
+      "quote": "אי ל ראליי ו (קר ן אוד) , נוס ד בשנ ת 1931",
+      "normalizedQuote": "אי ל ראליי ו (קר ן אוד) , נוס ד בשנ ת 1931",
+      "modelQuote": "איל ראליי ו (קרן אוד), נוסד בשנת 1931",
+      "bbox": {
+        "left": 846,
+        "top": 1739,
+        "right": 2198,
+        "bottom": 1813
+      },
+      "scanUrl": "https://archive.org/details/nybc313976/page/n126/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+      "passageChecksum": "87e05544b9aa01aefc5af9d342efcf05d5d5f5ab9295122e4abe6008791a22ef",
+      "normalizedPassageChecksum": "d8eafb1f042b83c04b8fda759b82bda625eb687798873c390b773e1ca32fdd2a",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_730519b3042d11eb64c429ed",
+      "predicate": "Led By",
+      "subjectTitle": "Il Raleyo",
+      "objectTitle": "M. Kazis",
+      "confidence": "HIGH",
+      "qualifiers": {
+        "role": "chief editor"
+      },
+      "evidence": {
+        "passageId": "passage_a6a7f79cbdc2d7ef1c8cdbb8",
+        "pageId": "page_nybc313976_0127",
+        "scanIndex": 127,
+        "leafNumber": 126,
+        "printedPage": null,
+        "passageCharStart": 103,
+        "passageCharEnd": 147,
+        "normalizedPassageCharStart": 103,
+        "normalizedPassageCharEnd": 147,
+        "pageCharStart": 3549,
+        "pageCharEnd": 3593,
+        "quote": "העור ך\nהראש י ש ל שבועו ן ז ה הי ה מ . קאזיס",
+        "normalizedQuote": "העור ך\nהראש י ש ל שבועו ן ז ה הי ה מ . קאזיס",
+        "modelQuote": "העורך הראשי של שבועון זה היה מ. קאזיס",
+        "bbox": {
+          "left": 646,
+          "top": 1853,
+          "right": 2424,
+          "bottom": 2011
+        },
+        "scanUrl": "https://archive.org/details/nybc313976/page/n126/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+        "passageChecksum": "87e05544b9aa01aefc5af9d342efcf05d5d5f5ab9295122e4abe6008791a22ef",
+        "normalizedPassageChecksum": "d8eafb1f042b83c04b8fda759b82bda625eb687798873c390b773e1ca32fdd2a",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_48852882a28db092eba861ae",
+      "type": "Person",
+      "title": "M. Kazis",
+      "relation": "Led By"
+    },
+    {
+      "id": "event_candidate_20a1778869ae8e5866fc92cf",
+      "type": "Event",
+      "title": "Founding of Il Raleyo",
+      "relation": "Participated In",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_48852882a28db092eba861ae",
+      "type": "Person",
+      "title": "M. Kazis",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_a230caf0458fa9fbcc74ed00",
+      "type": "Work",
+      "title": "Il Pipitero",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_045336a49d9850c0f1ff5e69",
+      "type": "Publication",
+      "title": "La Epoca",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

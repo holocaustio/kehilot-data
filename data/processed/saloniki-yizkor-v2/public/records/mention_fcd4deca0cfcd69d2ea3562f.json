@@ -1,0 +1,184 @@
+{
+  "id": "mention_fcd4deca0cfcd69d2ea3562f",
+  "type": "Place",
+  "title": "Doyran",
+  "summary": "Town where the young man underwent circumcision and conversion.",
+  "originalName": "דוייראן",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 276,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "town",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_f1adf19db2a847fb99500954",
+      "pageId": "page_nybc313976_0276",
+      "scanIndex": 276,
+      "leafNumber": 275,
+      "printedPage": null,
+      "passageCharStart": 968,
+      "passageCharEnd": 976,
+      "normalizedPassageCharStart": 968,
+      "normalizedPassageCharEnd": 976,
+      "pageCharStart": 968,
+      "pageCharEnd": 976,
+      "quote": "לדוייראן",
+      "normalizedQuote": "לדוייראן",
+      "modelQuote": "לדוייראן",
+      "bbox": {
+        "left": 4173,
+        "top": 2436,
+        "right": 4431,
+        "bottom": 2518
+      },
+      "scanUrl": "https://archive.org/details/nybc313976/page/n275/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+      "passageChecksum": "96798b36028770798000321f3de94ee32ff1f22d25376365be4799fe55191f4d",
+      "normalizedPassageChecksum": "0b3e7a54ea582571deba348c18915f7d38a7dee870d829703fed806592089899",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_85ba47dad661ef23402a3862",
+      "predicate": "Migrated To",
+      "subjectTitle": "Unnamed young man",
+      "objectTitle": "Doyran",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_f1adf19db2a847fb99500954",
+        "pageId": "page_nybc313976_0276",
+        "scanIndex": 276,
+        "leafNumber": 275,
+        "printedPage": null,
+        "passageCharStart": 955,
+        "passageCharEnd": 976,
+        "normalizedPassageCharStart": 955,
+        "normalizedPassageCharEnd": 976,
+        "pageCharStart": 955,
+        "pageCharEnd": 976,
+        "quote": "ושלח ו אות ו\nלדוייראן",
+        "normalizedQuote": "ושלח ו אות ו\nלדוייראן",
+        "modelQuote": "ושלחו אותו\nלדוייראן",
+        "bbox": {
+          "left": 2535,
+          "top": 2328,
+          "right": 4431,
+          "bottom": 2518
+        },
+        "scanUrl": "https://archive.org/details/nybc313976/page/n275/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+        "passageChecksum": "96798b36028770798000321f3de94ee32ff1f22d25376365be4799fe55191f4d",
+        "normalizedPassageChecksum": "0b3e7a54ea582571deba348c18915f7d38a7dee870d829703fed806592089899",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "event_candidate_302c020d943bcd498e611e91",
+      "type": "Migration",
+      "title": "Journey to Doyran for conversion",
+      "summary": "The young man was sent to Doyran, where he was circumcised and named Abraham.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_f1adf19db2a847fb99500954",
+        "pageId": "page_nybc313976_0276",
+        "scanIndex": 276,
+        "leafNumber": 275,
+        "printedPage": null,
+        "passageCharStart": 1107,
+        "passageCharEnd": 1130,
+        "normalizedPassageCharStart": 1107,
+        "normalizedPassageCharEnd": 1130,
+        "pageCharStart": 1107,
+        "pageCharEnd": 1130,
+        "quote": "שלש ה רבני ם ליו ו אותו",
+        "normalizedQuote": "שלש ה רבני ם ליו ו אותו",
+        "modelQuote": "שלשה רבנים ליוו אותו",
+        "bbox": {
+          "left": 3399,
+          "top": 2646,
+          "right": 4133,
+          "bottom": 2716
+        },
+        "scanUrl": "https://archive.org/details/nybc313976/page/n275/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+        "passageChecksum": "96798b36028770798000321f3de94ee32ff1f22d25376365be4799fe55191f4d",
+        "normalizedPassageChecksum": "0b3e7a54ea582571deba348c18915f7d38a7dee870d829703fed806592089899",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_15cf003ec207d8d4ecf05c17",
+      "type": "Person",
+      "title": "Unnamed young man",
+      "relation": "Migrated To"
+    },
+    {
+      "id": "event_candidate_302c020d943bcd498e611e91",
+      "type": "Event",
+      "title": "Journey to Doyran for conversion",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_da74462985718532a9b6c703",
+      "type": "Place",
+      "title": "Thessaloniki",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_bba737ab929f2d26129db8ab",
+      "type": "Person",
+      "title": "Rabbi Amarelio",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_070c3f27f279262e5e2c7c77",
+      "type": "Person",
+      "title": "Rabbi Asher Kovo",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_27e9b27f47c53628b3d377a2",
+      "type": "Work",
+      "title": "Sha'ar Asher",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_1bd50081536b6fbd064469ae",
+      "type": "Person",
+      "title": "Abraham",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_15cf003ec207d8d4ecf05c17",
+      "type": "Person",
+      "title": "Unnamed young man",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_734e52579f9da75104e5d196",
+      "type": "Place",
+      "title": "Tel Aviv",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_943f6b543592a738181d982a",
+      "type": "Institution",
+      "title": "Greek Orthodox bishopric",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

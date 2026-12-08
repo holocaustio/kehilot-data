@@ -1,0 +1,105 @@
+{
+  "id": "mention_2b37e3a209e0b33b424dce8a",
+  "type": "Place",
+  "title": "Dachau concentration camp",
+  "summary": "The prisoners arrived at the camp after being transported in cattle cars.",
+  "originalName": "מחנד, דכאו",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 331,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "concentration camp",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_928beab38ef06441ca07c760",
+      "pageId": "page_nybc313976_0331",
+      "scanIndex": 331,
+      "leafNumber": 330,
+      "printedPage": null,
+      "passageCharStart": 1070,
+      "passageCharEnd": 1089,
+      "normalizedPassageCharStart": 1070,
+      "normalizedPassageCharEnd": 1089,
+      "pageCharStart": 3428,
+      "pageCharEnd": 3447,
+      "quote": "הגענ ו למחנד , דכאו",
+      "normalizedQuote": "הגענ ו למחנד , דכאו",
+      "modelQuote": "הגענו למחנד, דכאו",
+      "bbox": {
+        "left": 842,
+        "top": 2606,
+        "right": 1386,
+        "bottom": 2676
+      },
+      "scanUrl": "https://archive.org/details/nybc313976/page/n330/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+      "passageChecksum": "f54b5488802cc78be67978208b19c731ec0826ca98b03dc5130e533e5705779a",
+      "normalizedPassageChecksum": "baac2818ce6cc5f477ad3780caf6ced3700631faff15b83b8db176c879b24ed5",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_b53e83de39a710e98d44ddd4",
+      "type": "Deportation",
+      "title": "Prisoners marched and were transported to Dachau",
+      "summary": "Prisoners marched for six days, crossed into Germany, and were transported in cattle cars; two days later they reached Dachau.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_928beab38ef06441ca07c760",
+        "pageId": "page_nybc313976_0331",
+        "scanIndex": 331,
+        "leafNumber": 330,
+        "printedPage": null,
+        "passageCharStart": 973,
+        "passageCharEnd": 1091,
+        "normalizedPassageCharStart": 973,
+        "normalizedPassageCharEnd": 1091,
+        "pageCharStart": 3331,
+        "pageCharEnd": 3449,
+        "quote": "הלכנ ו שש ה ימים , הגענ ו לגבו ל גרמניד. , העלונ ו בקרונו ת\nהמיועדו ת לבד,מו ת ואחר י שנ י ימי ם הגענ ו למחנד , דכאו .",
+        "normalizedQuote": "הלכנ ו שש ה ימים , הגענ ו לגבו ל גרמניד. , העלונ ו בקרונו ת\nהמיועדו ת לבד,מו ת ואחר י שנ י ימי ם הגענ ו למחנד , דכאו .",
+        "modelQuote": "הלכנ ו שש ה ימים, הגענו לגבו ל גרמניד., העלונ ו בקרונו ת המיועדו ת לבד,מו ת ואחר י שנ י ימי ם הגענו למחנד, דכאו.",
+        "bbox": {
+          "left": 608,
+          "top": 2508,
+          "right": 2428,
+          "bottom": 2676
+        },
+        "scanUrl": "https://archive.org/details/nybc313976/page/n330/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313976/nybc313976.pdf",
+        "passageChecksum": "f54b5488802cc78be67978208b19c731ec0826ca98b03dc5130e533e5705779a",
+        "normalizedPassageChecksum": "baac2818ce6cc5f477ad3780caf6ced3700631faff15b83b8db176c879b24ed5",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_b53e83de39a710e98d44ddd4",
+      "type": "Event",
+      "title": "Prisoners marched and were transported to Dachau",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_54543bfd7874344b8a40bb52",
+      "type": "Person",
+      "title": "Unnamed Hungarian Jewish doctor",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e416a6f26496421dd1a135ba",
+      "type": "Person",
+      "title": "Baruch ben Uziel",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}
