@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-02T19:31:53.341Z",
+  "community": {
+    "id": "community_yalkut_wolyn_50",
+    "displayName": "yalkut-wolyn-50",
+    "canonicalName": "yalkut-wolyn-50",
+    "country": "Ukraine"
+  },
+  "book": {
+    "id": "book_wolynyalkut051",
+    "communityId": "community_yalkut_wolyn_50",
+    "internetArchiveId": "wolynyalkut051",
+    "title": "Yalkut Wolyn — ילקוט ווהלין 50",
+    "alternateTitle": "ילקוט ווהלין 50",
+    "authors": [
+      "Irgun Yotsei Wolyn (Beit Wolyn)"
+    ],
+    "publication": "Beit Wolyn, Givatayim",
+    "language": "he",
+    "pageProgression": "rl",
+    "sourceUrl": "https://wolyn.org.il/%d7%99%d7%9c%d7%a7%d7%95%d7%98-%d7%95%d7%95%d7%94%d7%9c%d7%99%d7%9f-50/",
+    "pdfUrl": "https://wolyn.org.il/wp-content/uploads/2020/09/wolynyalkut051.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "wolyn.org.il",
+    "checksums": {
+      "metadata": "0f4cac51fa67eec8c6427c9bba8bbc757f35969c4e7ee802b3a5631c18508dc6",
+      "djvuXml": "4ddb1cf6f1d53ac5badfd1fd8948d8a65847a638a4337fb661cd91a333496c6c",
+      "scandataXml": "2caf256aa11c0b431b136891624d3ae08004564639724a4ff262ec42386f8ac6",
+      "pdf": "c5947986b0969cfaa418ce7a89f3a0021aefbe617bf932c4525124fcddff577d"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 64,
+    "pagesWithText": 64,
+    "passages": 157,
+    "words": 4804,
+    "normalizationEdits": 3577,
+    "joinedFragments": 0,
+    "softLineBreaks": 3577
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}
