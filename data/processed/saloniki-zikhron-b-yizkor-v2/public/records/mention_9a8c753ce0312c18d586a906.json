@@ -1,0 +1,119 @@
+{
+  "id": "mention_9a8c753ce0312c18d586a906",
+  "type": "Place",
+  "title": "Camp infirmary rooms",
+  "summary": "Rooms in two blocks where sick prisoners lay and awaited transfer.",
+  "originalName": "חדרי חולים",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 609,
+  "printedPage": "589",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "infirmary rooms",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_f975a6006546087d451f5aa3",
+      "pageId": "page_nybc314262_0609",
+      "scanIndex": 609,
+      "leafNumber": 608,
+      "printedPage": "589",
+      "passageCharStart": 705,
+      "passageCharEnd": 717,
+      "normalizedPassageCharStart": 705,
+      "normalizedPassageCharEnd": 717,
+      "pageCharStart": 705,
+      "pageCharEnd": 717,
+      "quote": "בחדרי החולים",
+      "normalizedQuote": "בחדרי החולים",
+      "modelQuote": "בחדרי החולים",
+      "bbox": {
+        "left": 2407,
+        "top": 1495,
+        "right": 2865,
+        "bottom": 1554
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n608/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "79dbae4b6caf9ddbe13f24c2e054eb402f06b1f62efefb32ac17d1a1ca039db2",
+      "normalizedPassageChecksum": "1b6388b02060d1bebf2dec25c06238b02675b5408a23bedf2d8224b804cdbc28",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_13230df4f24682195a30d1e2",
+      "type": "Anticipated Transfer",
+      "title": "Transfer of sick prisoners to crematoria",
+      "summary": "Sick prisoners awaited the physician Mengele's order to transfer them to the crematoria; the passage describes an anticipated transfer, not a murder occurring there.",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The text describes anticipated transfer, not a transfer or murder occurring in the passage.",
+      "evidence": {
+        "passageId": "passage_f975a6006546087d451f5aa3",
+        "pageId": "page_nybc314262_0609",
+        "scanIndex": 609,
+        "leafNumber": 608,
+        "printedPage": "589",
+        "passageCharStart": 719,
+        "passageCharEnd": 772,
+        "normalizedPassageCharStart": 719,
+        "normalizedPassageCharEnd": 772,
+        "pageCharStart": 719,
+        "pageCharEnd": 772,
+        "quote": "חיכו ליום שהרופא מנגלה\nיתן את הפקודה להעבירם למשריפות",
+        "normalizedQuote": "חיכו ליום שהרופא מנגלה\nיתן את הפקודה להעבירם למשריפות",
+        "modelQuote": "חיכו ליום שהרופא מנגלה יתן את הפקודה להעבירם למשריפות",
+        "bbox": {
+          "left": 1630,
+          "top": 1494,
+          "right": 4403,
+          "bottom": 1662
+        },
+        "scanUrl": "https://archive.org/details/nybc314262/page/n608/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+        "passageChecksum": "79dbae4b6caf9ddbe13f24c2e054eb402f06b1f62efefb32ac17d1a1ca039db2",
+        "normalizedPassageChecksum": "1b6388b02060d1bebf2dec25c06238b02675b5408a23bedf2d8224b804cdbc28",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_13230df4f24682195a30d1e2",
+      "type": "Event",
+      "title": "Transfer of sick prisoners to crematoria",
+      "relation": "Participated In",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_13934a1b380eb0d856f31474",
+      "type": "Place",
+      "title": "Birkenau camp",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2c93161015f6c2f2a73309a8",
+      "type": "Organization",
+      "title": "SS",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_0982b57cda89bf1d7c96abd3",
+      "type": "Person",
+      "title": "Josef Mengele",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_908924a0520409be78e8b5f3",
+      "type": "Organization",
+      "title": "Camp orchestra",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

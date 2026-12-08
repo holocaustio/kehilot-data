@@ -1,0 +1,108 @@
+{
+  "id": "mention_061d7fd05062147992071cb7",
+  "type": "Community",
+  "title": "Young Jewish men",
+  "summary": "Jewish young men gathered for forced-labor registration.",
+  "originalName": "צעירים יהודים",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 553,
+  "printedPage": "533",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "group of people",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_8839afe849bd5801ffef6581",
+      "pageId": "page_nybc314262_0553",
+      "scanIndex": 553,
+      "leafNumber": 552,
+      "printedPage": "533",
+      "passageCharStart": 706,
+      "passageCharEnd": 724,
+      "normalizedPassageCharStart": 706,
+      "normalizedPassageCharEnd": 724,
+      "pageCharStart": 1781,
+      "pageCharEnd": 1799,
+      "quote": "הרבה צעירים יהודים",
+      "normalizedQuote": "הרבה צעירים יהודים",
+      "modelQuote": "הרבה צעירים יהודים",
+      "bbox": {
+        "left": 2966,
+        "top": 4997,
+        "right": 3672,
+        "bottom": 5049
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n552/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "1f384bda7d0cd36fb7140f8e6a6d2bcb0d33d349bf459cda31cca3f7d9c06085",
+      "normalizedPassageChecksum": "ac9ad619acf29b4ad4b8864884ca5f86d14a2a9fad4f463171eee00d264101cd",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_875b7fd63dde8dbba0f558ae",
+      "type": "Employment",
+      "title": "Forced-labor registration ordered for Jewish men",
+      "summary": "Jewish males aged 18 to 40 were ordered to register at Union Bank on July 12, 1942.",
+      "dateStart": "1942-07-12",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The passage's OCR date wording is unclear; the notice explicitly gives 12/7/42.",
+      "evidence": {
+        "passageId": "passage_8839afe849bd5801ffef6581",
+        "pageId": "page_nybc314262_0553",
+        "scanIndex": 553,
+        "leafNumber": 552,
+        "printedPage": "533",
+        "passageCharStart": 608,
+        "passageCharEnd": 627,
+        "normalizedPassageCharStart": 608,
+        "normalizedPassageCharEnd": 627,
+        "pageCharStart": 1683,
+        "pageCharEnd": 1702,
+        "quote": "הגיע יום ח־12 ביולי",
+        "normalizedQuote": "הגיע יום ח־12 ביולי",
+        "modelQuote": "הגיע יום ח־12 ביולי",
+        "bbox": {
+          "left": 3586,
+          "top": 4883,
+          "right": 4283,
+          "bottom": 4953
+        },
+        "scanUrl": "https://archive.org/details/nybc314262/page/n552/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+        "passageChecksum": "1f384bda7d0cd36fb7140f8e6a6d2bcb0d33d349bf459cda31cca3f7d9c06085",
+        "normalizedPassageChecksum": "ac9ad619acf29b4ad4b8864884ca5f86d14a2a9fad4f463171eee00d264101cd",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_875b7fd63dde8dbba0f558ae",
+      "type": "Event",
+      "title": "Forced-labor registration ordered for Jewish men",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_7d1001a7f1c0ab946cfc4587",
+      "type": "Institution",
+      "title": "Union Bank",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_1610b692a0fd1f8e48f64c54",
+      "type": "Organization",
+      "title": "German authorities",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

@@ -1,0 +1,116 @@
+{
+  "id": "mention_cc4e70229a315db852cf934c",
+  "type": "Business",
+  "title": "Sosieta Commercial Company",
+  "summary": "A firm established shortly afterward that conducted activities related to the tobacco trade.",
+  "originalName": "סוסייטה קומרסיאל קומפני",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 220,
+  "printedPage": "200",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "commercial company",
+  "uncertaintyNote": "Name is a transliteration from Hebrew OCR.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_c29e46a537817718ea1ab56a",
+      "pageId": "page_nybc314262_0220",
+      "scanIndex": 220,
+      "leafNumber": 219,
+      "printedPage": "200",
+      "passageCharStart": 26,
+      "passageCharEnd": 51,
+      "normalizedPassageCharStart": 26,
+      "normalizedPassageCharEnd": 51,
+      "pageCharStart": 1135,
+      "pageCharEnd": 1160,
+      "quote": "\"סוסייטה קומרסיאל קומפני\"",
+      "normalizedQuote": "\"סוסייטה קומרסיאל קומפני\"",
+      "modelQuote": "\"סוסייטה קומרסיאל קומפני\"",
+      "bbox": {
+        "left": 1328,
+        "top": 2169,
+        "right": 2287,
+        "bottom": 2243
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n219/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "4551f33a39638c8aeb64c250914b490a623b420bc68bf1ae94c9d3ee676087f3",
+      "normalizedPassageChecksum": "db6cd5569f6a3366762bf0da77301ba0ecf353bab10134c6a750c469aa37828b",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_9305ff4442ea64ceb32267ba",
+      "predicate": "Formerly Named",
+      "subjectTitle": "Societa Industriale e Commerciale",
+      "objectTitle": "Sosieta Commercial Company",
+      "confidence": "HIGH",
+      "uncertaintyNote": "This describes a merger into a single trade name, not a simple renaming of the earlier tobacco firm.",
+      "qualifiers": {
+        "note": "The firms are explicitly stated to be the combined flour mill and tile factory under one trade name."
+      },
+      "evidence": {
+        "passageId": "passage_c29e46a537817718ea1ab56a",
+        "pageId": "page_nybc314262_0220",
+        "scanIndex": 220,
+        "leafNumber": 219,
+        "printedPage": "200",
+        "passageCharStart": 662,
+        "passageCharEnd": 732,
+        "normalizedPassageCharStart": 662,
+        "normalizedPassageCharEnd": 732,
+        "pageCharStart": 1771,
+        "pageCharEnd": 1841,
+        "quote": "החליטה הפירמה לאחד את טחנת הקמח ואת בית החרושת לרעפים\nתחת שם מסחרי אחד",
+        "normalizedQuote": "החליטה הפירמה לאחד את טחנת הקמח ואת בית החרושת לרעפים\nתחת שם מסחרי אחד",
+        "modelQuote": "החליטה הפירמה לאחד את טחנת הקמח ואת בית החרושת לרעפים תחת שם מסחרי אחד",
+        "bbox": {
+          "left": 515,
+          "top": 3183,
+          "right": 3343,
+          "bottom": 3349
+        },
+        "scanUrl": "https://archive.org/details/nybc314262/page/n219/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+        "passageChecksum": "4551f33a39638c8aeb64c250914b490a623b420bc68bf1ae94c9d3ee676087f3",
+        "normalizedPassageChecksum": "db6cd5569f6a3366762bf0da77301ba0ecf353bab10134c6a750c469aa37828b",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_0596e05c564a09334b3fa7ba",
+      "type": "Business",
+      "title": "Societa Industriale e Commerciale",
+      "relation": "Formerly Named"
+    },
+    {
+      "id": "mention_0596e05c564a09334b3fa7ba",
+      "type": "Business",
+      "title": "Societa Industriale e Commerciale",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_94a311f8da0154fd48b57cb1",
+      "type": "Place",
+      "title": "Vienna",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_482e9b64ea48c14f19f95579",
+      "type": "Publication",
+      "title": "Official Newspaper of the Vienna Stock Exchange",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

@@ -1,0 +1,77 @@
+{
+  "id": "event_candidate_23e24c1d0d5645b447c50c52",
+  "type": "Event",
+  "title": "Deportation of Gatnio's family",
+  "summary": "Gatnio and his family were sent to an unnamed extermination camp; his daughter was removed from the deportation group, then sent with them.",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 589,
+  "printedPage": "569",
+  "reviewStatus": "MACHINE_ADJUDICATED",
+  "kind": "event",
+  "subtype": "Deportation",
+  "uncertaintyNote": "The OCR renders the surname as גאסניו here, unlike גאטניו elsewhere.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_ed2e7a3c969cba3f523b8d45",
+      "pageId": "page_nybc314262_0589",
+      "scanIndex": 589,
+      "leafNumber": 588,
+      "printedPage": "569",
+      "passageCharStart": 633,
+      "passageCharEnd": 668,
+      "normalizedPassageCharStart": 633,
+      "normalizedPassageCharEnd": 668,
+      "pageCharStart": 2681,
+      "pageCharEnd": 2716,
+      "quote": "שלחו את גאסניו ומשפחתו למחנה ההשמדה",
+      "normalizedQuote": "שלחו את גאסניו ומשפחתו למחנה ההשמדה",
+      "modelQuote": "שלחו את גאסניו ומשפחתו למחנה ההשמדה",
+      "bbox": {
+        "left": 2422,
+        "top": 4396,
+        "right": 3584,
+        "bottom": 4453
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n588/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "fdf9a1df5af92b01d7e3bde48f853c999fb2f9bbdda15a36a229bcca35a9ba63",
+      "normalizedPassageChecksum": "bc5554b8d80466e5528990d4c4c844449f97bc547a0c309a835da53caf8546f7",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_420fbfd12f5eaf729059dcc6",
+      "type": "Place",
+      "title": "Death camp",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_e634901b35781ed5c2a5c32d",
+      "type": "Person",
+      "title": "Gatnio",
+      "relation": "Participant",
+      "role": "Subject"
+    },
+    {
+      "id": "mention_7b0a5a2a5fbc4f1b7fe882ac",
+      "type": "Person",
+      "title": "Gatnio's daughter",
+      "relation": "Participant",
+      "role": "Child"
+    },
+    {
+      "id": "mention_12dc552f09d5708983b001a5",
+      "type": "Person",
+      "title": "Hasson's brother",
+      "relation": "Participant",
+      "role": "Participant"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

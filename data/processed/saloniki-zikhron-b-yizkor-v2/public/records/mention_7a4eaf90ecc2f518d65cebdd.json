@@ -1,0 +1,119 @@
+{
+  "id": "mention_7a4eaf90ecc2f518d65cebdd",
+  "type": "Place",
+  "title": "Mayor Synagogue building",
+  "summary": "Building with seven shops on its first floor.",
+  "originalName": "בית הכנסת \"מאיור\"",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 148,
+  "printedPage": "128",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "synagogue building",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_82dfbfa5c95951803c94d977",
+      "pageId": "page_nybc314262_0148",
+      "scanIndex": 148,
+      "leafNumber": 147,
+      "printedPage": "128",
+      "passageCharStart": 1002,
+      "passageCharEnd": 1025,
+      "normalizedPassageCharStart": 1002,
+      "normalizedPassageCharEnd": 1025,
+      "pageCharStart": 2205,
+      "pageCharEnd": 2228,
+      "quote": "בניין בית הכנסת \"מאיור\"",
+      "normalizedQuote": "בניין בית הכנסת \"מאיור\"",
+      "modelQuote": "בניין בית הכנסת \"מאיור\"",
+      "bbox": {
+        "left": 1098,
+        "top": 3251,
+        "right": 1907,
+        "bottom": 3309
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n147/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "c01de8c19f266ef9ef170e47834b32bc1e5190a2dc03fced6f7d8eb473c013ab",
+      "normalizedPassageChecksum": "2d141678c96c594df95cdb52067a575af75c2e4549b440f8e63af5ca739d1856",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_7e153dd71bd065c8b87ee610",
+      "type": "Donation",
+      "title": "Firm donates seven shops",
+      "summary": "In 1905, the Florentich firm donated seven shops in the Mayor Synagogue building; the proceeds supported Turkish-language study at the Talmud Torah.",
+      "dateStart": "1905",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The passage describes a donation, for which the schema has no dedicated event type.",
+      "evidence": {
+        "passageId": "passage_82dfbfa5c95951803c94d977",
+        "pageId": "page_nybc314262_0148",
+        "scanIndex": 148,
+        "leafNumber": 147,
+        "printedPage": "128",
+        "passageCharStart": 906,
+        "passageCharEnd": 982,
+        "normalizedPassageCharStart": 906,
+        "normalizedPassageCharEnd": 982,
+        "pageCharStart": 2109,
+        "pageCharEnd": 2185,
+        "quote": "בשנת תרס״ה (1905) הפ׳ירמה \"יעקב משה פ׳לורנטיך שעסקה במסחר\nטקסטיל, שבע חנויות",
+        "normalizedQuote": "בשנת תרס״ה (1905) הפ׳ירמה \"יעקב משה פ׳לורנטיך שעסקה במסחר\nטקסטיל, שבע חנויות",
+        "modelQuote": "בשנת תרס״ה (1905) הפ׳ירמה \"יעקב משה פ׳לורנטיך שעסקה במסחר טקסטיל, שבע חנויות",
+        "bbox": {
+          "left": 437,
+          "top": 3139,
+          "right": 3241,
+          "bottom": 3315
+        },
+        "scanUrl": "https://archive.org/details/nybc314262/page/n147/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+        "passageChecksum": "c01de8c19f266ef9ef170e47834b32bc1e5190a2dc03fced6f7d8eb473c013ab",
+        "normalizedPassageChecksum": "2d141678c96c594df95cdb52067a575af75c2e4549b440f8e63af5ca739d1856",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_7e153dd71bd065c8b87ee610",
+      "type": "Event",
+      "title": "Firm donates seven shops",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_44e072a8ba6bcc253ead2d79",
+      "type": "Person",
+      "title": "Yaakov Kouvo",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2d653949f20150d1f4a87dff",
+      "type": "Community",
+      "title": "Jewish community of Salonika",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_5e994c5edb58e25210562467",
+      "type": "Institution",
+      "title": "Talmud Torah",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2d18a68bb7f10c67f410e6fb",
+      "type": "Business",
+      "title": "Yaakov Moshe Florentich firm",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

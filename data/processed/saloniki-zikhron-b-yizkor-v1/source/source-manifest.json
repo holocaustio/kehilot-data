@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-08T10:02:18.976Z",
+  "community": {
+    "id": "community_saloniki_zikhron_b",
+    "displayName": "saloniki-zikhron-b",
+    "canonicalName": "saloniki-zikhron-b",
+    "country": "Unknown"
+  },
+  "book": {
+    "id": "book_nybc314262",
+    "communityId": "community_saloniki_zikhron_b",
+    "internetArchiveId": "nybc314262",
+    "title": "Zikhron Śaloniḳi gedulatah ṿe-ḥurbanah shel Yerushalayim de-Balḳan",
+    "alternateTitle": null,
+    "authors": [],
+    "publication": "Tel-Aviv : ha-Ṿaad le-hotsaʼat sefer Ḳehilat Śaloniḳi",
+    "language": "he",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc314262",
+    "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "e0b4ed7469fe92e391e16ec725fd7177eca2493ca169eadb7c573b78639543e6",
+      "djvuXml": "a072a4e328892713bacb9109abeeaaf06c64efaa951c6352ddd0687d971c9467",
+      "scandataXml": "f453cea30bfa1e01f65fe51eee173257acb68cc6c3f3d243e76ea7021ec9ac6c",
+      "pdf": "58aa5d20e6efc38925031bc4193a905c27e9000f57765e2f51746bd5dfad6151"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 696,
+    "pagesWithText": 676,
+    "passages": 1920,
+    "words": 323653,
+    "normalizationEdits": 310872,
+    "joinedFragments": 288573,
+    "softLineBreaks": 22299
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

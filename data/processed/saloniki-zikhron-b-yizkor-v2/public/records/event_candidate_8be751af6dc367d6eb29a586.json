@@ -1,0 +1,69 @@
+{
+  "id": "event_candidate_8be751af6dc367d6eb29a586",
+  "type": "Event",
+  "title": "Burning of Campbell Neighborhood",
+  "summary": "Members of Three Epsilon burned Campbell, displacing its residents.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 180,
+  "printedPage": "160",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Fire",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_ba81978cc7346fe6c93a7f07",
+      "pageId": "page_nybc314262_0180",
+      "scanIndex": 180,
+      "leafNumber": 179,
+      "printedPage": "160",
+      "passageCharStart": 220,
+      "passageCharEnd": 261,
+      "normalizedPassageCharStart": 220,
+      "normalizedPassageCharEnd": 261,
+      "pageCharStart": 1062,
+      "pageCharEnd": 1103,
+      "quote": "שכונה זו\nנשרפה על ידי חברי ה״שלש אפסילון\"",
+      "normalizedQuote": "שכונה זו\nנשרפה על ידי חברי ה״שלש אפסילון\"",
+      "modelQuote": "שכונה זו נשרפה על ידי חברי ה״שלש אפסילון\"",
+      "bbox": {
+        "left": 527,
+        "top": 2099,
+        "right": 3341,
+        "bottom": 2257
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n179/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "cf799586be7aedb1d6adcaff5e50f1860f2bad1d45ea7a320c74f5e25f4f6b56",
+      "normalizedPassageChecksum": "23f94a548190b3cde41a3350460a34fe3592b8e7cacfa5751d4bc66c06084dae",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_8d4dd48276e39e58f6376b63",
+      "type": "Place",
+      "title": "Campbell Neighborhood",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_018df506f3a255f65e4ee102",
+      "type": "Organization",
+      "title": "Three Epsilon",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    },
+    {
+      "id": "mention_3f75702fc90a7c447bb3a229",
+      "type": "Community",
+      "title": "Jewish Community of Salonika",
+      "relation": "Participant",
+      "role": "Witness"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

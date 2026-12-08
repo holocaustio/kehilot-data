@@ -1,0 +1,126 @@
+{
+  "id": "mention_60d1b7424a7c0e33ec2d0576",
+  "type": "Place",
+  "title": "Wall between the old city and the Jewish settlement",
+  "summary": "A wall separating the old city from the Jewish residential area and Kampanias was demolished in 1889.",
+  "originalName": "החומה",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 38,
+  "printedPage": "18",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "Wall",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_22dd337fd5c6563c70179722",
+      "pageId": "page_nybc314262_0038",
+      "scanIndex": 38,
+      "leafNumber": 37,
+      "printedPage": "18",
+      "passageCharStart": 663,
+      "passageCharEnd": 692,
+      "normalizedPassageCharStart": 663,
+      "normalizedPassageCharEnd": 692,
+      "pageCharStart": 663,
+      "pageCharEnd": 692,
+      "quote": "החומה שהפרידה בין העיר העתיקה",
+      "normalizedQuote": "החומה שהפרידה בין העיר העתיקה",
+      "modelQuote": "החומה שהפרידה בין העיר העתיקה",
+      "bbox": {
+        "left": 1876,
+        "top": 1416,
+        "right": 2936,
+        "bottom": 1486
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n37/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "40811b7f5f2a23f054a69a7ce04162d3261d345a21c10236abb89c1380eca213",
+      "normalizedPassageChecksum": "0617288997005ae0656cb97b85973a9537e617c9c368de4c14b52f8360db3918",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_1ec1cff15952e1e761f5fcd1",
+      "type": "Fire",
+      "title": "Demolition of the separating wall",
+      "summary": "The wall between the old city and Jewish residential area and Kampanias was demolished in 1889.",
+      "dateStart": "1889",
+      "dateEnd": "1889",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The event is demolition, which has no matching event type; not represented as an event.",
+      "evidence": {
+        "passageId": "passage_22dd337fd5c6563c70179722",
+        "pageId": "page_nybc314262_0038",
+        "scanIndex": 38,
+        "leafNumber": 37,
+        "printedPage": "18",
+        "passageCharStart": 636,
+        "passageCharEnd": 668,
+        "normalizedPassageCharStart": 636,
+        "normalizedPassageCharEnd": 668,
+        "pageCharStart": 636,
+        "pageCharEnd": 668,
+        "quote": "בשנת תרמ״ט (1889)\nאף נהרסה החומה",
+        "normalizedQuote": "בשנת תרמ״ט (1889)\nאף נהרסה החומה",
+        "modelQuote": "בשנת תרמ״ט (1889) אף נהרסה החומה",
+        "bbox": {
+          "left": 495,
+          "top": 1331,
+          "right": 3261,
+          "bottom": 1487
+        },
+        "scanUrl": "https://archive.org/details/nybc314262/page/n37/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+        "passageChecksum": "40811b7f5f2a23f054a69a7ce04162d3261d345a21c10236abb89c1380eca213",
+        "normalizedPassageChecksum": "0617288997005ae0656cb97b85973a9537e617c9c368de4c14b52f8360db3918",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_1ec1cff15952e1e761f5fcd1",
+      "type": "Event",
+      "title": "Demolition of the separating wall",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_dc8b8af746cd3f482135ebd0",
+      "type": "Community",
+      "title": "Jewish residents of Saloniki",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8870b796effcaf368a910f3a",
+      "type": "Place",
+      "title": "Saloniki",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_077485a18f307310643ef659",
+      "type": "Institution",
+      "title": "Beit Shaul Great Synagogue",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_54c8c32e25c0cdd5652d241f",
+      "type": "Person",
+      "title": "Ami Bo",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_fef95f19ed8055b44b065199",
+      "type": "Place",
+      "title": "Chortiatis Mountain",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

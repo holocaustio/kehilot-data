@@ -1,0 +1,111 @@
+{
+  "id": "mention_e5114f0cfa0be17b1b672ccd",
+  "type": "Place",
+  "title": "University Boulevard",
+  "summary": "Street in Saloniki, described as having been widened in 1889–1893.",
+  "originalName": "שדרות האוניברסיטה",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 400,
+  "printedPage": "380",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "street",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_240f650412977083586f6e31",
+      "pageId": "page_nybc314262_0400",
+      "scanIndex": 400,
+      "leafNumber": 399,
+      "printedPage": "380",
+      "passageCharStart": 207,
+      "passageCharEnd": 224,
+      "normalizedPassageCharStart": 207,
+      "normalizedPassageCharEnd": 224,
+      "pageCharStart": 1946,
+      "pageCharEnd": 1963,
+      "quote": "שדרות האוניברסיטה",
+      "normalizedQuote": "שדרות האוניברסיטה",
+      "modelQuote": "שדרות האוניברסיטה",
+      "bbox": {
+        "left": 916,
+        "top": 3201,
+        "right": 1601,
+        "bottom": 3263
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n399/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "fab5c3b9798043dcd2cdfd285f65677ada712a0bd7d4dd42717649c7934b06b9",
+      "normalizedPassageChecksum": "b44606b67d48e8c6238efecacac5f5f67c74dc8c7572acc2b0fd332e712020ea",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_206523ca53356fc26908ceb7",
+      "predicate": "Located In",
+      "subjectTitle": "University Boulevard",
+      "objectTitle": "Jewish Cemetery of Saloniki",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_240f650412977083586f6e31",
+        "pageId": "page_nybc314262_0400",
+        "scanIndex": 400,
+        "leafNumber": 399,
+        "printedPage": "380",
+        "passageCharStart": 288,
+        "passageCharEnd": 343,
+        "normalizedPassageCharStart": 288,
+        "normalizedPassageCharEnd": 343,
+        "pageCharStart": 2027,
+        "pageCharEnd": 2082,
+        "quote": "העיריה הטורקית השתמשה בחלק\nמקרקע בית החיים להרחבת הרחוב",
+        "normalizedQuote": "העיריה הטורקית השתמשה בחלק\nמקרקע בית החיים להרחבת הרחוב",
+        "modelQuote": "העיריה הטורקית השתמשה בחלק מקרקע בית החיים להרחבת הרחוב",
+        "bbox": {
+          "left": 495,
+          "top": 3291,
+          "right": 3373,
+          "bottom": 3487
+        },
+        "scanUrl": "https://archive.org/details/nybc314262/page/n399/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+        "passageChecksum": "fab5c3b9798043dcd2cdfd285f65677ada712a0bd7d4dd42717649c7934b06b9",
+        "normalizedPassageChecksum": "b44606b67d48e8c6238efecacac5f5f67c74dc8c7572acc2b0fd332e712020ea",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_123f35d3efab087dca972a70",
+      "type": "Place",
+      "title": "Jewish Cemetery of Saloniki",
+      "relation": "Located In"
+    },
+    {
+      "id": "mention_eb2d2e6ce4336103e0a62fe4",
+      "type": "Institution",
+      "title": "Hamidiye School",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e6963dcc6cf633d8bd6fb2ca",
+      "type": "Institution",
+      "title": "University",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_123f35d3efab087dca972a70",
+      "type": "Place",
+      "title": "Jewish Cemetery of Saloniki",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

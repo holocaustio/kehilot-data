@@ -1,0 +1,193 @@
+{
+  "id": "mention_dbcb2b0de76828dec96b78fd",
+  "type": "Person",
+  "title": "Dr. Shaki",
+  "summary": "A renowned surgeon who later left the city and became a lecturer at the University of Rome.",
+  "originalName": "ש א ק י",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 241,
+  "printedPage": "221",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "surgeon",
+  "uncertaintyNote": "The surname is spaced and the title contains an OCR-like asterisk.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_b926a8d5f9417cafc5bed8a8",
+      "pageId": "page_nybc314262_0241",
+      "scanIndex": 241,
+      "leafNumber": 240,
+      "printedPage": "221",
+      "passageCharStart": 192,
+      "passageCharEnd": 203,
+      "normalizedPassageCharStart": 192,
+      "normalizedPassageCharEnd": 203,
+      "pageCharStart": 192,
+      "pageCharEnd": 203,
+      "quote": "ד*ר ש א ק י",
+      "normalizedQuote": "ד*ר ש א ק י",
+      "modelQuote": "ד*ר ש א ק י",
+      "bbox": {
+        "left": 3150,
+        "top": 973,
+        "right": 3611,
+        "bottom": 1037
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n240/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "580899701fbc2a5c4acba00eed99f40bb4f9b64907f58209b7d29c195432b38e",
+      "normalizedPassageChecksum": "0477e69adf53c9ac07cd56eba341c8f1aa195cf779d4f9fefc59f813a82c4c89",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_b24e05d98a560896cca8ba22",
+      "predicate": "Worked At",
+      "subjectTitle": "Dr. Shaki",
+      "objectTitle": "University of Rome",
+      "confidence": "HIGH",
+      "qualifiers": {
+        "role": "lecturer"
+      },
+      "evidence": {
+        "passageId": "passage_b926a8d5f9417cafc5bed8a8",
+        "pageId": "page_nybc314262_0241",
+        "scanIndex": 241,
+        "leafNumber": 240,
+        "printedPage": "221",
+        "passageCharStart": 224,
+        "passageCharEnd": 255,
+        "normalizedPassageCharStart": 224,
+        "normalizedPassageCharEnd": 255,
+        "pageCharStart": 224,
+        "pageCharEnd": 255,
+        "quote": "נתמנה כמרצה באוניברסיטה\nשל רומא",
+        "normalizedQuote": "נתמנה כמרצה באוניברסיטה\nשל רומא",
+        "modelQuote": "נתמנה כמרצה באוניברסיטה של רומא",
+        "bbox": {
+          "left": 1577,
+          "top": 975,
+          "right": 4507,
+          "bottom": 1129
+        },
+        "scanUrl": "https://archive.org/details/nybc314262/page/n240/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+        "passageChecksum": "580899701fbc2a5c4acba00eed99f40bb4f9b64907f58209b7d29c195432b38e",
+        "normalizedPassageChecksum": "0477e69adf53c9ac07cd56eba341c8f1aa195cf779d4f9fefc59f813a82c4c89",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    },
+    {
+      "id": "claim_candidate_2a858861cd97843b9db49b4e",
+      "predicate": "Replaced",
+      "subjectTitle": "Dr. Jean Allouf",
+      "objectTitle": "Dr. Shaki",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_b926a8d5f9417cafc5bed8a8",
+        "pageId": "page_nybc314262_0241",
+        "scanIndex": 241,
+        "leafNumber": 240,
+        "printedPage": "221",
+        "passageCharStart": 278,
+        "passageCharEnd": 291,
+        "normalizedPassageCharStart": 278,
+        "normalizedPassageCharEnd": 291,
+        "pageCharStart": 278,
+        "pageCharEnd": 291,
+        "quote": "מילא את מקומו",
+        "normalizedQuote": "מילא את מקומו",
+        "modelQuote": "מילא את מקומו",
+        "bbox": {
+          "left": 2922,
+          "top": 1065,
+          "right": 3455,
+          "bottom": 1141
+        },
+        "scanUrl": "https://archive.org/details/nybc314262/page/n240/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+        "passageChecksum": "580899701fbc2a5c4acba00eed99f40bb4f9b64907f58209b7d29c195432b38e",
+        "normalizedPassageChecksum": "0477e69adf53c9ac07cd56eba341c8f1aa195cf779d4f9fefc59f813a82c4c89",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_983bef2d230f8450b6d8feee",
+      "type": "Institution",
+      "title": "University of Rome",
+      "relation": "Worked At"
+    },
+    {
+      "id": "mention_4f62bb0068f0323ff6409fde",
+      "type": "Person",
+      "title": "Dr. Jean Allouf",
+      "relation": "Replaced"
+    },
+    {
+      "id": "mention_983bef2d230f8450b6d8feee",
+      "type": "Institution",
+      "title": "University of Rome",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_4f62bb0068f0323ff6409fde",
+      "type": "Person",
+      "title": "Dr. Jean Allouf",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_5677e15e6e9f8987fc48067e",
+      "type": "Person",
+      "title": "Dr. Albert Israel",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_1636fdb739dbd152dc5d2629",
+      "type": "Person",
+      "title": "Narrator’s father",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_eacbdd7bdd0eb67b5bbc503c",
+      "type": "Person",
+      "title": "Narrator’s mother",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8870b796effcaf368a910f3a",
+      "type": "Place",
+      "title": "Saloniki",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_a7b6853286c1162bd8b5911c",
+      "type": "Organization",
+      "title": "Turkish authorities",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2f3884530298492069a07f0e",
+      "type": "Organization",
+      "title": "Greeks",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_6fcb1670c1538b4f76a47e0e",
+      "type": "Organization",
+      "title": "Turkish army",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

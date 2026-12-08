@@ -1,0 +1,99 @@
+{
+  "id": "mention_c5e2e21250a0e65065b19534",
+  "type": "Place",
+  "title": "Auschwitz labor camp",
+  "summary": "Destination for the rows of young deportees.",
+  "originalName": "מחנה העבודה באושוויץ",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 623,
+  "printedPage": "603",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "concentration camp",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d24b1819b6b4ff8bc862fcd5",
+      "pageId": "page_nybc314262_0623",
+      "scanIndex": 623,
+      "leafNumber": 622,
+      "printedPage": "603",
+      "passageCharStart": 841,
+      "passageCharEnd": 862,
+      "normalizedPassageCharStart": 841,
+      "normalizedPassageCharEnd": 862,
+      "pageCharStart": 1792,
+      "pageCharEnd": 1813,
+      "quote": "למחנה העבודה באושוויץ",
+      "normalizedQuote": "למחנה העבודה באושוויץ",
+      "modelQuote": "למחנה העבודה באושוויץ",
+      "bbox": {
+        "left": 1946,
+        "top": 3377,
+        "right": 2721,
+        "bottom": 3449
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n622/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "0d5662ecdf5f638574cd9e9ece93751a80f73d58e46ef736c1054e3848bd9951",
+      "normalizedPassageChecksum": "5afd846f32bf6ffaae7d6a1aae578d644aa160c32aaa6d1f2209b6be4fe2af2f",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_eebedd518a9fc284b10497b6",
+      "type": "Deportation",
+      "title": "Deportees divided between Auschwitz and Birkenau",
+      "summary": "Young deportees were directed to Auschwitz labor camp and older people to Birkenau.",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_d24b1819b6b4ff8bc862fcd5",
+        "pageId": "page_nybc314262_0623",
+        "scanIndex": 623,
+        "leafNumber": 622,
+        "printedPage": "603",
+        "passageCharStart": 798,
+        "passageCharEnd": 837,
+        "normalizedPassageCharStart": 798,
+        "normalizedPassageCharEnd": 837,
+        "pageCharStart": 1749,
+        "pageCharEnd": 1788,
+        "quote": "את כל השורות של הצעירים העבירו לצד ימין",
+        "normalizedQuote": "את כל השורות של הצעירים העבירו לצד ימין",
+        "modelQuote": "את כל השורות של הצעירים העבירו לצד ימין",
+        "bbox": {
+          "left": 2832,
+          "top": 3379,
+          "right": 4285,
+          "bottom": 3449
+        },
+        "scanUrl": "https://archive.org/details/nybc314262/page/n622/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+        "passageChecksum": "0d5662ecdf5f638574cd9e9ece93751a80f73d58e46ef736c1054e3848bd9951",
+        "normalizedPassageChecksum": "5afd846f32bf6ffaae7d6a1aae578d644aa160c32aaa6d1f2209b6be4fe2af2f",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_eebedd518a9fc284b10497b6",
+      "type": "Event",
+      "title": "Deportees divided between Auschwitz and Birkenau",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_a8845db2acfeea88d8e2e117",
+      "type": "Place",
+      "title": "Birkenau",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

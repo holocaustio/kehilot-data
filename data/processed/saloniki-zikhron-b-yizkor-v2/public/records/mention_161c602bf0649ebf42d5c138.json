@@ -1,0 +1,137 @@
+{
+  "id": "mention_161c602bf0649ebf42d5c138",
+  "type": "Event",
+  "title": "Campbell Pogrom",
+  "summary": "Attack and arson against a Jewish neighborhood in the summer of 1931.",
+  "originalName": "פוגרום קאמבל",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 49,
+  "printedPage": "29",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "pogrom",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_811cc22e330f25a394397f9c",
+      "pageId": "page_nybc314262_0049",
+      "scanIndex": 49,
+      "leafNumber": 48,
+      "printedPage": "29",
+      "passageCharStart": 491,
+      "passageCharEnd": 509,
+      "normalizedPassageCharStart": 491,
+      "normalizedPassageCharEnd": 509,
+      "pageCharStart": 2621,
+      "pageCharEnd": 2639,
+      "quote": "פליטי פוגרום קאמבל",
+      "normalizedQuote": "פליטי פוגרום קאמבל",
+      "modelQuote": "פליטי פוגרום קאמבל",
+      "bbox": {
+        "left": 3623,
+        "top": 4603,
+        "right": 4333,
+        "bottom": 4685
+      },
+      "scanUrl": "https://archive.org/details/nybc314262/page/n48/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+      "passageChecksum": "509a507b8213a7893156f1e0f4cc2bbfb280503886d36278056ede242903d483",
+      "normalizedPassageChecksum": "f2d5ab09321dbc877a8a73c27e4f56a67d5af0c8a3601a36377cc8ceb4ae851e",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_e65ddcf6c6e8491e48cfc11d",
+      "type": "Fire",
+      "title": "Attack and burning of the neighborhood",
+      "summary": "A Greek mob attacked the neighborhood and set its houses on fire in July 1931.",
+      "dateStart": "1931-07",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_811cc22e330f25a394397f9c",
+        "pageId": "page_nybc314262_0049",
+        "scanIndex": 49,
+        "leafNumber": 48,
+        "printedPage": "29",
+        "passageCharStart": 24,
+        "passageCharEnd": 68,
+        "normalizedPassageCharStart": 24,
+        "normalizedPassageCharEnd": 68,
+        "pageCharStart": 2154,
+        "pageCharEnd": 2198,
+        "quote": "התנפל אספסוף יווני על שכונה זו והצית את בתיה",
+        "normalizedQuote": "התנפל אספסוף יווני על שכונה זו והצית את בתיה",
+        "modelQuote": "התנפל אספסוף יווני על שכונה זו והצית את בתיה",
+        "bbox": {
+          "left": 1852,
+          "top": 3949,
+          "right": 3535,
+          "bottom": 4033
+        },
+        "scanUrl": "https://archive.org/details/nybc314262/page/n48/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc314262/nybc314262.pdf",
+        "passageChecksum": "509a507b8213a7893156f1e0f4cc2bbfb280503886d36278056ede242903d483",
+        "normalizedPassageChecksum": "f2d5ab09321dbc877a8a73c27e4f56a67d5af0c8a3601a36377cc8ceb4ae851e",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "EXACT_RAW_OCR",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_e65ddcf6c6e8491e48cfc11d",
+      "type": "Event",
+      "title": "Attack and burning of the neighborhood",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_1fed4a4ca9a9a63fdd248ae1",
+      "type": "Place",
+      "title": "La Tumba",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e11c1e192072ae158ed631b2",
+      "type": "Publication",
+      "title": "Makedonia",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_2d653949f20150d1f4a87dff",
+      "type": "Community",
+      "title": "Jewish community of Salonika",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_e22a86ff4d4a410f8ce6e354",
+      "type": "Place",
+      "title": "Suburb “151”",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_459301a0a88d013f528ad017",
+      "type": "Place",
+      "title": "Aya Paraskivi",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_bb4aaedb63fd620a1eab48c5",
+      "type": "Person",
+      "title": "Jacob Modiano",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_5de9f83bd76b29288759e9cc",
+      "type": "Place",
+      "title": "Rezi-Vardar",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}
