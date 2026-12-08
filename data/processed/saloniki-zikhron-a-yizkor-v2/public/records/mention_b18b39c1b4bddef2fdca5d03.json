@@ -1,0 +1,106 @@
+{
+  "id": "mention_b18b39c1b4bddef2fdca5d03",
+  "type": "Business",
+  "title": "Russian shipping company",
+  "summary": "A Russian shipping company described as accommodating Jewish sailors’ Sabbath rest.",
+  "originalName": "חברת האניות הרוסיות",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 191,
+  "printedPage": "169",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "shipping_company",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_45f756cf908db59d7b58f0f6",
+      "pageId": "page_nybc313977_0191",
+      "scanIndex": 191,
+      "leafNumber": 190,
+      "printedPage": "169",
+      "passageCharStart": 100,
+      "passageCharEnd": 122,
+      "normalizedPassageCharStart": 100,
+      "normalizedPassageCharEnd": 122,
+      "pageCharStart": 2011,
+      "pageCharEnd": 2033,
+      "quote": "חבר ת האניו ת הרוסיו ת",
+      "normalizedQuote": "חבר ת האניו ת הרוסיו ת",
+      "modelQuote": "חברת האניות הרוסיות",
+      "bbox": {
+        "left": 3114,
+        "top": 2974,
+        "right": 4116,
+        "bottom": 3030
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n190/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "8368c4aa09137ea438c9a6a1a3b6e561a3699db45cfcbf55a79fff78c381d7fd",
+      "normalizedPassageChecksum": "8210c5148f2b1ac30562b4fa238bae38dcfc53a0606fe3269568a261e3778cad",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_4ec1d9e4af6b6da2be02ef6d",
+      "predicate": "Accommodated Sabbath Rest",
+      "subjectTitle": "Russian shipping company",
+      "objectTitle": "Port of Saloniki",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The passage says the company considered sailors’ Sabbath observance in relation to the port, but does not specify a formal affiliation.",
+      "evidence": {
+        "passageId": "passage_45f756cf908db59d7b58f0f6",
+        "pageId": "page_nybc313977_0191",
+        "scanIndex": 191,
+        "leafNumber": 190,
+        "printedPage": "169",
+        "passageCharStart": 130,
+        "passageCharEnd": 200,
+        "normalizedPassageCharStart": 130,
+        "normalizedPassageCharEnd": 200,
+        "pageCharStart": 2041,
+        "pageCharEnd": 2111,
+        "quote": "מוכרח ה להתחשב , ע ל אפ ה וע ל חמתה , בשבת ם\nשל ספנ י סלוניק י היהודים",
+        "normalizedQuote": "מוכרח ה להתחשב , ע ל אפ ה וע ל חמתה , בשבת ם\nשל ספנ י סלוניק י היהודים",
+        "modelQuote": "מוכרחה להתחשב, על אפה ועל חמתה, בשבתם של ספני סלוניקי היהודים",
+        "bbox": {
+          "left": 1550,
+          "top": 2960,
+          "right": 4216,
+          "bottom": 3150
+        },
+        "scanUrl": "https://archive.org/details/nybc313977/page/n190/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+        "passageChecksum": "8368c4aa09137ea438c9a6a1a3b6e561a3699db45cfcbf55a79fff78c381d7fd",
+        "normalizedPassageChecksum": "8210c5148f2b1ac30562b4fa238bae38dcfc53a0606fe3269568a261e3778cad",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_d2d506b2870d297bf9eeaccc",
+      "type": "Place",
+      "title": "Port of Saloniki",
+      "relation": "Accommodated Sabbath Rest"
+    },
+    {
+      "id": "mention_d2d506b2870d297bf9eeaccc",
+      "type": "Place",
+      "title": "Port of Saloniki",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_aae91bf6b6d82dd62bd0563a",
+      "type": "Community",
+      "title": "Jewish community of Saloniki",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

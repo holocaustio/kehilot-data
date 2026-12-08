@@ -1,0 +1,71 @@
+{
+  "id": "event_candidate_bf7913f499b559e7faf29d7e",
+  "type": "Event",
+  "title": "Attack on Constantinople",
+  "summary": "The Third Turkish Army Corps attacked Constantinople under Mahmud Shevket Pasha.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 335,
+  "printedPage": "313",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Military Service",
+  "uncertaintyNote": "The event is military action, for which the schema has no exact event type; this candidate is weakly categorized.",
+  "dateStart": "1909",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_bc13385ca882b7aedfff168e",
+      "pageId": "page_nybc313977_0335",
+      "scanIndex": 335,
+      "leafNumber": 334,
+      "printedPage": "313",
+      "passageCharStart": 787,
+      "passageCharEnd": 819,
+      "normalizedPassageCharStart": 787,
+      "normalizedPassageCharEnd": 819,
+      "pageCharStart": 1943,
+      "pageCharEnd": 1975,
+      "quote": "נערכ ה התקפ ה ע ל קונסטאנטינופול",
+      "normalizedQuote": "נערכ ה התקפ ה ע ל קונסטאנטינופול",
+      "modelQuote": "נערכה התקפה על קונסטאנטינופול",
+      "bbox": {
+        "left": 1591,
+        "top": 2866,
+        "right": 2683,
+        "bottom": 2944
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n334/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "9d986354c214b761b6df704c430af59e86216b221ef6069e62513679728b86dd",
+      "normalizedPassageChecksum": "4ae14b0524560feca4112280de4e9f0a38dbf284dbbbeaf695cd90096807bf3d",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_d6ce9005dce5f941ee333200",
+      "type": "Place",
+      "title": "Constantinople",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_d86f6f0f98c7a95d9ade6214",
+      "type": "Organization",
+      "title": "Third Turkish Army Corps",
+      "relation": "Participant",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_18ffe02a4a706eff08c1f561",
+      "type": "Person",
+      "title": "Mahmud Shevket Pasha",
+      "relation": "Participant",
+      "role": "Organizer"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

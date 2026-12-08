@@ -1,0 +1,114 @@
+{
+  "id": "mention_f129b26ba4d6e6f11a0dea12",
+  "type": "Organization",
+  "title": "Crusaders",
+  "summary": "The passage says they captured Jerusalem in 1099.",
+  "originalName": "נושאי הצלב",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 27,
+  "printedPage": "5",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "military group",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_fddbb0dfd9e76c0fe4a33235",
+      "pageId": "page_nybc313977_0027",
+      "scanIndex": 27,
+      "leafNumber": 26,
+      "printedPage": "5",
+      "passageCharStart": 836,
+      "passageCharEnd": 848,
+      "normalizedPassageCharStart": 836,
+      "normalizedPassageCharEnd": 848,
+      "pageCharStart": 836,
+      "pageCharEnd": 848,
+      "quote": "נושא י הצל ב",
+      "normalizedQuote": "נושא י הצל ב",
+      "modelQuote": "נושאי הצלב",
+      "bbox": {
+        "left": 1673,
+        "top": 1397,
+        "right": 2297,
+        "bottom": 1467
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n26/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "ee4e0c043883df40c085035cb925f2c8f304dc33e31d6686f3fa05d9bdc7c5bc",
+      "normalizedPassageChecksum": "db77b917e26a6960430af25c835c90d4bff0b366ecc1eb574e17c184de99b317",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_e70302148eff8c2e16f30703",
+      "type": "Aktion Or Raid",
+      "title": "Crusader capture of Jerusalem",
+      "summary": "The passage dates the end of the messianic movement to the Crusaders' capture of Jerusalem.",
+      "dateStart": "1099",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The allowed event types have no capture type; this is categorized broadly as an action.",
+      "evidence": {
+        "passageId": "passage_fddbb0dfd9e76c0fe4a33235",
+        "pageId": "page_nybc313977_0027",
+        "scanIndex": 27,
+        "leafNumber": 26,
+        "printedPage": "5",
+        "passageCharStart": 811,
+        "passageCharEnd": 867,
+        "normalizedPassageCharStart": 811,
+        "normalizedPassageCharEnd": 867,
+        "pageCharStart": 811,
+        "pageCharEnd": 867,
+        "quote": "ע ם כיבו ש ירושלי ם ע״ י נושא י הצל ב ב־ד ׳\nתתנ״ט (1099)",
+        "normalizedQuote": "ע ם כיבו ש ירושלי ם ע״ י נושא י הצל ב ב־ד ׳\nתתנ״ט (1099)",
+        "modelQuote": "עם כיבוש ירושלים ע״י נושאי הצלב ב־ד׳ תתנ״ט (1099)",
+        "bbox": {
+          "left": 1649,
+          "top": 1393,
+          "right": 4601,
+          "bottom": 1587
+        },
+        "scanUrl": "https://archive.org/details/nybc313977/page/n26/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+        "passageChecksum": "ee4e0c043883df40c085035cb925f2c8f304dc33e31d6686f3fa05d9bdc7c5bc",
+        "normalizedPassageChecksum": "db77b917e26a6960430af25c835c90d4bff0b366ecc1eb574e17c184de99b317",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_e70302148eff8c2e16f30703",
+      "type": "Event",
+      "title": "Crusader capture of Jerusalem",
+      "relation": "Participated In",
+      "role": "Perpetrator"
+    },
+    {
+      "id": "mention_d097ff699aa7f2db305f5a0f",
+      "type": "Person",
+      "title": "Tuvia ben Eliezer",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_7b9f2d71debec93eeb27ca75",
+      "type": "Place",
+      "title": "Salonika",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8e6dac69f37572c34b378a1e",
+      "type": "Place",
+      "title": "Jerusalem",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

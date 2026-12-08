@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "kehilot-yizkor-selected-release-v1",
+  "selectedVersion": "saloniki-zikhron-a-yizkor-v2",
+  "selectedAt": "2026-12-08T11:21:23.534Z",
+  "community": "saloniki-zikhron-a",
+  "bookId": "book_nybc313977",
+  "publicGraphPath": "data/processed/saloniki-zikhron-a-yizkor-v2/adjudication/resolved-graph.json",
+  "sourcePassagesPath": "data/processed/saloniki-zikhron-a-yizkor-v1/source/passages.jsonl",
+  "graphSha256": "289b1305db6c63c2c477c1e9fb39cc671171e8cc7ce5790ba8009f9bf547bafc",
+  "sourceSha256": "59cdc7b59a084d12291a0def789609466e7385a7e419497901b7a1db30109aa3",
+  "checks": {
+    "allStagesCompleted": false,
+    "structuralValidationPassed": true,
+    "provenanceValidationPassed": true,
+    "resolutionComplete": true
+  },
+  "allowedIncompleteStages": [
+    "extraction"
+  ],
+  "provenance": {
+    "observations": 26245,
+    "missingEvidence": 0,
+    "invalidRawRanges": 0
+  },
+  "counts": {
+    "passages": 1864,
+    "mentions": 19519,
+    "claims": 5434,
+    "events": 1292,
+    "quarantinedAtExtraction": 523,
+    "adjudicationReviewQueue": 468,
+    "publicSourceLinkedObservations": 23574
+  },
+  "models": {
+    "inventory": {
+      "model": "gpt-5.6-luna",
+      "serviceTier": "flex",
+      "reasoningEffort": "none",
+      "promptVersion": "yizkor-routing-prompt-v3"
+    },
+    "extraction": {
+      "model": "gpt-6-luna",
+      "serviceTier": "default",
+      "reasoningEffort": "none",
+      "promptVersion": "yizkor-extraction-prompt-v6",
+      "validatorVersion": "yizkor-provenance-validator-v6"
+    },
+    "luna": {
+      "model": "gpt-6-luna",
+      "serviceTier": "default",
+      "reasoningEffort": "low",
+      "promptVersion": "yizkor-adjudication-prompt-v1"
+    },
+    "terra": {
+      "model": "gpt-5.6-terra",
+      "serviceTier": "flex",
+      "reasoningEffort": "medium",
+      "promptVersion": "yizkor-adjudication-prompt-v1"
+    }
+  },
+  "costsUsd": {
+    "inventory": 0.155352,
+    "extraction": 1.720716,
+    "luna": 0.741264,
+    "terra": 1.126936,
+    "total": 3.744268
+  },
+  "publicationPolicy": {
+    "humanReviewComplete": false,
+    "excludedStatuses": [
+      "REJECTED",
+      "NEEDS_HUMAN_REVIEW",
+      "REJECT",
+      "HUMAN_REVIEW"
+    ],
+    "note": "Selected for the public evidence portal after structural, provenance, and two-stage machine review. It is not represented as human-verified scholarship."
+  }
+}

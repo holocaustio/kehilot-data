@@ -1,0 +1,77 @@
+{
+  "id": "event_candidate_fa1a8a166c2d96388b0911bd",
+  "type": "Event",
+  "title": "Execution of the Greek patriarch",
+  "summary": "The patriarch of the capital was hanged before a crowd in 1821.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 121,
+  "printedPage": "99",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Murder",
+  "dateStart": "1821",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_432c70d04390b2eb364794ae",
+      "pageId": "page_nybc313977_0121",
+      "scanIndex": 121,
+      "leafNumber": 120,
+      "printedPage": "99",
+      "passageCharStart": 222,
+      "passageCharEnd": 256,
+      "normalizedPassageCharStart": 222,
+      "normalizedPassageCharEnd": 256,
+      "pageCharStart": 222,
+      "pageCharEnd": 256,
+      "quote": "תל ו אות ו בפנ י קה ל ועד ה (1821)",
+      "normalizedQuote": "תל ו אות ו בפנ י קה ל ועד ה (1821)",
+      "modelQuote": "תלו אותו בפני קהל ועדה (1821)",
+      "bbox": {
+        "left": 3180,
+        "top": 640,
+        "right": 4384,
+        "bottom": 724
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n120/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "9ed0595dd99eba9c08252866bdf260206ad88eca7cc9bcd98b7f2e6512207c02",
+      "normalizedPassageChecksum": "23307ff9bb73c16cbebc2724a5afb1d062fa24ecb32e276b0c9da203600a208a",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_35d7ca948579e41be20bc5ec",
+      "type": "Place",
+      "title": "Ottoman capital",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_9932b415ffb119ef4b6a6ad4",
+      "type": "Person",
+      "title": "Patriarch of the capital",
+      "relation": "Participant",
+      "role": "Victim"
+    },
+    {
+      "id": "mention_0a6631e20821d44d9ca3c869",
+      "type": "Community",
+      "title": "Turks",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    },
+    {
+      "id": "mention_c69c25fc296fc081d11667e3",
+      "type": "Community",
+      "title": "Jewish Community of Salonika",
+      "relation": "Participant",
+      "role": "Witness"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

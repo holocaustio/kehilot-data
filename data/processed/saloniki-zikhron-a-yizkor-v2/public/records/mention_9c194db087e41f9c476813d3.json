@@ -1,0 +1,132 @@
+{
+  "id": "mention_9c194db087e41f9c476813d3",
+  "type": "Publication",
+  "title": "HaHed",
+  "summary": "Newspaper identified as the source from which the poem was copied.",
+  "originalName": "ההד",
+  "confidence": "HIGH",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 470,
+  "printedPage": "448",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "newspaper",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_27bbb7fce9ed2acdc3197bba",
+      "pageId": "page_nybc313977_0470",
+      "scanIndex": 470,
+      "leafNumber": 469,
+      "printedPage": "448",
+      "passageCharStart": 208,
+      "passageCharEnd": 221,
+      "normalizedPassageCharStart": 208,
+      "normalizedPassageCharEnd": 221,
+      "pageCharStart": 208,
+      "pageCharEnd": 221,
+      "quote": "מהעיתון \"ההד\"",
+      "normalizedQuote": "מהעיתון \"ההד\"",
+      "modelQuote": "מהעיתון \"ההד\"",
+      "bbox": {
+        "left": 3385,
+        "top": 2266,
+        "right": 3575,
+        "bottom": 2307
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n469/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "ef7ba543a7e3d8edfbee077bd361566dc3fe7d56f128de03ec7449a09bd9e993",
+      "normalizedPassageChecksum": "94492ab998ccdee56002c549fc574834f20b240a1af309b1a9524154eb6ca9d2",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_5d8d0f96d4a20f6bc6ab9474",
+      "predicate": "Published In",
+      "subjectTitle": "Israel",
+      "objectTitle": "HaHed",
+      "confidence": "HIGH",
+      "qualifiers": {
+        "relationship": "poem copied from newspaper"
+      },
+      "evidence": {
+        "passageId": "passage_27bbb7fce9ed2acdc3197bba",
+        "pageId": "page_nybc313977_0470",
+        "scanIndex": 470,
+        "leafNumber": 469,
+        "printedPage": "448",
+        "passageCharStart": 184,
+        "passageCharEnd": 221,
+        "normalizedPassageCharStart": 184,
+        "normalizedPassageCharEnd": 221,
+        "pageCharStart": 184,
+        "pageCharEnd": 221,
+        "quote": "הועתק בשנתו ן \"ישראל \"\n\nמהעיתון \"ההד\"",
+        "normalizedQuote": "הועתק בשנתו ן \"ישראל \"\n\nמהעיתון \"ההד\"",
+        "modelQuote": "הועתק בשנתון \"ישראל\"\n\nמהעיתון \"ההד\"",
+        "bbox": {
+          "left": 3368,
+          "top": 2196,
+          "right": 3839,
+          "bottom": 2307
+        },
+        "scanUrl": "https://archive.org/details/nybc313977/page/n469/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+        "passageChecksum": "ef7ba543a7e3d8edfbee077bd361566dc3fe7d56f128de03ec7449a09bd9e993",
+        "normalizedPassageChecksum": "94492ab998ccdee56002c549fc574834f20b240a1af309b1a9524154eb6ca9d2",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_cd0c8aff66de4dacef2a44c0",
+      "type": "Publication",
+      "title": "Israel",
+      "relation": "Published In"
+    },
+    {
+      "id": "mention_0b3f7ffb5f35ee3600b05681",
+      "type": "Person",
+      "title": "Yehuda Avraham Cohen",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_02e5d80d2967c6ee0e7dbede",
+      "type": "Person",
+      "title": "M. M. Bashan",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_7b9f2d71debec93eeb27ca75",
+      "type": "Place",
+      "title": "Salonika",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_8e6dac69f37572c34b378a1e",
+      "type": "Place",
+      "title": "Jerusalem",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_1d7a5a32a68125fb7c9f892f",
+      "type": "Place",
+      "title": "Mandatory Palestine",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_cd0c8aff66de4dacef2a44c0",
+      "type": "Publication",
+      "title": "Israel",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

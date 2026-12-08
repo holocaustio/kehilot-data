@@ -1,0 +1,77 @@
+{
+  "id": "event_candidate_c28f90eaffc8134bf48bfe0d",
+  "type": "Event",
+  "title": "Meeting between Rabbi Jacob Meir and King George",
+  "summary": "The rabbi met the king at the port after the king delayed his departure for Athens.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 319,
+  "printedPage": "297",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Migration",
+  "uncertaintyNote": "The meeting is explicit, but no allowed eventType directly represents it.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_ab422162ee8d91be1f2bed30",
+      "pageId": "page_nybc313977_0319",
+      "scanIndex": 319,
+      "leafNumber": 318,
+      "printedPage": "297",
+      "passageCharStart": 1090,
+      "passageCharEnd": 1149,
+      "normalizedPassageCharStart": 1090,
+      "normalizedPassageCharEnd": 1149,
+      "pageCharStart": 1090,
+      "pageCharEnd": 1149,
+      "quote": "הלכת י לנמ ל לפגשו , בלוויי ת רא ש הקהילה , מ ר יעק ב קאזיס",
+      "normalizedQuote": "הלכת י לנמ ל לפגשו , בלוויי ת רא ש הקהילה , מ ר יעק ב קאזיס",
+      "modelQuote": "הלכתי לנמל לפגשו, בלוויית ראש הקהילה, מר יעקב קאזיס",
+      "bbox": {
+        "left": 2443,
+        "top": 1899,
+        "right": 4413,
+        "bottom": 1979
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n318/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "bcf4cc5781cba6eb70a7003139e2fbc362eb292549a1397d18435065421ac477",
+      "normalizedPassageChecksum": "f47f55b99fa6715960f3c849c82f305ce383997c3310f59dabbd15859882a4d8",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_7dfeeecc63523321615eb2f1",
+      "type": "Place",
+      "title": "Port",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_9aa9a3d2003493f7e00cf8e9",
+      "type": "Person",
+      "title": "Jacob Meir",
+      "relation": "Participant",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_668ee103e1943df96ac79ec6",
+      "type": "Person",
+      "title": "George (Georgios)",
+      "relation": "Participant",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_c9fd9bc90022c71adede279d",
+      "type": "Person",
+      "title": "Jacob Kazis",
+      "relation": "Participant",
+      "role": "Participant"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

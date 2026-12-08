@@ -1,0 +1,62 @@
+{
+  "id": "event_candidate_0d9fcf7c8239b2bc4b4ee14e",
+  "type": "Event",
+  "title": "Dr. Kurtz deported to Vienna",
+  "summary": "The Germans arrested Dr. Kurtz and deported him to Vienna by airplane.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 258,
+  "printedPage": "236",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Deportation",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d2a5790906dc02c6be64561a",
+      "pageId": "page_nybc313977_0258",
+      "scanIndex": 258,
+      "leafNumber": 257,
+      "printedPage": "236",
+      "passageCharStart": 23,
+      "passageCharEnd": 68,
+      "normalizedPassageCharStart": 23,
+      "normalizedPassageCharEnd": 68,
+      "pageCharStart": 3466,
+      "pageCharEnd": 3511,
+      "quote": "נעצר ו ע״ י הגרמני ם והוגל ו לווינ ה באווירון",
+      "normalizedQuote": "נעצר ו ע״ י הגרמני ם והוגל ו לווינ ה באווירון",
+      "modelQuote": "נעצרו ע״י הגרמנים והוגלו לווינה באווירון",
+      "bbox": {
+        "left": 1310,
+        "top": 5427,
+        "right": 2734,
+        "bottom": 5505
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n257/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "2fa0a152dc249e2254b1025292ead31574e23e0733adf8fc3c95f944cba1ed31",
+      "normalizedPassageChecksum": "cb6840719cc35a31d13b657cb5720c0e484c04828800b3e858d35ef0507e5024",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_257de99bb43c03937fac7ae7",
+      "type": "Place",
+      "title": "Vienna",
+      "relation": "Occurred At"
+    },
+    {
+      "id": "mention_0d1e1f4ab2bd33e0beca986b",
+      "type": "Person",
+      "title": "Dr. Kurtz",
+      "relation": "Participant",
+      "role": "Victim"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

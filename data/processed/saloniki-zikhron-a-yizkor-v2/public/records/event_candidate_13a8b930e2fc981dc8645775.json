@@ -1,0 +1,63 @@
+{
+  "id": "event_candidate_13a8b930e2fc981dc8645775",
+  "type": "Event",
+  "title": "Execution of the Janissaries",
+  "summary": "Sultan Mahmud had the Janissaries executed.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 123,
+  "printedPage": "101",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Murder",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_0de74c9eb8ee040d5031d07b",
+      "pageId": "page_nybc313977_0123",
+      "scanIndex": 123,
+      "leafNumber": 122,
+      "printedPage": "101",
+      "passageCharStart": 8,
+      "passageCharEnd": 51,
+      "normalizedPassageCharStart": 8,
+      "normalizedPassageCharEnd": 51,
+      "pageCharStart": 3509,
+      "pageCharEnd": 3552,
+      "quote": "הוצי א שולט ן מחמו ד א ת הייניצ׳ארי ם להורג",
+      "normalizedQuote": "הוצי א שולט ן מחמו ד א ת הייניצ׳ארי ם להורג",
+      "modelQuote": "הוציא שולטן מחמוד את הייניצ׳ארים להורג",
+      "bbox": {
+        "left": 2774,
+        "top": 4301,
+        "right": 4278,
+        "bottom": 4383
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n122/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "d5e1521d0dd178e5b90752cbca0b4c184e33d2063ff1877462ec51e6eebfba77",
+      "normalizedPassageChecksum": "08722dfc84db34cab1984c7f9ee30095ee7b3a700b6c97d347bd21349f6224b9",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_de3f438df9388e8b346570d0",
+      "type": "Person",
+      "title": "Sultan Mahmud",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    },
+    {
+      "id": "mention_3a81cbe93e4c35da6df58883",
+      "type": "Organization",
+      "title": "Janissaries",
+      "relation": "Participant",
+      "role": "Victim"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}

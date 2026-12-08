@@ -1,0 +1,114 @@
+{
+  "id": "mention_1a860aa0601db19147d4df9c",
+  "type": "Organization",
+  "title": "Security Service",
+  "summary": "German security service commission imposed racial laws in Saloniki.",
+  "originalName": "שירות הביטחון",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 263,
+  "printedPage": "241",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "security service",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_6bf678ef2ff0f190dc7c1b97",
+      "pageId": "page_nybc313977_0263",
+      "scanIndex": 263,
+      "leafNumber": 262,
+      "printedPage": "241",
+      "passageCharStart": 372,
+      "passageCharEnd": 395,
+      "normalizedPassageCharStart": 372,
+      "normalizedPassageCharEnd": 395,
+      "pageCharStart": 1595,
+      "pageCharEnd": 1618,
+      "quote": "ועד ת \"שירו ת הביטחון \"",
+      "normalizedQuote": "ועד ת \"שירו ת הביטחון \"",
+      "modelQuote": "ועדת \"שירות הביטחון\"",
+      "bbox": {
+        "left": 1569,
+        "top": 2774,
+        "right": 2461,
+        "bottom": 2838
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n262/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "741662109c36db89a45505ca4c67e2538df885c5532cdbb929a7b075b7fc6870",
+      "normalizedPassageChecksum": "150ebe2b957472a31eb18a3edd5e082bcbf603f782cedc9b1980765d41b36bb2",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_83d95a71098d912e512ef0a1",
+      "type": "Migration",
+      "title": "German security commission arrives in Saloniki",
+      "summary": "A security commission arrived in the city on February 6, 1943.",
+      "dateStart": "1943-02-06",
+      "dateEnd": "1943-02-06",
+      "confidence": "HIGH",
+      "evidence": {
+        "passageId": "passage_6bf678ef2ff0f190dc7c1b97",
+        "pageId": "page_nybc313977_0263",
+        "scanIndex": 263,
+        "leafNumber": 262,
+        "printedPage": "241",
+        "passageCharStart": 339,
+        "passageCharEnd": 395,
+        "normalizedPassageCharStart": 339,
+        "normalizedPassageCharEnd": 395,
+        "pageCharStart": 1562,
+        "pageCharEnd": 1618,
+        "quote": "וב־ 6 בפברוא ר 1943 הגיע ה לעי ר ועד ת \"שירו ת הביטחון \"",
+        "normalizedQuote": "וב־ 6 בפברוא ר 1943 הגיע ה לעי ר ועד ת \"שירו ת הביטחון \"",
+        "modelQuote": "וב־6 בפברואר1943 הגיעה לעיר ועדת \"שירות הביטחון\"",
+        "bbox": {
+          "left": 1569,
+          "top": 2764,
+          "right": 3661,
+          "bottom": 2838
+        },
+        "scanUrl": "https://archive.org/details/nybc313977/page/n262/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+        "passageChecksum": "741662109c36db89a45505ca4c67e2538df885c5532cdbb929a7b075b7fc6870",
+        "normalizedPassageChecksum": "150ebe2b957472a31eb18a3edd5e082bcbf603f782cedc9b1980765d41b36bb2",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_83d95a71098d912e512ef0a1",
+      "type": "Event",
+      "title": "German security commission arrives in Saloniki",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_70678be0631aaccde4ad2e0e",
+      "type": "Person",
+      "title": "Eichmann",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_323acb9652f3911689ab7d6e",
+      "type": "Place",
+      "title": "Saloniki",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_bdcee124e810e256126096b4",
+      "type": "Document",
+      "title": "Nuremberg Laws",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

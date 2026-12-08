@@ -1,0 +1,113 @@
+{
+  "id": "mention_07b22bf2676d121c08be49b9",
+  "type": "Publication",
+  "title": "Aksiyon",
+  "summary": "A newspaper that later appeared on Saturdays.",
+  "originalName": "ה״אקסייון",
+  "confidence": "MEDIUM",
+  "validation": "EXACT_RAW_OCR",
+  "scanIndex": 252,
+  "printedPage": "230",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "newspaper",
+  "uncertaintyNote": "Transliteration follows the Hebrew OCR.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_aca8ee3bedeb7f6f46e2fb72",
+      "pageId": "page_nybc313977_0252",
+      "scanIndex": 252,
+      "leafNumber": 251,
+      "printedPage": "230",
+      "passageCharStart": 371,
+      "passageCharEnd": 380,
+      "normalizedPassageCharStart": 371,
+      "normalizedPassageCharEnd": 380,
+      "pageCharStart": 2389,
+      "pageCharEnd": 2398,
+      "quote": "ה״אקסייון",
+      "normalizedQuote": "ה״אקסייון",
+      "modelQuote": "ה״אקסייון",
+      "bbox": {
+        "left": 1038,
+        "top": 3313,
+        "right": 1390,
+        "bottom": 3375
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n251/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "70cc98ee7d42f0b45b108534172a69236c308bc7f7f39d5db9e3f8972356c072",
+      "normalizedPassageChecksum": "69a9264191e3886022472dcc276229fc4b1667d5cce496effd520797a5c41479",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "EXACT_RAW_OCR",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_f18fd80b56f32111df17ef91",
+      "predicate": "Worked At",
+      "subjectTitle": "Eli Francis",
+      "objectTitle": "Aksiyon",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "Context indicates he was the newspaper's editor, but the excerpt does not explicitly connect his title to Aksiyon.",
+      "evidence": {
+        "passageId": "passage_aca8ee3bedeb7f6f46e2fb72",
+        "pageId": "page_nybc313977_0252",
+        "scanIndex": 252,
+        "leafNumber": 251,
+        "printedPage": "230",
+        "passageCharStart": 591,
+        "passageCharEnd": 611,
+        "normalizedPassageCharStart": 591,
+        "normalizedPassageCharEnd": 611,
+        "pageCharStart": 2609,
+        "pageCharEnd": 2629,
+        "quote": "העורך אל י פ׳ראנסי ס",
+        "normalizedQuote": "העורך אל י פ׳ראנסי ס",
+        "modelQuote": "העורך אלי פ׳ראנסיס",
+        "bbox": {
+          "left": 2560,
+          "top": 3607,
+          "right": 3230,
+          "bottom": 3687
+        },
+        "scanUrl": "https://archive.org/details/nybc313977/page/n251/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+        "passageChecksum": "70cc98ee7d42f0b45b108534172a69236c308bc7f7f39d5db9e3f8972356c072",
+        "normalizedPassageChecksum": "69a9264191e3886022472dcc276229fc4b1667d5cce496effd520797a5c41479",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_156138254cda1579c43bc2e3",
+      "type": "Person",
+      "title": "Eli Francis",
+      "relation": "Worked At"
+    },
+    {
+      "id": "mention_70b42ca02ac696dfd52f41a5",
+      "type": "Person",
+      "title": "Elia Vilaysid",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_d6e43fae89528c493101028c",
+      "type": "Publication",
+      "title": "Misazhiro",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_156138254cda1579c43bc2e3",
+      "type": "Person",
+      "title": "Eli Francis",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

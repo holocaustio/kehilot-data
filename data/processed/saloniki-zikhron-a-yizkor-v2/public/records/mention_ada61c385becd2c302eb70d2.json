@@ -1,0 +1,151 @@
+{
+  "id": "mention_ada61c385becd2c302eb70d2",
+  "type": "Organization",
+  "title": "Italian troops",
+  "summary": "Thousands of Italian troops entered Saloniki in October 1915.",
+  "originalName": "איטלקים",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 227,
+  "printedPage": "205",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "military forces",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_bbd73c2b3a7e0f90afcd4602",
+      "pageId": "page_nybc313977_0227",
+      "scanIndex": 227,
+      "leafNumber": 226,
+      "printedPage": "205",
+      "passageCharStart": 261,
+      "passageCharEnd": 269,
+      "normalizedPassageCharStart": 261,
+      "normalizedPassageCharEnd": 269,
+      "pageCharStart": 3823,
+      "pageCharEnd": 3831,
+      "quote": "איטלקי ם",
+      "normalizedQuote": "איטלקי ם",
+      "modelQuote": "איטלקים",
+      "bbox": {
+        "left": 2234,
+        "top": 5568,
+        "right": 2916,
+        "bottom": 5650
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n226/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "cc9adcc6b6c73d7fafdad62c82b8ab66ee13da7bec1d53fdaacfbff959fb7d55",
+      "normalizedPassageChecksum": "fd99c7b9869e94af50f50d1e0f835b7f4c3d1d3673bf8f6f91713013e5a51126",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [],
+  "events": [
+    {
+      "id": "event_candidate_54adac024179f674ca63143c",
+      "type": "Migration",
+      "title": "Allied troops enter Saloniki",
+      "summary": "Thousands of French, English, and Italian troops entered Saloniki in October 1915; Serbian troops also arrived.",
+      "dateStart": "1915-10",
+      "dateEnd": "1915-10",
+      "confidence": "HIGH",
+      "uncertaintyNote": "The Serbian troops are separately mentioned without an arrival date.",
+      "evidence": {
+        "passageId": "passage_bbd73c2b3a7e0f90afcd4602",
+        "pageId": "page_nybc313977_0227",
+        "scanIndex": 227,
+        "leafNumber": 226,
+        "printedPage": "205",
+        "passageCharStart": 229,
+        "passageCharEnd": 296,
+        "normalizedPassageCharStart": 229,
+        "normalizedPassageCharEnd": 296,
+        "pageCharStart": 3791,
+        "pageCharEnd": 3858,
+        "quote": "אלפ י חיילי ם צרפתים , אנגלי ם ואיטלקי ם לשלוניק י (באוקטוב ר 1915)",
+        "normalizedQuote": "אלפ י חיילי ם צרפתים , אנגלי ם ואיטלקי ם לשלוניק י (באוקטוב ר 1915)",
+        "modelQuote": "אלפי חיילים צרפתים, אנגלים ואיטלקים לשלוניקי (באוקטובר 1915)",
+        "bbox": {
+          "left": 1612,
+          "top": 5564,
+          "right": 3916,
+          "bottom": 5650
+        },
+        "scanUrl": "https://archive.org/details/nybc313977/page/n226/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+        "passageChecksum": "cc9adcc6b6c73d7fafdad62c82b8ab66ee13da7bec1d53fdaacfbff959fb7d55",
+        "normalizedPassageChecksum": "fd99c7b9869e94af50f50d1e0f835b7f4c3d1d3673bf8f6f91713013e5a51126",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "event_candidate_54adac024179f674ca63143c",
+      "type": "Event",
+      "title": "Allied troops enter Saloniki",
+      "relation": "Participated In",
+      "role": "Participant"
+    },
+    {
+      "id": "mention_7adfe2b3f31dc6c3fdf85274",
+      "type": "Person",
+      "title": "Constantine",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_a39374288176991572201656",
+      "type": "Person",
+      "title": "Wilhelm II",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_6dabb1ad1f08002c2f6afffa",
+      "type": "Person",
+      "title": "Venizelos",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_b4513f6a3377bd538244d503",
+      "type": "Person",
+      "title": "Alexandros",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_323acb9652f3911689ab7d6e",
+      "type": "Place",
+      "title": "Saloniki",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_9d00178992356926c5d42bd0",
+      "type": "Organization",
+      "title": "French troops",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_21f4b0f02daea1194b0300c2",
+      "type": "Organization",
+      "title": "English troops",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_c58f6c9832bf71810196b4de",
+      "type": "Organization",
+      "title": "Serbian troops",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_f2bbf33e54fc53f891fc23c4",
+      "type": "Organization",
+      "title": "German Zeppelins",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

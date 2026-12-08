@@ -1,0 +1,64 @@
+{
+  "id": "event_candidate_f6862c05be57501597b13f16",
+  "type": "Event",
+  "title": "Sultan deposed by the Janissaries",
+  "summary": "The Janissaries removed the sultan from his throne and enthroned Mustafa IV.",
+  "confidence": "HIGH",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 120,
+  "printedPage": "98",
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "event",
+  "subtype": "Arrest",
+  "uncertaintyNote": "Deposition is not an allowed event type; ARREST is not an exact fit.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_4f2b691c6639205ecdc5884f",
+      "pageId": "page_nybc313977_0120",
+      "scanIndex": 120,
+      "leafNumber": 119,
+      "printedPage": "98",
+      "passageCharStart": 1120,
+      "passageCharEnd": 1197,
+      "normalizedPassageCharStart": 1120,
+      "normalizedPassageCharEnd": 1197,
+      "pageCharStart": 2276,
+      "pageCharEnd": 2353,
+      "quote": "הייניצ׳ארי ם\nהורידו אות ו מכסא ו והמליכ ו כמקומ ו א ת שולט ן מוסטאפ ה הרביע י",
+      "normalizedQuote": "הייניצ׳ארי ם\nהורידו אות ו מכסא ו והמליכ ו כמקומ ו א ת שולט ן מוסטאפ ה הרביע י",
+      "modelQuote": "הייניצ׳ארים הורידו אותו מכסאו והמליכו כמקומו את שולטן מוסטאפה הרביעי",
+      "bbox": {
+        "left": 460,
+        "top": 3554,
+        "right": 3192,
+        "bottom": 3708
+      },
+      "scanUrl": "https://archive.org/details/nybc313977/page/n119/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313977/nybc313977.pdf",
+      "passageChecksum": "b1838c5779cf57071e759bd8dbbe77f30a505913ae54712bd70baa130fd46eae",
+      "normalizedPassageChecksum": "fe2183e2ec959df45ae8d34e06a2f549a2d3a6458bd7ad7712c9f60607cd7776",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "connections": [
+    {
+      "id": "mention_3a81cbe93e4c35da6df58883",
+      "type": "Organization",
+      "title": "Janissaries",
+      "relation": "Participant",
+      "role": "Perpetrator"
+    },
+    {
+      "id": "mention_56c26aa2b3beeadb48b90a7c",
+      "type": "Person",
+      "title": "Sultan Mustafa IV",
+      "relation": "Participant",
+      "role": "Participant"
+    }
+  ],
+  "claims": [],
+  "events": [],
+  "publicationEligible": false
+}
