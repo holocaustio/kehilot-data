@@ -1,0 +1,588 @@
+{
+ "about": "Memorial records that are not Yizkor books, for research only (not served). Fetched by kehilot/scripts/download-memorial-records.mjs into data/memorial-records/<id>/: ocr.txt and source.json are committed; PDFs and scans stay local (*.pdf is gitignored).",
+ "records": [
+  {
+   "id": "westfalen-lippe-detmold",
+   "title": "Historisches Handbuch der jüdischen Gemeinschaften in Westfalen und Lippe: Regierungsbezirk Detmold",
+   "place": "Detmold district, Westphalia-Lippe",
+   "country": "Germany",
+   "language": "German",
+   "kind": "handbook",
+   "sourceUrl": "https://www.uni-muenster.de/Staedtegeschichte/projekte/Juedische_Gemeinschaften.shtml",
+   "rights": "CC BY-NC-ND 3.0 DE (open-access e-book, 2021)",
+   "files": [
+    {
+     "url": "https://www.lwl.org/hiko-download/HiKo_Neue_Folge_010_(2021).pdf",
+     "as": "source.pdf"
+    }
+   ]
+  },
+  {
+   "id": "westfalen-lippe-arnsberg",
+   "title": "Historisches Handbuch der jüdischen Gemeinschaften in Westfalen und Lippe: Regierungsbezirk Arnsberg",
+   "place": "Arnsberg district, Westphalia-Lippe",
+   "country": "Germany",
+   "language": "German",
+   "kind": "handbook",
+   "sourceUrl": "https://www.uni-muenster.de/Staedtegeschichte/projekte/Juedische_Gemeinschaften.shtml",
+   "rights": "CC BY-NC-ND 3.0 DE (open-access e-book, 2021)",
+   "files": [
+    {
+     "url": "https://www.lwl.org/hiko-download/HiKo_Neue_Folge_012_(2021).pdf",
+     "as": "source.pdf"
+    }
+   ]
+  },
+  {
+   "id": "westfalen-lippe-muenster",
+   "title": "Historisches Handbuch der jüdischen Gemeinschaften in Westfalen und Lippe: Regierungsbezirk Münster",
+   "place": "Münster district, Westphalia-Lippe",
+   "country": "Germany",
+   "language": "German",
+   "kind": "handbook",
+   "sourceUrl": "https://www.uni-muenster.de/Staedtegeschichte/projekte/Juedische_Gemeinschaften.shtml",
+   "rights": "CC BY-NC-ND 3.0 DE (open-access e-book, 2021)",
+   "files": [
+    {
+     "url": "https://www.lwl.org/hiko-download/HiKo_XLV_2_(2021).pdf",
+     "as": "source.pdf"
+    }
+   ]
+  },
+  {
+   "id": "laupheim-gedenkbuch",
+   "title": "Die jüdische Gemeinde Laupheim und ihre Zerstörung: Biografische Abrisse ihrer Mitglieder nach dem Stand von 1933",
+   "place": "Laupheim",
+   "country": "Germany",
+   "language": "German (and English translation)",
+   "kind": "memorial-book",
+   "sourceUrl": "https://www.gedenk-buch.de/",
+   "rights": "Published by the GGG Laupheim, free to read and download on its site",
+   "files": [
+    {
+     "url": "https://www.gedenk-buch.de/GB_Nachdruck/001_Gedenkbuch_digital.pdf",
+     "as": "source.pdf"
+    }
+   ],
+   "crawl": {
+    "page": "https://www.gedenk-buch.de/Memorybook%20of%20Laupheim%20Index.htm",
+    "linkPattern": "^PDF/Englisch/.*\\.pdf$",
+    "asDir": "english"
+   }
+  },
+  {
+   "id": "hildesheim-gedenkbuch",
+   "title": "Gedenkbuch für die als Juden verfolgten Hildesheimerinnen und Hildesheimer",
+   "place": "Hildesheim",
+   "country": "Germany",
+   "language": "German",
+   "kind": "memorial-book",
+   "sourceUrl": "https://stadtarchiv.stadt-hildesheim.de/themen/gedenkbuch/",
+   "rights": "Published by the city archive as a free PDF",
+   "crawl": {
+    "page": "https://stadtarchiv.stadt-hildesheim.de/themen/gedenkbuch/",
+    "linkText": "PDF-Fassung des Gedenkbuchs",
+    "as": "source.pdf"
+   }
+  },
+  {
+   "id": "freigericht-somborn-totenbuch",
+   "title": "Opfer der nationalsozialistischen Verfolgung der Jüdischen Gemeinde Freigericht-Somborn: Totenbuch",
+   "place": "Freigericht-Somborn",
+   "country": "Germany",
+   "language": "German",
+   "kind": "memorial-book",
+   "sourceUrl": "https://www.freigericht.de/erleben-entdecken/wissenswertes/juedische-gemeinde/",
+   "rights": "Published by the municipality as a free PDF",
+   "files": [
+    {
+     "url": "https://www.freigericht.de/erleben-entdecken/wissenswertes/juedische-gemeinde/totenbuch.pdf?cid=8tr",
+     "as": "source.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kassel-namen-und-schicksale",
+   "title": "Namen und Schicksale der Juden Kassels 1933–1945",
+   "place": "Kassel",
+   "country": "Germany",
+   "language": "German",
+   "kind": "memorial-book",
+   "sourceUrl": "https://kobra.uni-kassel.de/handle/123456789/2013121644679",
+   "rights": "Open-access repository (KOBRA, University of Kassel)",
+   "files": [
+    {
+     "url": "https://kobra.uni-kassel.de/bitstream/handle/123456789/2013121644679/SchicksaleDerJudenKassels.pdf.txt?sequence=5",
+     "as": "ocr.txt"
+    }
+   ]
+  },
+  {
+   "id": "bamberg-gedenkbuch",
+   "title": "Gedenkbuch der jüdischen Bürger Bambergs: Opfer des nationalsozialistischen Terrors 1933–1945",
+   "place": "Bamberg",
+   "country": "Germany",
+   "language": "German",
+   "kind": "memorial-book",
+   "sourceUrl": "https://fis.uni-bamberg.de/opus/221",
+   "rights": "Open-access repository (University of Bamberg)",
+   "files": [
+    {
+     "url": "https://fis.uni-bamberg.de/server/api/core/bitstreams/2261047b-fe8e-4bec-83d3-760fd42a0eed/content",
+     "as": "source.pdf"
+    }
+   ]
+  },
+  {
+   "id": "oerlinghausen-erinnerungsbuch",
+   "title": "Erinnerungsbuch für die NS-Opfer aus Oerlinghausen (4. Ausgabe)",
+   "place": "Oerlinghausen",
+   "country": "Germany",
+   "language": "German",
+   "kind": "memorial-book",
+   "sourceUrl": "https://www.oerlinghausen.de",
+   "rights": "Published by the town as a free PDF",
+   "files": [
+    {
+     "url": "https://www.oerlinghausen.de/de-wAssets/docs/Erinnerungsbuch_NS-Opfer_Oerlinghausen_vierte_Ausgabe.pdf",
+     "as": "source.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lemgo-opfer-ns-zeit",
+   "title": "Opfer der NS-Zeit in Lemgo (Stand 2022)",
+   "place": "Lemgo",
+   "country": "Germany",
+   "language": "German",
+   "kind": "memorial-book",
+   "sourceUrl": "https://www.lemgo.de",
+   "rights": "Published by the city archive as a free PDF",
+   "files": [
+    {
+     "url": "https://www.lemgo.de/fileadmin/user_upload/Dokumente/Stadtarchiv/Online-Dokumentationen/47_17_07-01_Opfer_NS-Zeit_Stand_2022.pdf",
+     "as": "source.pdf"
+    }
+   ]
+  },
+  {
+   "id": "memmingen-ewige-namen",
+   "title": "„Ewige Namen gebe ich ihnen…“ Gedenkschrift für die jüdischen Opfer aus Memmingen",
+   "place": "Memmingen",
+   "country": "Germany",
+   "language": "German",
+   "kind": "memorial-book",
+   "sourceUrl": "https://www.alemannia-judaica.de/memmingen_synagoge.htm",
+   "rights": "Published by the city archive; hosted by Alemannia Judaica",
+   "files": [
+    {
+     "url": "https://www.alemannia-judaica.de/images/Images%20440/Memmingen%20Gedenkheft%20010.pdf",
+     "as": "source.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ichenhausen-gedenkbuch",
+   "title": "Gedenkbuch: Namen und Schicksale der Juden aus Ichenhausen 1933–1945",
+   "place": "Ichenhausen",
+   "country": "Germany",
+   "language": "German",
+   "kind": "memorial-book",
+   "sourceUrl": "https://archive.org/details/ger-gedenkbuch-namen-und-schicksale-der-juden-aus-ichenhausen-1933-1945",
+   "rights": "Internet Archive item",
+   "archive": {
+    "identifier": "ger-gedenkbuch-namen-und-schicksale-der-juden-aus-ichenhausen-1933-1945"
+   }
+  },
+  {
+   "id": "ichenhausen-memorial-book-english",
+   "title": "Memorial Book: Names and Fates of the Jews from Ichenhausen 1933–1945 (English)",
+   "place": "Ichenhausen",
+   "country": "Germany",
+   "language": "English",
+   "kind": "memorial-book",
+   "sourceUrl": "https://archive.org/details/english-memorial-book-names-and-fates-of-the-jews-from-ichenhausen-1933-1945",
+   "rights": "Internet Archive item",
+   "archive": {
+    "identifier": "english-memorial-book-names-and-fates-of-the-jews-from-ichenhausen-1933-1945"
+   }
+  },
+  {
+   "id": "ichenhausen-friedhof-namen",
+   "title": "Alphabetische Zusammenstellung der Namen auf den Grabsteinen im vorderen Teil des israelitischen Friedhofes in Ichenhausen",
+   "place": "Ichenhausen",
+   "country": "Germany",
+   "language": "German",
+   "kind": "cemetery-record",
+   "sourceUrl": "https://archive.org/details/alphabetischezus1440unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "alphabetischezus1440unse"
+   }
+  },
+  {
+   "id": "breslau-frauenbund-gedenkbuch",
+   "title": "Gedenkbuch: Jüdischer Frauenbund, Ortsgruppe Breslau (1908–1928)",
+   "place": "Breslau (Wrocław)",
+   "country": "Poland",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/gedenkbuchjdisch00unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "gedenkbuchjdisch00unse"
+   }
+  },
+  {
+   "id": "proskau-geschichte",
+   "title": "Geschichte der Juden in Proskau O/S.",
+   "place": "Proskau (Prószków)",
+   "country": "Poland",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/geschichtederjud1440unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "geschichtederjud1440unse"
+   }
+  },
+  {
+   "id": "eisenach-geschichte",
+   "title": "Geschichte der Eisenacher Juden",
+   "place": "Eisenach",
+   "country": "Germany",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/geschichtedereis1383unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "geschichtedereis1383unse"
+   }
+  },
+  {
+   "id": "aschbach-chronik",
+   "title": "Drei Auszüge aus der Chronik über Aschbach (Oberfranken)",
+   "place": "Aschbach (Upper Franconia)",
+   "country": "Germany",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/dreiauszugeausde1441unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "dreiauszugeausde1441unse"
+   }
+  },
+  {
+   "id": "tann-friedhof",
+   "title": "Die Gräberreihen auf dem israelitischen Friedhof zu Tann",
+   "place": "Tann (Rhön)",
+   "country": "Germany",
+   "language": "German",
+   "kind": "cemetery-record",
+   "sourceUrl": "https://archive.org/details/diegraberreihena1441unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "diegraberreihena1441unse"
+   }
+  },
+  {
+   "id": "juenkerath-schicksal",
+   "title": "Das Schicksal der Jünkerather Juden",
+   "place": "Jünkerath",
+   "country": "Germany",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/dasschicksalderj1384unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "dasschicksalderj1384unse"
+   }
+  },
+  {
+   "id": "obbach-juden",
+   "title": "Die Juden in Obbach",
+   "place": "Obbach",
+   "country": "Germany",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/diejudeninobbach1441unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "diejudeninobbach1441unse"
+   }
+  },
+  {
+   "id": "warburg-kultusgemeinde",
+   "title": "Nachforschungen zum Schicksal der Jüdischen Kultusgemeinde zu Warburg",
+   "place": "Warburg",
+   "country": "Germany",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/nachforschungenz1441unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "nachforschungenz1441unse"
+   }
+  },
+  {
+   "id": "bad-driburg-friedhof",
+   "title": "Der jüdische Friedhof in Bad Driburg",
+   "place": "Bad Driburg",
+   "country": "Germany",
+   "language": "German",
+   "kind": "cemetery-record",
+   "sourceUrl": "https://archive.org/details/derjudischefried1441unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "derjudischefried1441unse"
+   }
+  },
+  {
+   "id": "krotoschin-friedhof",
+   "title": "Verzeichnis der Gräber auf dem Friedhof in Krotoschin",
+   "place": "Krotoschin (Krotoszyn)",
+   "country": "Poland",
+   "language": "German",
+   "kind": "cemetery-record",
+   "sourceUrl": "https://archive.org/details/verzeichnisdergr1425unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "verzeichnisdergr1425unse"
+   }
+  },
+  {
+   "id": "giessen-theresienstadt",
+   "title": "Juden von Gießen im Konzentrationslager Theresienstadt",
+   "place": "Giessen",
+   "country": "Germany",
+   "language": "German",
+   "kind": "deportation-list",
+   "sourceUrl": "https://archive.org/details/judenvongiesseni1385unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "judenvongiesseni1385unse"
+   }
+  },
+  {
+   "id": "kassel-sobibor",
+   "title": "Nach Sobibor deportierte Kasseler Juden und Jüdinnen",
+   "place": "Kassel",
+   "country": "Germany",
+   "language": "German",
+   "kind": "deportation-list",
+   "sourceUrl": "https://archive.org/details/nachsobibordepor1318unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "nachsobibordepor1318unse"
+   }
+  },
+  {
+   "id": "augsburg-deportations",
+   "title": "Deportations November 1941 – February 20, 1945 (Augsburg)",
+   "place": "Augsburg",
+   "country": "Germany",
+   "language": "German, English",
+   "kind": "deportation-list",
+   "sourceUrl": "https://archive.org/details/deportationsnove1425unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "deportationsnove1425unse"
+   }
+  },
+  {
+   "id": "meerholz-juden",
+   "title": "Die Juden in und um Meerholz",
+   "place": "Meerholz",
+   "country": "Germany",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/diejudeninundumm1315unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "diejudeninundumm1315unse"
+   }
+  },
+  {
+   "id": "wesseling-juden",
+   "title": "Zur Lage der Wesselinger Juden zwischen 1933 und 1939",
+   "place": "Wesseling",
+   "country": "Germany",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/zurlagederwessel1441unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "zurlagederwessel1441unse"
+   }
+  },
+  {
+   "id": "bremke-juden",
+   "title": "Juden in Bremke",
+   "place": "Bremke",
+   "country": "Germany",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/judeninbremke1440unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "judeninbremke1440unse"
+   }
+  },
+  {
+   "id": "stolzenau-geschichte",
+   "title": "Zur Geschichte der Juden von Stolzenau",
+   "place": "Stolzenau",
+   "country": "Germany",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/zurgeschichteder1441unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "zurgeschichteder1441unse"
+   }
+  },
+  {
+   "id": "landsberg-warthe-friedhof",
+   "title": "Verzeichnis der auf dem jüdischen Friedhof in Landsberg/Warthe noch lesbaren deutschen Inschriften",
+   "place": "Landsberg an der Warthe (Gorzów Wielkopolski)",
+   "country": "Poland",
+   "language": "German",
+   "kind": "cemetery-record",
+   "sourceUrl": "https://archive.org/details/verzeichnisderau1440unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "verzeichnisderau1440unse"
+   }
+  },
+  {
+   "id": "bacharach-synagoge",
+   "title": "Synagogue in Bacharach-Steg",
+   "place": "Bacharach",
+   "country": "Germany",
+   "language": "German, English",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/synagogueinbachr1441unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "synagogueinbachr1441unse"
+   }
+  },
+  {
+   "id": "korneuburg-synagoge",
+   "title": "Ehemalige Synagoge (Roßmühle) in Stadt Korneuburg",
+   "place": "Korneuburg",
+   "country": "Austria",
+   "language": "German",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/ehemsynagogeromu1441unse",
+   "rights": "Leo Baeck Institute, open access",
+   "archive": {
+    "identifier": "ehemsynagogeromu1441unse"
+   }
+  },
+  {
+   "id": "aalten-joodse-gemeente",
+   "title": "De Joodse Gemeente in Aalten",
+   "place": "Aalten",
+   "country": "Netherlands",
+   "language": "Dutch",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/de-joodse-gemeente-in-aalten",
+   "rights": "Internet Archive item",
+   "archive": {
+    "identifier": "de-joodse-gemeente-in-aalten"
+   }
+  },
+  {
+   "id": "villani-bolzano-trento-belluno",
+   "title": "Ebrei fra leggi razziste e deportazioni nelle province di Bolzano, Trento e Belluno",
+   "place": "Bolzano, Trento and Belluno",
+   "country": "Italy",
+   "language": "Italian",
+   "kind": "deportation-list",
+   "sourceUrl": "https://archive.org/details/M-991017457509706186",
+   "rights": "Internet Archive item (Fondazione Bruno Kessler)",
+   "archive": {
+    "identifier": "M-991017457509706186"
+   }
+  },
+  {
+   "id": "toscana-arrestati-deportati",
+   "title": "Arrestati e deportati dalle province della Toscana settentrionale (appendice)",
+   "place": "Northern Tuscany",
+   "country": "Italy",
+   "language": "Italian",
+   "kind": "deportation-list",
+   "sourceUrl": "https://archive.org/details/appendice.-arrestati-e-deportati-dalle-province-della-toscana-settentrionale",
+   "rights": "Internet Archive item",
+   "archive": {
+    "identifier": "appendice.-arrestati-e-deportati-dalle-province-della-toscana-settentrionale"
+   }
+  },
+  {
+   "id": "livorno-comunita",
+   "title": "Cenni storici sulla comunità ebraica e sulla sinagoga di Livorno",
+   "place": "Livorno",
+   "country": "Italy",
+   "language": "Italian",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/cenni-storici-sulla-comunita-ebraica-e-sulla-sinagoga-di-livorno",
+   "rights": "Internet Archive item",
+   "archive": {
+    "identifier": "cenni-storici-sulla-comunita-ebraica-e-sulla-sinagoga-di-livorno"
+   }
+  },
+  {
+   "id": "mantova-ebraica",
+   "title": "Mantova, la città e gli ebrei: storia, cultura, luoghi e memoria",
+   "place": "Mantua",
+   "country": "Italy",
+   "language": "Italian",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/guida-mantova-ebraica",
+   "rights": "Internet Archive item",
+   "archive": {
+    "identifier": "guida-mantova-ebraica"
+   }
+  },
+  {
+   "id": "haguenau-histoire",
+   "title": "Histoire des Juifs de Haguenau, suivie des recensements de 1763, 1784 et 1808",
+   "place": "Haguenau",
+   "country": "France",
+   "language": "French",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/histoiredesjuif00schegoog",
+   "rights": "Public domain (1885)",
+   "archive": {
+    "identifier": "histoiredesjuif00schegoog"
+   }
+  },
+  {
+   "id": "metz-condition",
+   "title": "La condition des Juifs de Metz sous l'Ancien Régime",
+   "place": "Metz",
+   "country": "France",
+   "language": "French",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/laconditiondesju00cl",
+   "rights": "Public domain (1903)",
+   "archive": {
+    "identifier": "laconditiondesju00cl"
+   }
+  },
+  {
+   "id": "nice-condition",
+   "title": "La condition des Juifs de Nice aux 17e et 18e siècles",
+   "place": "Nice",
+   "country": "France",
+   "language": "French",
+   "kind": "community-history",
+   "sourceUrl": "https://archive.org/details/IA41549809_0004",
+   "rights": "Internet Archive item",
+   "archive": {
+    "identifier": "IA41549809_0004"
+   }
+  }
+ ]
+}
