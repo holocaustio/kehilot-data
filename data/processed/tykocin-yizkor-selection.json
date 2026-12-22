@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "kehilot-yizkor-selected-release-v1",
+  "selectedVersion": "tykocin-yizkor-v2",
+  "selectedAt": "2026-12-22T13:31:17.134Z",
+  "community": "tykocin",
+  "bookId": "book_nybc314065",
+  "publicGraphPath": "data/processed/tykocin-yizkor-v2/adjudication/resolved-graph.json",
+  "sourcePassagesPath": "data/processed/tykocin-yizkor-v1/source/passages.jsonl",
+  "graphSha256": "5b6883f471858ed09d78b9b884addce0cc0caf13317533d10a4c9c76e1677371",
+  "sourceSha256": "c8ec27c7b9bb3d2d4eb8eede22c32393825e8f07e559a3d2c37f3b5fef8a7f3a",
+  "checks": {
+    "allStagesCompleted": true,
+    "structuralValidationPassed": true,
+    "provenanceValidationPassed": true,
+    "resolutionComplete": true
+  },
+  "allowedIncompleteStages": [],
+  "provenance": {
+    "observations": 13602,
+    "missingEvidence": 0,
+    "invalidRawRanges": 0
+  },
+  "counts": {
+    "passages": 972,
+    "mentions": 8912,
+    "claims": 3902,
+    "events": 788,
+    "quarantinedAtExtraction": 391,
+    "adjudicationReviewQueue": 289,
+    "publicSourceLinkedObservations": 12131
+  },
+  "models": {
+    "inventory": {
+      "model": "gpt-5.6-luna",
+      "serviceTier": "flex",
+      "reasoningEffort": "none",
+      "promptVersion": "yizkor-routing-prompt-v3"
+    },
+    "extraction": {
+      "model": "gpt-6-luna",
+      "serviceTier": "default",
+      "reasoningEffort": "none",
+      "promptVersion": "yizkor-extraction-prompt-v6",
+      "validatorVersion": "yizkor-provenance-validator-v6"
+    },
+    "luna": {
+      "model": "gpt-6-luna",
+      "serviceTier": "default",
+      "reasoningEffort": "low",
+      "promptVersion": "yizkor-adjudication-prompt-v1"
+    },
+    "terra": {
+      "model": "gpt-5.6-terra",
+      "serviceTier": "flex",
+      "reasoningEffort": "medium",
+      "promptVersion": "yizkor-adjudication-prompt-v1"
+    }
+  },
+  "costsUsd": {
+    "inventory": 0.070194,
+    "extraction": 0.80034,
+    "luna": 0.414408,
+    "terra": 0.480445,
+    "total": 1.765387
+  },
+  "publicationPolicy": {
+    "humanReviewComplete": false,
+    "excludedStatuses": [
+      "REJECTED",
+      "NEEDS_HUMAN_REVIEW",
+      "REJECT",
+      "HUMAN_REVIEW"
+    ],
+    "note": "Selected for the public evidence portal after structural, provenance, and two-stage machine review. It is not represented as human-verified scholarship."
+  }
+}

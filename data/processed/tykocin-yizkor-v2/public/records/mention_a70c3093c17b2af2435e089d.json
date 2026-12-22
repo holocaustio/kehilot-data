@@ -1,0 +1,126 @@
+{
+ "id": "mention_a70c3093c17b2af2435e089d",
+ "type": "Place",
+ "title": "Bunker near the grandfather’s dwelling",
+ "summary": "A nearby bunker where Jews from Sokola were discovered hiding.",
+ "originalName": "בבונקר בקרבת מקום",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 579,
+ "printedPage": "573",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "bunker",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_8b4e315489d91be7ea1c1f78",
+   "pageId": "page_nybc314065_0579",
+   "scanIndex": 579,
+   "leafNumber": 578,
+   "printedPage": "573",
+   "passageCharStart": 375,
+   "passageCharEnd": 402,
+   "normalizedPassageCharStart": 375,
+   "normalizedPassageCharEnd": 402,
+   "pageCharStart": 1541,
+   "pageCharEnd": 1568,
+   "quote": "מסתתרים בבונק ר בקרב ת מקום",
+   "normalizedQuote": "מסתתרים בבונק ר בקרב ת מקום",
+   "modelQuote": "מסתתרים בבונקר בקרבת מקום",
+   "bbox": {
+    "left": 2666,
+    "top": 4509,
+    "right": 3364,
+    "bottom": 4573
+   },
+   "scanUrl": "https://archive.org/details/nybc314065/page/n578/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+   "passageChecksum": "82eb16507c65b1fe533a3f0ab43e3be5d122b7a2a597004b969d49cadf1da118",
+   "normalizedPassageChecksum": "251e8866089c4af8a12102539f9557a11b75eec6ec3f3f270b3ed6be8b853bdb",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_0c00d9e1decc51f13753c1ec",
+   "type": "Aktion Or Raid",
+   "title": "Discovery and shooting of Jews hiding in a bunker",
+   "summary": "Germans discovered and shot twelve Jews from Sokola and the Polish farmer sheltering them.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The OCR joins the number to the following word; the intended count is read as twelve.",
+   "evidence": {
+    "passageId": "passage_8b4e315489d91be7ea1c1f78",
+    "pageId": "page_nybc314065_0579",
+    "scanIndex": 579,
+    "leafNumber": 578,
+    "printedPage": "573",
+    "passageCharStart": 337,
+    "passageCharEnd": 433,
+    "normalizedPassageCharStart": 337,
+    "normalizedPassageCharEnd": 433,
+    "pageCharStart": 1503,
+    "pageCharEnd": 1599,
+    "quote": "גיל ו 12 יהודי ם בנ י סוקול ה הסמוכ ה\nמסתתרים בבונק ר בקרב ת מקום , יר ו בה ם וג ם באכ ר הפולנ י",
+    "normalizedQuote": "גיל ו 12 יהודי ם בנ י סוקול ה הסמוכ ה\nמסתתרים בבונק ר בקרב ת מקום , יר ו בה ם וג ם באכ ר הפולנ י",
+    "modelQuote": "גילו12 יהודים בני סוקולה הסמוכה מסתתרים בבונקר בקרבת מקום, ירו בהם וגם באכר הפולני",
+    "bbox": {
+     "left": 1332,
+     "top": 4369,
+     "right": 3364,
+     "bottom": 4573
+    },
+    "scanUrl": "https://archive.org/details/nybc314065/page/n578/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+    "passageChecksum": "82eb16507c65b1fe533a3f0ab43e3be5d122b7a2a597004b969d49cadf1da118",
+    "normalizedPassageChecksum": "251e8866089c4af8a12102539f9557a11b75eec6ec3f3f270b3ed6be8b853bdb",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_0c00d9e1decc51f13753c1ec",
+   "type": "Event",
+   "title": "Discovery and shooting of Jews hiding in a bunker",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_5d15035c92b083a28979c9d6",
+   "type": "Place",
+   "title": "Sokola",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_f5a50c99155022559009a888",
+   "type": "Community",
+   "title": "Jews of Sokola",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_209b8d2ff75019fbe0c149b7",
+   "type": "Person",
+   "title": "Polish farmer",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_0aef090eb115acf756795f19",
+   "type": "Place",
+   "title": "Polish farmer’s house",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_tykocin_06fe41476f6299e209b86d8a",
+   "recordTitle": "Underground",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

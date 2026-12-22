@@ -1,0 +1,64 @@
+{
+ "id": "event_candidate_6a659f0ee28cd9de237dad6e",
+ "type": "Event",
+ "title": "Moshe's hospital treatment",
+ "summary": "Moshe received treatment at the hospital under Dr. Kaplan and stayed for more than a month.",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 574,
+ "printedPage": "568",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "event",
+ "subtype": "Employment",
+ "uncertaintyNote": "This is a medical stay, not an employment event; no matching event type is available.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_ff579b3f122f6f693535a0f3",
+   "pageId": "page_nybc314065_0574",
+   "scanIndex": 574,
+   "leafNumber": 573,
+   "printedPage": "568",
+   "passageCharStart": 902,
+   "passageCharEnd": 960,
+   "normalizedPassageCharStart": 902,
+   "normalizedPassageCharEnd": 960,
+   "pageCharStart": 902,
+   "pageCharEnd": 960,
+   "quote": "הו א נתקב ל לטפו ל\nרפואי בבי ת החולי ם שבהנהל ת הד״ ר קפלן",
+   "normalizedQuote": "הו א נתקב ל לטפו ל\nרפואי בבי ת החולי ם שבהנהל ת הד״ ר קפלן",
+   "modelQuote": "הוא נתקבל לטפול רפואי בבית החולים שבהנהלת הד״ר קפלן",
+   "bbox": {
+    "left": 1342,
+    "top": 3021,
+    "right": 3460,
+    "bottom": 3223
+   },
+   "scanUrl": "https://archive.org/details/nybc314065/page/n573/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+   "passageChecksum": "98523760548abeccb19f10872882e49f294d3867cd73212e5e0d770c6ac7ad8a",
+   "normalizedPassageChecksum": "0ed4fe15e3acfdd8a11823307a81967fd17137e9a5565a251c94213dbd16982c",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_a7bb2e9ab9905f4349030b13",
+   "type": "Place",
+   "title": "Hospital under Dr. Kaplan’s management",
+   "relation": "Occurred At"
+  }
+ ],
+ "claims": [],
+ "events": [],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_tykocin_06fe41476f6299e209b86d8a",
+   "recordTitle": "Underground",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

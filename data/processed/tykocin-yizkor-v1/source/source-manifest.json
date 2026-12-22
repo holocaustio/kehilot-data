@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-22T12:51:56.055Z",
+  "community": {
+    "id": "community_tykocin",
+    "displayName": "tykocin",
+    "canonicalName": "tykocin",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc314065",
+    "communityId": "community_tykocin",
+    "internetArchiveId": "nybc314065",
+    "title": "Sefer Ṭiḳṭin",
+    "alternateTitle": null,
+    "authors": [
+      "Bar-Yuda, M",
+      "Ben-Nachum, Z"
+    ],
+    "publication": "Tel Aviv : Irgun yotsʼe Ṭiḳṭin be-Yiśraʼel",
+    "language": "he",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc314065",
+    "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "6c6f7b2ada7345e9753206066a5c082aa5c4ad22bd088c972e4883836c35fee3",
+      "djvuXml": "ccab118a38313d1acfb7bf2b0270ce3845769cf3212cafe8925c1dfac97addfd",
+      "scandataXml": "8e1d52afe04a804f29aabccb53051b19e56085d8c386a52abcdfb43ac3381850",
+      "pdf": "193a9f9655b11abc7c6396c2526bc0c442f98282f94870ac269255b9fafb5c34"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 616,
+    "pagesWithText": 592,
+    "passages": 972,
+    "words": 131298,
+    "normalizationEdits": 126472,
+    "joinedFragments": 116387,
+    "softLineBreaks": 10085
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

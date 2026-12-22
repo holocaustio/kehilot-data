@@ -1,0 +1,123 @@
+{
+ "id": "mention_606924399e83647ffaf0c885",
+ "type": "Organization",
+ "title": "Gendarmes",
+ "summary": "Two gendarmes were present at the market square.",
+ "originalName": "זאנדאר־ מים",
+ "confidence": "MEDIUM",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 491,
+ "printedPage": "485",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "Gendarmerie",
+ "uncertaintyNote": "The OCR splits the word across a line break.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_e20a3eeaf96eed4802737b1d",
+   "pageId": "page_nybc314065_0491",
+   "scanIndex": 491,
+   "leafNumber": 490,
+   "printedPage": "485",
+   "passageCharStart": 129,
+   "passageCharEnd": 146,
+   "normalizedPassageCharStart": 129,
+   "normalizedPassageCharEnd": 146,
+   "pageCharStart": 1078,
+   "pageCharEnd": 1095,
+   "quote": "שנ י זאנדאר ־\nמים",
+   "normalizedQuote": "שנ י זאנדאר ־\nמים",
+   "modelQuote": "שני זאנדאר־ מים",
+   "bbox": {
+    "left": 1306,
+    "top": 4088,
+    "right": 3538,
+    "bottom": 4272
+   },
+   "scanUrl": "https://archive.org/details/nybc314065/page/n490/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+   "passageChecksum": "4b78dc31c4ba9e9cb5e1f570fc35d9c8eefed0524efbcdabff3e38092734113f",
+   "normalizedPassageChecksum": "8070d245da8dfcdbea19f0b62316af8d61aaa494f4050c82f451937ec3a3f4c9",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_3067794b3e3e4e8fa0682e91",
+   "type": "Aktion Or Raid",
+   "title": "Assembly and roundup at the market square",
+   "summary": "Jewish residents assembled; men and women up to fifty were formed into rows and marched away under armed guard.",
+   "dateStart": "1941-08-25",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The passage does not explicitly state the year; August 25, 1941 follows from the preceding dated passage.",
+   "evidence": {
+    "passageId": "passage_e20a3eeaf96eed4802737b1d",
+    "pageId": "page_nybc314065_0491",
+    "scanIndex": 491,
+    "leafNumber": 490,
+    "printedPage": "485",
+    "passageCharStart": 185,
+    "passageCharEnd": 207,
+    "normalizedPassageCharStart": 185,
+    "normalizedPassageCharEnd": 207,
+    "pageCharStart": 1134,
+    "pageCharEnd": 1156,
+    "quote": "העמיד ו במרוכ ז בשורות",
+    "normalizedQuote": "העמיד ו במרוכ ז בשורות",
+    "modelQuote": "העמידו במרוכז בשורות",
+    "bbox": {
+     "left": 1570,
+     "top": 4216,
+     "right": 2390,
+     "bottom": 4272
+    },
+    "scanUrl": "https://archive.org/details/nybc314065/page/n490/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+    "passageChecksum": "4b78dc31c4ba9e9cb5e1f570fc35d9c8eefed0524efbcdabff3e38092734113f",
+    "normalizedPassageChecksum": "8070d245da8dfcdbea19f0b62316af8d61aaa494f4050c82f451937ec3a3f4c9",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_3067794b3e3e4e8fa0682e91",
+   "type": "Event",
+   "title": "Assembly and roundup at the market square",
+   "relation": "Participated In",
+   "role": "Participant"
+  },
+  {
+   "id": "mention_34d260ed9c12089d4a12f048",
+   "type": "Place",
+   "title": "Tykocin Market Square",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ac5db07a1624b5f51893d06f",
+   "type": "Organization",
+   "title": "Polish militia",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_815dd18ec41701da991742ba",
+   "type": "Community",
+   "title": "Jewish community of Tykocin",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_tykocin_c691e292e36c972865f93bca",
+   "recordTitle": "I Escaped from the Market Square",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

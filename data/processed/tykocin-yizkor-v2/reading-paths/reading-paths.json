@@ -1,0 +1,1777 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-22T13:31:54.446Z",
+  "community": {
+    "id": "community_tykocin",
+    "displayName": "tykocin",
+    "canonicalName": "tykocin",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc314065",
+    "title": "Sefer Ṭiḳṭin"
+  },
+  "source": {
+    "selectedVersion": "tykocin-yizkor-v2",
+    "graphPath": "data/processed/tykocin-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "5b6883f471858ed09d78b9b884addce0cc0caf13317533d10a4c9c76e1677371",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Sefer Tiktin: The Jewish History of Tykocin",
+    "summary": "Tykocin’s Jewish community took shape over centuries, developing religious institutions, communal leadership, schools, youth movements, families, and varied trades. The memorial book follows this living community through migration, political change, war, occupation, persecution, murder, flight, and survival. It also preserves the community’s intellectual, religious, and material traces, including registers, synagogue remnants, photographs, and testimony. Exploring these paths will help readers understand both how Tykocin functioned before the Holocaust and how its history was remembered after destruction."
+  },
+  "paths": [
+    {
+      "id": "path_origins_and_community",
+      "theme": "COMMUNITY_LIFE",
+      "title": "How did a Jewish community take root and govern itself in Tykocin?",
+      "description": "This path traces Tykocin from early settlement to an organized Jewish community with legal standing, communal records, and regional connections. By the end, readers will understand that Tykocin was not only a place of residence but also a center of Jewish communal administration.",
+      "question": "How did Jewish life become established and organized in Tykocin?",
+      "steps": [
+        {
+          "title": "Settlement and communal beginnings",
+          "summary": "The memorial book records that ten Jews from Grodno settled in Tykocin in 1522 with the town owner’s permission. It dates the establishment of the Jewish community to 1551, showing the transition from settlement to organized communal life.",
+          "recordIds": [
+            "event_candidate_f437eab4226eb20f9703dc9e",
+            "event_candidate_1d61192a0c8a9c37cc721e5a"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_f437eab4226eb20f9703dc9e",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Ten Jews settled in Tykocin",
+              "summary": "Ten Jews from Grodno settled in Tykocin with the town owner's permission.",
+              "dateStart": "1522-03-10",
+              "dateEnd": "",
+              "scanIndex": 30,
+              "printedPage": "26",
+              "passageId": "passage_37ea9bdf0d2a3f52aaf1afbd",
+              "quote": "התישב ד בטיקטין עשר ה יהודי ם מהורודנ א"
+            },
+            {
+              "recordId": "event_candidate_1d61192a0c8a9c37cc721e5a",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Establishment of the Jewish community of Tykocin",
+              "summary": "The Jewish community of Tykocin was established in 1551, according to the sources cited.",
+              "dateStart": "1551",
+              "dateEnd": "",
+              "scanIndex": 66,
+              "printedPage": "62",
+              "passageId": "passage_aa55403b76be68b8cfa28b3f",
+              "quote": "נוסד ה הקהיל ה היהודי ת בטיקטי ן בשנ ת שי״י"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Rights and regional authority",
+          "summary": "The source records confirmation of the rights of Tykocin’s Jews in 1639 and a 1661 declaration granting equal rights to Jewish and Christian residents. Tykocin also participated in disputes and decisions involving wider Jewish regional institutions, including the Council of Four Lands.",
+          "recordIds": [
+            "event_candidate_b4ee2cebbdbd71f1ff26ad28",
+            "event_candidate_366555b08e92b4b66dfe1074",
+            "event_candidate_f31ccb36a8baa941f861e727",
+            "event_candidate_1018e9e25e3b3732abcb528f"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_b4ee2cebbdbd71f1ff26ad28",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Confirmation of Tykocin Jewish rights",
+              "summary": "Władysław IV confirmed all rights of Tykocin’s Jews in 1639.",
+              "dateStart": "1639",
+              "dateEnd": "1639",
+              "scanIndex": 33,
+              "printedPage": "29",
+              "passageId": "passage_5c833a0a5286fcb26e45fb6d",
+              "quote": "חז ר ואשר וולאדיסל ב הרביע י בשנ ת 1639"
+            },
+            {
+              "recordId": "event_candidate_366555b08e92b4b66dfe1074",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Public declaration granting equal rights",
+              "summary": "Stefan Czarniecki publicly granted equal rights to all residents of Tykocin, Jews and Christians, in 1661.",
+              "dateStart": "1661",
+              "dateEnd": "",
+              "scanIndex": 29,
+              "printedPage": "25",
+              "passageId": "passage_e45b0b06777be9f156d9ba0b",
+              "quote": "בשנ ת 1661 , ב ה זיכ ה א ת כ ל תושב י העיר , יהודים כנוצרים , בשויו ן זכויו ת מלא"
+            },
+            {
+              "recordId": "event_candidate_f31ccb36a8baa941f861e727",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Council of Four Lands assembly at Pintschov",
+              "summary": "The Council of Four Lands met at Pintschov in 1673 and reviewed a debt claim involving Tykocin.",
+              "dateStart": "1673",
+              "dateEnd": "1673",
+              "scanIndex": 73,
+              "printedPage": "69",
+              "passageId": "passage_51b1ea265c93dec8de6b7f9d",
+              "quote": "באסיפת \"וע ד ארב ע ארצות \" בפינטשו ב בשנ ת תל״ג"
+            },
+            {
+              "recordId": "event_candidate_1018e9e25e3b3732abcb528f",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Dispute over jurisdiction of neighboring settlements",
+              "summary": "Horodna and Tykocin contested jurisdiction over nearby settlements; adjudicators ruled in Tykocin's favor.",
+              "dateStart": "1621",
+              "dateEnd": "1621",
+              "scanIndex": 39,
+              "printedPage": "35",
+              "passageId": "passage_1aed1a95e9d71ae87fb9b1ad",
+              "quote": "כ ה אר ך הדבר ע ד שנ ת שפ״ א (1621) , אש ר ב ה נתחד ש הרי ב"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Records of everyday communal administration",
+          "summary": "Tykocin’s registers recorded appointments, tax matters, authority, exemptions, and communal contributions. These records show how the community managed religious officeholders, obligations, welfare, and institutional continuity across generations.",
+          "recordIds": [
+            "mention_f1e0667406ce8ba46206bb8b",
+            "mention_8456011a2af5e84ac2e2d7a7",
+            "mention_15fbf795a5b67e5eaa4e4dbb",
+            "mention_01505cdbc30ed6d37f3547f9"
+          ],
+          "records": [
+            {
+              "recordId": "mention_f1e0667406ce8ba46206bb8b",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Tykocin register",
+              "summary": "Register entry dated 27 Adar I 1701 records Naftali Hirz's appointment.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 77,
+              "printedPage": "73",
+              "passageId": "passage_ad696f658e4f8b06a2156be8",
+              "quote": "בפנקס טיקטי ן"
+            },
+            {
+              "recordId": "mention_8456011a2af5e84ac2e2d7a7",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Tykocin communal register",
+              "summary": "Register recording Rabbi Jacob's name and community tax inquiries.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 79,
+              "printedPage": "75",
+              "passageId": "passage_1ef627d7c95767f4bcbd718f",
+              "quote": "בפנק ס הקה ל"
+            },
+            {
+              "recordId": "mention_15fbf795a5b67e5eaa4e4dbb",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Tiktin register",
+              "summary": "Register recording the community's tax exemption for the rabbi's widow and son.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 82,
+              "printedPage": "78",
+              "passageId": "passage_ef2b8801ab9560bd64437a73",
+              "quote": "פנק ס טיקטי ן"
+            },
+            {
+              "recordId": "mention_01505cdbc30ed6d37f3547f9",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Minutes of the Tykocin community committee meeting",
+              "summary": "Minutes sent to Tykocin expatriates, recording decisions from the community committee meeting.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 152,
+              "printedPage": "148",
+              "passageId": "passage_08de88f17b73e573a0b150db",
+              "quote": "פרטי ־ כל ש ל ישיב ת וע ד הקהיל ה"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Leadership and public responsibility",
+          "summary": "The book remembers figures such as Rabbi Abraham Tzvi Pinchas, who served as Tykocin’s rabbi for twenty years, and Abraham Turk, a physician, community leader, council member, and deputy mayor. Their roles show religious authority and civic responsibility operating together within the town.",
+          "recordIds": [
+            "mention_b6d08b4791876571397702ad",
+            "mention_b6346b190973ad2771e345ae",
+            "mention_df7a62c57b9f599cd503c944"
+          ],
+          "records": [
+            {
+              "recordId": "mention_b6d08b4791876571397702ad",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Abraham Tzvi Pinchas",
+              "summary": "Rabbi who served as Tykocin's rabbi for twenty years.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 105,
+              "printedPage": "101",
+              "passageId": "passage_2fc43be2100643e7050e9ecb",
+              "quote": "הר ב אברה ם צב י פנח ס"
+            },
+            {
+              "recordId": "mention_b6346b190973ad2771e345ae",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Abraham Turk",
+              "summary": "Physician, former tsarist army officer, and Tykocin community leader.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 185,
+              "printedPage": "181",
+              "passageId": "passage_11d311f8059d683c20dd2d06",
+              "quote": "ר׳ אברה ם טור ק"
+            },
+            {
+              "recordId": "mention_df7a62c57b9f599cd503c944",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Abraham Turk",
+              "summary": "Tykocin physician, public figure, community council member, and deputy mayor.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 344,
+              "printedPage": "340",
+              "passageId": "passage_c953b226e5c801959676bd1d",
+              "quote": "אברהם טור ק ואשת ו שר ה לבי ת רוסלנד ר"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_houses_of_learning",
+      "theme": "RELIGION",
+      "title": "Where did Tykocin’s Jews learn, worship, and pass on tradition?",
+      "description": "This path explores the synagogue, study houses, rabbinic scholarship, schools, and religious welfare described in the memorial book. Readers will see education as both a sacred practice and a central form of community life.",
+      "question": "How were religion and education woven into daily life?",
+      "steps": [
+        {
+          "title": "The synagogue and study house",
+          "summary": "The Tykocin Beit Midrash stood beside the synagogue and served religious, educational, and social purposes. Testimony recalls prayer, Gemara study, weekly sermons, weddings, and communal gatherings there.",
+          "recordIds": [
+            "mention_770cc2c3b449b426f06e9e1b",
+            "mention_03c786e8f478af93f95623fb",
+            "mention_0db26104f7544a0fc6d29421",
+            "mention_f352acef2e4656ffc072948f"
+          ],
+          "records": [
+            {
+              "recordId": "mention_770cc2c3b449b426f06e9e1b",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Tykocin Beit Midrash",
+              "summary": "A center of communal religious, educational, and social life in Tykocin.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 125,
+              "printedPage": "121",
+              "passageId": "passage_8b0f6d07afdf1586044900c2",
+              "quote": "ליד בי ת הכנסת , מערבי ת לו , ניצ ב בי ת המדרש ."
+            },
+            {
+              "recordId": "mention_03c786e8f478af93f95623fb",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Tykocin house of study",
+              "summary": "A house of study where a group studied Gemara and heard weekly sermons.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 477,
+              "printedPage": "471",
+              "passageId": "passage_b5fbc811a7942e2f3eb5bce5",
+              "quote": "בחבר א ש״ ס בבי ת המדר ש"
+            },
+            {
+              "recordId": "mention_0db26104f7544a0fc6d29421",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "House of Study",
+              "summary": "Place where the water carrier prayed in the early morning.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 190,
+              "printedPage": "186",
+              "passageId": "passage_fba0d6eb2ae68483c7cbc626",
+              "quote": "להתפל ל בבי ת המדרש"
+            },
+            {
+              "recordId": "mention_f352acef2e4656ffc072948f",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "House of Study",
+              "summary": "The wedding couple were accompanied from the community's house of study.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 257,
+              "printedPage": "253",
+              "passageId": "passage_051f432c1f34afce655a3dd2",
+              "quote": "מבית המדר ש"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Rabbis and scholarship",
+          "summary": "The book records rabbis serving Tykocin, including Abraham Tzvi Pinchas and Asher Kametz, alongside connections to major yeshivot such as Mir. These references place local religious life within a wider world of Jewish learning and legal authority.",
+          "recordIds": [
+            "mention_b6d08b4791876571397702ad",
+            "event_candidate_033a6a163c5679f585ac1147",
+            "mention_12c7a0045f520a3a3cc6a88b",
+            "mention_1e3be3a93d5bab9878a1bf76"
+          ],
+          "records": [
+            {
+              "recordId": "mention_b6d08b4791876571397702ad",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Abraham Tzvi Pinchas",
+              "summary": "Rabbi who served as Tykocin's rabbi for twenty years.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 105,
+              "printedPage": "101",
+              "passageId": "passage_2fc43be2100643e7050e9ecb",
+              "quote": "הר ב אברה ם צב י פנח ס"
+            },
+            {
+              "recordId": "event_candidate_033a6a163c5679f585ac1147",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Tobia Yafe appointed in Tykocin",
+              "summary": "Rabbi Tobia Yafe, previously rabbi in Amdur, was appointed in Tykocin in 1769.",
+              "dateStart": "1769",
+              "dateEnd": "",
+              "scanIndex": 246,
+              "printedPage": "242",
+              "passageId": "passage_d7c43cb586d4d79a2fd509d4",
+              "quote": "נתקב ל בשנ ת תקכ״ ט למ״ מ ומ״ ץ בטיקטין"
+            },
+            {
+              "recordId": "mention_12c7a0045f520a3a3cc6a88b",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Mir Yeshiva",
+              "summary": "Yeshiva where the subject studied after Lomza.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 283,
+              "printedPage": "279",
+              "passageId": "passage_f9d1d48349731f0459182164",
+              "quote": "לישיב ת מ י ר"
+            },
+            {
+              "recordId": "mention_1e3be3a93d5bab9878a1bf76",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Mir Yeshiva",
+              "summary": "Shmuel Chaliuta studied Torah at the yeshiva.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 339,
+              "printedPage": "335",
+              "passageId": "passage_e5f270c5cb8297650f59d24f",
+              "quote": "בי - שיבת מי ר"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Schools for children",
+          "summary": "The memorial book records a government school in Tykocin and a repaired cheder opened for boys and girls in 1914. It also records a school founded in 1920, indicating that Jewish education continued through changing political circumstances.",
+          "recordIds": [
+            "mention_b255b49e6a6d8d0fa2fe8ffd",
+            "event_candidate_0fabc104bb1118a7b9443dad",
+            "event_candidate_712e547b336950b8eacaf859"
+          ],
+          "records": [
+            {
+              "recordId": "mention_b255b49e6a6d8d0fa2fe8ffd",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Government school in Tykocin",
+              "summary": "School where Kalmo studied.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 415,
+              "printedPage": "411",
+              "passageId": "passage_23312b857511bf327ebc32ec",
+              "quote": "בבי ת הספ ר הממשלת י בטיקטין"
+            },
+            {
+              "recordId": "event_candidate_0fabc104bb1118a7b9443dad",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Opening of a repaired cheder",
+              "summary": "Yaakov David Schwartz opened a school for boys and girls in Tykocin in 1914.",
+              "dateStart": "1914",
+              "dateEnd": "",
+              "scanIndex": 419,
+              "printedPage": "415",
+              "passageId": "passage_24b17dc3d18e1f6931c23059",
+              "quote": "בשנ ת 1914 פת ח ב ה \"חד ר מתוקן \" לבני ם ולבנוות"
+            },
+            {
+              "recordId": "event_candidate_712e547b336950b8eacaf859",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of the school",
+              "summary": "The school was founded in 1920.",
+              "dateStart": "1920",
+              "dateEnd": "1920",
+              "scanIndex": 202,
+              "printedPage": "198",
+              "passageId": "passage_120bb9e85b466e4452761535",
+              "quote": "בית הספ ר נוס ד בש - נת 1920"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Care during crisis",
+          "summary": "During a typhus epidemic, the community committee arranged hospital care and converted study houses into temporary hospitals. This account shows communal institutions responding not only to learning and worship but also to urgent public need.",
+          "recordIds": [
+            "event_candidate_21d2df517a503881f0483349"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_21d2df517a503881f0483349",
+              "kind": "event",
+              "type": "DEATH",
+              "title": "Typhus epidemic in 1916",
+              "summary": "During the typhus epidemic, the committee arranged hospital care and converted study houses into temporary hospitals.",
+              "dateStart": "1916",
+              "dateEnd": "1916",
+              "scanIndex": 220,
+              "printedPage": "216",
+              "passageId": "passage_8b64b0605f0d01dfcf2317d3",
+              "quote": "בזמן מגיפ ת הטיפו ס בשנ ת 1916"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_work_families_and_culture",
+      "theme": "OCCUPATION_GHETTO",
+      "title": "What did ordinary life, work, family, and culture look like before destruction?",
+      "description": "This path reconstructs Tykocin through businesses, family histories, cultural activity, and migration. It demonstrates the range of occupations and relationships that made the community a lived society rather than a single demographic category.",
+      "question": "How did Tykocin’s Jewish residents make a living and build communal culture?",
+      "steps": [
+        {
+          "title": "A varied local economy",
+          "summary": "The book names flour mills, bakeries, dye works, a grocery, a cart-repair workshop, a candy factory, an oil press, and factories producing brushes, leather goods, vinegar, and other products. Several enterprises employed workers or produced for export, showing a community engaged in both small commerce and industry.",
+          "recordIds": [
+            "mention_3b9323a2dc20602f854d147b",
+            "mention_ebc103ec48064a052c700f0a",
+            "mention_d438826a9e2734652a9c40ac",
+            "mention_3516be3a6a98df60eb260bf3"
+          ],
+          "records": [
+            {
+              "recordId": "mention_3b9323a2dc20602f854d147b",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Moshe Viloga's flour mill",
+              "summary": "Flour mill on the road to Bialystok, owned by Moshe Viloga.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 323,
+              "printedPage": "319",
+              "passageId": "passage_20b0bd563960934e115999d5",
+              "quote": "בע ל טחנ ת קמ ח"
+            },
+            {
+              "recordId": "mention_ebc103ec48064a052c700f0a",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Michael Melarchitz's bakery",
+              "summary": "Bakery owned by Michael Melarchitz.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 370,
+              "printedPage": "366",
+              "passageId": "passage_8e4c76a386af45d14ffb4b85",
+              "quote": "הי ה בע ל מאפיה"
+            },
+            {
+              "recordId": "mention_d438826a9e2734652a9c40ac",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Lisansky paint shop and dye works",
+              "summary": "Business managed by Tzirel Lisansky and owned by her husband.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 179,
+              "printedPage": "175",
+              "passageId": "passage_504883e72a2be66991f8a7f6",
+              "quote": "החנות לממכ ר צבעי ם וא ת המצבע ה ש ל בעלה"
+            },
+            {
+              "recordId": "mention_3516be3a6a98df60eb260bf3",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Moshe Ravitz’s grocery store",
+              "summary": "Grocery store opened by Moshe Ravitz in Tykocin.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 408,
+              "printedPage": "404",
+              "passageId": "passage_4364510ea107028208291eca",
+              "quote": "פת ח חנו ת מכול ת בטיקטין"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Families and mutual ties",
+          "summary": "Memorial entries identify extended families, marriages, businesses, and household relationships, including the Shapira family’s settlement in Tykocin and the Rozenblum family photograph. These records preserve people as members of families and networks, not only as victims later named in memorial lists.",
+          "recordIds": [
+            "mention_1daaa1b3698a960a222fd3a5",
+            "mention_67dbcb48d7664c277e67796a",
+            "mention_85b46513b06416594dd83304"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1daaa1b3698a960a222fd3a5",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Shapira family",
+              "summary": "A priestly family from Krakow that settled in Tykocin.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 424,
+              "printedPage": "420",
+              "passageId": "passage_b7bc0afd73ca3ebc6c580a11",
+              "quote": "ממשפח ת הכהני ם המיוחס ת מקראקא"
+            },
+            {
+              "recordId": "mention_85b46513b06416594dd83304",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Shmuel's family",
+              "summary": "His young widow and eight young children.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 174,
+              "printedPage": "170",
+              "passageId": "passage_b53eac97ce08e91c5d78cb49",
+              "quote": "משפחת ו בפר ט"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Youth, Hebrew culture, and Zionism",
+          "summary": "Young people established the Tarbut Hebrew Library in 1915, while Tykocin had branches or nests of Hashomer Hatzair and other Zionist movements. The source describes these movements as sites of education, organization, and preparation for immigration or collective life in the Land of Israel.",
+          "recordIds": [
+            "event_candidate_3fefd0ab47cbf4209a6adcd6",
+            "mention_9201831579d6c67b9c182285",
+            "mention_dfd4b4865411e7e73c1217b0",
+            "mention_d6ab9f6d82174a4516efb01c"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_3fefd0ab47cbf4209a6adcd6",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Establishment of the Tarbut Hebrew Library",
+              "summary": "Young people established the Hebrew library Tarbut in 1915.",
+              "dateStart": "1915",
+              "dateEnd": "",
+              "scanIndex": 211,
+              "printedPage": "207",
+              "passageId": "passage_c1e7fa5450856e117738c384",
+              "quote": "הקימ ו בשנ ת 1915 א ת הספרי ה העברי ת \"תרבות\""
+            },
+            {
+              "recordId": "mention_9201831579d6c67b9c182285",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hashomer Hatzair",
+              "summary": "Its local branches conducted Zionist educational activity.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 271,
+              "printedPage": "267",
+              "passageId": "passage_bd9f09d76173a8cabaaa9f96",
+              "quote": "השומ ר הצעי ר"
+            },
+            {
+              "recordId": "mention_dfd4b4865411e7e73c1217b0",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hashomer Hatzair",
+              "summary": "A movement described as fostering a preparatory group intended to immigrate and live together in the Land of Israel.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 226,
+              "printedPage": "222",
+              "passageId": "passage_963ce7ec2a644d9006712831",
+              "quote": "שיטת \"השומ ר הצעיר \""
+            },
+            {
+              "recordId": "mention_d6ab9f6d82174a4516efb01c",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "He-Halutz",
+              "summary": "Youth movement joined by Matel and attended by Haya-Leah.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 364,
+              "printedPage": "360",
+              "passageId": "passage_9beb05463877401a9837597b",
+              "quote": "תנוע ת \"החלוץ \""
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Theater and public culture",
+          "summary": "The memorial book records an amateur theater’s first performance in 1919 and the staging of Der Yeshiva Bokhur. It also recalls Hebrew newspapers and periodicals circulating among Zionist activists, showing cultural life extending beyond religious institutions.",
+          "recordIds": [
+            "mention_79f93fb69f63474110d86313",
+            "mention_142c3f2160e136bf37dab8b9",
+            "mention_b4230cde1ce0919b4ed69467"
+          ],
+          "records": [
+            {
+              "recordId": "mention_79f93fb69f63474110d86313",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Der Yeshiva Bokhur",
+              "summary": "Play staged at the amateur theater's first performance in 1919.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 221,
+              "printedPage": "217",
+              "passageId": "passage_67ec30cc81dfd8228bd97a90",
+              "quote": "דע ר ישיב ה בחור"
+            },
+            {
+              "recordId": "mention_142c3f2160e136bf37dab8b9",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Hebrew newspapers",
+              "summary": "Hebrew newspapers kept in the homes of Zionist activists.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 208,
+              "printedPage": "204",
+              "passageId": "passage_cc1a60eb663ce0d855ec2dc3",
+              "quote": "עתוני ם עבריי ם"
+            },
+            {
+              "recordId": "mention_b4230cde1ce0919b4ed69467",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "HaTzefirah",
+              "summary": "Newspaper for which Nathaniel Silberstein was an editor.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 293,
+              "printedPage": "289",
+              "passageId": "passage_5e232ba1618a528dee6f4c7c",
+              "quote": "עורכ י \"הצפירה\""
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_change_migration_and_politics",
+      "theme": "POLITICS",
+      "title": "Why did people leave, return, or organize politically?",
+      "description": "This path follows migration to the United States and the Land of Israel, local political change, and the growth of Zionist activity. Readers will understand mobility as part of Tykocin’s modern history, shaped by opportunity, ideology, war, and economic pressure.",
+      "question": "How did politics and migration reshape Tykocin?",
+      "steps": [
+        {
+          "title": "Migration across generations",
+          "summary": "The records document residents leaving for the United States, including Yitzhak Tzvi Savitzkovsky in 1898 and Hinka in 1908, while others returned to Tykocin or settled there later. These movements connected the town to wider family and economic networks.",
+          "recordIds": [
+            "event_candidate_5ead190ddc020783bc049ddf",
+            "event_candidate_ff7ae91cda3a6f11690a3836",
+            "event_candidate_438a8b3e7e28090ba309b537",
+            "event_candidate_aab221b9efbf0f0892ee83b9"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_5ead190ddc020783bc049ddf",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Yitzhak Tzvi Savitzkovsky Emigrates to the United States",
+              "summary": "Yitzhak Tzvi Savitzkovsky emigrated to the United States in 1898.",
+              "dateStart": "1898",
+              "dateEnd": "1898",
+              "scanIndex": 134,
+              "printedPage": "130",
+              "passageId": "passage_52fe4d26a3a0f41c587b576b",
+              "quote": "בשנ ת 1898 הג ר יצח ק צב י סביצקובסק י לארצו ת הברית"
+            },
+            {
+              "recordId": "event_candidate_ff7ae91cda3a6f11690a3836",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Hinka emigrates to the United States",
+              "summary": "Hinka emigrated to the United States in 1908.",
+              "dateStart": "1908",
+              "dateEnd": "1908",
+              "scanIndex": 294,
+              "printedPage": "290",
+              "passageId": "passage_2064ae6676ebc9eaec6f5b6e",
+              "quote": "חינק ה הגר ה לארצו ת הברי ת בשנ ת 1908"
+            },
+            {
+              "recordId": "event_candidate_438a8b3e7e28090ba309b537",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Mendel returns to Tykocin",
+              "summary": "Mendel returned to Tykocin in 1920.",
+              "dateStart": "1920",
+              "dateEnd": "",
+              "scanIndex": 298,
+              "printedPage": "294",
+              "passageId": "passage_cef32461f2fdc1fdbf12f81f",
+              "quote": "חז ר לטיקטי ן בשנ ת 1920"
+            },
+            {
+              "recordId": "event_candidate_aab221b9efbf0f0892ee83b9",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Nathaniel settled in Tykocin",
+              "summary": "Nathaniel settled in Tykocin.",
+              "dateStart": "1912",
+              "dateEnd": "1912",
+              "scanIndex": 328,
+              "printedPage": "324",
+              "passageId": "passage_b73213335272fc91250bc978",
+              "quote": "השתק ע בטיקטי ן בשנ ת 1912"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Zionist organization and aliyah",
+          "summary": "The book describes Zionist activity in Tykocin from the late nineteenth century onward, including a 1897 visit promoting Zionism and young people who traveled to or emigrated to the Land of Israel. Youth movements linked local education with collective political and settlement aspirations.",
+          "recordIds": [
+            "event_candidate_3852775d782dd3ca5adaa1a1",
+            "event_candidate_81c92bc736ad1a6c82efdaa5",
+            "event_candidate_c75a7e0b8c145da00c5b6710",
+            "mention_f2c4d97b79bc0c659ad1100b"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_3852775d782dd3ca5adaa1a1",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Shimshon Katznelson visits Tykocin",
+              "summary": "Katznelson came to Tykocin in 1897 to promote Zionism.",
+              "dateStart": "1897",
+              "dateEnd": "1897",
+              "scanIndex": 207,
+              "printedPage": "203",
+              "passageId": "passage_a5aff20dcc5976885436f85e",
+              "quote": "בשנ ת 1897 , שנת הקונגר ס הציונ י הראשון , הופי ע בטיקטי ן ר ' שמשו ן קצנלסו ן"
+            },
+            {
+              "recordId": "event_candidate_81c92bc736ad1a6c82efdaa5",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "First Tykocin pioneers emigrate",
+              "summary": "The passage names three pioneers and Gitel Soravitz with her family as emigrating in 1921.",
+              "dateStart": "1921",
+              "dateEnd": "",
+              "scanIndex": 217,
+              "printedPage": "213",
+              "passageId": "passage_9532ad17f13cb75f2da07499",
+              "quote": "עלו ארצ ח באות ה שנה"
+            },
+            {
+              "recordId": "event_candidate_c75a7e0b8c145da00c5b6710",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Tzvi immigrates to Israel",
+              "summary": "Tzvi immigrated to Israel in early 1921 as part of Tzeirei Zion.",
+              "dateStart": "1921",
+              "dateEnd": "",
+              "scanIndex": 293,
+              "printedPage": "289",
+              "passageId": "passage_5e232ba1618a528dee6f4c7c",
+              "quote": "הו א על ה בראשי ת שנ ת 1921 במסגר ת תנוע ת הנע ר החלוצי ת \"צעירי ציון \""
+            },
+            {
+              "recordId": "mention_f2c4d97b79bc0c659ad1100b",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hashomer Hatzair",
+              "summary": "Youth movement in Tykocin whose members pursued aliyah.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 276,
+              "printedPage": "272",
+              "passageId": "passage_b384582d588bad070a51f150",
+              "quote": "ק ן \"השומ ר הצעיר \""
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "War and political upheaval",
+          "summary": "Tykocin experienced German occupation during the First World War, Bolshevik confiscation of family property in 1920, and sabotage of military telephone lines during the Polish retreat. The testimonies show how war reached homes, livelihoods, and local security.",
+          "recordIds": [
+            "mention_1fc9b33f618de5840c12b050",
+            "event_candidate_424dd82c37af2e40120907b1",
+            "event_candidate_fafc38d88a9661a507680025"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1fc9b33f618de5840c12b050",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "World War I",
+              "summary": "War during which Tykocin was occupied by German forces.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 29,
+              "printedPage": "25",
+              "passageId": "passage_a9ea51d1d1c66dc6b7984bd4",
+              "quote": "במלחמת העול ם הראשונ ה"
+            },
+            {
+              "recordId": "event_candidate_424dd82c37af2e40120907b1",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Bolshevik confiscation of family property",
+              "summary": "The occupying Bolsheviks confiscated the remaining family property, leaving the family impoverished.",
+              "dateStart": "1920",
+              "dateEnd": "1920",
+              "scanIndex": 260,
+              "printedPage": "256",
+              "passageId": "passage_084cb5559db3ece77d44c49d",
+              "quote": "בשנ ת 1920 , החרימ ו הבולשביקי ם הכובשים א ת שריד י רכושנ ו"
+            },
+            {
+              "recordId": "event_candidate_fafc38d88a9661a507680025",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Sabotage of military telephone lines near Tykocin",
+              "summary": "Sabotage was carried out on military telephone lines in fields near Tykocin during the Polish retreat.",
+              "dateStart": "1920",
+              "dateEnd": "1920",
+              "scanIndex": 186,
+              "printedPage": "182",
+              "passageId": "passage_cf40ac8f456a36a7d051c691",
+              "quote": "בוצע ו פעולו ת חבל ה בקו י הטלפוני ם הצבאיים"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Community relief and solidarity",
+          "summary": "The memorial book records relief activity during wartime poverty and shortages, including Pinchas’s work and an aid expenditure report sent to the United States in 1937. Such records reveal organized efforts to support vulnerable members locally and across borders.",
+          "recordIds": [
+            "mention_5dd93ec35695f99dc2d3aced",
+            "mention_2b25f21804d6ab9a33561e49",
+            "mention_01505cdbc30ed6d37f3547f9"
+          ],
+          "records": [
+            {
+              "recordId": "mention_5dd93ec35695f99dc2d3aced",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "World War I",
+              "summary": "War that brought poverty and shortages, prompting Pinchas's relief activities.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 393,
+              "printedPage": "389",
+              "passageId": "passage_5c8f00a27830bdb716eb6a7c",
+              "quote": "מלחמת העול ם הראשונ ה"
+            },
+            {
+              "recordId": "mention_2b25f21804d6ab9a33561e49",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Aid expenditure report sent in 1937",
+              "summary": "Report detailing how aid funds were spent, sent to the United States in 1937.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 156,
+              "printedPage": "152",
+              "passageId": "passage_02e513a6190ff041fc439b30",
+              "quote": "שנשלח בשנ ת 1937"
+            },
+            {
+              "recordId": "mention_01505cdbc30ed6d37f3547f9",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Minutes of the Tykocin community committee meeting",
+              "summary": "Minutes sent to Tykocin expatriates, recording decisions from the community committee meeting.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 152,
+              "printedPage": "148",
+              "passageId": "passage_08de88f17b73e573a0b150db",
+              "quote": "פרטי ־ כל ש ל ישיב ת וע ד הקהיל ה"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_destruction_and_survival",
+      "theme": "DEPORTATION_MURDER",
+      "title": "How did persecution destroy Tykocin, and how did people resist and survive?",
+      "description": "This path moves from the community’s forced assembly and liquidation to murder, escape, hiding, mutual aid, and survival. It treats the memorial book as testimony: essential evidence of experience, while preserving the limits and perspective of each account.",
+      "question": "What happened to Tykocin’s Jews during the Holocaust, and how did some survive?",
+      "steps": [
+        {
+          "title": "From occupation to forced assembly",
+          "summary": "The memorial records an order for all Jews of Tykocin to assemble at the market square and separately refers to the liquidation of the Jewish community. These accounts mark the transformation of communal life into a process of forced concentration and destruction.",
+          "recordIds": [
+            "mention_74ab23bf401bfe63ecbe6690",
+            "mention_0842a84e114e77a6ad2bb15b"
+          ],
+          "records": [
+            {
+              "recordId": "mention_74ab23bf401bfe63ecbe6690",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Tykocin",
+              "summary": "The Jewish community ordered to assemble at the market square.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 439,
+              "printedPage": "435",
+              "passageId": "passage_1888a028b42d546e9f09b653",
+              "quote": "כ ל יהוד י טיקטין"
+            },
+            {
+              "recordId": "mention_0842a84e114e77a6ad2bb15b",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Tiktin",
+              "summary": "Jewish community whose liquidation is mentioned in the account.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 500,
+              "printedPage": "494",
+              "passageId": "passage_cda2219ba258fafefa654c41",
+              "quote": "חיסו ל יהוד י טיקטין"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Murder of families and individuals",
+          "summary": "Memorial entries state that named people and families, including Michael with his wife and son, Baila-Rebecca with her family, David, Shlomo Pins, and the Sipovitz family, were murdered during the Holocaust. Naming them restores family relationships and individual identities to the history of destruction.",
+          "recordIds": [
+            "mention_a227eb0de645e9bb966cf3c8",
+            "mention_43a1137ffed3d51a4302baa0",
+            "mention_6e42c472db23f8e05e057f66",
+            "mention_5a1c184854b725270a9b14bc8 vital?"
+          ],
+          "records": [
+            {
+              "recordId": "mention_a227eb0de645e9bb966cf3c8",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Murder of Michael and family",
+              "summary": "Michael was murdered in Tykocin with his wife and son during the Holocaust.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 346,
+              "printedPage": "342",
+              "passageId": "passage_33b33f79e12fe4cc96385a12",
+              "quote": "ניספ ה ע ם אשת ו ובנ ו בשוא ה בטיקטין"
+            },
+            {
+              "recordId": "mention_43a1137ffed3d51a4302baa0",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Baila-Rebecca's murder",
+              "summary": "Baila-Rebecca perished during the Holocaust in Tykocin with her family.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 346,
+              "printedPage": "342",
+              "passageId": "passage_33b33f79e12fe4cc96385a12",
+              "quote": "ניספתד , בשוא ה בטיקטי ן"
+            },
+            {
+              "recordId": "mention_6e42c472db23f8e05e057f66",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "David's murder",
+              "summary": "David was murdered during the Holocaust in Tykocin.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 346,
+              "printedPage": "342",
+              "passageId": "passage_33b33f79e12fe4cc96385a12",
+              "quote": "נימפ ה בשוא ה בטיק ־ טין"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Flight, hiding, and mutual aid",
+          "summary": "Survivor testimony describes families hiding in a bunker, escape from the market square, flight through villages and forests, and assistance from Russian and Polish families. The accounts also record a brother bringing medicines, caring for the narrator, and sharing the dangers of escape.",
+          "recordIds": [
+            "mention_8dcd621d0f1031c44c6addb2",
+            "mention_28cb574149b9e46a624c3d9c",
+            "mention_b7d9a2f3586afe38f67d2ef6",
+            "mention_7db588133a23b9cf232e3d30"
+          ],
+          "records": [
+            {
+              "recordId": "mention_8dcd621d0f1031c44c6addb2",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Narrator’s family",
+              "summary": "The family sheltered together in a bunker during the winter.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 525,
+              "printedPage": "519",
+              "passageId": "passage_2cb0cbe3ee68296d14429598",
+              "quote": "היינ ו המשפח ה כולה"
+            },
+            {
+              "recordId": "mention_28cb574149b9e46a624c3d9c",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Two unnamed Jewish siblings",
+              "summary": "A brother and sister who escaped the market square and were later murdered by Germans.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 594,
+              "printedPage": "588",
+              "passageId": "passage_478bce06974cdb7fbf5b1b7a",
+              "quote": "שנ י צעירי ם יהודיים , א ח ואחות"
+            },
+            {
+              "recordId": "mention_b7d9a2f3586afe38f67d2ef6",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Unnamed Russian family",
+              "summary": "A Russian family fed the narrator's group for three days.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 540,
+              "printedPage": "534",
+              "passageId": "passage_569b768306fc096057a90a3a",
+              "quote": "משפח ה רוסי ת"
+            },
+            {
+              "recordId": "mention_7db588133a23b9cf232e3d30",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Unnamed brother",
+              "summary": "The narrator's brother brought some medicines from the ghetto and cared for the narrator.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 578,
+              "printedPage": "572",
+              "passageId": "passage_af9c8882e1908a6e33a9abc6",
+              "quote": "טיפול ו המסו ר ש ל אח י"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Wider wartime danger",
+          "summary": "The testimony connects Tykocin survivors to the Białystok ghetto, where Aktionen brought seizure, hiding, hunger, and attempts to rescue the wounded. It shows that survival unfolded across changing locations and depended on split-second decisions, concealment, and help from others.",
+          "recordIds": [
+            "mention_8da445e0880b05bd487c0fba",
+            "mention_efbcd50654ad17918ea9936f",
+            "mention_66019112e8299f8dc9fc246e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_8da445e0880b05bd487c0fba",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "First Aktion in the Białystok Ghetto",
+              "summary": "An Aktion took place while the narrator's mother and siblings were inside the ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 527,
+              "printedPage": "521",
+              "passageId": "passage_0470fd14b0a9fa2f21c264a5",
+              "quote": "אות ה שע ה נערכ ה ב ו האקצי ה הראשונה"
+            },
+            {
+              "recordId": "mention_efbcd50654ad17918ea9936f",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "First Aktion in Bialystok Ghetto",
+              "summary": "The narrator describes retrieving potatoes and rescuing a wounded young Jewish man during the Aktion.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 483,
+              "printedPage": "477",
+              "passageId": "passage_348a1b8f85e1f760e3b3b5a0",
+              "quote": "בע ת האקצי ה הראשונ ה בגיט ו ביאליסטוק"
+            },
+            {
+              "recordId": "mention_66019112e8299f8dc9fc246e",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "First Aktion",
+              "summary": "People sheltered in hollows beneath the factory during the first Aktion.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 483,
+              "printedPage": "477",
+              "passageId": "passage_b44f2a635cadb5c38a945752",
+              "quote": "בימ י האקציה הראשונה"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_memory_and_afterlife",
+      "theme": "MEMORY",
+      "title": "How was Tykocin remembered after the Holocaust?",
+      "description": "This path examines return, memorial registers, photographs, surviving sacred objects, and the making of Sefer Tiktin itself. Readers will understand memory as an active effort to preserve names, institutions, material traces, and testimony after communal destruction.",
+      "question": "How did survivors and descendants preserve Tykocin’s history?",
+      "steps": [
+        {
+          "title": "Returning to the town",
+          "summary": "One survivor account states that the narrator and other survivors returned to Tykocin after the war. The return created a direct encounter between remembered communal life and the place left after destruction.",
+          "recordIds": [
+            "mention_36248506a4cf8ff711f6193c"
+          ],
+          "records": [
+            {
+              "recordId": "mention_36248506a4cf8ff711f6193c",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Tykocin",
+              "summary": "The narrator and other survivors returned to Tykocin after the war.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 541,
+              "printedPage": "535",
+              "passageId": "passage_2ae3f3f6a504f0d80b0def9b",
+              "quote": "כעבור שבועיי ם חזרנ ו לטיקטין ."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Names in memorial records",
+          "summary": "Memorial registers preserved in the Tykocin synagogue recorded names and remembrance entries. These documents show how communal memory continued through written lists even after the community itself had been destroyed.",
+          "recordIds": [
+            "mention_e6a0210d9b77d1006a5a8697",
+            "mention_27cd31580682e4df7c75094a"
+          ],
+          "records": [
+            {
+              "recordId": "mention_e6a0210d9b77d1006a5a8697",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Memorial register",
+              "summary": "A memorial register preserved in the Tykocin synagogue is cited.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 67,
+              "printedPage": "63",
+              "passageId": "passage_2d1c7806f2dd8e34af4415fa",
+              "quote": "קונטר ה הזכרת נשמו ת"
+            },
+            {
+              "recordId": "mention_27cd31580682e4df7c75094a",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Memorial register",
+              "summary": "Register in the Tykocin synagogue listing Aryeh Yehuda Leib.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 76,
+              "printedPage": "72",
+              "passageId": "passage_e0ae25973fffc8c78cf9c317",
+              "quote": "בקונטרס הזכר ת נשמות"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Sacred remnants",
+          "summary": "The book identifies an ancient Torah ark and part of a synagogue curtain with silver letters as remnants of destruction. The narrator and Eliezer Fritz preserved the curtain fragment, joining material survival to the written memorial.",
+          "recordIds": [
+            "mention_c921ca874e0c75abea488925",
+            "mention_b722201b0a45e8e953730fd2",
+            "mention_945b1620aa70238678ddcf2a"
+          ],
+          "records": [
+            {
+              "recordId": "mention_c921ca874e0c75abea488925",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Ancient Torah Ark",
+              "summary": "An ancient Torah ark in the Great Synagogue is identified as a remnant of the destruction.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 12,
+              "printedPage": null,
+              "passageId": "passage_afa105fe5c2b5d770e44cfc9",
+              "quote": "ארון הקוד ש העתי ק"
+            },
+            {
+              "recordId": "mention_b722201b0a45e8e953730fd2",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Fragment of a synagogue curtain",
+              "summary": "A fragment and silver letters were recovered and preserved by the narrator and Eliezer Fritz.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 595,
+              "printedPage": "589",
+              "passageId": "passage_a9d1658d155ed907a9d34006",
+              "quote": "חל ק עליו ן ש ל פרוכ ת בי ת הכנס ת"
+            },
+            {
+              "recordId": "mention_945b1620aa70238678ddcf2a",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Silver letters from the curtain",
+              "summary": "Several dozen silver letters were torn from the synagogue curtain.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 595,
+              "printedPage": "589",
+              "passageId": "passage_a9d1658d155ed907a9d34006",
+              "quote": "כמ ה עשרות אותיו ת כס ף"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The memorial book as an act of continuity",
+          "summary": "The source describes Sefer Tiktin as accompanying sacred relics and serving as a memorial to the community. Its photographs, family accounts, historical documents, and survivor testimonies preserve a many-sided record of Tykocin for later readers.",
+          "recordIds": [
+            "mention_3b3a5af89545d9c88888757a",
+            "mention_67dbcb48d7664c277e67796a",
+            "mention_6abba1e8187989794fb02767"
+          ],
+          "records": [
+            {
+              "recordId": "mention_3b3a5af89545d9c88888757a",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "This book",
+              "summary": "Book intended to accompany the sacred relics as a memorial to the community.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 595,
+              "printedPage": "589",
+              "passageId": "passage_a9d1658d155ed907a9d34006",
+              "quote": "יח ד ע ם ספ ר זה"
+            },
+            {
+              "recordId": "mention_6abba1e8187989794fb02767",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Tykocin ledger",
+              "summary": "Book published in Chicago that reproduces the letter quoted in this passage.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 151,
+              "printedPage": "147",
+              "passageId": "passage_d898672eb8c4736a1946ac94",
+              "quote": "ב״פנק ס טיקטי ך שיצ א לא מכב ר בשיקג ו"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "1522",
+      "periodEnd": "1551",
+      "dateLabel": "1522–1551",
+      "title": "Settlement and establishment of the community",
+      "summary": "Ten Jews from Grodno settled in Tykocin in 1522, and the Jewish community is recorded as established in 1551. These entries mark the beginnings of organized Jewish life in the town.",
+      "recordIds": [
+        "event_candidate_f437eab4226eb20f9703dc9e",
+        "event_candidate_1d61192a0c8a9c37cc721e5a"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_f437eab4226eb20f9703dc9e",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Ten Jews settled in Tykocin",
+          "summary": "Ten Jews from Grodno settled in Tykocin with the town owner's permission.",
+          "dateStart": "1522-03-10",
+          "dateEnd": "",
+          "scanIndex": 30,
+          "printedPage": "26",
+          "passageId": "passage_37ea9bdf0d2a3f52aaf1afbd",
+          "quote": "התישב ד בטיקטין עשר ה יהודי ם מהורודנ א"
+        },
+        {
+          "recordId": "event_candidate_1d61192a0c8a9c37cc721e5a",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Establishment of the Jewish community of Tykocin",
+          "summary": "The Jewish community of Tykocin was established in 1551, according to the sources cited.",
+          "dateStart": "1551",
+          "dateEnd": "",
+          "scanIndex": 66,
+          "printedPage": "62",
+          "passageId": "passage_aa55403b76be68b8cfa28b3f",
+          "quote": "נוסד ה הקהיל ה היהודי ת בטיקטי ן בשנ ת שי״י"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1639",
+      "periodEnd": "1661",
+      "dateLabel": "1639–1661",
+      "title": "Rights and civic status",
+      "summary": "The rights of Tykocin’s Jews were confirmed in 1639, and a 1661 declaration granted equal rights to Jewish and Christian residents. The source also records Tykocin’s place in wider regional Jewish administration.",
+      "recordIds": [
+        "event_candidate_b4ee2cebbdbd71f1ff26ad28",
+        "event_candidate_366555b08e92b4b66dfe1074",
+        "event_candidate_f31ccb36a8baa941f861e727"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_b4ee2cebbdbd71f1ff26ad28",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Confirmation of Tykocin Jewish rights",
+          "summary": "Władysław IV confirmed all rights of Tykocin’s Jews in 1639.",
+          "dateStart": "1639",
+          "dateEnd": "1639",
+          "scanIndex": 33,
+          "printedPage": "29",
+          "passageId": "passage_5c833a0a5286fcb26e45fb6d",
+          "quote": "חז ר ואשר וולאדיסל ב הרביע י בשנ ת 1639"
+        },
+        {
+          "recordId": "event_candidate_366555b08e92b4b66dfe1074",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Public declaration granting equal rights",
+          "summary": "Stefan Czarniecki publicly granted equal rights to all residents of Tykocin, Jews and Christians, in 1661.",
+          "dateStart": "1661",
+          "dateEnd": "",
+          "scanIndex": 29,
+          "printedPage": "25",
+          "passageId": "passage_e45b0b06777be9f156d9ba0b",
+          "quote": "בשנ ת 1661 , ב ה זיכ ה א ת כ ל תושב י העיר , יהודים כנוצרים , בשויו ן זכויו ת מלא"
+        },
+        {
+          "recordId": "event_candidate_f31ccb36a8baa941f861e727",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Council of Four Lands assembly at Pintschov",
+          "summary": "The Council of Four Lands met at Pintschov in 1673 and reviewed a debt claim involving Tykocin.",
+          "dateStart": "1673",
+          "dateEnd": "1673",
+          "scanIndex": 73,
+          "printedPage": "69",
+          "passageId": "passage_51b1ea265c93dec8de6b7f9d",
+          "quote": "באסיפת \"וע ד ארב ע ארצות \" בפינטשו ב בשנ ת תל״ג"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1701",
+      "periodEnd": "1771",
+      "dateLabel": "Eighteenth-century communal administration",
+      "title": "Religious offices and regional authority",
+      "summary": "Tykocin records include Naftali Hirz’s appointment as communal judge and teacher in 1701, later rabbinic appointments, and the transfer of authority over surrounding settlements to Bialystok in 1771.",
+      "recordIds": [
+        "event_candidate_4cf544ceb4e7cde00c898163",
+        "event_candidate_033a6a163c5679f585ac1147",
+        "event_candidate_d7?"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_4cf544ceb4e7cde00c898163",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Naftali Hirz appointed communal judge and teacher in Tykocin",
+          "summary": "The Tykocin register records Naftali Hirz's appointment on 27 Adar I 1701.",
+          "dateStart": "1701-??-??",
+          "dateEnd": "",
+          "scanIndex": 77,
+          "printedPage": "73",
+          "passageId": "passage_ad696f658e4f8b06a2156be8",
+          "quote": "ביו ם כ״ ז אד ר א ׳ תס״ א (1701 ) נמצ א רשום"
+        },
+        {
+          "recordId": "event_candidate_033a6a163c5679f585ac1147",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Tobia Yafe appointed in Tykocin",
+          "summary": "Rabbi Tobia Yafe, previously rabbi in Amdur, was appointed in Tykocin in 1769.",
+          "dateStart": "1769",
+          "dateEnd": "",
+          "scanIndex": 246,
+          "printedPage": "242",
+          "passageId": "passage_d7c43cb586d4d79a2fd509d4",
+          "quote": "נתקב ל בשנ ת תקכ״ ט למ״ מ ומ״ ץ בטיקטין"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1897",
+      "periodEnd": "1901",
+      "dateLabel": "1897–1901",
+      "title": "Migration, Zionism, and new industry",
+      "summary": "Zionist activity was promoted in Tykocin in 1897, while new residents and businesses—including candy manufacturing opened in 1901—contributed to the town’s modern communal and economic life.",
+      "recordIds": [
+        "event_candidate_3852775d782dd3ca5adaa1a1",
+        "event_candidate_f0742ca27a612523d0e41474",
+        "event_candidate_8418478f4c240cb55d53fa7d"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_3852775d782dd3ca5adaa1a1",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Shimshon Katznelson visits Tykocin",
+          "summary": "Katznelson came to Tykocin in 1897 to promote Zionism.",
+          "dateStart": "1897",
+          "dateEnd": "1897",
+          "scanIndex": 207,
+          "printedPage": "203",
+          "passageId": "passage_a5aff20dcc5976885436f85e",
+          "quote": "בשנ ת 1897 , שנת הקונגר ס הציונ י הראשון , הופי ע בטיקטי ן ר ' שמשו ן קצנלסו ן"
+        },
+        {
+          "recordId": "event_candidate_f0742ca27a612523d0e41474",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Judah Meik arrived in Tykocin",
+          "summary": "He arrived in Tykocin with his wife and firstborn son.",
+          "dateStart": "1897",
+          "dateEnd": "1897",
+          "scanIndex": 368,
+          "printedPage": "364",
+          "passageId": "passage_3a5868a365ccddf6a6977a62",
+          "quote": "הגי ע לטיקטי ן בשנ ת 1897"
+        },
+        {
+          "recordId": "event_candidate_8418478f4c240cb55d53fa7d",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Candy manufacturing opens in Tykocin",
+          "summary": "Avraham Yitzhak Pktsrz settled in Tykocin and opened candy manufacturing there in 1901.",
+          "dateStart": "1901",
+          "dateEnd": "1901",
+          "scanIndex": 394,
+          "printedPage": "390",
+          "passageId": "passage_6007311f8af185da09cfcc62",
+          "quote": "בשנ ת 1901 התיש ב בטיקטי ן ופת ח ב ה תעשי ת סוכריות"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1914",
+      "periodEnd": "1920",
+      "dateLabel": "1914–1920",
+      "title": "Education, epidemic, war, and political upheaval",
+      "summary": "A repaired cheder opened in 1914; a typhus epidemic led the community to convert study houses into hospitals in 1916; and the years around 1920 brought Bolshevik confiscation, return migration, and military sabotage.",
+      "recordIds": [
+        "event_candidate_0fabc104bb1118a7b9443dad",
+        "event_candidate_21d2df517a503881f0483349",
+        "event_candidate_424dd82c37af2e40120907b1",
+        "event_candidate_fafc38d88a9661a507680025"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_0fabc104bb1118a7b9443dad",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Opening of a repaired cheder",
+          "summary": "Yaakov David Schwartz opened a school for boys and girls in Tykocin in 1914.",
+          "dateStart": "1914",
+          "dateEnd": "",
+          "scanIndex": 419,
+          "printedPage": "415",
+          "passageId": "passage_24b17dc3d18e1f6931c23059",
+          "quote": "בשנ ת 1914 פת ח ב ה \"חד ר מתוקן \" לבני ם ולבנוות"
+        },
+        {
+          "recordId": "event_candidate_21d2df517a503881f0483349",
+          "kind": "event",
+          "type": "DEATH",
+          "title": "Typhus epidemic in 1916",
+          "summary": "During the typhus epidemic, the committee arranged hospital care and converted study houses into temporary hospitals.",
+          "dateStart": "1916",
+          "dateEnd": "1916",
+          "scanIndex": 220,
+          "printedPage": "216",
+          "passageId": "passage_8b64b0605f0d01dfcf2317d3",
+          "quote": "בזמן מגיפ ת הטיפו ס בשנ ת 1916"
+        },
+        {
+          "recordId": "event_candidate_424dd82c37af2e40120907b1",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Bolshevik confiscation of family property",
+          "summary": "The occupying Bolsheviks confiscated the remaining family property, leaving the family impoverished.",
+          "dateStart": "1920",
+          "dateEnd": "1920",
+          "scanIndex": 260,
+          "printedPage": "256",
+          "passageId": "passage_084cb5559db3ece77d44c49d",
+          "quote": "בשנ ת 1920 , החרימ ו הבולשביקי ם הכובשים א ת שריד י רכושנ ו"
+        },
+        {
+          "recordId": "event_candidate_fafc38d88a9661a507680025",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Sabotage of military telephone lines near Tykocin",
+          "summary": "Sabotage was carried out on military telephone lines in fields near Tykocin during the Polish retreat.",
+          "dateStart": "1920",
+          "dateEnd": "1920",
+          "scanIndex": 186,
+          "printedPage": "182",
+          "passageId": "passage_cf40ac8f456a36a7d051c691",
+          "quote": "בוצע ו פעולו ת חבל ה בקו י הטלפוני ם הצבאיים"
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1920",
+      "periodEnd": "1937",
+      "dateLabel": "1920s–1930s",
+      "title": "Youth movements, Hebrew culture, and migration",
+      "summary": "The period saw the founding of a school in 1920, continued emigration to the Land of Israel, youth movement activity, and organized aid recorded in a report sent to the United States in 1937.",
+      "recordIds": [
+        "event_candidate_712e547b336950b8eacaf859",
+        "event_candidate_81c92bc736ad1a6c82efdaa5",
+        "event_candidate_c75a7e0b8c145da00c5b6710",
+        "mention_2b25f21804d6ab9a33561e49"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_712e547b336950b8eacaf859",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of the school",
+          "summary": "The school was founded in 1920.",
+          "dateStart": "1920",
+          "dateEnd": "1920",
+          "scanIndex": 202,
+          "printedPage": "198",
+          "passageId": "passage_120bb9e85b466e4452761535",
+          "quote": "בית הספ ר נוס ד בש - נת 1920"
+        },
+        {
+          "recordId": "event_candidate_81c92bc736ad1a6c82efdaa5",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "First Tykocin pioneers emigrate",
+          "summary": "The passage names three pioneers and Gitel Soravitz with her family as emigrating in 1921.",
+          "dateStart": "1921",
+          "dateEnd": "",
+          "scanIndex": 217,
+          "printedPage": "213",
+          "passageId": "passage_9532ad17f13cb75f2da07499",
+          "quote": "עלו ארצ ח באות ה שנה"
+        },
+        {
+          "recordId": "event_candidate_c75a7e0b8c145da00c5b6710",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Tzvi immigrates to Israel",
+          "summary": "Tzvi immigrated to Israel in early 1921 as part of Tzeirei Zion.",
+          "dateStart": "1921",
+          "dateEnd": "",
+          "scanIndex": 293,
+          "printedPage": "289",
+          "passageId": "passage_5e232ba1618a528dee6f4c7c",
+          "quote": "הו א על ה בראשי ת שנ ת 1921 במסגר ת תנוע ת הנע ר החלוצי ת \"צעירי ציון \""
+        },
+        {
+          "recordId": "mention_2b25f21804d6ab9a33561e49",
+          "kind": "mention",
+          "type": "DOCUMENT",
+          "title": "Aid expenditure report sent in 1937",
+          "summary": "Report detailing how aid funds were spent, sent to the United States in 1937.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 156,
+          "printedPage": "152",
+          "passageId": "passage_02e513a6190ff041fc439b30",
+          "quote": "שנשלח בשנ ת 1937"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1939",
+      "periodEnd": "1945",
+      "dateLabel": "Second World War and Holocaust",
+      "title": "Occupation, forced assembly, and destruction",
+      "summary": "The memorial records the forced assembly of Tykocin’s Jews, the liquidation of the community, and the murder of individuals and families. Survivor accounts also describe hiding, escape, the Białystok ghetto, and assistance from non-Jewish families.",
+      "recordIds": [
+        "mention_74ab23bf401bfe63ecbe6690",
+        "mention_0842a84e114e77a6ad2bb15b",
+        "mention_a227eb0de645e9bb966cf3c8",
+        "mention_8dcd621d0f1031c44c6addb2"
+      ],
+      "records": [
+        {
+          "recordId": "mention_74ab23bf401bfe63ecbe6690",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Jewish community of Tykocin",
+          "summary": "The Jewish community ordered to assemble at the market square.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 439,
+          "printedPage": "435",
+          "passageId": "passage_1888a028b42d546e9f09b653",
+          "quote": "כ ל יהוד י טיקטין"
+        },
+        {
+          "recordId": "mention_0842a84e114e77a6ad2bb15b",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Jewish community of Tiktin",
+          "summary": "Jewish community whose liquidation is mentioned in the account.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 500,
+          "printedPage": "494",
+          "passageId": "passage_cda2219ba258fafefa654c41",
+          "quote": "חיסו ל יהוד י טיקטין"
+        },
+        {
+          "recordId": "mention_a227eb0de645e9bb966cf3c8",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Murder of Michael and family",
+          "summary": "Michael was murdered in Tykocin with his wife and son during the Holocaust.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 346,
+          "printedPage": "342",
+          "passageId": "passage_33b33f79e12fe4cc96385a12",
+          "quote": "ניספ ה ע ם אשת ו ובנ ו בשוא ה בטיקטין"
+        },
+        {
+          "recordId": "mention_8dcd621d0f1031c44c6addb2",
+          "kind": "mention",
+          "type": "FAMILY",
+          "title": "Narrator’s family",
+          "summary": "The family sheltered together in a bunker during the winter.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 525,
+          "printedPage": "519",
+          "passageId": "passage_2cb0cbe3ee68296d14429598",
+          "quote": "היינ ו המשפח ה כולה"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1945",
+      "periodEnd": "1949",
+      "dateLabel": "After the war",
+      "title": "Return and preservation",
+      "summary": "Survivors returned to Tykocin after the war, while memorial registers, synagogue remnants, sacred objects, photographs, and testimony preserved the history of the destroyed community.",
+      "recordIds": [
+        "mention_36248506a4cf8ff711f6193c",
+        "mention_e6a0210d9b77d1006a5a8697",
+        "mention_c921ca874e0c75abea488925",
+        "mention_b722201b0a45e8e953730fd2"
+      ],
+      "records": [
+        {
+          "recordId": "mention_36248506a4cf8ff711f6193c",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Tykocin",
+          "summary": "The narrator and other survivors returned to Tykocin after the war.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 541,
+          "printedPage": "535",
+          "passageId": "passage_2ae3f3f6a504f0d80b0def9b",
+          "quote": "כעבור שבועיי ם חזרנ ו לטיקטין ."
+        },
+        {
+          "recordId": "mention_e6a0210d9b77d1006a5a8697",
+          "kind": "mention",
+          "type": "DOCUMENT",
+          "title": "Memorial register",
+          "summary": "A memorial register preserved in the Tykocin synagogue is cited.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 67,
+          "printedPage": "63",
+          "passageId": "passage_2d1c7806f2dd8e34af4415fa",
+          "quote": "קונטר ה הזכרת נשמו ת"
+        },
+        {
+          "recordId": "mention_c921ca874e0c75abea488925",
+          "kind": "mention",
+          "type": "OBJECT",
+          "title": "Ancient Torah Ark",
+          "summary": "An ancient Torah ark in the Great Synagogue is identified as a remnant of the destruction.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 12,
+          "printedPage": null,
+          "passageId": "passage_afa105fe5c2b5d770e44cfc9",
+          "quote": "ארון הקוד ש העתי ק"
+        },
+        {
+          "recordId": "mention_b722201b0a45e8e953730fd2",
+          "kind": "mention",
+          "type": "OBJECT",
+          "title": "Fragment of a synagogue curtain",
+          "summary": "A fragment and silver letters were recovered and preserved by the narrator and Eliezer Fritz.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 595,
+          "printedPage": "589",
+          "passageId": "passage_a9d1658d155ed907a9d34006",
+          "quote": "חל ק עליו ן ש ל פרוכ ת בי ת הכנס ת"
+        }
+      ],
+      "position": 8
+    }
+  ]
+}

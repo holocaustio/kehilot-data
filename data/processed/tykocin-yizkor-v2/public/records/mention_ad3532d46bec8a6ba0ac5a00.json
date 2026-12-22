@@ -1,0 +1,181 @@
+{
+ "id": "mention_ad3532d46bec8a6ba0ac5a00",
+ "type": "Institution",
+ "title": "Białystok synagogue",
+ "summary": "Synagogue where hundreds of Jews were confined and which German forces set on fire.",
+ "originalName": "בית הכנסת",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 530,
+ "printedPage": "524",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "synagogue",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_d41d177bffe1fac2735455bc",
+   "pageId": "page_nybc314065_0530",
+   "scanIndex": 530,
+   "leafNumber": 529,
+   "printedPage": "524",
+   "passageCharStart": 501,
+   "passageCharEnd": 519,
+   "normalizedPassageCharStart": 501,
+   "normalizedPassageCharEnd": 519,
+   "pageCharStart": 501,
+   "pageCharEnd": 519,
+   "quote": "נכלא ו בבי ת הכנסת",
+   "normalizedQuote": "נכלא ו בבי ת הכנסת",
+   "modelQuote": "נכלאו בבית הכנסת",
+   "bbox": {
+    "left": 1575,
+    "top": 2130,
+    "right": 2287,
+    "bottom": 2202
+   },
+   "scanUrl": "https://archive.org/details/nybc314065/page/n529/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+   "passageChecksum": "a9e89de1bf01c8647dd462414def4cac4eb74d25e51de5bad909e375fd9ab4a2",
+   "normalizedPassageChecksum": "34fa1aff64e0e92fa9fd96e5b67819c6f84af3c3ccc06cf663972846781ea353",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_a6f3ca96dc44ab067f562474",
+   "predicate": "Participated In",
+   "subjectTitle": "German forces",
+   "objectTitle": "Białystok synagogue",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_d41d177bffe1fac2735455bc",
+    "pageId": "page_nybc314065_0530",
+    "scanIndex": 530,
+    "leafNumber": 529,
+    "printedPage": "524",
+    "passageCharStart": 578,
+    "passageCharEnd": 594,
+    "normalizedPassageCharStart": 578,
+    "normalizedPassageCharEnd": 594,
+    "pageCharStart": 578,
+    "pageCharEnd": 594,
+    "quote": "הציתוה ו הגרמנים",
+    "normalizedQuote": "הציתוה ו הגרמנים",
+    "modelQuote": "הציתוהו הגרמנים",
+    "bbox": {
+     "left": 1577,
+     "top": 2278,
+     "right": 2155,
+     "bottom": 2330
+    },
+    "scanUrl": "https://archive.org/details/nybc314065/page/n529/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+    "passageChecksum": "a9e89de1bf01c8647dd462414def4cac4eb74d25e51de5bad909e375fd9ab4a2",
+    "normalizedPassageChecksum": "34fa1aff64e0e92fa9fd96e5b67819c6f84af3c3ccc06cf663972846781ea353",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_718aefa80c758dd42cdeef17",
+   "type": "Migration",
+   "title": "Narrator returns to Tykocin",
+   "summary": "The narrator escaped the synagogue fire and returned to Tykocin on Sunday morning.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_d41d177bffe1fac2735455bc",
+    "pageId": "page_nybc314065_0530",
+    "scanIndex": 530,
+    "leafNumber": 529,
+    "printedPage": "524",
+    "passageCharStart": 880,
+    "passageCharEnd": 903,
+    "normalizedPassageCharStart": 880,
+    "normalizedPassageCharEnd": 903,
+    "pageCharStart": 880,
+    "pageCharEnd": 903,
+    "quote": "מי ד שמת י\nפעמי לטיקטין",
+    "normalizedQuote": "מי ד שמת י\nפעמי לטיקטין",
+    "modelQuote": "מיד שמתי פעמי לטיקטין",
+    "bbox": {
+     "left": 1333,
+     "top": 2786,
+     "right": 3529,
+     "bottom": 2972
+    },
+    "scanUrl": "https://archive.org/details/nybc314065/page/n529/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+    "passageChecksum": "a9e89de1bf01c8647dd462414def4cac4eb74d25e51de5bad909e375fd9ab4a2",
+    "normalizedPassageChecksum": "34fa1aff64e0e92fa9fd96e5b67819c6f84af3c3ccc06cf663972846781ea353",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_a64bae86c9793c2d4b91b070",
+   "type": "Organization",
+   "title": "German forces",
+   "relation": "Participated In"
+  },
+  {
+   "id": "event_candidate_718aefa80c758dd42cdeef17",
+   "type": "Event",
+   "title": "Narrator returns to Tykocin",
+   "relation": "Participated In",
+   "role": "Witness"
+  },
+  {
+   "id": "mention_c59ebe5d01ba6ccd3d2dcdba",
+   "type": "Place",
+   "title": "Tykocin",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_210082ae41bf168167efb8c3",
+   "type": "Place",
+   "title": "Białystok",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_a64bae86c9793c2d4b91b070",
+   "type": "Organization",
+   "title": "German forces",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_a69c42a8f25f2ae3666ff4eb",
+   "type": "Community",
+   "title": "Jewish Community of Tykocin",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_9a608ac00c67d26392a87cc4",
+   "type": "Place",
+   "title": "Narrator’s parents’ home",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_f2491323ebb8e5f9b4eb2491",
+   "type": "Place",
+   "title": "Father’s flour mill",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_tykocin_6b038613188e731047ecec4b",
+   "recordTitle": "In Constant Flight",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

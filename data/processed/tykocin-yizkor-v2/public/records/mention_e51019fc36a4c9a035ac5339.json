@@ -1,0 +1,135 @@
+{
+ "id": "mention_e51019fc36a4c9a035ac5339",
+ "type": "Business",
+ "title": "Popular Bank",
+ "summary": "A bank managed by Alter Lipschitz.",
+ "originalName": "הבנק העממי",
+ "confidence": "MEDIUM",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 261,
+ "printedPage": "257",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "bank",
+ "uncertaintyNote": "No town or formal bank name is supplied.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_f2d245af002b08dff2df4278",
+   "pageId": "page_nybc314065_0261",
+   "scanIndex": 261,
+   "leafNumber": 260,
+   "printedPage": "257",
+   "passageCharStart": 1135,
+   "passageCharEnd": 1152,
+   "normalizedPassageCharStart": 1135,
+   "normalizedPassageCharEnd": 1152,
+   "pageCharStart": 1666,
+   "pageCharEnd": 1683,
+   "quote": "מנה ל הבנ ק העממי",
+   "normalizedQuote": "מנה ל הבנ ק העממי",
+   "modelQuote": "מנהל הבנק העממי",
+   "bbox": {
+    "left": 1504,
+    "top": 4626,
+    "right": 2152,
+    "bottom": 4706
+   },
+   "scanUrl": "https://archive.org/details/nybc314065/page/n260/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+   "passageChecksum": "538b160f2d827edad21ead53006d63ed5e69f0be4a954887baec96e7051f99b5",
+   "normalizedPassageChecksum": "1c319b647a9d05d35d3727816ead8237f1262e05e1ef2333f42cc808ae57ad3e",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_ac14d6dfc0967d59d8d499de",
+   "predicate": "Worked At",
+   "subjectTitle": "Alter Lipschitz",
+   "objectTitle": "Popular Bank",
+   "confidence": "HIGH",
+   "qualifiers": {
+    "role": "manager"
+   },
+   "evidence": {
+    "passageId": "passage_f2d245af002b08dff2df4278",
+    "pageId": "page_nybc314065_0261",
+    "scanIndex": 261,
+    "leafNumber": 260,
+    "printedPage": "257",
+    "passageCharStart": 1135,
+    "passageCharEnd": 1152,
+    "normalizedPassageCharStart": 1135,
+    "normalizedPassageCharEnd": 1152,
+    "pageCharStart": 1666,
+    "pageCharEnd": 1683,
+    "quote": "מנה ל הבנ ק העממי",
+    "normalizedQuote": "מנה ל הבנ ק העממי",
+    "modelQuote": "מנהל הבנק העממי",
+    "bbox": {
+     "left": 1504,
+     "top": 4626,
+     "right": 2152,
+     "bottom": 4706
+    },
+    "scanUrl": "https://archive.org/details/nybc314065/page/n260/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+    "passageChecksum": "538b160f2d827edad21ead53006d63ed5e69f0be4a954887baec96e7051f99b5",
+    "normalizedPassageChecksum": "1c319b647a9d05d35d3727816ead8237f1262e05e1ef2333f42cc808ae57ad3e",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [],
+ "connections": [
+  {
+   "id": "mention_e7ccbdf4521061f6915802f6",
+   "type": "Person",
+   "title": "Alter Lipschitz",
+   "relation": "Worked At"
+  },
+  {
+   "id": "mention_c59ebe5d01ba6ccd3d2dcdba",
+   "type": "Place",
+   "title": "Tykocin",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_e7ccbdf4521061f6915802f6",
+   "type": "Person",
+   "title": "Alter Lipschitz",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_fab03c13d00788826334174d",
+   "type": "Institution",
+   "title": "Tykocin community",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_3f1ba9347c8ac7ff72047972",
+   "type": "Institution",
+   "title": "Tykocin city council",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_3bcd265297e9415e29c6f402",
+   "type": "Organization",
+   "title": "Zionist movement in Tykocin",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_tykocin_e5cf68b2426d4abb857afee7",
+   "recordTitle": "Fragments of Memories",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

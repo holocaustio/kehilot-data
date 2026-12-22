@@ -1,0 +1,158 @@
+{
+ "id": "mention_22aa0c36dc6a8f281476c55f",
+ "type": "Person",
+ "title": "Unnamed narrator",
+ "summary": "A survivor recounts hiding with her brother and Alter Katz.",
+ "originalName": "אני",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 540,
+ "printedPage": "534",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "narrator",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_a351735f324dc9c05b6a14ee",
+   "pageId": "page_nybc314065_0540",
+   "scanIndex": 540,
+   "leafNumber": 539,
+   "printedPage": "534",
+   "passageCharStart": 72,
+   "passageCharEnd": 91,
+   "normalizedPassageCharStart": 72,
+   "normalizedPassageCharEnd": 91,
+   "pageCharStart": 72,
+   "pageCharEnd": 91,
+   "quote": "אני שהגעת י אחרונ ה",
+   "normalizedQuote": "אני שהגעת י אחרונ ה",
+   "modelQuote": "אני שהגעתי אחרונה",
+   "bbox": {
+    "left": 2881,
+    "top": 1387,
+    "right": 3573,
+    "bottom": 1441
+   },
+   "scanUrl": "https://archive.org/details/nybc314065/page/n539/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+   "passageChecksum": "c4c84936ecb9146ab20d1ecf8500265f7fa18b98489f0a7bcd07ce638e0db201",
+   "normalizedPassageChecksum": "08a7e6d82d226a9bea3826d9f5a444faf6dbf6a4f82f506e28acca0545c0fa8d",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_f10df4b187e66290899f51cd",
+   "predicate": "Sibling Of",
+   "subjectTitle": "Unnamed narrator",
+   "objectTitle": "Unnamed brother",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_a351735f324dc9c05b6a14ee",
+    "pageId": "page_nybc314065_0540",
+    "scanIndex": 540,
+    "leafNumber": 539,
+    "printedPage": "534",
+    "passageCharStart": 635,
+    "passageCharEnd": 638,
+    "normalizedPassageCharStart": 635,
+    "normalizedPassageCharEnd": 638,
+    "pageCharStart": 635,
+    "pageCharEnd": 638,
+    "quote": "אחי",
+    "normalizedQuote": "אחי",
+    "modelQuote": "אחי",
+    "bbox": {
+     "left": 2483,
+     "top": 2395,
+     "right": 2663,
+     "bottom": 2445
+    },
+    "scanUrl": "https://archive.org/details/nybc314065/page/n539/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+    "passageChecksum": "c4c84936ecb9146ab20d1ecf8500265f7fa18b98489f0a7bcd07ce638e0db201",
+    "normalizedPassageChecksum": "08a7e6d82d226a9bea3826d9f5a444faf6dbf6a4f82f506e28acca0545c0fa8d",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_349343f1acbee1da1238528a",
+   "type": "Imprisonment",
+   "title": "Six-day hiding on the garage roof",
+   "summary": "The narrator, her brother, and Alter Katz hid on the garage roof for six days.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "Hiding does not directly fit an allowed event type; event omitted.",
+   "evidence": {
+    "passageId": "passage_a351735f324dc9c05b6a14ee",
+    "pageId": "page_nybc314065_0540",
+    "scanIndex": 540,
+    "leafNumber": 539,
+    "printedPage": "534",
+    "passageCharStart": 672,
+    "passageCharEnd": 701,
+    "normalizedPassageCharStart": 672,
+    "normalizedPassageCharEnd": 701,
+    "pageCharStart": 672,
+    "pageCharEnd": 701,
+    "quote": "ע ל\nאותו ג ג שהינ ו שש ה ימים",
+    "normalizedQuote": "ע ל\nאותו ג ג שהינ ו שש ה ימים",
+    "modelQuote": "על אותו גג שהינו ששה ימים",
+    "bbox": {
+     "left": 1319,
+     "top": 2375,
+     "right": 3527,
+     "bottom": 2575
+    },
+    "scanUrl": "https://archive.org/details/nybc314065/page/n539/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314065/nybc314065.pdf",
+    "passageChecksum": "c4c84936ecb9146ab20d1ecf8500265f7fa18b98489f0a7bcd07ce638e0db201",
+    "normalizedPassageChecksum": "08a7e6d82d226a9bea3826d9f5a444faf6dbf6a4f82f506e28acca0545c0fa8d",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_ba8f7995da204d80e4808331",
+   "type": "Person",
+   "title": "Unnamed brother",
+   "relation": "Sibling Of"
+  },
+  {
+   "id": "event_candidate_349343f1acbee1da1238528a",
+   "type": "Event",
+   "title": "Six-day hiding on the garage roof",
+   "relation": "Participated In",
+   "role": "Subject"
+  },
+  {
+   "id": "mention_ba8f7995da204d80e4808331",
+   "type": "Person",
+   "title": "Unnamed brother",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_5124b958f314e001a0f275da",
+   "type": "Place",
+   "title": "Roof of the garage",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_tykocin_eb26a52e0c776b2124a1a383",
+   "recordTitle": "Encounters with Death",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}
