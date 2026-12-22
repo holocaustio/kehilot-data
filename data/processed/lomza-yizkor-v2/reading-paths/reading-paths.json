@@ -1,0 +1,1425 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-22T19:46:17.790Z",
+  "community": {
+    "id": "community_lomza",
+    "displayName": "lomza",
+    "canonicalName": "lomza",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313861",
+    "title": "Lomzshe : ir oyfḳum un unṭergang"
+  },
+  "source": {
+    "selectedVersion": "lomza-yizkor-v2",
+    "graphPath": "data/processed/lomza-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "3fa16a3f984dde7c341062dadc0f7a9d2d96b52b84b85d40ba35e86d871bdfee",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Jewish Łomża through its memorial book",
+    "summary": "Jewish Łomża grew from an established settlement into a community sustained by religious learning, schools, welfare institutions, trades, family networks, political movements, and cultural life. The memorial book follows this world through periods of migration, war, occupation, and ultimately the destruction of the community and the murder of its members. It also preserves the lives of people who emigrated, organized, created, survived, and carried Łomża’s memory elsewhere. These paths help readers move from communal foundations to everyday experience, destruction, survival, and the making of remembrance."
+  },
+  "paths": [
+    {
+      "id": "path_foundations",
+      "theme": "RELIGION",
+      "title": "How was a Jewish community built in Łomża?",
+      "description": "This path traces the institutions that made Jewish communal life possible, from religious authority and study to burial, hospitality, health care, and aid. By the end, readers will understand that Łomża was not only a place of residence but an organized communal world.",
+      "question": "What institutions and practices held Jewish Łomża together?",
+      "steps": [
+        {
+          "title": "An established Jewish settlement",
+          "summary": "The memorial book places the beginnings of a Jewish settlement around Łomża’s royal palaces in the fifteenth century. This early settlement provides the historical starting point for understanding the community’s later institutions and continuity.",
+          "recordIds": [
+            "event_candidate_6a1dcc6751ab0d1f289836b1"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_6a1dcc6751ab0d1f289836b1",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Jewish settlement established in Lomza",
+              "summary": "A Jewish settlement arose around the royal palaces in the 15th century.",
+              "dateStart": "1401",
+              "dateEnd": "1500",
+              "scanIndex": 30,
+              "printedPage": null,
+              "passageId": "passage_b85234dc279cb0345c7dd081",
+              "quote": "אי ן 15 ט ן יארהונדערט , אי ז אנטשטא ־ נע ן א אידישע ר ישו ב"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Religious learning and leadership",
+          "summary": "Łomża’s religious life included a yeshiva that became known as a model institution, while the Great Yeshiva was founded in 1889 by Rabbi Eliezer Shuliavitch. These accounts show how advanced study and rabbinic leadership shaped the community’s identity.",
+          "recordIds": [
+            "mention_20528e228bbba81e1f34545c",
+            "event_candidate_ba4431baab07e0ba3fe50bc1"
+          ],
+          "records": [
+            {
+              "recordId": "mention_20528e228bbba81e1f34545c",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "The yeshiva",
+              "summary": "It became a renowned model yeshiva.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 87,
+              "printedPage": null,
+              "passageId": "passage_6df27765d868563a7dd68849",
+              "quote": "ד י ישיב ה"
+            },
+            {
+              "recordId": "event_candidate_ba4431baab07e0ba3fe50bc1",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of the Great Yeshiva",
+              "summary": "Eliezer Shuliavitch founded the great yeshiva in Lomza in 1889.",
+              "dateStart": "1889",
+              "dateEnd": "",
+              "scanIndex": 336,
+              "printedPage": null,
+              "passageId": "passage_da955638145592303d6d36ee",
+              "quote": "ד י גרויס ע ישיב ה אי ז געגרינדע ט געװאר ן דור ך ר ׳ לײזע ר שוליאװיט ש אי ן יא ר 1889"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Communal responsibility",
+          "summary": "Householders founded a Talmud Torah house with ten classes in 1835, and the Chevra Kadisha was founded in 1833. Together, these institutions linked education, religious practice, and responsibility for the dead across generations.",
+          "recordIds": [
+            "event_candidate_d48ca978b29542852d0d9007",
+            "event_candidate_2647de61f4ea409a348c20a8"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_d48ca978b29542852d0d9007",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Talmud Torah House founded",
+              "summary": "Lomza householders founded a Talmud Torah house with ten classes in 1835.",
+              "dateStart": "1835",
+              "dateEnd": "1835",
+              "scanIndex": 37,
+              "printedPage": null,
+              "passageId": "passage_c37d65258de8269d44f0b05b",
+              "quote": "אי ן 1835 האב ן ד י בעלי־בתי ם פו ן לאמזש ע געגרינדע ט א תלמוד־תורה־הוי ז"
+            },
+            {
+              "recordId": "event_candidate_2647de61f4ea409a348c20a8",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Talmud Torah building inaugurated",
+              "summary": "The Talmud Torah building was inaugurated in 1834 after earlier construction delays.",
+              "dateStart": "1834",
+              "dateEnd": "1834",
+              "scanIndex": 82,
+              "printedPage": null,
+              "passageId": "passage_abd4f2d7a588eaed8071438c",
+              "quote": "ערש ט אי ן 1834 אי ז געװע ן דע ר חנוכת־הבית"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Care for travelers, the sick, and the elderly",
+          "summary": "Łomża developed organizations and buildings for communal welfare, including Hachnasat Orhim for poor travelers, a hospital, and Moshav Zekenim for elderly residents. Their creation shows how communal life addressed vulnerability through organized charity and public institutions.",
+          "recordIds": [
+            "event_candidate_6c75872fd584ada5f2184c90",
+            "event_candidate_d42a59cf3fe2084e72e2a64f",
+            "mention_1bfcacc842d8b05a441410a4"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_6c75872fd584ada5f2184c90",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Hachnasat Orhim",
+              "summary": "Hachnasat Orhim was founded in 1855 to assist poor travelers.",
+              "dateStart": "1855",
+              "dateEnd": "1855",
+              "scanIndex": 37,
+              "printedPage": null,
+              "passageId": "passage_db14670743c6b5b398fe144e",
+              "quote": "( 1855 ) , אי ז געגרינדע ט געװאר ן דע ר ״הכנם ת אורחים״"
+            },
+            {
+              "recordId": "event_candidate_d42a59cf3fe2084e72e2a64f",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Inauguration of the new hospital",
+              "summary": "The new hospital was inaugurated on 23 Elul 5657 with a large celebration.",
+              "dateStart": "1897-09-01",
+              "dateEnd": "",
+              "scanIndex": 144,
+              "printedPage": null,
+              "passageId": "passage_3e541407114c92943b7393d2",
+              "quote": "כ״ ג אלול , תרנ״ז , .אי ז געפײער ט געװאר ן מי ט גרוי ס פארא ד דע ר ״חנוכ ת הבית ״ פו ן נײע ם שפיטא ל"
+            },
+            {
+              "recordId": "mention_1bfcacc842d8b05a441410a4",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Moshav Zkenim",
+              "summary": "An institution for elderly residents established and managed by Meir Tsechanovitz.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 249,
+              "printedPage": null,
+              "passageId": "passage_989affabad0695c83e82b851",
+              "quote": "״מוש ב זקנים ״"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_life",
+      "theme": "EDUCATION_CULTURE",
+      "title": "How did Łomża’s Jews learn, work, and express themselves?",
+      "description": "This path explores the schools, libraries, factories, shops, theater, and newspapers that formed everyday life. It shows a community engaged in both inherited traditions and new forms of education, labor organization, and culture.",
+      "question": "What did ordinary communal and cultural life look like before destruction?",
+      "steps": [
+        {
+          "title": "Schools beyond traditional study",
+          "summary": "Puah Rakovsky founded a Hebrew school for girls in Łomża in 1889, and a Hebrew school opened there in 1909. These efforts demonstrate the expansion of Jewish education and the importance placed on Hebrew learning for girls and youth.",
+          "recordIds": [
+            "mention_399dd5298d15ad1bbc89477c",
+            "mention_651313888922e3af885eb9bf"
+          ],
+          "records": [
+            {
+              "recordId": "mention_399dd5298d15ad1bbc89477c",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Łomża",
+              "summary": "Town where Puah Rakovsky founded a Hebrew school for girls.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 102,
+              "printedPage": null,
+              "passageId": "passage_36dfc6ab2fb4a1eee09d6b21",
+              "quote": "אי ן 1889 הא ט געגרינדע ט אי ן לאמזש ע"
+            },
+            {
+              "recordId": "mention_651313888922e3af885eb9bf",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Lomzhe",
+              "summary": "Town where Levinsky opened a Hebrew school in 1909.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 107,
+              "printedPage": null,
+              "passageId": "passage_527ebb795855e8f03be84b71",
+              "quote": "אי ן לאמזשע"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Libraries and reading culture",
+          "summary": "Young intellectuals established a library in Łomża in 1894, followed by a workers’ library with a reading room around 1905. Reading and self-education therefore belonged both to intellectual circles and to organized workers.",
+          "recordIds": [
+            "event_candidate_f181468087cca3b86c92c6f0",
+            "event_candidate_6d01255f85b9f69e97d79d24"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_f181468087cca3b86c92c6f0",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Establishment of a library in Lomza",
+              "summary": "Young intellectuals established a library in Lomza in 1894.",
+              "dateStart": "1894",
+              "dateEnd": "",
+              "scanIndex": 127,
+              "printedPage": null,
+              "passageId": "passage_0fd3128b164b4b05366b74c4",
+              "quote": "אי ן 1894 האב ן יונג ע משכילי ם געגרינדע ט אי ן לאמ ־ זש ע א ביבליאטע ק"
+            },
+            {
+              "recordId": "event_candidate_6d01255f85b9f69e97d79d24",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Establishment of a workers' library",
+              "summary": "Workers established a library with a reading room around 1905.",
+              "dateStart": "1905",
+              "dateEnd": "",
+              "scanIndex": 127,
+              "printedPage": null,
+              "passageId": "passage_0fd3128b164b4b05366b74c4",
+              "quote": "אומגעפע ר אי ן 1905 האב ן ד י ארבעטע ר געגרינדע ט א ביבליאטע ק"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Work and industrial life",
+          "summary": "The book recalls factories and workshops including a button factory employing about one hundred people, a sugar factory, leather production, printing, banking, and small shops. These records place Jewish Łomża within a varied occupational world rather than a single trade.",
+          "recordIds": [
+            "mention_b1bba5616f54ec873469c8c0",
+            "mention_9211afc26c3d41d5fa914ff6",
+            "mention_4f2b7137afeefd3e96bd04c7",
+            "mention_708dd39c0b85464e716ebe32"
+          ],
+          "records": [
+            {
+              "recordId": "mention_b1bba5616f54ec873469c8c0",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Button factory",
+              "summary": "Factory employing about 100 people; a major strike broke out there in 1905.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 166,
+              "printedPage": null,
+              "passageId": "passage_9324fa72fde041fa09c44dc5",
+              "quote": "א פאברי ק פו ן קנעפלע ך"
+            },
+            {
+              "recordId": "mention_9211afc26c3d41d5fa914ff6",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Fishl Tsechanovitch Sugar Factory",
+              "summary": "A sugar factory owned by Fishl Tsechanovitch, where workers held a prolonged strike.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 201,
+              "printedPage": null,
+              "passageId": "passage_fe0f50f3ab492bc1bbe135c1",
+              "quote": "לאמזשע ר צוקערלעך־פאברי ק פו ן פיש ל צעכאנאװיטש"
+            },
+            {
+              "recordId": "mention_4f2b7137afeefd3e96bd04c7",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Abraham Goldberg's leather factory",
+              "summary": "Leather factory owned by Abraham Goldberg.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 208,
+              "printedPage": null,
+              "passageId": "passage_14cc660c0ba23e5530becf38",
+              "quote": "אײגנטימע ר פו ן א לעדער־פאבריק"
+            },
+            {
+              "recordId": "mention_708dd39c0b85464e716ebe32",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Polish printing house",
+              "summary": "Printing house opened in 1852, with Hebrew type available.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 37,
+              "printedPage": null,
+              "passageId": "passage_db14670743c6b5b398fe144e",
+              "quote": "פויליש ע דרוקער ײ"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Theater and literary creativity",
+          "summary": "Amateur performers staged works such as “Trekalier Hotel” and “Shulamit,” while Aharon Mark helped initiate a literary anthology in Łomża. Cultural production was therefore a communal activity involving performers, writers, and audiences.",
+          "recordIds": [
+            "mention_ed9d094093fdbd31b97f8277",
+            "mention_24d9d58123c4c6dbace81744",
+            "mention_03f920672c964689c95afd17"
+          ],
+          "records": [
+            {
+              "recordId": "mention_ed9d094093fdbd31b97f8277",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Trekalier Hotel",
+              "summary": "Production written by Neimowitz and performed several times by the amateur group.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 121,
+              "printedPage": null,
+              "passageId": "passage_500e9c4dd2d7cda5b183e2ff",
+              "quote": "״טרעקאליע ר האטעל״"
+            },
+            {
+              "recordId": "mention_24d9d58123c4c6dbace81744",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Shulamit",
+              "summary": "Operetta selected for a benefit performance supporting Lomzhe residents.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 354,
+              "printedPage": null,
+              "passageId": "passage_54add129b8ba5d3a233111d4",
+              "quote": "ד י אפערעט ע ״שולמית ״"
+            },
+            {
+              "recordId": "mention_03f920672c964689c95afd17",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Aharon Mark",
+              "summary": "Returned from the University of Warsaw and helped initiate a literary anthology in Łomża.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 126,
+              "printedPage": null,
+              "passageId": "passage_f4d7ecfe216a13ea65ed36d9",
+              "quote": "אהר ן מאר ק"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_politics",
+      "theme": "POLITICS",
+      "title": "Why were politics and youth movements important in Łomża?",
+      "description": "This path follows competing visions within the community: socialist organization, Zionist activity, Hebrew culture, and youth movements. Readers will see how political commitments shaped education, labor, family relationships, and hopes for the future.",
+      "question": "How did Jewish political movements reshape communal life?",
+      "steps": [
+        {
+          "title": "The rise of organized Jewish politics",
+          "summary": "The General Jewish Labour Bund was founded in 1897, and Poale Zion was founded in Łomża in 1903. These movements gave Jewish workers and activists organized ways to address labor, social justice, and Jewish political life.",
+          "recordIds": [
+            "event_candidate_e53cf48320dc758e3c8c59cd",
+            "event_candidate_1c2fe82c1486aff1613fdb25"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_e53cf48320dc758e3c8c59cd",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of the General Jewish Labour Bund",
+              "summary": "The General Jewish Labour Bund was founded in 1897.",
+              "dateStart": "1897",
+              "dateEnd": "1897",
+              "scanIndex": 189,
+              "printedPage": null,
+              "passageId": "passage_574f21bd8054db781ec452ae",
+              "quote": "אי ן יא ר 1897 אי ז געגרינדע ט געװאר ן דע ר ״אלגעמײנע ר אידישע ר ארבעטע ר בונד ״"
+            },
+            {
+              "recordId": "event_candidate_1c2fe82c1486aff1613fdb25",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Poale Zion in Lomzhe",
+              "summary": "Poale Zion was founded in Lomzhe in 1903.",
+              "dateStart": "1903",
+              "dateEnd": "1903",
+              "scanIndex": 208,
+              "printedPage": null,
+              "passageId": "passage_14cc660c0ba23e5530becf38",
+              "quote": "פועלי־צױ ן אי ן ;אמזש ע אי ן יא ר 1903"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Labor protest and solidarity",
+          "summary": "A major strike broke out at the button factory in 1905, while the Bund organized workers and professional unions. These accounts connect political organization to concrete disputes over work and the conditions of labor.",
+          "recordIds": [
+            "event_candidate_0790f10fb15cd717e67728af",
+            "mention_064a9ed3dc58318656c037bb"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_0790f10fb15cd717e67728af",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Strike at the button factory",
+              "summary": "A major strike broke out at the factory in 1905.",
+              "dateStart": "1905",
+              "dateEnd": "1905",
+              "scanIndex": 166,
+              "printedPage": null,
+              "passageId": "passage_9324fa72fde041fa09c44dc5",
+              "quote": "אי ן 1905 הא ט דארט ן אויסגעבראכ ן א גרויסע ר סטרײק"
+            },
+            {
+              "recordId": "mention_064a9ed3dc58318656c037bb",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Bund",
+              "summary": "Political party mentioned in connection with workers and professional unions.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 212,
+              "printedPage": null,
+              "passageId": "passage_e11059bc7313d862bcac27ce",
+              "quote": "דע ר ״בונד ״"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Zionist youth and cultural work",
+          "summary": "HeHalutz was active in Łomża from 1919, and a Zionist youth group is pictured in 1921. Hathiyah was officially approved to spread Jewish culture, showing that youth activism joined political commitment with cultural education.",
+          "recordIds": [
+            "mention_5b0966451b4b2c91c646aa65",
+            "mention_7821a6b1605addc977c79a86",
+            "mention_8bdb098709dcd186e953bbc2"
+          ],
+          "records": [
+            {
+              "recordId": "mention_5b0966451b4b2c91c646aa65",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "HeHalutz",
+              "summary": "Zionist youth organization active in Lomza from 1919.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 221,
+              "printedPage": null,
+              "passageId": "passage_ffd4c217ac45ae0ed51e0fb1",
+              "quote": "ד ע ר ״ ה ח ל ו ץ ״"
+            },
+            {
+              "recordId": "mention_7821a6b1605addc977c79a86",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Zionist Youth Group, 1921",
+              "summary": "Photograph caption identifies a Zionist youth group in 1921.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 175,
+              "printedPage": null,
+              "passageId": "passage_4e65c74064dff563840c9196",
+              "quote": "א גרופ ע צױניסטיש ע ױגנט , 1921 ."
+            },
+            {
+              "recordId": "mention_8bdb098709dcd186e953bbc2",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hathiyah",
+              "summary": "A youth organization officially approved to spread Jewish culture in Lomza.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 174,
+              "printedPage": null,
+              "passageId": "passage_e1d7b348eb5cc9dd8e887923",
+              "quote": "ד י ״התחיה ״ אי ז אפיציע ל באשטעטיק ט געװאר ן"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Politics within families",
+          "summary": "The Sabatka family is remembered as having a Zionist father and Bundist sons, while affection endured across these differences. This testimony makes political diversity personal: ideological divisions existed within households without erasing family bonds.",
+          "recordIds": [
+            "mention_1285c9afd73ae3d77190631d"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1285c9afd73ae3d77190631d",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Sabatka family",
+              "summary": "Family whose father was a Zionist and sons were Bundists; family affection endured.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 294,
+              "printedPage": null,
+              "passageId": "passage_398790702910be17e2471aa6",
+              "quote": "הוי ז פו ן סאבאטק א"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_destruction",
+      "theme": "DEPORTATION_MURDER",
+      "title": "How did war and occupation destroy Jewish Łomża?",
+      "description": "This path moves from wartime disruption and ghetto life to deportation, murder, and the loss of families. It treats the memorial book as testimony and follows the evidence without reducing the community to its destruction.",
+      "question": "What happened to Łomża’s Jews during the era of Nazi destruction?",
+      "steps": [
+        {
+          "title": "War and occupation altered communal life",
+          "summary": "The memorial book records German occupation during the First World War and later identifies the German-era destruction of Łomża and its Jewish community. These earlier wartime experiences form part of the background against which later occupation and destruction were remembered.",
+          "recordIds": [
+            "mention_1b345ad134abe53d6e4336cf",
+            "mention_ff9c1e07058f6e176c11fcd0"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1b345ad134abe53d6e4336cf",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "German occupation of Łomża in 1915",
+              "summary": "The image index lists German occupation of Łomża in 1915.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 25,
+              "printedPage": null,
+              "passageId": "passage_23e1dc82e4d48116bd5a29f5",
+              "quote": "דײטש ע אקופאצי ע פו ן לאמזש ע אי ן 1915"
+            },
+            {
+              "recordId": "mention_ff9c1e07058f6e176c11fcd0",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Destruction of Lomzhe",
+              "summary": "The German-era destruction of the city and its Jewish community.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 65,
+              "printedPage": null,
+              "passageId": "passage_00a4bdf3c9974910774eea8e",
+              "quote": "אי ן דע ר חורבן־צײ ט פו ן לאמזש ע דור ך ד י דײטשן"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "The ghetto as a place of confinement and death",
+          "summary": "A photograph caption records a funeral in the Łomża ghetto in 1942, while another account describes ghetto conditions. These sources show how religious and communal rites continued under conditions of persecution and extreme danger.",
+          "recordIds": [
+            "mention_49a856b35175c0f75b8f58d8",
+            "mention_46daf432c4db6b3393d1d9c0"
+          ],
+          "records": [
+            {
+              "recordId": "mention_49a856b35175c0f75b8f58d8",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Funeral and cemetery photographs",
+              "summary": "Captions describe a funeral in the ghetto and people near a broken tombstone.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 327,
+              "printedPage": null,
+              "passageId": "passage_8d0ce29fed848b0565931133",
+              "quote": "לװי ה א ץ געטא , 1942 ."
+            },
+            {
+              "recordId": "mention_46daf432c4db6b3393d1d9c0",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Lomzhe",
+              "summary": "Jewish community whose ghetto conditions are described in the passage.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 314,
+              "printedPage": null,
+              "passageId": "passage_e1969474402d0ec17620e64c",
+              "quote": "ל א מ ז ש ע"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Deportation and murder",
+          "summary": "One testimony states that the narrator’s family was deported from Łomża, while another memorial account records Jews from Łomża and the surrounding area murdered and burned at four pits. The evidence conveys both the forced removal of people and the organized killing that followed.",
+          "recordIds": [
+            "mention_40f5a4f9293fbe6a556ec5b6",
+            "mention_c57e4d4dc318ea4dfce1eb1e5"
+          ],
+          "records": [
+            {
+              "recordId": "mention_40f5a4f9293fbe6a556ec5b6",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Łomża",
+              "summary": "City from which the narrator’s family was deported.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 322,
+              "printedPage": null,
+              "passageId": "passage_4efbb8744f582a962f0faa5c",
+              "quote": "פו ן לאמזשע"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Families erased from the town",
+          "summary": "The editor writes that his entire family perished in Łomża, and a separate memorial records Leah’s family as killed by the Nazis in 1943. Such testimonies restore family names and relationships to a history otherwise described in collective terms.",
+          "recordIds": [
+            "mention_058131bfa181136c67896274",
+            "mention_a1539c1955ad69908bbfddee"
+          ],
+          "records": [
+            {
+              "recordId": "mention_058131bfa181136c67896274",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "The editor's family",
+              "summary": "The editor states that his entire family perished in Lomzhe.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 15,
+              "printedPage": null,
+              "passageId": "passage_44366f3626d94c6fc0d864e2",
+              "quote": "מײ ן גאנצ ע משפח ה אומגעקומע ן"
+            },
+            {
+              "recordId": "mention_a1539c1955ad69908bbfddee",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Leah's family",
+              "summary": "Recorded as having been killed by the Nazis in 1943.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 389,
+              "printedPage": null,
+              "passageId": "passage_4d892fe6d927ae73e0a60a10",
+              "quote": "אי ר פאמיליע , אומגעקומע ן דור ך ד י נאצי ם אי ן יא ר 1943"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_survival",
+      "theme": "SURVIVAL_AFTERLIFE",
+      "title": "What survived beyond Łomża?",
+      "description": "This path follows emigration, youth movements, aid networks, and the continued activity of Łomża landsmen after the destruction. It shows survival not as a single experience but as movement, rebuilding, service, and connection.",
+      "question": "How did people from Łomża carry their community into new places?",
+      "steps": [
+        {
+          "title": "Migration before the catastrophe",
+          "summary": "The memorial book records emigration from Łomża to the Land of Israel, including a major wave through Hechalutz in 1920–1921. It also remembers families who left for Manchester and community members who emigrated to America, showing that Łomża’s story extended across borders before the Holocaust.",
+          "recordIds": [
+            "event_candidate_c6035ae78465d2bf3d55b214",
+            "event_candidate_47493d1df8d3235111af54a5",
+            "mention_5a71ded7f56dc00ace56f3bb"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_47493d1df8d3235111af54a5",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Household migration from Poland to Manchester",
+              "summary": "The narrator’s household left Poland and went to Manchester on the night of Shushan Purim in 1899.",
+              "dateStart": "1899",
+              "dateEnd": "1899",
+              "scanIndex": 279,
+              "printedPage": null,
+              "passageId": "passage_953441cf3ffb531bd159bea4",
+              "quote": "אי ן דע ם יא ר תרנ״ ט ( 1899 ) , אי ן דע ר נאכ ט פו ן שוש ן פורים , הא ט אונזע ר הויז־געזינ ד פארלאז ט פויל ן או ן אװע ק קײ ן מאנטשעסטער"
+            },
+            {
+              "recordId": "mention_5a71ded7f56dc00ace56f3bb",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Lomzhe",
+              "summary": "The ancestral town from which community members had emigrated to America.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 353,
+              "printedPage": null,
+              "passageId": "passage_a370a9fe755d323a95d23212",
+              "quote": "פו ן לאמזשע י"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Youth organizations as bridges to the future",
+          "summary": "Hechalutz organized young people around emigration and collective purpose, while Tushiya’s library and inventory were later transferred to HeHalutz after Tushiya closed. The transfer suggests how institutions and educational resources moved through changing organizational worlds.",
+          "recordIds": [
+            "mention_6735e4d09eac014102fedfef",
+            "mention_201483cd45fe1e1d943d5870",
+            "mention_5ed1b49192d47de815171b6f"
+          ],
+          "records": [
+            {
+              "recordId": "mention_6735e4d09eac014102fedfef",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Hechalutz Conference in Poland",
+              "summary": "A conference concerned with the general direction of Hechalutz.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 223,
+              "printedPage": null,
+              "passageId": "passage_ee7070f5a76136589fef7885",
+              "quote": "קאנפערענ ץ פו ן ״החלוץ ״ אי ן פוילן"
+            },
+            {
+              "recordId": "mention_201483cd45fe1e1d943d5870",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Tushiya's library",
+              "summary": "Library transferred to HeHalutz after Tushiya closed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 299,
+              "printedPage": null,
+              "passageId": "passage_acb751e4c4a384b55871acc1",
+              "quote": "אונזע ר ביבליאטעק"
+            },
+            {
+              "recordId": "mention_5ed1b49192d47de815171b6f",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Tushiya's inventory",
+              "summary": "Tushiya's inventory transferred to HeHalutz after the organization closed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 299,
+              "printedPage": null,
+              "passageId": "passage_acb751e4c4a384b55871acc1",
+              "quote": "אונזע ר אינװענטא ר"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Aid across countries",
+          "summary": "Łomzhe-origin refugees and emigrants received assistance in France, and a hospital-affiliated committee arranged monthly contributions to aid Łomża residents during illness. These accounts reveal networks of responsibility that connected people far from the town.",
+          "recordIds": [
+            "mention_18f5652fcb75b3ae20641791",
+            "mention_352c806e12ce8eee1c97c345"
+          ],
+          "records": [
+            {
+              "recordId": "mention_18f5652fcb75b3ae20641791",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Lomzhe",
+              "summary": "Community whose refugees and emigrants received assistance in France.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 364,
+              "printedPage": null,
+              "passageId": "passage_ae18c6f87f9d4c0e24200dfe",
+              "quote": "לאמזשע ר פליטי ם"
+            },
+            {
+              "recordId": "mention_352c806e12ce8eee1c97c345",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Jewish Hospital",
+              "summary": "Hospital-affiliated committee arranged monthly contributions to aid Łomża residents during illness.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 359,
+              "printedPage": null,
+              "passageId": "passage_7b493b8847ef07cc535c5326",
+              "quote": "אנגעשלאס ן אי ן אידיש ן שפיטא ל"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Landsmen rebuild communal ties",
+          "summary": "Łomża landsmen organized a gathering in Tel Aviv in 1950 and held a large celebration marking the establishment of Israel. Such events helped survivors and former residents maintain collective identity after the destruction of the hometown.",
+          "recordIds": [
+            "mention_fe925438967cf9d8f016148c",
+            "mention_0c719a2080fbcffe3d32b000"
+          ],
+          "records": [
+            {
+              "recordId": "mention_fe925438967cf9d8f016148c",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Gathering in honor of Meir Margolis",
+              "summary": "A gathering organized by Lomza landsmen in Tel Aviv in 1950.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 265,
+              "printedPage": null,
+              "passageId": "passage_3083d7caa133e56963eadf5d",
+              "quote": "צוזאמענקונפ ט לכבו ד מאי ר מארגאלי ס"
+            },
+            {
+              "recordId": "mention_0c719a2080fbcffe3d32b000",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Celebration marking the establishment of the State of Israel",
+              "summary": "A large celebration was held in honor of the establishment of the State of Israel.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 365,
+              "printedPage": null,
+              "passageId": "passage_b76f4d0b57cf74e135008d64",
+              "quote": "א גרויסארטיק ע פײערונ ג אי ז אײנגעארדנ ט געװאר ן לכבו ד דע ר אנטשטײאונ ג פו ן מדינ ת ישראל"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_memory",
+      "theme": "MEMORY",
+      "title": "How did survivors make Łomża present again?",
+      "description": "This path examines the memorial book as an act of reconstruction: collecting names, images, objects, testimony, and communal history. Readers will understand remembrance not only as mourning, but also as an effort to restore the texture and dignity of a destroyed community.",
+      "question": "How was Jewish Łomża remembered after its destruction?",
+      "steps": [
+        {
+          "title": "A book to preserve a whole community",
+          "summary": "The Yizkor book is presented as recounting Łomża’s history, customs, biographies, and destruction. Its purpose was therefore broader than recording death: it sought to preserve the community’s social and cultural world.",
+          "recordIds": [
+            "mention_2d46689c3c256fbe72f34b52"
+          ],
+          "records": [
+            {
+              "recordId": "mention_2d46689c3c256fbe72f34b52",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Lomzhe Yizkor book",
+              "summary": "Memorial volume recounting the community’s history, customs, biographies, and destruction.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 13,
+              "printedPage": null,
+              "passageId": "passage_c8619ea377f78f2df7a3780b",
+              "quote": "דע ר יזכור־בו ך נא ך דע ר שטא ט לאמזש ע"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Collecting names and images",
+          "summary": "The memorial project included an index identifying people in photographs, while materials and pictures were collected in Israel. These practices turned scattered memories and visual records into a shared archive for descendants and former residents.",
+          "recordIds": [
+            "mention_09dae3033868f5e7eda07122",
+            "mention_1e2819821113e9c3a43d47af"
+          ],
+          "records": [
+            {
+              "recordId": "mention_09dae3033868f5e7eda07122",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Names of persons in the pictures",
+              "summary": "Index identifying persons shown in pictures.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 22,
+              "printedPage": null,
+              "passageId": "passage_ddf595313fd8c71ec308dba2",
+              "quote": "פארצײכענונ ג פו ן פערזאנע ן אוי ף ד י בילדע ר"
+            },
+            {
+              "recordId": "mention_1e2819821113e9c3a43d47af",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Lomza Memorial Book",
+              "summary": "A Hebrew memorial book project whose materials and pictures were collected in Israel.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 369,
+              "printedPage": null,
+              "passageId": "passage_55132d36f8187cea154818d3",
+              "quote": "פו ן דע ם לאמזשע ר אנדענק־בו ך"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Objects as witnesses",
+          "summary": "Memorial remains included ash, a wrist, and a brick from a burned house of study, while a Torah scroll from Łomża was placed in a holy ark. These objects connect physical remnants and religious continuity to the people and places that were lost.",
+          "recordIds": [
+            "mention_682a7585a825242ea2e32b00e",
+            "mention_787847af31f290418c420c88"
+          ],
+          "records": [
+            {
+              "recordId": "mention_787847af31f290418c420c88",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Torah scroll from Lomzhe",
+              "summary": "Torah scroll brought from Lomzhe and placed in the holy ark.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 344,
+              "printedPage": null,
+              "passageId": "passage_11434ea131bdd2715516f7ae",
+              "quote": "א ספר־תור ה פו ן לאמזשע"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Ritual remembrance",
+          "summary": "A burning ner tamid is described as a symbol of remembrance, mourning, and annual memorial, and a memorial book was opened in remembrance of the victims. These acts gave grief a continuing communal form rather than allowing the destroyed town to disappear from public memory.",
+          "recordIds": [
+            "mention_5903005a825242ea2e32b00e",
+            "mention_e63f6ae67be5df61e842a099"
+          ],
+          "records": [
+            {
+              "recordId": "mention_5903005a825242ea2e32b00e",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Eternal light",
+              "summary": "A burning ner tamid symbolizes remembrance, mourning, and annual memorial.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 362,
+              "printedPage": null,
+              "passageId": "passage_05a16145346cfbaaa07553a0",
+              "quote": "ברענ ט דע ר נ ר תמי ד"
+            },
+            {
+              "recordId": "mention_e63f6ae67be5df61e842a099",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Memorial book of Lomza",
+              "summary": "A memorial book for Lomza is opened in remembrance of the victims.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 334,
+              "printedPage": null,
+              "passageId": "passage_8f5803082f60adb8653569a8",
+              "quote": "דע ם ספר־הזכרון"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "15th century",
+      "periodEnd": "15th century",
+      "dateLabel": "15th century",
+      "title": "A Jewish settlement emerges",
+      "summary": "The memorial book says that a Jewish settlement arose around Łomża’s royal palaces during the fifteenth century. This is the book’s starting point for the community’s long history.",
+      "recordIds": [
+        "event_candidate_6a1dcc6751ab0d1f289836b1"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_6a1dcc6751ab0d1f289836b1",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Jewish settlement established in Lomza",
+          "summary": "A Jewish settlement arose around the royal palaces in the 15th century.",
+          "dateStart": "1401",
+          "dateEnd": "1500",
+          "scanIndex": 30,
+          "printedPage": null,
+          "passageId": "passage_b85234dc279cb0345c7dd081",
+          "quote": "אי ן 15 ט ן יארהונדערט , אי ז אנטשטא ־ נע ן א אידישע ר ישו ב"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1833",
+      "periodEnd": "1835",
+      "dateLabel": "1833–1835",
+      "title": "Burial and education institutions are established",
+      "summary": "The Chevra Kadisha was founded in 1833, followed by the inauguration of a Talmud Torah building in 1834 and the founding of a ten-class Talmud Torah house in 1835. These developments show organized communal investment in religious life and education.",
+      "recordIds": [
+        "event_candidate_1833",
+        "event_candidate_2647de61f4ea409a348c20a8",
+        "event_candidate_d48ca978b29542852d0d9007"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_2647de61f4ea409a348c20a8",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Talmud Torah building inaugurated",
+          "summary": "The Talmud Torah building was inaugurated in 1834 after earlier construction delays.",
+          "dateStart": "1834",
+          "dateEnd": "1834",
+          "scanIndex": 82,
+          "printedPage": null,
+          "passageId": "passage_abd4f2d7a588eaed8071438c",
+          "quote": "ערש ט אי ן 1834 אי ז געװע ן דע ר חנוכת־הבית"
+        },
+        {
+          "recordId": "event_candidate_d48ca978b29542852d0d9007",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Talmud Torah House founded",
+          "summary": "Lomza householders founded a Talmud Torah house with ten classes in 1835.",
+          "dateStart": "1835",
+          "dateEnd": "1835",
+          "scanIndex": 37,
+          "printedPage": null,
+          "passageId": "passage_c37d65258de8269d44f0b05b",
+          "quote": "אי ן 1835 האב ן ד י בעלי־בתי ם פו ן לאמזש ע געגרינדע ט א תלמוד־תורה־הוי ז"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1855",
+      "periodEnd": "1856",
+      "dateLabel": "1855–1856",
+      "title": "Hospitality for poor travelers is organized",
+      "summary": "Hachnasat Orhim was founded to assist poor travelers, and its building was constructed in 1855–1856. The institution became part of the community’s long-term welfare infrastructure.",
+      "recordIds": [
+        "event_candidate_6c75872fd584ada5f2184c90",
+        "event_candidate_bff6995148c138e03d7fe918"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_6c75872fd584ada5f2184c90",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of Hachnasat Orhim",
+          "summary": "Hachnasat Orhim was founded in 1855 to assist poor travelers.",
+          "dateStart": "1855",
+          "dateEnd": "1855",
+          "scanIndex": 37,
+          "printedPage": null,
+          "passageId": "passage_db14670743c6b5b398fe144e",
+          "quote": "( 1855 ) , אי ז געגרינדע ט געװאר ן דע ר ״הכנם ת אורחים״"
+        },
+        {
+          "recordId": "event_candidate_bff6995148c138e03d7fe918",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Construction of the Hachnasat Orchim building",
+          "summary": "The building was constructed in 1855–1856 and existed for about 84 years.",
+          "dateStart": "1855",
+          "dateEnd": "1856",
+          "scanIndex": 135,
+          "printedPage": null,
+          "passageId": "passage_3bdd94364d0e8e8c3a73b96d",
+          "quote": "אויפגעבוי ט אי ן ד י יאר ן 56 ־ 1855"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1889",
+      "periodEnd": "1897",
+      "dateLabel": "1889–1897",
+      "title": "Schools, the Great Yeshiva, and a new hospital expand communal life",
+      "summary": "A Hebrew school for girls and the Great Yeshiva were established in 1889, while a new hospital was completed and inaugurated during the 1890s. The period reflects the growth of both religious learning and modern communal care.",
+      "recordIds": [
+        "mention_399dd5298d15ad1bbc89477c",
+        "event_candidate_ba4431baab07e0ba3fe50bc1",
+        "event_candidate_c9325e4c638f1a26d9ab61fc",
+        "event_candidate_d42a59cf3fe2084e72e2a64f"
+      ],
+      "records": [
+        {
+          "recordId": "mention_399dd5298d15ad1bbc89477c",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Łomża",
+          "summary": "Town where Puah Rakovsky founded a Hebrew school for girls.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 102,
+          "printedPage": null,
+          "passageId": "passage_36dfc6ab2fb4a1eee09d6b21",
+          "quote": "אי ן 1889 הא ט געגרינדע ט אי ן לאמזש ע"
+        },
+        {
+          "recordId": "event_candidate_ba4431baab07e0ba3fe50bc1",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of the Great Yeshiva",
+          "summary": "Eliezer Shuliavitch founded the great yeshiva in Lomza in 1889.",
+          "dateStart": "1889",
+          "dateEnd": "",
+          "scanIndex": 336,
+          "printedPage": null,
+          "passageId": "passage_da955638145592303d6d36ee",
+          "quote": "ד י גרויס ע ישיב ה אי ז געגרינדע ט געװאר ן דור ך ר ׳ לײזע ר שוליאװיט ש אי ן יא ר 1889"
+        },
+        {
+          "recordId": "event_candidate_c9325e4c638f1a26d9ab61fc",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "New Jewish hospital building completed",
+          "summary": "The cornerstone was laid in 1892; the building was completed in 1897.",
+          "dateStart": "1892",
+          "dateEnd": "1897",
+          "scanIndex": 143,
+          "printedPage": null,
+          "passageId": "passage_34b98cc266606d28dc9e0607",
+          "quote": "דע ר בני ן אי ז פארענדיק ט געװאר ן אי ן 1897"
+        },
+        {
+          "recordId": "event_candidate_d42a59cf3fe2084e72e2a64f",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Inauguration of the new hospital",
+          "summary": "The new hospital was inaugurated on 23 Elul 5657 with a large celebration.",
+          "dateStart": "1897-09-01",
+          "dateEnd": "",
+          "scanIndex": 144,
+          "printedPage": null,
+          "passageId": "passage_3e541407114c92943b7393d2",
+          "quote": "כ״ ג אלול , תרנ״ז , .אי ז געפײער ט געװאר ן מי ט גרוי ס פארא ד דע ר ״חנוכ ת הבית ״ פו ן נײע ם שפיטא ל"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1894",
+      "periodEnd": "1905",
+      "dateLabel": "1894–1905",
+      "title": "Libraries and labor politics take root",
+      "summary": "Young intellectuals founded a library in 1894, Poale Zion was founded in Łomża in 1903, and workers established a library with a reading room around 1905. A major strike also broke out at the button factory in 1905.",
+      "recordIds": [
+        "event_candidate_f181468087cca3b86c92c6f0",
+        "event_candidate_1c2fe82c1486aff1613fdb25",
+        "event_candidate_6d01255f85b9f69e97d79d24",
+        "event_candidate_0790f10fb15cd717e67728af"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_f181468087cca3b86c92c6f0",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Establishment of a library in Lomza",
+          "summary": "Young intellectuals established a library in Lomza in 1894.",
+          "dateStart": "1894",
+          "dateEnd": "",
+          "scanIndex": 127,
+          "printedPage": null,
+          "passageId": "passage_0fd3128b164b4b05366b74c4",
+          "quote": "אי ן 1894 האב ן יונג ע משכילי ם געגרינדע ט אי ן לאמ ־ זש ע א ביבליאטע ק"
+        },
+        {
+          "recordId": "event_candidate_1c2fe82c1486aff1613fdb25",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of Poale Zion in Lomzhe",
+          "summary": "Poale Zion was founded in Lomzhe in 1903.",
+          "dateStart": "1903",
+          "dateEnd": "1903",
+          "scanIndex": 208,
+          "printedPage": null,
+          "passageId": "passage_14cc660c0ba23e5530becf38",
+          "quote": "פועלי־צױ ן אי ן ;אמזש ע אי ן יא ר 1903"
+        },
+        {
+          "recordId": "event_candidate_6d01255f85b9f69e97d79d24",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Establishment of a workers' library",
+          "summary": "Workers established a library with a reading room around 1905.",
+          "dateStart": "1905",
+          "dateEnd": "",
+          "scanIndex": 127,
+          "printedPage": null,
+          "passageId": "passage_0fd3128b164b4b05366b74c4",
+          "quote": "אומגעפע ר אי ן 1905 האב ן ד י ארבעטע ר געגרינדע ט א ביבליאטע ק"
+        },
+        {
+          "recordId": "event_candidate_0790f10fb15cd717e67728af",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Strike at the button factory",
+          "summary": "A major strike broke out at the factory in 1905.",
+          "dateStart": "1905",
+          "dateEnd": "1905",
+          "scanIndex": 166,
+          "printedPage": null,
+          "passageId": "passage_9324fa72fde041fa09c44dc5",
+          "quote": "אי ן 1905 הא ט דארט ן אויסגעבראכ ן א גרויסע ר סטרײק"
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1915",
+      "periodEnd": "1917",
+      "dateLabel": "1915–1917",
+      "title": "German occupation during the First World War",
+      "summary": "The image index records German occupation of Łomża in 1915, while another passage dates German occupation to 1916–1917. The memorial book preserves occupation as a period of disruption in the community’s history.",
+      "recordIds": [
+        "mention_1b345ad134abe53d6e4336cf",
+        "mention_1e5c22a95af0861e61928529"
+      ],
+      "records": [
+        {
+          "recordId": "mention_1b345ad134abe53d6e4336cf",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "German occupation of Łomża in 1915",
+          "summary": "The image index lists German occupation of Łomża in 1915.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 25,
+          "printedPage": null,
+          "passageId": "passage_23e1dc82e4d48116bd5a29f5",
+          "quote": "דײטש ע אקופאצי ע פו ן לאמזש ע אי ן 1915"
+        },
+        {
+          "recordId": "mention_1e5c22a95af0861e61928529",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "German occupation",
+          "summary": "German occupation is dated in the passage to 1916–1917.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 92,
+          "printedPage": null,
+          "passageId": "passage_8bc34a84ca38e2428ec5d2db",
+          "quote": "דײטשישע ר אקופאצי ע 1916 — 1917"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1919",
+      "periodEnd": "1921",
+      "dateLabel": "1919–1921",
+      "title": "HeHalutz and Zionist youth organize",
+      "summary": "HeHalutz was active in Łomża from 1919, and a Zionist youth group is pictured in 1921. The memorial book also dates the main emigration to the Land of Israel through Hechalutz to 1920–1921.",
+      "recordIds": [
+        "mention_5b0966451b4b2c91c646aa65",
+        "mention_7821a6b1605addc977c79a86",
+        "event_candidate_c6035ae78465d2bf3d55b214"
+      ],
+      "records": [
+        {
+          "recordId": "mention_5b0966451b4b2c91c646aa65",
+          "kind": "mention",
+          "type": "ORGANIZATION",
+          "title": "HeHalutz",
+          "summary": "Zionist youth organization active in Lomza from 1919.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 221,
+          "printedPage": null,
+          "passageId": "passage_ffd4c217ac45ae0ed51e0fb1",
+          "quote": "ד ע ר ״ ה ח ל ו ץ ״"
+        },
+        {
+          "recordId": "mention_7821a6b1605addc977c79a86",
+          "kind": "mention",
+          "type": "PHOTOGRAPH",
+          "title": "Zionist Youth Group, 1921",
+          "summary": "Photograph caption identifies a Zionist youth group in 1921.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 175,
+          "printedPage": null,
+          "passageId": "passage_4e65c74064dff563840c9196",
+          "quote": "א גרופ ע צױניסטיש ע ױגנט , 1921 ."
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1939",
+      "periodEnd": "1939",
+      "dateLabel": "4 March 1939",
+      "title": "The last National Fund bazaar",
+      "summary": "The last National Fund bazaar was held on 4 March 1939 at the House for the Polish Soldier. Its place in the timeline marks the narrowing horizon before the destruction of European Jewish life.",
+      "recordIds": [
+        "mention_7c2ae6467963c84fe370cfa1"
+      ],
+      "records": [
+        {
+          "recordId": "mention_7c2ae6467963c84fe370cfa1",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Last National Fund bazaar",
+          "summary": "The last bazaar was held on March 4, 1939, at the House for the Polish Soldier.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 180,
+          "printedPage": null,
+          "passageId": "passage_24211b551b4a355bc6f3cee3",
+          "quote": "ביי ם לעצט ן באזאר , דע ם 4 ט ן מער ץ 1939"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1942",
+      "periodEnd": "1943",
+      "dateLabel": "1942–1943",
+      "title": "Ghetto life, murder, and the destruction of families",
+      "summary": "A photograph records a funeral in the Łomża ghetto in 1942, and a memorial account records Leah’s family as killed by the Nazis in 1943. Other testimony describes Jews from Łomża and the surrounding area murdered and burned at four pits.",
+      "recordIds": [
+        "mention_49a856b35175c0f75b8f58d8",
+        "mention_a1539c1955ad69908bbfddee",
+        "mention_c57e4d4dc318ea4dfce1eb1e5"
+      ],
+      "records": [
+        {
+          "recordId": "mention_49a856b35175c0f75b8f58d8",
+          "kind": "mention",
+          "type": "PHOTOGRAPH",
+          "title": "Funeral and cemetery photographs",
+          "summary": "Captions describe a funeral in the ghetto and people near a broken tombstone.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 327,
+          "printedPage": null,
+          "passageId": "passage_8d0ce29fed848b0565931133",
+          "quote": "לװי ה א ץ געטא , 1942 ."
+        },
+        {
+          "recordId": "mention_a1539c1955ad69908bbfddee",
+          "kind": "mention",
+          "type": "FAMILY",
+          "title": "Leah's family",
+          "summary": "Recorded as having been killed by the Nazis in 1943.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 389,
+          "printedPage": null,
+          "passageId": "passage_4d892fe6d927ae73e0a60a10",
+          "quote": "אי ר פאמיליע , אומגעקומע ן דור ך ד י נאצי ם אי ן יא ר 1943"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "1946",
+      "periodEnd": "1950",
+      "dateLabel": "1946–1950",
+      "title": "Survivors and former residents sustain remembrance",
+      "summary": "A banquet was held in 1946 in honor of a community member, and Łomża landsmen organized a gathering in Tel Aviv in 1950. These postwar events show former residents maintaining social bonds and public memory.",
+      "recordIds": [
+        "mention_a472672bab4ef80ad340fe93",
+        "mention_fe925438967cf9d8f016148c"
+      ],
+      "records": [
+        {
+          "recordId": "mention_a472672bab4ef80ad340fe93",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Banquet honoring an unnamed community member",
+          "summary": "Townspeople held a banquet at Beit Hachalutzot on the person's birthday, 7 Adar 1946.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 108,
+          "printedPage": null,
+          "passageId": "passage_3903bf32d34e73ff4b92206c",
+          "quote": "מאכ ן ז ײ לכבו ד אי ם א באנקע ט"
+        },
+        {
+          "recordId": "mention_fe925438967cf9d8f016148c",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Gathering in honor of Meir Margolis",
+          "summary": "A gathering organized by Lomza landsmen in Tel Aviv in 1950.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 265,
+          "printedPage": null,
+          "passageId": "passage_3083d7caa133e56963eadf5d",
+          "quote": "צוזאמענקונפ ט לכבו ד מאי ר מארגאלי ס"
+        }
+      ],
+      "position": 10
+    }
+  ]
+}

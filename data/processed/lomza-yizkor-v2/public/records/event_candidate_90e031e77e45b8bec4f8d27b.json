@@ -1,0 +1,71 @@
+{
+ "id": "event_candidate_90e031e77e45b8bec4f8d27b",
+ "type": "Event",
+ "title": "Hospital stay after an operation",
+ "summary": "Rabbi Zinowitz stayed in a Warsaw hospital for three months after an operation.",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 77,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "event",
+ "subtype": "Imprisonment",
+ "uncertaintyNote": "The allowed event types do not include hospitalization; categorized as IMPRISONMENT only to retain the reported event.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_02cbd2090434c017cd02c772",
+   "pageId": "page_nybc313861_0077",
+   "scanIndex": 77,
+   "leafNumber": 76,
+   "printedPage": null,
+   "passageCharStart": 888,
+   "passageCharEnd": 955,
+   "normalizedPassageCharStart": 888,
+   "normalizedPassageCharEnd": 955,
+   "pageCharStart": 888,
+   "pageCharEnd": 955,
+   "quote": "3 מאנאט ן אי ז ע ר געלעג ן אי ן װארשעװע ר שפיטא ל\nנא ך א ן אפעראציע",
+   "normalizedQuote": "3 מאנאט ן אי ז ע ר געלעג ן אי ן װארשעװע ר שפיטא ל\nנא ך א ן אפעראציע",
+   "modelQuote": "3 מאנאטן איז ער געלעגן אין װארשעװער שפיטאל נאך אן אפעראציע",
+   "bbox": {
+    "left": 3116,
+    "top": 2628,
+    "right": 4924,
+    "bottom": 2800
+   },
+   "scanUrl": "https://archive.org/details/nybc313861/page/n76/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+   "passageChecksum": "5afb3e72f5650a7bb76e2b66efb4f9a3843dc44ed07a73a1a7cb62d520ff2cef",
+   "normalizedPassageChecksum": "e2b6eec1ca3ad64dee6b77fd55a93356e5ae55d46f8075acf24c4aa148176c81",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_309f3c6e507cc30dc86b0d34",
+   "type": "Place",
+   "title": "Warsaw hospital",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_fbf6225f96c433df5a085c3f",
+   "type": "Person",
+   "title": "Rabbi Zinowitz",
+   "relation": "Participant",
+   "role": "Subject"
+  }
+ ],
+ "claims": [],
+ "events": [],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_lomza_95c5d9f4d1128576adda10b7",
+   "recordTitle": "Rabbi Avraham Yosef Tsinowitz",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

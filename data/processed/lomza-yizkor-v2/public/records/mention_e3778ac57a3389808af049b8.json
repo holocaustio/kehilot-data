@@ -1,0 +1,127 @@
+{
+ "id": "mention_e3778ac57a3389808af049b8",
+ "type": "Place",
+ "title": "Forest near Lomzhe",
+ "summary": "Forest where a secret meeting of Polish and Jewish revolutionary groups took place.",
+ "originalName": "װאלד",
+ "confidence": "MEDIUM",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 173,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "forest",
+ "uncertaintyNote": "The forest is unnamed; its location near Lomzhe is not explicit.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_9544d79b5f7121b9a008756c",
+   "pageId": "page_nybc313861_0173",
+   "scanIndex": 173,
+   "leafNumber": 172,
+   "printedPage": null,
+   "passageCharStart": 827,
+   "passageCharEnd": 861,
+   "normalizedPassageCharStart": 827,
+   "normalizedPassageCharEnd": 861,
+   "pageCharStart": 2159,
+   "pageCharEnd": 2193,
+   "quote": "אי ן א װאל ד א געהײמ ע פארזאמלונ ג",
+   "normalizedQuote": "אי ן א װאל ד א געהײמ ע פארזאמלונ ג",
+   "modelQuote": "אין א װאלד א געהײמע פארזאמלונג",
+   "bbox": {
+    "left": 3107,
+    "top": 5257,
+    "right": 4195,
+    "bottom": 5333
+   },
+   "scanUrl": "https://archive.org/details/nybc313861/page/n172/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+   "passageChecksum": "161a2809e8f4d7739f949fa3ba8e87f6138c1c732a0f66a0c0929a1fa62bc45c",
+   "normalizedPassageChecksum": "f8819fec9e0b2b8e653be0a8505797de2fba0a870cb111b410a689ade908ba2c",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_a23c558da37eeddf623a1711",
+   "type": "Organization Planning",
+   "title": "Secret meeting to organize armed self-defense",
+   "summary": "A secret meeting of Polish and Jewish revolutionary groups in a forest decided to organize armed self-defense. Patkin was selected as head, but the passage does not say he attended the meeting.",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "No date is given for the meeting; Patkin is selected as head in the account but is not explicitly stated to have attended this meeting.",
+   "evidence": {
+    "passageId": "passage_9544d79b5f7121b9a008756c",
+    "pageId": "page_nybc313861_0173",
+    "scanIndex": 173,
+    "leafNumber": 172,
+    "printedPage": null,
+    "passageCharStart": 935,
+    "passageCharEnd": 999,
+    "normalizedPassageCharStart": 935,
+    "normalizedPassageCharEnd": 999,
+    "pageCharStart": 2267,
+    "pageCharEnd": 2331,
+    "quote": "ס׳אי ז באשלאס ן געװאר ן צ ו ארגאניזיר ן א זעלבסט־שו ץ מי ט\nגעװער",
+    "normalizedQuote": "ס׳אי ז באשלאס ן געװאר ן צ ו ארגאניזיר ן א זעלבסט־שו ץ מי ט\nגעװער",
+    "modelQuote": "ס׳איז באשלאסן געװארן צו ארגאניזירן א זעלבסט־שוץ מיט געװער",
+    "bbox": {
+     "left": 2797,
+     "top": 5457,
+     "right": 4591,
+     "bottom": 5619
+    },
+    "scanUrl": "https://archive.org/details/nybc313861/page/n172/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+    "passageChecksum": "161a2809e8f4d7739f949fa3ba8e87f6138c1c732a0f66a0c0929a1fa62bc45c",
+    "normalizedPassageChecksum": "f8819fec9e0b2b8e653be0a8505797de2fba0a870cb111b410a689ade908ba2c",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_a23c558da37eeddf623a1711",
+   "type": "Event",
+   "title": "Secret meeting to organize armed self-defense",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_998439d59075bc2e68190070",
+   "type": "Person",
+   "title": "Zlote Bzhezinska",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_913ebb998d4a701944e22457",
+   "type": "Person",
+   "title": "A. Patkin",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_d97d62dfcd3da7b88be12eee",
+   "type": "Place",
+   "title": "Lomzhe",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_de02151b7209fc3fe9474e39",
+   "type": "Place",
+   "title": "Siedlce",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_lomza_37a360f37a24a64e39395fec",
+   "recordTitle": "Thirty Years of the HaTehiya Zionist Organization in Łomża",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "mention_0c541548a33e11f64666f1be",
+  "type": "Person",
+  "title": "Zudi Schulzinger",
+  "summary": "One of two brothers who owned the printing shop where the book was printed.",
+  "originalName": "צודי שולזינגער",
+  "confidence": "MEDIUM",
+  "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+  "scanIndex": 15,
+  "printedPage": null,
+  "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+  "kind": "mention",
+  "subtype": "printer_business_owner",
+  "uncertaintyNote": "The wording identifies brothers; the OCR does not clearly establish whether this name is singular or plural.",
+  "evidenceRefs": [
+    {
+      "passageId": "passage_d1a38e0ce0d09af4db34c30b",
+      "pageId": "page_nybc313861_0015",
+      "scanIndex": 15,
+      "leafNumber": 14,
+      "printedPage": null,
+      "passageCharStart": 0,
+      "passageCharEnd": 25,
+      "normalizedPassageCharStart": 0,
+      "normalizedPassageCharEnd": 25,
+      "pageCharStart": 2448,
+      "pageCharEnd": 2473,
+      "quote": "צ ו ד י שולזינגע ר ברידער",
+      "normalizedQuote": "צ ו ד י שולזינגע ר ברידער",
+      "modelQuote": "צודי שולזינגער ברידער",
+      "bbox": {
+        "left": 3124,
+        "top": 4839,
+        "right": 3996,
+        "bottom": 4917
+      },
+      "scanUrl": "https://archive.org/details/nybc313861/page/n14/mode/1up",
+      "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+      "passageChecksum": "ee571beb137c8937b5f3cf3ece579024addc3989aadd6407f275ec177b66fc61",
+      "normalizedPassageChecksum": "33d070aa67eade328b0f7ab43333ae3b322b93bcd082921536999f18742288b5",
+      "normalizationVersion": "ocr-layout-normalizer-v1",
+      "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+      "alignmentScore": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_candidate_33764b3ab47846ffdadf2eff",
+      "predicate": "Owner Of",
+      "subjectTitle": "Zudi Schulzinger",
+      "objectTitle": "Schulzinger Brothers",
+      "confidence": "MEDIUM",
+      "uncertaintyNote": "The OCR punctuation and number make the named person's relation to the plural family label uncertain.",
+      "evidence": {
+        "passageId": "passage_d1a38e0ce0d09af4db34c30b",
+        "pageId": "page_nybc313861_0015",
+        "scanIndex": 15,
+        "leafNumber": 14,
+        "printedPage": null,
+        "passageCharStart": 0,
+        "passageCharEnd": 25,
+        "normalizedPassageCharStart": 0,
+        "normalizedPassageCharEnd": 25,
+        "pageCharStart": 2448,
+        "pageCharEnd": 2473,
+        "quote": "צ ו ד י שולזינגע ר ברידער",
+        "normalizedQuote": "צ ו ד י שולזינגע ר ברידער",
+        "modelQuote": "צודי שולזינגער ברידער",
+        "bbox": {
+          "left": 3124,
+          "top": 4839,
+          "right": 3996,
+          "bottom": 4917
+        },
+        "scanUrl": "https://archive.org/details/nybc313861/page/n14/mode/1up",
+        "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+        "passageChecksum": "ee571beb137c8937b5f3cf3ece579024addc3989aadd6407f275ec177b66fc61",
+        "normalizedPassageChecksum": "33d070aa67eade328b0f7ab43333ae3b322b93bcd082921536999f18742288b5",
+        "normalizationVersion": "ocr-layout-normalizer-v1",
+        "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+        "alignmentScore": 1
+      }
+    }
+  ],
+  "events": [],
+  "connections": [
+    {
+      "id": "mention_e1c0f33a301f506d4d2b62c4",
+      "type": "Family",
+      "title": "Schulzinger Brothers",
+      "relation": "Owner Of"
+    },
+    {
+      "id": "mention_e1c0f33a301f506d4d2b62c4",
+      "type": "Family",
+      "title": "Schulzinger Brothers",
+      "relation": "Appears in same passage"
+    },
+    {
+      "id": "mention_54ef4636cf36e4100fd80438",
+      "type": "Business",
+      "title": "Printing Shop",
+      "relation": "Appears in same passage"
+    }
+  ],
+  "publicationEligible": false
+}

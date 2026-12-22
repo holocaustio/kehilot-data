@@ -1,0 +1,133 @@
+{
+ "id": "mention_9951a02449db50e42aefe318",
+ "type": "Place",
+ "title": "Matl Biali's home",
+ "summary": "Home where the Bund regional conference took place.",
+ "originalName": "הויזי",
+ "confidence": "MEDIUM",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 202,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "residence",
+ "uncertaintyNote": "The OCR form of the final word is unclear.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_fd1ab4f30f7c476e625ce4ea",
+   "pageId": "page_nybc313861_0202",
+   "scanIndex": 202,
+   "leafNumber": 201,
+   "printedPage": null,
+   "passageCharStart": 787,
+   "passageCharEnd": 815,
+   "normalizedPassageCharStart": 787,
+   "normalizedPassageCharEnd": 815,
+   "pageCharStart": 908,
+   "pageCharEnd": 936,
+   "quote": "ב ײ מאט ל ביאל י אי ן הויז י",
+   "normalizedQuote": "ב ײ מאט ל ביאל י אי ן הויז י",
+   "modelQuote": "בײ מאטל ביאלי אין הויזי",
+   "bbox": {
+    "left": 2367,
+    "top": 2352,
+    "right": 3112,
+    "bottom": 2419
+   },
+   "scanUrl": "https://archive.org/details/nybc313861/page/n201/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+   "passageChecksum": "0a29f94b6c5aedd851fe31b225976338d56322830a52f82ebc19fb97088aad27",
+   "normalizedPassageChecksum": "c9e5ba755dac4ee5e89b2ca3ba48ed81990365ac0de029e1e5528ec41873c87b",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_157599ab8b4f7f434f5b59e2",
+   "type": "Organization Founding",
+   "title": "Bund regional conference",
+   "summary": "A regional Bund conference was held at Matl Biali's home in the Łomża region.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "Conference is not an allowed event type; this event type is used only as a nearest available category.",
+   "evidence": {
+    "passageId": "passage_fd1ab4f30f7c476e625ce4ea",
+    "pageId": "page_nybc313861_0202",
+    "scanIndex": 202,
+    "leafNumber": 201,
+    "printedPage": null,
+    "passageCharStart": 753,
+    "passageCharEnd": 803,
+    "normalizedPassageCharStart": 753,
+    "normalizedPassageCharEnd": 803,
+    "pageCharStart": 874,
+    "pageCharEnd": 924,
+    "quote": "ד י\nקאנפערענ ץ אפגעהאלט ן געװאר ן ב ײ מאט ל ביאל י",
+    "normalizedQuote": "ד י\nקאנפערענ ץ אפגעהאלט ן געװאר ן ב ײ מאט ל ביאל י",
+    "modelQuote": "די קאנפערענץ אפגעהאלטן געװארן בײ מאטל ביאלי",
+    "bbox": {
+     "left": 2364,
+     "top": 2270,
+     "right": 4048,
+     "bottom": 2426
+    },
+    "scanUrl": "https://archive.org/details/nybc313861/page/n201/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+    "passageChecksum": "0a29f94b6c5aedd851fe31b225976338d56322830a52f82ebc19fb97088aad27",
+    "normalizedPassageChecksum": "c9e5ba755dac4ee5e89b2ca3ba48ed81990365ac0de029e1e5528ec41873c87b",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_157599ab8b4f7f434f5b59e2",
+   "type": "Event",
+   "title": "Bund regional conference",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_88396fffab9e3f177859e00d",
+   "type": "Organization",
+   "title": "Bund",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_82deda8ecb79309cffd0564e",
+   "type": "Person",
+   "title": "Noah Partnai",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_87aee0e58cf1f47d71685cd8",
+   "type": "Person",
+   "title": "Emmanuel Novagrudski",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_a30fbd91727b75692cb34f00",
+   "type": "Person",
+   "title": "Yeshayahu Zambrowski",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_76e505c6f5f7e6f394363a9d",
+   "type": "Person",
+   "title": "Isaac",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_lomza_e0f72457fa09215972551fdf",
+   "recordTitle": "“Right” and “Left” in the Bund",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "mention_25ba571b0ecc2e78a8106ff4",
+ "type": "Place",
+ "title": "Kuybyshev",
+ "summary": "City where the passage says Ehrlich and Alter were shot in 1941.",
+ "originalName": "קויבישעװ",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 200,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "city",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_ffcda6d6a3b80df67a7b5b47",
+   "pageId": "page_nybc313861_0200",
+   "scanIndex": 200,
+   "leafNumber": 199,
+   "printedPage": null,
+   "passageCharStart": 828,
+   "passageCharEnd": 842,
+   "normalizedPassageCharStart": 828,
+   "normalizedPassageCharEnd": 842,
+   "pageCharStart": 4579,
+   "pageCharEnd": 4593,
+   "quote": "אי ן קויבישע װ",
+   "normalizedQuote": "אי ן קויבישע װ",
+   "modelQuote": "אין קויבישעװ",
+   "bbox": {
+    "left": 1555,
+    "top": 5890,
+    "right": 1939,
+    "bottom": 5942
+   },
+   "scanUrl": "https://archive.org/details/nybc313861/page/n199/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+   "passageChecksum": "13439b2b3eb65c8b9a0dfa7584620157f5d4c3c4ce74c3bfb2574a3b9d7b380d",
+   "normalizedPassageChecksum": "98fb7760800e977e85d37928e43350d57b7da01b9804ce78dd718449613bdb3d",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_8fd101288fdb306d5226cd06",
+   "predicate": "Murdered At",
+   "subjectTitle": "Henrik Ehrlich",
+   "objectTitle": "Kuybyshev",
+   "confidence": "HIGH",
+   "qualifiers": {
+    "year": "1941",
+    "manner": "shot"
+   },
+   "evidence": {
+    "passageId": "passage_ffcda6d6a3b80df67a7b5b47",
+    "pageId": "page_nybc313861_0200",
+    "scanIndex": 200,
+    "leafNumber": 199,
+    "printedPage": null,
+    "passageCharStart": 828,
+    "passageCharEnd": 857,
+    "normalizedPassageCharStart": 828,
+    "normalizedPassageCharEnd": 857,
+    "pageCharStart": 4579,
+    "pageCharEnd": 4608,
+    "quote": "אי ן קויבישע װ אי ן יא ר 1941",
+    "normalizedQuote": "אי ן קויבישע װ אי ן יא ר 1941",
+    "modelQuote": "אין קויבישעװ אין יאר 1941",
+    "bbox": {
+     "left": 1151,
+     "top": 5888,
+     "right": 1939,
+     "bottom": 5944
+    },
+    "scanUrl": "https://archive.org/details/nybc313861/page/n199/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+    "passageChecksum": "13439b2b3eb65c8b9a0dfa7584620157f5d4c3c4ce74c3bfb2574a3b9d7b380d",
+    "normalizedPassageChecksum": "98fb7760800e977e85d37928e43350d57b7da01b9804ce78dd718449613bdb3d",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [],
+ "connections": [
+  {
+   "id": "mention_571da172b21e862ce947a2c7",
+   "type": "Person",
+   "title": "Henrik Ehrlich",
+   "relation": "Murdered At"
+  },
+  {
+   "id": "mention_773ee638ad5a55ba96fe9c32",
+   "type": "Person",
+   "title": "Victor Alter",
+   "relation": "Murdered At"
+  },
+  {
+   "id": "event_candidate_124af3729aad8a1997bc33ba",
+   "type": "Event",
+   "title": "Shooting of Henrik Ehrlich and Victor Alter",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_1b38589d0c222e31e2ce58ab",
+   "type": "Organization",
+   "title": "Bund Red Cross",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_14a1df4fa34363e4a5845125",
+   "type": "Organization",
+   "title": "Communist Party",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_571da172b21e862ce947a2c7",
+   "type": "Person",
+   "title": "Henrik Ehrlich",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_773ee638ad5a55ba96fe9c32",
+   "type": "Person",
+   "title": "Victor Alter",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_lomza_9eab465ea89126d211c4bba2",
+   "recordTitle": "The Bund after the Polish-Soviet War",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

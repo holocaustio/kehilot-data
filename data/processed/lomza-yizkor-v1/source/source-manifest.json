@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-22T18:24:50.267Z",
+  "community": {
+    "id": "community_lomza",
+    "displayName": "lomza",
+    "canonicalName": "lomza",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313861",
+    "communityId": "community_lomza",
+    "internetArchiveId": "nybc313861",
+    "title": "Lomzshe : ir oyfḳum un unṭergang",
+    "alternateTitle": null,
+    "authors": [],
+    "publication": "ניו־יאָרק : אַרויסגעגעבען פון אַמעריבאַנע קאָמיטעט פאַרן לאָמזשער פנקס,- 1957.",
+    "language": "he-yi",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc313861",
+    "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "dd5c139aacc9ec94b2691e78fcee25262a2169294bdc0d686b33bb959cfcd1ff",
+      "djvuXml": "caef7e20ccf29485fd1834b6d66d6bee52fa119a6ce5207a29daed9514df7d09",
+      "scandataXml": "670a148545ac5d3e67a5a145964a395b39f4bbd25b037dddfb07a5d53d510dcb",
+      "pdf": "8b71474805b184f24fa77ab84227e26a30fca16d6e01f7ae0b8d4a1ba3ed822e"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 402,
+    "pagesWithText": 382,
+    "passages": 1539,
+    "words": 456859,
+    "normalizationEdits": 450126,
+    "joinedFragments": 426969,
+    "softLineBreaks": 23157
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

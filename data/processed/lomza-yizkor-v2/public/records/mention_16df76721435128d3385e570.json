@@ -1,0 +1,140 @@
+{
+ "id": "mention_16df76721435128d3385e570",
+ "type": "Person",
+ "title": "Mr. Graubart",
+ "summary": "Received a visa to enter America and was sent money for expenses.",
+ "originalName": "ה׳ גראובארט",
+ "confidence": "MEDIUM",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 356,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "Person",
+ "uncertaintyNote": "The text does not establish whether he is Ad. Graubart or another person.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_94e116f5a7ceef5e25a64aeb",
+   "pageId": "page_nybc313861_0356",
+   "scanIndex": 356,
+   "leafNumber": 355,
+   "printedPage": null,
+   "passageCharStart": 534,
+   "passageCharEnd": 547,
+   "normalizedPassageCharStart": 534,
+   "normalizedPassageCharEnd": 547,
+   "pageCharStart": 534,
+   "pageCharEnd": 547,
+   "quote": "ה ׳ גראובאר ט",
+   "normalizedQuote": "ה ׳ גראובאר ט",
+   "modelQuote": "ה׳ גראובארט",
+   "bbox": {
+    "left": 3869,
+    "top": 1905,
+    "right": 4239,
+    "bottom": 1963
+   },
+   "scanUrl": "https://archive.org/details/nybc313861/page/n355/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+   "passageChecksum": "427398d8558428038802cf90623a12b19129dfa99a56a92afeac11dced218df2",
+   "normalizedPassageChecksum": "6da9302c79586d04aaa789d7bfbe57c5e094b4b5f36b103abb597ac0350bd4de",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_34166d8e6db46dcd6ced3a87",
+   "type": "Visa Received",
+   "title": "Mr. Graubart receives a visa for America",
+   "summary": "Mr. Graubart received a visa to enter America; the passage does not state that he migrated.",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "The source records a visa, not the date or completion of migration.",
+   "evidence": {
+    "passageId": "passage_94e116f5a7ceef5e25a64aeb",
+    "pageId": "page_nybc313861_0356",
+    "scanIndex": 356,
+    "leafNumber": 355,
+    "printedPage": null,
+    "passageCharStart": 548,
+    "passageCharEnd": 595,
+    "normalizedPassageCharStart": 548,
+    "normalizedPassageCharEnd": 595,
+    "pageCharStart": 548,
+    "pageCharEnd": 595,
+    "quote": "הא ט געקראג ן א װיז ע ארײנצוקומע ן אי ן\nאמעריקע",
+    "normalizedQuote": "הא ט געקראג ן א װיז ע ארײנצוקומע ן אי ן\nאמעריקע",
+    "modelQuote": "האט געקראגן א װיזע ארײנצוקומען אין אמעריקע",
+    "bbox": {
+     "left": 2669,
+     "top": 1905,
+     "right": 4377,
+     "bottom": 2051
+    },
+    "scanUrl": "https://archive.org/details/nybc313861/page/n355/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313861/nybc313861.pdf",
+    "passageChecksum": "427398d8558428038802cf90623a12b19129dfa99a56a92afeac11dced218df2",
+    "normalizedPassageChecksum": "6da9302c79586d04aaa789d7bfbe57c5e094b4b5f36b103abb597ac0350bd4de",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_34166d8e6db46dcd6ced3a87",
+   "type": "Event",
+   "title": "Mr. Graubart receives a visa for America",
+   "relation": "Participated In",
+   "role": "Subject"
+  },
+  {
+   "id": "mention_f755cb39463b7ed158ebd364",
+   "type": "Person",
+   "title": "Yitzhak Strikavski",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_dda6e4349be937ef9cf0b444",
+   "type": "Organization",
+   "title": "Lomzhe Refugee Committee",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_daa887c75075d3dc6d3ebaae",
+   "type": "Place",
+   "title": "Vilna",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_6edbfdd0c41f0643a2d4a41b",
+   "type": "Place",
+   "title": "America",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_1198f564112ede57495f880d",
+   "type": "Person",
+   "title": "Rabbi Shatzkes",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_74278300dfa4c671269e6b98",
+   "type": "Person",
+   "title": "Rabbi Yekhiel-Mordekhai Gordon",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_lomza_b87121152ec2ea40d8703808",
+   "recordTitle": "United Łomża Relief Committee in America",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}
