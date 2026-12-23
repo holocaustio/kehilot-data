@@ -1,0 +1,114 @@
+{
+ "id": "mention_a766f1889b827796ecdceef2",
+ "type": "Object",
+ "title": "Green car",
+ "summary": "Car occupied by Germans during the attack on women and children.",
+ "originalName": "המכונית הירוקה",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 302,
+ "printedPage": "296",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "vehicle",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_1a336a476a6880a8d6f65e21",
+   "pageId": "page_nybc313864_0302",
+   "scanIndex": 302,
+   "leafNumber": 301,
+   "printedPage": "296",
+   "passageCharStart": 339,
+   "passageCharEnd": 353,
+   "normalizedPassageCharStart": 339,
+   "normalizedPassageCharEnd": 353,
+   "pageCharStart": 339,
+   "pageCharEnd": 353,
+   "quote": "המכונית הירוקה",
+   "normalizedQuote": "המכונית הירוקה",
+   "modelQuote": "המכונית הירוקה",
+   "bbox": {
+    "left": 1159,
+    "top": 949,
+    "right": 1444,
+    "bottom": 978
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n301/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "428902c9179c4fb43842dbe6553414a7072a4a7d58560de83d87c23a95a1ed4f",
+   "normalizedPassageChecksum": "49f7a566c1c85d7a3baff2712f4cc34fc818c1c376a4a6792ebd96dbd733d493",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_f1778263a870d1936b7978a3",
+   "type": "Aktion Or Raid",
+   "title": "Attack on women and children",
+   "summary": "German men attacked women and children; many were shot, stabbed, beaten, or run over.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_1a336a476a6880a8d6f65e21",
+    "pageId": "page_nybc313864_0302",
+    "scanIndex": 302,
+    "leafNumber": 301,
+    "printedPage": "296",
+    "passageCharStart": 643,
+    "passageCharEnd": 658,
+    "normalizedPassageCharStart": 643,
+    "normalizedPassageCharEnd": 658,
+    "pageCharStart": 643,
+    "pageCharEnd": 658,
+    "quote": "ופתחו בטבח נורא",
+    "normalizedQuote": "ופתחו בטבח נורא",
+    "modelQuote": "ופתחו בטבח נורא",
+    "bbox": {
+     "left": 1533,
+     "top": 1213,
+     "right": 1875,
+     "bottom": 1247
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n301/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "428902c9179c4fb43842dbe6553414a7072a4a7d58560de83d87c23a95a1ed4f",
+    "normalizedPassageChecksum": "49f7a566c1c85d7a3baff2712f4cc34fc818c1c376a4a6792ebd96dbd733d493",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_f1778263a870d1936b7978a3",
+   "type": "Event",
+   "title": "Attack on women and children",
+   "relation": "Participated In",
+   "role": "Participant"
+  },
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_32a604e59b073436718fb646",
+   "type": "Place",
+   "title": "Siedlce",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_767297fd2bee67b302918188",
+   "recordTitle": "Their Last Journey",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

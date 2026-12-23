@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-23T09:43:26.761Z",
+  "community": {
+    "id": "community_losice",
+    "displayName": "losice",
+    "canonicalName": "losice",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313864",
+    "communityId": "community_losice",
+    "internetArchiveId": "nybc313864",
+    "title": "Loshits : le-zekher an umgebrakhṭer ḳehile",
+    "alternateTitle": null,
+    "authors": [
+      "Shinar, Mordehai,1911-"
+    ],
+    "publication": "Amherst : National Yiddish Book Center",
+    "language": "yi",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc313864",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "69541f160714ffe1316ba2a4d1c0a08e24f7fd4f357d9638ab769bf44d2f5464",
+      "djvuXml": "09843d1985b0a179288240cacc3a98c4109f5591ecfe83e276b7086ec02b63c4",
+      "scandataXml": "60f1bc36c6df5c331b4e5cc3a9c1c6cd98e481b39bfd69755d01885974516d72",
+      "pdf": "a79276f138e0ebfb91baea759aac60c4fe0d1143eb5478ad7d868418aae52bbc"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 472,
+    "pagesWithText": 458,
+    "passages": 982,
+    "words": 141190,
+    "normalizationEdits": 136349,
+    "joinedFragments": 124271,
+    "softLineBreaks": 12078
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

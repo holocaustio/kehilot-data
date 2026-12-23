@@ -1,0 +1,185 @@
+{
+ "id": "mention_518ed976da632fa4d0e1fae7",
+ "type": "Person",
+ "title": "Two elderly men",
+ "summary": "Two elderly men who refused to leave town were killed by gunfire.",
+ "originalName": "שני ישישים",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 307,
+ "printedPage": "301",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "two elderly men",
+ "uncertaintyNote": "The men are unnamed.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_b1fc6bbc889fdac3918b7957",
+   "pageId": "page_nybc313864_0307",
+   "scanIndex": 307,
+   "leafNumber": 306,
+   "printedPage": "301",
+   "passageCharStart": 671,
+   "passageCharEnd": 681,
+   "normalizedPassageCharStart": 671,
+   "normalizedPassageCharEnd": 681,
+   "pageCharStart": 671,
+   "pageCharEnd": 681,
+   "quote": "שני ישישים",
+   "normalizedQuote": "שני ישישים",
+   "modelQuote": "שני ישישים",
+   "bbox": {
+    "left": 1199,
+    "top": 1336,
+    "right": 1405,
+    "bottom": 1361
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n306/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "c339ddd16a6f9f288d20340940db08ec375329d11cfe4b9432beabb00cb4744e",
+   "normalizedPassageChecksum": "fabf2709409262c160f018ad38a1b992a45ab3b2a06a20295fdfa1ce0337d3c2",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_99f7c838913b59ec666c94c5",
+   "predicate": "Murdered At",
+   "subjectTitle": "Two elderly men",
+   "objectTitle": "Losice",
+   "confidence": "HIGH",
+   "qualifiers": {
+    "cause": "gunfire"
+   },
+   "evidence": {
+    "passageId": "passage_b1fc6bbc889fdac3918b7957",
+    "pageId": "page_nybc313864_0307",
+    "scanIndex": 307,
+    "leafNumber": 306,
+    "printedPage": "301",
+    "passageCharStart": 665,
+    "passageCharEnd": 681,
+    "normalizedPassageCharStart": 665,
+    "normalizedPassageCharEnd": 681,
+    "pageCharStart": 665,
+    "pageCharEnd": 681,
+    "quote": "נהרגו שני ישישים",
+    "normalizedQuote": "נהרגו שני ישישים",
+    "modelQuote": "נהרגו שני ישישים",
+    "bbox": {
+     "left": 1199,
+     "top": 1335,
+     "right": 1510,
+     "bottom": 1362
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n306/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "c339ddd16a6f9f288d20340940db08ec375329d11cfe4b9432beabb00cb4744e",
+    "normalizedPassageChecksum": "fabf2709409262c160f018ad38a1b992a45ab3b2a06a20295fdfa1ce0337d3c2",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_7f656dc975bbf0694e992ba7",
+   "type": "Murder",
+   "title": "Two elderly men killed by gunfire",
+   "summary": "Two elderly men who refused to leave Losice were killed in shootings on Saturday.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_b1fc6bbc889fdac3918b7957",
+    "pageId": "page_nybc313864_0307",
+    "scanIndex": 307,
+    "leafNumber": 306,
+    "printedPage": "301",
+    "passageCharStart": 655,
+    "passageCharEnd": 681,
+    "normalizedPassageCharStart": 655,
+    "normalizedPassageCharEnd": 681,
+    "pageCharStart": 655,
+    "pageCharEnd": 681,
+    "quote": "בירױת אלו נהרגו שני ישישים",
+    "normalizedQuote": "בירױת אלו נהרגו שני ישישים",
+    "modelQuote": "בירױת אלו נהרגו שני ישישים",
+    "bbox": {
+     "left": 1199,
+     "top": 1326,
+     "right": 1707,
+     "bottom": 1362
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n306/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "c339ddd16a6f9f288d20340940db08ec375329d11cfe4b9432beabb00cb4744e",
+    "normalizedPassageChecksum": "fabf2709409262c160f018ad38a1b992a45ab3b2a06a20295fdfa1ce0337d3c2",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Murdered At"
+  },
+  {
+   "id": "event_candidate_7f656dc975bbf0694e992ba7",
+   "type": "Event",
+   "title": "Two elderly men killed by gunfire",
+   "relation": "Participated In",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_84c9545cb413c71a1ae89418",
+   "type": "Community",
+   "title": "Jewish community of Łosice",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_720ebe32f756e508b5830690",
+   "type": "Place",
+   "title": "Small ghetto",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ef0dd9959281e494bb816dfb",
+   "type": "Organization",
+   "title": "Germans",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_eacdfb07f26e4179662c7ea4",
+   "type": "Person",
+   "title": "Polish policeman",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_6a7116ff63ec777d72482895",
+   "type": "Family",
+   "title": "Jewish family",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_767297fd2bee67b302918188",
+   "recordTitle": "Their Last Journey",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

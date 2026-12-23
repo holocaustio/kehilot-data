@@ -1,0 +1,77 @@
+{
+ "id": "event_candidate_db80f842b1d7c628ecca4e6b",
+ "type": "Event",
+ "title": "Murder of Goldberg's family",
+ "summary": "Goldberg witnessed the murder of his family in Losice.",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 374,
+ "printedPage": "368",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "event",
+ "subtype": "Murder",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_50a926a151011f749ecdd5c1",
+   "pageId": "page_nybc313864_0374",
+   "scanIndex": 374,
+   "leafNumber": 373,
+   "printedPage": "368",
+   "passageCharStart": 556,
+   "passageCharEnd": 591,
+   "normalizedPassageCharStart": 556,
+   "normalizedPassageCharEnd": 591,
+   "pageCharStart": 556,
+   "pageCharEnd": 591,
+   "quote": "במו עינױ\nראה זװעת רצח כל בני משפחתו",
+   "normalizedQuote": "במו עינױ\nראה זװעת רצח כל בני משפחתו",
+   "modelQuote": "במו עינױ ראה זװעת רצח כל בני משפחתו",
+   "bbox": {
+    "left": 600,
+    "top": 1364,
+    "right": 1235,
+    "bottom": 1446
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n373/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "2e22dab96fead9204c1741c74d53544765fdfc61c8978a122c89431286629fb4",
+   "normalizedPassageChecksum": "1de7f87e58b30c56254d5045890165a0c6231116ff184772e798c356ef40f14d",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_3416832c6ca960365a6a3433",
+   "type": "Person",
+   "title": "Gershon (Grisha) Goldberg",
+   "relation": "Participant",
+   "role": "Witness"
+  },
+  {
+   "id": "mention_868147201a0b1e6b5615e984",
+   "type": "Family",
+   "title": "Kadar family",
+   "relation": "Participant",
+   "role": "Victim"
+  }
+ ],
+ "claims": [],
+ "events": [],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_a72d29eeb8a53b118ebd6b9f",
+   "recordTitle": "Gershon (Grisha) Goldberg",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

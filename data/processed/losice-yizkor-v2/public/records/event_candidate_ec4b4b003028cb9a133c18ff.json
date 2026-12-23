@@ -1,0 +1,85 @@
+{
+ "id": "event_candidate_ec4b4b003028cb9a133c18ff",
+ "type": "Event",
+ "title": "Jewish family discovered in an attic",
+ "summary": "A Polish policeman discovered a Jewish family hiding in an attic and handed them over to the Germans.",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 307,
+ "printedPage": "301",
+ "reviewStatus": "MACHINE_ADJUDICATED",
+ "kind": "event",
+ "subtype": "Handover To Germans",
+ "uncertaintyNote": "The passage reports the family was handed over, but does not explicitly state they were arrested.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_b1fc6bbc889fdac3918b7957",
+   "pageId": "page_nybc313864_0307",
+   "scanIndex": 307,
+   "leafNumber": 306,
+   "printedPage": "301",
+   "passageCharStart": 852,
+   "passageCharEnd": 872,
+   "normalizedPassageCharStart": 852,
+   "normalizedPassageCharEnd": 872,
+   "pageCharStart": 852,
+   "pageCharEnd": 872,
+   "quote": "והםגירה בידי הגרמנים",
+   "normalizedQuote": "והםגירה בידי הגרמנים",
+   "modelQuote": "והםגירה בידי הגרמנים",
+   "bbox": {
+    "left": 1071,
+    "top": 1494,
+    "right": 1461,
+    "bottom": 1521
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n306/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "c339ddd16a6f9f288d20340940db08ec375329d11cfe4b9432beabb00cb4744e",
+   "normalizedPassageChecksum": "fabf2709409262c160f018ad38a1b992a45ab3b2a06a20295fdfa1ce0337d3c2",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_6a7116ff63ec777d72482895",
+   "type": "Family",
+   "title": "Jewish family",
+   "relation": "Participant",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_eacdfb07f26e4179662c7ea4",
+   "type": "Person",
+   "title": "Polish policeman",
+   "relation": "Participant",
+   "role": "Participant"
+  },
+  {
+   "id": "mention_ef0dd9959281e494bb816dfb",
+   "type": "Organization",
+   "title": "Germans",
+   "relation": "Participant",
+   "role": "Perpetrator"
+  }
+ ],
+ "claims": [],
+ "events": [],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_767297fd2bee67b302918188",
+   "recordTitle": "Their Last Journey",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

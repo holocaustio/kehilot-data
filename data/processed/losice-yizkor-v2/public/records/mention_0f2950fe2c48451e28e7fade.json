@@ -1,0 +1,186 @@
+{
+ "id": "mention_0f2950fe2c48451e28e7fade",
+ "type": "Place",
+ "title": "Political prison in Rio",
+ "summary": "Fortress-like political prison where Shlumen was held.",
+ "originalName": "די פעסטונג־ארטיקע פאליטישע טורמע",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 236,
+ "printedPage": "230",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "prison",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_16b792704e2a8d41129c3c39",
+   "pageId": "page_nybc313864_0236",
+   "scanIndex": 236,
+   "leafNumber": 235,
+   "printedPage": "230",
+   "passageCharStart": 801,
+   "passageCharEnd": 833,
+   "normalizedPassageCharStart": 801,
+   "normalizedPassageCharEnd": 833,
+   "pageCharStart": 801,
+   "pageCharEnd": 833,
+   "quote": "די פעסטונג־ארטיקע פאליטישע\nטורמע",
+   "normalizedQuote": "די פעסטונג־ארטיקע פאליטישע\nטורמע",
+   "modelQuote": "די פעסטונג־ארטיקע פאליטישע טורמע",
+   "bbox": {
+    "left": 601,
+    "top": 1380,
+    "right": 1871,
+    "bottom": 1469
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n235/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "1f238afc9d620529d9ebe53cb32a46b97f1b05948ad969aa98af3d66495f6887",
+   "normalizedPassageChecksum": "a6e0c1a523ccda9701152bf8cd3534b1574ef6e4ac60b92b8067c9293288081d",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_518851e3e7e9afed63823aa3",
+   "predicate": "Located In",
+   "subjectTitle": "Political prison in Rio",
+   "objectTitle": "Rio de Janeiro",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_16b792704e2a8d41129c3c39",
+    "pageId": "page_nybc313864_0236",
+    "scanIndex": 236,
+    "leafNumber": 235,
+    "printedPage": "230",
+    "passageCharStart": 734,
+    "passageCharEnd": 755,
+    "normalizedPassageCharStart": 734,
+    "normalizedPassageCharEnd": 755,
+    "pageCharStart": 734,
+    "pageCharEnd": 755,
+    "quote": "אין סאמע מיטן פון ריא",
+    "normalizedQuote": "אין סאמע מיטן פון ריא",
+    "modelQuote": "אין סאמע מיטן פון ריא",
+    "bbox": {
+     "left": 667,
+     "top": 1335,
+     "right": 1097,
+     "bottom": 1369
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n235/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "1f238afc9d620529d9ebe53cb32a46b97f1b05948ad969aa98af3d66495f6887",
+    "normalizedPassageChecksum": "a6e0c1a523ccda9701152bf8cd3534b1574ef6e4ac60b92b8067c9293288081d",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_2aebe8ce8e4b6f2febe3cbce",
+   "type": "Imprisonment",
+   "title": "Shlumen imprisoned",
+   "summary": "Shlumen was imprisoned after preparing travel papers for his wife and children.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_16b792704e2a8d41129c3c39",
+    "pageId": "page_nybc313864_0236",
+    "scanIndex": 236,
+    "leafNumber": 235,
+    "printedPage": "230",
+    "passageCharStart": 122,
+    "passageCharEnd": 152,
+    "normalizedPassageCharStart": 122,
+    "normalizedPassageCharEnd": 152,
+    "pageCharStart": 122,
+    "pageCharEnd": 152,
+    "quote": "מען האט אים פארשפארט אין\nתפיסה",
+    "normalizedQuote": "מען האט אים פארשפארט אין\nתפיסה",
+    "modelQuote": "מען האט אים פארשפארט אין תפיסה",
+    "bbox": {
+     "left": 601,
+     "top": 780,
+     "right": 1870,
+     "bottom": 859
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n235/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "1f238afc9d620529d9ebe53cb32a46b97f1b05948ad969aa98af3d66495f6887",
+    "normalizedPassageChecksum": "a6e0c1a523ccda9701152bf8cd3534b1574ef6e4ac60b92b8067c9293288081d",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_bace42ef7dedef22f44adb8e",
+   "type": "Place",
+   "title": "Rio de Janeiro",
+   "relation": "Located In"
+  },
+  {
+   "id": "event_candidate_2aebe8ce8e4b6f2febe3cbce",
+   "type": "Event",
+   "title": "Shlumen imprisoned",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_6d9934d331429e03786775e4",
+   "type": "Person",
+   "title": "Shlumen",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_aac22f29cdbda3b92d53589c",
+   "type": "Person",
+   "title": "Sekhien",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_8ba1a64880ab856e22941912",
+   "type": "Person",
+   "title": "Shlumen’s eldest son",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_bace42ef7dedef22f44adb8e",
+   "type": "Place",
+   "title": "Rio de Janeiro",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_763bf6cbd2bd59486830df2a",
+   "type": "Place",
+   "title": "Atlantic Ocean",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_1fe0e3788a848f919ed4ce2e",
+   "type": "Place",
+   "title": "Island in the Atlantic near the equator",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_8a0cd0b2563bc93f70033c7a",
+   "recordTitle": "The Revolutionary from the Hasidic Prayer House",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

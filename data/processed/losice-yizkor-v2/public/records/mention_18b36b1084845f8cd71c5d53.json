@@ -1,0 +1,132 @@
+{
+ "id": "mention_18b36b1084845f8cd71c5d53",
+ "type": "Place",
+ "title": "Skalimowe",
+ "summary": "Nearby village burned by the Nazis as punishment after a Pole fired at Germans.",
+ "originalName": "םקאלימאװע",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 346,
+ "printedPage": "340",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "village",
+ "uncertaintyNote": "The OCR form of the village name is unclear.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_d9afaea97c2d7655416cabfc",
+   "pageId": "page_nybc313864_0346",
+   "scanIndex": 346,
+   "leafNumber": 345,
+   "printedPage": "340",
+   "passageCharStart": 163,
+   "passageCharEnd": 188,
+   "normalizedPassageCharStart": 163,
+   "normalizedPassageCharEnd": 188,
+   "pageCharStart": 1334,
+   "pageCharEnd": 1359,
+   "quote": "אין נאענטן דארף םקאלימאװע",
+   "normalizedQuote": "אין נאענטן דארף םקאלימאװע",
+   "modelQuote": "אין נאענטן דארף םקאלימאװע",
+   "bbox": {
+    "left": 611,
+    "top": 2054,
+    "right": 1102,
+    "bottom": 2096
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n345/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "231a1f4d2000de415697dfbf9d6c2dbaf9cf1f530032f6e399f24a686a9ca2c9",
+   "normalizedPassageChecksum": "951325aeedd748cb3bb4ab68c12113a8cfc8fc14ae6edd1ce22baa2f01a80f88",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_02d1ed7b707413a72d53620f",
+   "type": "Fire",
+   "title": "Burning of the village",
+   "summary": "Nazis burned the entire nearby village as punishment after a Pole fired at Germans.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_d9afaea97c2d7655416cabfc",
+    "pageId": "page_nybc313864_0346",
+    "scanIndex": 346,
+    "leafNumber": 345,
+    "printedPage": "340",
+    "passageCharStart": 283,
+    "passageCharEnd": 330,
+    "normalizedPassageCharStart": 283,
+    "normalizedPassageCharEnd": 330,
+    "pageCharStart": 1454,
+    "pageCharEnd": 1501,
+    "quote": "אלם שטראף האבן די גאצים פארברענט דאם\nגאנצע דארף",
+    "normalizedQuote": "אלם שטראף האבן די גאצים פארברענט דאם\nגאנצע דארף",
+    "modelQuote": "אלם שטראף האבן די גאצים פארברענט דאם גאנצע דארף",
+    "bbox": {
+     "left": 611,
+     "top": 2160,
+     "right": 1876,
+     "bottom": 2256
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n345/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "231a1f4d2000de415697dfbf9d6c2dbaf9cf1f530032f6e399f24a686a9ca2c9",
+    "normalizedPassageChecksum": "951325aeedd748cb3bb4ab68c12113a8cfc8fc14ae6edd1ce22baa2f01a80f88",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_02d1ed7b707413a72d53620f",
+   "type": "Event",
+   "title": "Burning of the village",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_ae0065cebf4109af2062fbd1",
+   "type": "Person",
+   "title": "Unnamed narrator",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_41e088c679f7baecf672171b",
+   "type": "Community",
+   "title": "Jews of Łosice",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_eed816d9feb28f0188364fc4",
+   "type": "Organization",
+   "title": "Red Army",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ef0dd9959281e494bb816dfb",
+   "type": "Organization",
+   "title": "Germans",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_82f247407a7a0b02e31ece8b",
+   "type": "Organization",
+   "title": "Nazis",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_eea2aa6c9ed6292766446915",
+   "recordTitle": "From the Hometown to Siberia",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

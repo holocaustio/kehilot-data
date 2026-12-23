@@ -1,0 +1,133 @@
+{
+ "id": "mention_5f491eea2ad6fd61143c566e",
+ "type": "Organization",
+ "title": "SS detachment",
+ "summary": "Unit said to be destroying the town.",
+ "originalName": "עס־עם־אפטײלונג",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 354,
+ "printedPage": "348",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "military unit",
+ "uncertaintyNote": "The OCR term is rendered as an SS detachment.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_a1a8ef15ef5fd9136b903f7d",
+   "pageId": "page_nybc313864_0354",
+   "scanIndex": 354,
+   "leafNumber": 353,
+   "printedPage": "348",
+   "passageCharStart": 840,
+   "passageCharEnd": 857,
+   "normalizedPassageCharStart": 840,
+   "normalizedPassageCharEnd": 857,
+   "pageCharStart": 852,
+   "pageCharEnd": 869,
+   "quote": "אן עס־עם־אפטײלונג",
+   "normalizedQuote": "אן עס־עם־אפטײלונג",
+   "modelQuote": "אן עס־עם־אפטײלונג",
+   "bbox": {
+    "left": 785,
+    "top": 1301,
+    "right": 1134,
+    "bottom": 1342
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n353/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "74e760f66e59a78664ebf8f9be7209336821b531f6d2c2bf5fb589513a426e9f",
+   "normalizedPassageChecksum": "38ab4e02d374fc2e8ad88c20e2dae4975991ad65c550a62d348a1163031e5528",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_a469b3b69285106f951b22c5",
+   "type": "Aktion Or Raid",
+   "title": "Attack on Losice",
+   "summary": "An SS detachment had been destroying the town for several days.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_a1a8ef15ef5fd9136b903f7d",
+    "pageId": "page_nybc313864_0354",
+    "scanIndex": 354,
+    "leafNumber": 353,
+    "printedPage": "348",
+    "passageCharStart": 822,
+    "passageCharEnd": 877,
+    "normalizedPassageCharStart": 822,
+    "normalizedPassageCharEnd": 877,
+    "pageCharStart": 834,
+    "pageCharEnd": 889,
+    "quote": "שוין א פאר טעג װי אן עס־עם־אפטײלונג מאכט חרוב\nדאם שטעטל",
+    "normalizedQuote": "שוין א פאר טעג װי אן עס־עם־אפטײלונג מאכט חרוב\nדאם שטעטל",
+    "modelQuote": "שוין א פאר טעג װי אן עס־עם־אפטײלונג מאכט חרוב דאם שטעטל",
+    "bbox": {
+     "left": 607,
+     "top": 1301,
+     "right": 1873,
+     "bottom": 1398
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n353/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "74e760f66e59a78664ebf8f9be7209336821b531f6d2c2bf5fb589513a426e9f",
+    "normalizedPassageChecksum": "38ab4e02d374fc2e8ad88c20e2dae4975991ad65c550a62d348a1163031e5528",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_a469b3b69285106f951b22c5",
+   "type": "Event",
+   "title": "Attack on Losice",
+   "relation": "Participated In",
+   "role": "Perpetrator"
+  },
+  {
+   "id": "mention_b5219be77a072eb263fcba06",
+   "type": "Person",
+   "title": "Hershl",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_0c4f9f941d375fcacc3fe05b",
+   "type": "Person",
+   "title": "Israel-Yeshayahu",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_aecaa55fcfdae01d9599a1dc",
+   "type": "Place",
+   "title": "Niemajki",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ba48c39c0ae6e0fbecd048ab",
+   "type": "Place",
+   "title": "Warsaw",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_f16508609614c92d61ac6e35",
+   "recordTitle": "On Bloody Roads",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

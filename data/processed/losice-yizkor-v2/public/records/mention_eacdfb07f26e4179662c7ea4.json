@@ -1,0 +1,183 @@
+{
+ "id": "mention_eacdfb07f26e4179662c7ea4",
+ "type": "Person",
+ "title": "Polish policeman",
+ "summary": "A Polish policeman discovered and reported a Jewish family to the Germans.",
+ "originalName": "שוטר פולני",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 307,
+ "printedPage": "301",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "policeman",
+ "uncertaintyNote": "The policeman is unnamed.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_b1fc6bbc889fdac3918b7957",
+   "pageId": "page_nybc313864_0307",
+   "scanIndex": 307,
+   "leafNumber": 306,
+   "printedPage": "301",
+   "passageCharStart": 802,
+   "passageCharEnd": 812,
+   "normalizedPassageCharStart": 802,
+   "normalizedPassageCharEnd": 812,
+   "pageCharStart": 802,
+   "pageCharEnd": 812,
+   "quote": "שוטר פולני",
+   "normalizedQuote": "שוטר פולני",
+   "modelQuote": "שוטר פולני",
+   "bbox": {
+    "left": 944,
+    "top": 1431,
+    "right": 1138,
+    "bottom": 1468
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n306/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "c339ddd16a6f9f288d20340940db08ec375329d11cfe4b9432beabb00cb4744e",
+   "normalizedPassageChecksum": "fabf2709409262c160f018ad38a1b992a45ab3b2a06a20295fdfa1ce0337d3c2",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_d52e5dc4590820d1dde2ba99",
+   "predicate": "Located In",
+   "subjectTitle": "Polish policeman",
+   "objectTitle": "Losice",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_b1fc6bbc889fdac3918b7957",
+    "pageId": "page_nybc313864_0307",
+    "scanIndex": 307,
+    "leafNumber": 306,
+    "printedPage": "301",
+    "passageCharStart": 802,
+    "passageCharEnd": 851,
+    "normalizedPassageCharStart": 802,
+    "normalizedPassageCharEnd": 851,
+    "pageCharStart": 802,
+    "pageCharEnd": 851,
+    "quote": "שוטר פולני משפחה יהודית שלימה\nבעליתו של אחד הבתים",
+    "normalizedQuote": "שוטר פולני משפחה יהודית שלימה\nבעליתו של אחד הבתים",
+    "modelQuote": "שוטר פולני משפחה יהודית שלימה בעליתו של אחד הבתים",
+    "bbox": {
+     "left": 597,
+     "top": 1431,
+     "right": 1865,
+     "bottom": 1522
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n306/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "c339ddd16a6f9f288d20340940db08ec375329d11cfe4b9432beabb00cb4744e",
+    "normalizedPassageChecksum": "fabf2709409262c160f018ad38a1b992a45ab3b2a06a20295fdfa1ce0337d3c2",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_ec4b4b003028cb9a133c18ff",
+   "type": "Handover To Germans",
+   "title": "Jewish family discovered in an attic",
+   "summary": "A Polish policeman discovered a Jewish family hiding in an attic and handed them over to the Germans.",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "The passage reports the family was handed over, but does not explicitly state they were arrested.",
+   "evidence": {
+    "passageId": "passage_b1fc6bbc889fdac3918b7957",
+    "pageId": "page_nybc313864_0307",
+    "scanIndex": 307,
+    "leafNumber": 306,
+    "printedPage": "301",
+    "passageCharStart": 852,
+    "passageCharEnd": 872,
+    "normalizedPassageCharStart": 852,
+    "normalizedPassageCharEnd": 872,
+    "pageCharStart": 852,
+    "pageCharEnd": 872,
+    "quote": "והםגירה בידי הגרמנים",
+    "normalizedQuote": "והםגירה בידי הגרמנים",
+    "modelQuote": "והםגירה בידי הגרמנים",
+    "bbox": {
+     "left": 1071,
+     "top": 1494,
+     "right": 1461,
+     "bottom": 1521
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n306/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "c339ddd16a6f9f288d20340940db08ec375329d11cfe4b9432beabb00cb4744e",
+    "normalizedPassageChecksum": "fabf2709409262c160f018ad38a1b992a45ab3b2a06a20295fdfa1ce0337d3c2",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Located In"
+  },
+  {
+   "id": "event_candidate_ec4b4b003028cb9a133c18ff",
+   "type": "Event",
+   "title": "Jewish family discovered in an attic",
+   "relation": "Participated In",
+   "role": "Participant"
+  },
+  {
+   "id": "mention_84c9545cb413c71a1ae89418",
+   "type": "Community",
+   "title": "Jewish community of Łosice",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_720ebe32f756e508b5830690",
+   "type": "Place",
+   "title": "Small ghetto",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ef0dd9959281e494bb816dfb",
+   "type": "Organization",
+   "title": "Germans",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_6a7116ff63ec777d72482895",
+   "type": "Family",
+   "title": "Jewish family",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_518ed976da632fa4d0e1fae7",
+   "type": "Person",
+   "title": "Two elderly men",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_767297fd2bee67b302918188",
+   "recordTitle": "Their Last Journey",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

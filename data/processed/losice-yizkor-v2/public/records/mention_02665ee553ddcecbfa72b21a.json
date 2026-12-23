@@ -1,0 +1,138 @@
+{
+ "id": "mention_02665ee553ddcecbfa72b21a",
+ "type": "Place",
+ "title": "Siedlce prison",
+ "summary": "Prison to which the detained group was taken.",
+ "originalName": "שעדלעצער תפיסה",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 77,
+ "printedPage": "71",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "prison",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_bdde61cd9843fe9cbee033da",
+   "pageId": "page_nybc313864_0077",
+   "scanIndex": 77,
+   "leafNumber": 76,
+   "printedPage": "71",
+   "passageCharStart": 601,
+   "passageCharEnd": 623,
+   "normalizedPassageCharStart": 601,
+   "normalizedPassageCharEnd": 623,
+   "pageCharStart": 2371,
+   "pageCharEnd": 2393,
+   "quote": "אין דער שעדלעצער תפיסה",
+   "normalizedQuote": "אין דער שעדלעצער תפיסה",
+   "modelQuote": "אין דער שעדלעצער תפיסה",
+   "bbox": {
+    "left": 756,
+    "top": 2625,
+    "right": 1244,
+    "bottom": 2668
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n76/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "ae63191c29df8f54f2ea8111cf2dabd831996b039501345e529c8e9617e9e6ec",
+   "normalizedPassageChecksum": "b63fdbff282f4aed6b495e65b38a9d493bab6bdccff4d1a33be4b4e9b21e8bca",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_74958b3dfea01cc56b8cf5da",
+   "type": "Imprisonment",
+   "title": "Delegation detained and imprisoned",
+   "summary": "The Polish authorities detained the returning group and took them to Siedlce prison.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The source says all were detained but does not identify each person.",
+   "evidence": {
+    "passageId": "passage_bdde61cd9843fe9cbee033da",
+    "pageId": "page_nybc313864_0077",
+    "scanIndex": 77,
+    "leafNumber": 76,
+    "printedPage": "71",
+    "passageCharStart": 544,
+    "passageCharEnd": 623,
+    "normalizedPassageCharStart": 544,
+    "normalizedPassageCharEnd": 623,
+    "pageCharStart": 2314,
+    "pageCharEnd": 2393,
+    "quote": "דא װערן אלע פארהאלטן דורך\nדער פוילישער מאכט און אפגעפירט אין דער שעדלעצער תפיסה",
+    "normalizedQuote": "דא װערן אלע פארהאלטן דורך\nדער פוילישער מאכט און אפגעפירט אין דער שעדלעצער תפיסה",
+    "modelQuote": "דא װערן אלע פארהאלטן דורך דער פוילישער מאכט און אפגעפירט אין דער שעדלעצער תפיסה",
+    "bbox": {
+     "left": 605,
+     "top": 2573,
+     "right": 1872,
+     "bottom": 2672
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n76/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "ae63191c29df8f54f2ea8111cf2dabd831996b039501345e529c8e9617e9e6ec",
+    "normalizedPassageChecksum": "b63fdbff282f4aed6b495e65b38a9d493bab6bdccff4d1a33be4b4e9b21e8bca",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_74958b3dfea01cc56b8cf5da",
+   "type": "Event",
+   "title": "Delegation detained and imprisoned",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_5f6f60d6f741cc599abc18bb",
+   "type": "Person",
+   "title": "Moshe Chakham",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_4edd9fa06632aecc218c3bcf",
+   "type": "Place",
+   "title": "Loshitsa",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_60ab8dc44fa8b2801dcefb30",
+   "type": "Organization",
+   "title": "Bund",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_eed816d9feb28f0188364fc4",
+   "type": "Organization",
+   "title": "Red Army",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_df99461319cd2b5287f8b297",
+   "type": "Place",
+   "title": "Bialystok",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_0adf508e3e9cae9121951563",
+   "type": "Organization",
+   "title": "Polish authority",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_3bdfe67ad7a968368a55f767",
+   "recordTitle": "Forty Years of the Bund in Łosice",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

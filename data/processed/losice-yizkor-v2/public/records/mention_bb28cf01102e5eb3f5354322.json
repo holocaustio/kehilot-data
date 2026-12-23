@@ -1,0 +1,109 @@
+{
+ "id": "mention_bb28cf01102e5eb3f5354322",
+ "type": "Organization",
+ "title": "Sonderkommando",
+ "summary": "Prisoners working at the crematorium ovens received explosive material from the girls.",
+ "originalName": "זאנדער־קאמאנדע",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 309,
+ "printedPage": "303",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "prisoner labor unit",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_ced1be2650fa9077056608f3",
+   "pageId": "page_nybc313864_0309",
+   "scanIndex": 309,
+   "leafNumber": 308,
+   "printedPage": "303",
+   "passageCharStart": 278,
+   "passageCharEnd": 300,
+   "normalizedPassageCharStart": 278,
+   "normalizedPassageCharEnd": 300,
+   "pageCharStart": 1823,
+   "pageCharEnd": 1845,
+   "quote": "אין דער זאנדער־קאמאנדע",
+   "normalizedQuote": "אין דער זאנדער־קאמאנדע",
+   "modelQuote": "אין דער זאנדער־קאמאנדע",
+   "bbox": {
+    "left": 941,
+    "top": 2203,
+    "right": 1377,
+    "bottom": 2236
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n308/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "7935e17f0b02448dd059c9b4d572fe0189e8af975036fb9a4bcf48e5c0237b99",
+   "normalizedPassageChecksum": "0c95089bdb70481e3e4955501e18d6e30f0eee949fd8e3c6c07074b6912dd0dd",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_981c21f5058f1ce42ef791c0",
+   "type": "Murder",
+   "title": "Three girls hanged after sabotage was exposed",
+   "summary": "After sabotage was uncovered, three girls were hanged.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The girls are unnamed; the passage does not date the executions.",
+   "evidence": {
+    "passageId": "passage_ced1be2650fa9077056608f3",
+    "pageId": "page_nybc313864_0309",
+    "scanIndex": 309,
+    "leafNumber": 308,
+    "printedPage": "303",
+    "passageCharStart": 704,
+    "passageCharEnd": 738,
+    "normalizedPassageCharStart": 704,
+    "normalizedPassageCharEnd": 738,
+    "pageCharStart": 2249,
+    "pageCharEnd": 2283,
+    "quote": "די\nדרײ מײדלעך האט מען אויפגעהאנגען",
+    "normalizedQuote": "די\nדרײ מײדלעך האט מען אויפגעהאנגען",
+    "modelQuote": "די דרײ מײדלעך האט מען אויפגעהאנגען",
+    "bbox": {
+     "left": 601,
+     "top": 2520,
+     "right": 1865,
+     "bottom": 2606
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n308/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "7935e17f0b02448dd059c9b4d572fe0189e8af975036fb9a4bcf48e5c0237b99",
+    "normalizedPassageChecksum": "0c95089bdb70481e3e4955501e18d6e30f0eee949fd8e3c6c07074b6912dd0dd",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_981c21f5058f1ce42ef791c0",
+   "type": "Event",
+   "title": "Three girls hanged after sabotage was exposed",
+   "relation": "Participated In",
+   "role": "Participant"
+  },
+  {
+   "id": "mention_6d9293f5aea30f8c8aaf6324",
+   "type": "Place",
+   "title": "Auschwitz",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_bf5c49d8186df408cb836e61",
+   "recordTitle": "In Auschwitz",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

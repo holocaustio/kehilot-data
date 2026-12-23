@@ -1,0 +1,1699 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-23T11:37:50.072Z",
+  "community": {
+    "id": "community_losice",
+    "displayName": "losice",
+    "canonicalName": "losice",
+    "country": "Poland"
+  },
+  "book": {
+    "id": "book_nybc313864",
+    "title": "Loshits : le-zekher an umgebrakhṭer ḳehile"
+  },
+  "source": {
+    "selectedVersion": "losice-yizkor-v2",
+    "graphPath": "data/processed/losice-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "a0c4e85ca2ef076b9322a5b098a79674346ccac6e0dacbeb5aa537c6979f3c01",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Jewish Łosice Through Its Memorial Book",
+    "summary": "Jewish Łosice was a longstanding community whose life included synagogues, study houses, schools, trades, family businesses, workers’ organizations, and varied religious and political movements. The memorial book follows that world through war, German occupation, ghettoization, deportation, murder, flight, hiding, and survival. It also records the lives survivors rebuilt after the war and the efforts of former residents to preserve the community’s memory. Exploring these paths reveals both the structures of communal life and the individual choices, losses, and acts of solidarity that shaped Łosice’s history."
+  },
+  "paths": [
+    {
+      "id": "path-community-world",
+      "theme": "COMMUNITY_LIFE",
+      "title": "What kind of Jewish community existed in Łosice before the destruction?",
+      "description": "This path introduces Łosice as a living community rather than only a place of wartime persecution. By the end, readers will understand its institutions, households, occupations, and systems of mutual aid.",
+      "question": "How was everyday Jewish life organized?",
+      "steps": [
+        {
+          "title": "A community with deep roots",
+          "summary": "The memorial book traces special privileges of the town back to 1575 and mentions a Jewish synagogue among Łosice’s buildings in 1857. These references place later memories within a community with a long institutional history.",
+          "recordIds": [
+            "event_candidate_7fde46570c46d6c95f37c150",
+            "mention_42a946be4396e4411a4d25d4"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_7fde46570c46d6c95f37c150",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Renewal of Losice's privileges",
+              "summary": "Stephen Báthory reaffirmed Losice’s special privileges in 1575.",
+              "dateStart": "1575",
+              "dateEnd": "",
+              "scanIndex": 24,
+              "printedPage": "18",
+              "passageId": "passage_219f7dcbcde70212c9f2c1a4",
+              "quote": "בשנת 1575 אישר המלך םטיפן באטורי מחדש את תוקפן של הפרױוילגױת המױחדות של העײרה"
+            },
+            {
+              "recordId": "mention_42a946be4396e4411a4d25d4",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Jewish synagogue in Losice",
+              "summary": "A wooden building of the Jewish synagogue is listed among buildings in 1857.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 26,
+              "printedPage": "20",
+              "passageId": "passage_6a331ca9f428c5fc26885792",
+              "quote": "בנין העץ של בית־הכנסת היהודי"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Homes, families, and trades",
+          "summary": "Family accounts describe multigenerational households, including Zalman Baker’s house, which contained six apartments and about forty people. Other accounts recall shoemakers, merchants, manufacturers, bakers, barbers, tavern keepers, and leatherworkers, showing how work and family life were interwoven.",
+          "recordIds": [
+            "mention_73f38739c4e92c48380253d6",
+            "mention_b6e711ea847ac8cf71ac88fc",
+            "mention_bfa16bed0d604c23df075385",
+            "mention_cd796ed7804b12e91d37572a"
+          ],
+          "records": [
+            {
+              "recordId": "mention_73f38739c4e92c48380253d6",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Zalman Baker’s house",
+              "summary": "House containing six apartments and housing about forty people.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 268,
+              "printedPage": "262",
+              "passageId": "passage_6d22673da8412864719b3646",
+              "quote": "אין הויז פון מײן זײדן ר׳ זלמן בעקער"
+            },
+            {
+              "recordId": "mention_b6e711ea847ac8cf71ac88fc",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Baker family",
+              "summary": "Zalman Baker’s children, in-laws, grandchildren, and great-grandchildren lived in his house.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 268,
+              "printedPage": "262",
+              "passageId": "passage_6d22673da8412864719b3646",
+              "quote": "ר׳ זלמן בעקערם זין, טעכטער"
+            },
+            {
+              "recordId": "mention_bfa16bed0d604c23df075385",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Korshnshtayn family",
+              "summary": "An old, large family from the town; members had been shoemakers and merchants.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 460,
+              "printedPage": "454",
+              "passageId": "passage_3482dc483827bf898d4d83e4",
+              "quote": "אלטער קארשנשטײן־ פאמיליע"
+            },
+            {
+              "recordId": "mention_cd796ed7804b12e91d37572a",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Chaim-Moshe family",
+              "summary": "Identified as prominent small manufacturers, including a father and three sons.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 68,
+              "printedPage": "62",
+              "passageId": "passage_ecbfa2e75fade2542c76ea92",
+              "quote": "די משפחה חײם־משהם"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Mutual aid as communal practice",
+          "summary": "The Jewish community organized aid and a public kitchen, especially as hunger affected the town’s Jewish population. Hershl Apel, Tuvia-Yehiel Dabzhinski, and Itshe Skalimavitch are named as managers of the kitchen, making communal assistance visible through specific people and responsibilities.",
+          "recordIds": [
+            "mention_567591c0d137c4e231d8d8b6",
+            "mention_85b0d4143203a6a5379e52ce",
+            "event_candidate_47145a5c541cc465af68ca58",
+            "event_candidate_d64e5a790b82fb3fc679c645"
+          ],
+          "records": [
+            {
+              "recordId": "mention_567591c0d137c4e231d8d8b6",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Losice Jewish community",
+              "summary": "The Jewish community in Losice, described as organizing aid and a public kitchen.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 84,
+              "printedPage": "78",
+              "passageId": "passage_7934443680dfbec38cc1db00",
+              "quote": "ל א ש י ץ"
+            },
+            {
+              "recordId": "mention_85b0d4143203a6a5379e52ce",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish population of Losice",
+              "summary": "The town's Jewish population experienced severe hunger.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 84,
+              "printedPage": "78",
+              "passageId": "passage_fe2df90f1cdb54396d2a2a9a",
+              "quote": "דער ײדישער באפעלקערונג אין שטעטל"
+            },
+            {
+              "recordId": "event_candidate_47145a5c541cc465af68ca58",
+              "kind": "event",
+              "type": "COMMUNITY_KITCHEN_ESTABLISHMENT",
+              "title": "Kitchen established in town",
+              "summary": "After the arrested people were freed, wealthy residents were compelled to help establish a kitchen in town. The passage does not explicitly identify the organizer.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 74,
+              "printedPage": "68",
+              "passageId": "passage_06e4cc5171cba4b4096f0d35",
+              "quote": "נאכן באפרײען די ארעםטירטע, זענען די רײכע באלעבאטים געװען געצװונגען העלפן אויפשטעלן א קיך"
+            },
+            {
+              "recordId": "event_candidate_d64e5a790b82fb3fc679c645",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Management of the public kitchen",
+              "summary": "Hershl Apel, Tuvia-Yehiel Dabzhinski, and Itshe Skalimavitch managed the public kitchen.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 84,
+              "printedPage": "78",
+              "passageId": "passage_7934443680dfbec38cc1db00",
+              "quote": "מיט דער קיך האבן אנגעפירט הערשל אפעל, טוביה־יחיאל דאבזשינםקי און איטשע סקאלימאװיטש"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Institutions that shaped communal life",
+          "summary": "The community built or maintained a Great Beit Midrash, a masonry synagogue, a bathhouse, a cheder, a Talmud Torah, and other religious institutions. Together, these accounts show that worship, study, charity, and public authority were organized through communal buildings and offices.",
+          "recordIds": [
+            "event_candidate_3fbccae77ea16e99fd31c404",
+            "mention_872926d937a88d2d1c1e59c6",
+            "mention_ac7b502448f804f1a23938af",
+            "mention_b6445f4dd45df57debba2c4f"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_3fbccae77ea16e99fd31c404",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Construction of Community Buildings",
+              "summary": "The community administration built a large house of study, a masonry synagogue, and a large bathhouse.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 111,
+              "printedPage": "105",
+              "passageId": "passage_3272310c26d00428cb950ed7",
+              "quote": "מען האט אויפגעבויט דעם גרויסן בית־מדרש, די געמויערטע שיל, די גרויסע באד"
+            },
+            {
+              "recordId": "mention_872926d937a88d2d1c1e59c6",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Cheder",
+              "summary": "Religious school in the narrator’s home, taught by a teacher from Konstantin.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 40,
+              "printedPage": "34",
+              "passageId": "passage_be3b17b37cdaa238c9d5f5fb",
+              "quote": "איז געװען א חדר פון א קאנסטאנטינער מלמד"
+            },
+            {
+              "recordId": "mention_ac7b502448f804f1a23938af",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Talmud Torah",
+              "summary": "School where children unable to pay tuition were sent to study without charge.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 146,
+              "printedPage": "140",
+              "passageId": "passage_8c52dfb7612dcdb495835774",
+              "quote": "דער ״תלמוד־תורה״"
+            },
+            {
+              "recordId": "mention_b6445f4dd45df57debba2c4f",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Beit Midrash",
+              "summary": "Prayer hall where Galdring regularly recited a prayer.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 190,
+              "printedPage": "184",
+              "passageId": "passage_b395117d57e600e8b3990f14",
+              "quote": "אין גרויסן בית־מדרש"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-faith-learning-politics",
+      "theme": "EDUCATION_CULTURE",
+      "title": "How did religion, education, culture, and politics shape Łosice?",
+      "description": "This path follows the different visions through which residents understood Jewish life and the future. Readers will see a community containing religious traditions, modern schooling, cultural activity, Zionism, socialism, and workers’ organizing.",
+      "question": "How diverse were Jewish ideas and institutions in Łosice?",
+      "steps": [
+        {
+          "title": "Religious traditions and debate",
+          "summary": "The book recalls rabbis, Hasidic and Mitnaged preferences, prayer houses, and religious families, while also describing disputes over rabbinical leadership. These accounts show religious life as both deeply rooted and internally varied.",
+          "recordIds": [
+            "mention_898de3f97f2fe0381aa89191",
+            "event_candidate_8670ffdd81919c1c282d1d54",
+            "event_candidate_208745e1d3e3e3?"
+          ],
+          "records": [
+            {
+              "recordId": "mention_898de3f97f2fe0381aa89191",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Unnamed grandfather",
+              "summary": "A grandfather who had nine daughters and one son and expressed a preference for a Mitnaged rabbi.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 131,
+              "printedPage": "125",
+              "passageId": "passage_99a2873bf33e1d91738e40d7",
+              "quote": "דער זײדע"
+            },
+            {
+              "recordId": "event_candidate_8670ffdd81919c1c282d1d54",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Gathering of rabbis in Losice",
+              "summary": "Rabbis from various cities gathered in Losice amid a dispute over the rabbinical position.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 134,
+              "printedPage": "128",
+              "passageId": "passage_935bddbcf0c45ecccea1322b",
+              "quote": "רבנים פון פארשידענע שטעט זענען זיך צוזאמענגעקומען קײן לאשיץ"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Modern education and culture",
+          "summary": "Łosice had a first modern Yiddish school, a Tarbut Club with a large library, and links to gymnasium and university education. The memorial book also recalls drama, choral activity, musical pieces, and literary work, revealing cultural ambitions beyond religious schooling.",
+          "recordIds": [
+            "mention_f68fa370111575f312bfebe9",
+            "mention_014bc5eda1d43e3785010c08",
+            "event_candidate_8ee2a1fada5d91fd6c035883",
+            "event_candidate_bb2eaa39437c7689644e6d91"
+          ],
+          "records": [
+            {
+              "recordId": "mention_f68fa370111575f312bfebe9",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "First Modern Yiddish School in Loshitsa",
+              "summary": "Modern Yiddish school where David was a student.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 443,
+              "printedPage": "437",
+              "passageId": "passage_ba827b51e1a025cda7f9220b",
+              "quote": "דער ערשטער מאדערנער ײדישער שול אין לאשיץ"
+            },
+            {
+              "recordId": "mention_014bc5eda1d43e3785010c08",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Tarbut Club",
+              "summary": "Zionist local with a large library, led by Gad Rozenband.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 105,
+              "printedPage": "99",
+              "passageId": "passage_11e4fa4ca802851991a89a8d",
+              "quote": "דער ״תרבות״־קלוב"
+            },
+            {
+              "recordId": "event_candidate_8ee2a1fada5d91fd6c035883",
+              "kind": "event",
+              "type": "SCHOOL_ATTENDANCE",
+              "title": "Welwel attends the Finkel Gymnasium",
+              "summary": "Welwel attended and completed the Polish-Jewish Finkel Gymnasium in Warsaw.",
+              "dateStart": "1919",
+              "dateEnd": "",
+              "scanIndex": 174,
+              "printedPage": "168",
+              "passageId": "passage_1bdb5bd0f68b648eacfbdf33",
+              "quote": "אין 1919, שוין אין אומאפהענגיקן פוילן, איז װעלװל אנגעקומען אין דער פויליש־ײדישער ״פינקעל״־גימנאזיע אין װארשע"
+            },
+            {
+              "recordId": "event_candidate_bb2eaa39437c7689644e6d91",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Manie leads choir and dramatic section",
+              "summary": "Manie took over leadership of the choir and dramatic section.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 76,
+              "printedPage": "70",
+              "passageId": "passage_10ae74b3eb890e94d55c2817",
+              "quote": "האט איבערגענומען די אנפירונג מיטן כאר און מיט דער דראמאטישער סעקציע"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Youth movements and Zionism",
+          "summary": "Young people organized through movements including Hashomer Hatzair, Perchei Tzion, and Hashomer Hadati. A 1928 founding assembly drew sixty-four young people, while other accounts describe training and emigration toward the Land of Israel.",
+          "recordIds": [
+            "mention_8c091f476de2006f22d69916",
+            "event_candidate_33ee826be4109d18c62327ae",
+            "event_candidate_00ae44527b637d247b107fec",
+            "event_candidate_2f0b655ec369854bb68c989d"
+          ],
+          "records": [
+            {
+              "recordId": "mention_8c091f476de2006f22d69916",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hashomer Hatzair",
+              "summary": "Zionist movement group later maintaining its own premises.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 67,
+              "printedPage": "61",
+              "passageId": "passage_6538a16c73cbdffc8b233842",
+              "quote": "השומר הצעיר"
+            },
+            {
+              "recordId": "event_candidate_33ee826be4109d18c62327ae",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Perchei Tzion",
+              "summary": "David founded the youth organization Perchei Tzion in Loshitsa after the First World War.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 443,
+              "printedPage": "437",
+              "passageId": "passage_ba827b51e1a025cda7f9220b",
+              "quote": "גלײך נאך דער ערשטער װעלט־מלחמד״ האט ער אנגעהויבן זײן צױניסטיש־געזעלשאפטלעכע טעטיקײט, גרינדנדיק די ױגנט־ארגאניזאציע ״פרחי־צױן״"
+            },
+            {
+              "recordId": "event_candidate_00ae44527b637d247b107fec",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Hashomer Hadati",
+              "summary": "The narrator and companions decided to establish the religious youth organization during political discussions at a Hasidic study house.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 113,
+              "printedPage": "107",
+              "passageId": "passage_ac9aa3173a3816711afd112c",
+              "quote": "בעת אײנעם אזא שמועם האבן מיר טאקע באשלאםן צו גרינדן דעם ״השומר הדתי״"
+            },
+            {
+              "recordId": "event_candidate_2f0b655ec369854bb68c989d",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding assembly of the youth organization",
+              "summary": "The founding assembly was called for May 25, 1928; 64 young people attended.",
+              "dateStart": "1928-05-25",
+              "dateEnd": "1928-05-25",
+              "scanIndex": 106,
+              "printedPage": "100",
+              "passageId": "passage_d17ed80a01295750fb5928f4",
+              "quote": "באשלאםן צו רופן אויפן 25־טן פון זעלבן מאנאט די גרינדונג־פארזאמלונג"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Workers’ organization and political life",
+          "summary": "Workers formed a legal professional union of shoemakers and tailors around 1920, and the Leatherworkers’ Association became a major mass institution. The Bund and other political circles also organized meetings, aid, and public activity, showing that class and political questions were part of Łosice’s communal life.",
+          "recordIds": [
+            "event_candidate_988e1952894045abee9007aa",
+            "mention_e96e676cc4d0edf885848547",
+            "mention_7aba6742f6bd1f49d73c3fa9",
+            "mention_3a9b101967df2931f6d18e94"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_988e1952894045abee9007aa",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of the first legal professional workers’ union in Losice",
+              "summary": "The first legal professional union of shoemakers and tailors’ workers was founded in Losice around 1920.",
+              "dateStart": "1920",
+              "dateEnd": "",
+              "scanIndex": 66,
+              "printedPage": "60",
+              "passageId": "passage_47b6335c99bd4364a5eba44c",
+              "quote": "ארום יאר 1920 איז אין לאשיץ געגריגדעט געװארן דער ערשטער לעגאלער פראפעסיאנעלער פארײן"
+            },
+            {
+              "recordId": "mention_e96e676cc4d0edf885848547",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Losice Leatherworkers' Association",
+              "summary": "Association formed by local leatherworkers; later a major mass institution in town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 69,
+              "printedPage": "63",
+              "passageId": "passage_9b3415f4278da1cb11596acf",
+              "quote": "די לאשיצער לעדער־ארבעטער צו ארגאניזירן זיך אין א פארײן"
+            },
+            {
+              "recordId": "mention_7aba6742f6bd1f49d73c3fa9",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Bund",
+              "summary": "Organized a reception for the Red Army in Loshitsa.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 77,
+              "printedPage": "71",
+              "passageId": "passage_bdde61cd9843fe9cbee033da",
+              "quote": "דער ״בונד״"
+            },
+            {
+              "recordId": "mention_3a9b101967df2931f6d18e94",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Loshitsa",
+              "summary": "The town whose worker circles included Moses Rosenkind.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 223,
+              "printedPage": "217",
+              "passageId": "passage_0d270e9274c9d9dfde20bc08",
+              "quote": "די לאשיצער ארבעטער־ קרײזן"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-war-destruction",
+      "theme": "DEPORTATION_MURDER",
+      "title": "How did war and occupation destroy Jewish Łosice?",
+      "description": "This path moves from the first wartime violence to ghettoization, deportation, and murder. It teaches how persecution narrowed the community’s world step by step, while preserving the memorial book’s testimony as a source account.",
+      "question": "How did destruction unfold in Łosice?",
+      "steps": [
+        {
+          "title": "War reaches the town",
+          "summary": "The German Army occupied Łosice in August 1915, and the Red Army occupied it during the Polish-Soviet War in 1920. In 1939, German bombardment destroyed the Great Synagogue, remembered as the first victim of the attack.",
+          "recordIds": [
+            "event_candidate_03a740d421fc47100c5672b0",
+            "event_candidate_15ec6832355763279c830c4d",
+            "event_candidate_9ce61a116203e819f256a1b2"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_03a740d421fc47100c5672b0",
+              "kind": "event",
+              "type": "MILITARY_SERVICE",
+              "title": "German occupation of Losice",
+              "summary": "The German Army occupied Losice in August 1915.",
+              "dateStart": "1915-08",
+              "dateEnd": "",
+              "scanIndex": 49,
+              "printedPage": "43",
+              "passageId": "passage_900fd502b45e3835bee1400d",
+              "quote": "די דײטשע ארמײ האט אקופירט לאשיץ"
+            },
+            {
+              "recordId": "event_candidate_15ec6832355763279c830c4d",
+              "kind": "event",
+              "type": "MILITARY_SERVICE",
+              "title": "Red Army occupation of Łosice",
+              "summary": "The Red Army occupied Łosice during the Polish-Soviet War in 1920.",
+              "dateStart": "1920",
+              "dateEnd": "",
+              "scanIndex": 51,
+              "printedPage": "45",
+              "passageId": "passage_7efc7bfb52589818b4b45781",
+              "quote": "די רויטע ארמײ האט אקופירט לאשיץ בעת דער פויליש־סאװיעטישער מלחמה אין 1920"
+            },
+            {
+              "recordId": "event_candidate_9ce61a116203e819f256a1b2",
+              "kind": "event",
+              "type": "FIRE",
+              "title": "Destruction of the Great Synagogue in German bombardment",
+              "summary": "The synagogue was described as the first victim of German bombardment on September 9, 1939.",
+              "dateStart": "1939-09-09",
+              "dateEnd": "1939-09-09",
+              "scanIndex": 36,
+              "printedPage": "30",
+              "passageId": "passage_d28aeb05337ffcc933c9ced3",
+              "quote": "דער ערשטער קרבן פון דער דײטשער באמבארדירונג, שבת, דעם 9־טן םעמפטעמבער 1939"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Early killings and persecution",
+          "summary": "The memorial book records seven Łosice Jews taken from their beds on November 29, 1939, forced to dig graves, shot, and buried behind the town. It also recalls arrests, forced labor, shootings, and the murder of community members during the occupation.",
+          "recordIds": [
+            "event_candidate_17a85dd2e9d79f480ce9430f",
+            "event_candidate_bd041fc1d1cbfb2685203fbe",
+            "event_candidate_17b5b4dda9c74a098a87d539"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_17a85dd2e9d79f480ce9430f",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Murder of seven Losice Jews",
+              "summary": "Seven Jews were taken from their beds, forced to dig graves, shot, and buried in woodland behind town.",
+              "dateStart": "1939-11-29",
+              "dateEnd": "1939-11-29",
+              "scanIndex": 261,
+              "printedPage": "255",
+              "passageId": "passage_42f7046dad3d72439af710c6",
+              "quote": "אלע זיבן זענען דערשאםן געװארן און באגראבן געװארן אויפן ארט"
+            },
+            {
+              "recordId": "event_candidate_bd041fc1d1cbfb2685203fbe",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Six Jews shot after taking water",
+              "summary": "Six Jews were taken from their beds and shot at the Third Bridge.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 255,
+              "printedPage": "249",
+              "passageId": "passage_6ae04593d5d84c5cc57a447d",
+              "quote": "די דאזיקע ײדן — זעקם אין דער צאל — ארויםגענומען פון די בעטן, אװעקגעפירט צו דער דריטער בריק און זײ דערשאםן"
+            },
+            {
+              "recordId": "event_candidate_17b5b4dda9c74a098a87d539",
+              "kind": "event",
+              "type": "ARREST",
+              "title": "Large arrest",
+              "summary": "A large arrest removed the Leather Union’s leadership and disrupted its activity.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 71,
+              "printedPage": "65",
+              "passageId": "passage_738cfea6d62d339a6d5e4d3f",
+              "quote": "דער גרויםער ארעסט, װאס האט אװעקגעריםן פון פארײן זײן אנפירערשאפט"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Ghettoization and overcrowding",
+          "summary": "German authorities established small ghettos in Łosice and Siedlce, and in May 1942 another five hundred Jews from Sarnaki were forced into Łosice’s crowded ghetto. The book describes hunger, confinement, and the separation of men and women during deportation operations.",
+          "recordIds": [
+            "event_candidate_7752ccd66724b15db8492253",
+            "event_candidate_e5addff804bad397ec1d8f27",
+            "mention_c7582dd677932261f51967fe",
+            "event_candidate_13158a4928ab585d2718e383"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_7752ccd66724b15db8492253",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Establishment of small ghettos",
+              "summary": "The Germans decided to establish small ghettos in Losice and Siedlce.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 305,
+              "printedPage": "299",
+              "passageId": "passage_0ff7baab2e1065313749d2fb",
+              "quote": "אותו לילה גמלה ההחלטה בקרב הגרמנים להקים גיטאות קטנים בלושיץ ובשדליץ"
+            },
+            {
+              "recordId": "event_candidate_e5addff804bad397ec1d8f27",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Jews brought from Sarnaki",
+              "summary": "Five hundred Jews from Sarnaki were brought into Losice's ghetto in May 1942.",
+              "dateStart": "1942-05",
+              "dateEnd": "",
+              "scanIndex": 27,
+              "printedPage": "21",
+              "passageId": "passage_9f1e9c5d3cef57ed5454ce4a",
+              "quote": "בחודש מאי 1942, שלושה חודשימ לפני חיםולו של ״הגיטו הגדול״ בלושיץ, דחקו לתוך הםמטאות הצפופות והגדושות שלו, עוד 500 יהודים מסארנאק"
+            },
+            {
+              "recordId": "mention_c7582dd677932261f51967fe",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Losice ghetto",
+              "summary": "Ghetto in Losice, described as crowded and liquidated in 1942.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 27,
+              "printedPage": "21",
+              "passageId": "passage_9f1e9c5d3cef57ed5454ce4a",
+              "quote": "של ״הגיטו הגדול״ בלושיץ"
+            },
+            {
+              "recordId": "event_candidate_13158a4928ab585d2718e383",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Roundup and separation of men and women",
+              "summary": "Men were separated and driven on foot; women were transported by carts toward Siedlce.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 330,
+              "printedPage": "324",
+              "passageId": "passage_e10784e9b5d7b41ed8af7c97",
+              "quote": "אונדז, פרויען, האט מען ארויפגעזעצט אויף פויערישע פורמאנקעם און אװעקגעפירט קײן שעדלעץ"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Deportation and murder",
+          "summary": "A major deportation in 1942 nearly emptied Łosice of Jews, and accounts describe transports to Treblinka, shootings during expulsion, and the liquidation of the small ghetto in November. One testimony states that of five thousand Łosice Jews, only five hundred arrived at Treblinka alive.",
+          "recordIds": [
+            "event_candidate_a62f0b51083823e4305ec8bf",
+            "event_candidate_f935bdde4b0506740cf91b10",
+            "event_candidate_174cbe6b6561ffeac8801f56",
+            "event_candidate_092ca3a73f80db5c3b7ff51a"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_a62f0b51083823e4305ec8bf",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Mass deportation to Treblinka",
+              "summary": "A major deportation to Treblinka nearly emptied Losice of Jews.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 267,
+              "printedPage": "261",
+              "passageId": "passage_43f34cef249b293932203f11",
+              "quote": "די גרויםע אויםזידלונג קײן טרעבלינקע, ט׳ אלול תש״ב, האט כמעט אויסגעלײדיקט לאשיץ פון ײדן"
+            },
+            {
+              "recordId": "event_candidate_f935bdde4b0506740cf91b10",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Murder of Aryeh-Leib Lifshitz",
+              "summary": "Aryeh-Leib Lifshitz was shot during the expulsion of Losice on August 22, 1942.",
+              "dateStart": "1942-08-22",
+              "dateEnd": "1942-08-22",
+              "scanIndex": 126,
+              "printedPage": "120",
+              "passageId": "passage_ac1499303731793aed261242",
+              "quote": "ער איז דערשאסן געװארן דורך די דײטשע מערדער בעת דער אויסזידלונג פון לאשיץ, דעם 22־טן אויגוםט 1942"
+            },
+            {
+              "recordId": "event_candidate_174cbe6b6561ffeac8801f56",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Liquidation of the Losice ghetto",
+              "summary": "The Losice ghetto was liquidated in November 1942, and its Jews were brought to a brickworks.",
+              "dateStart": "1942-11",
+              "dateEnd": "",
+              "scanIndex": 289,
+              "printedPage": "283",
+              "passageId": "passage_4e4c5f924a7f0be1a94c6006",
+              "quote": "אין נאװעמבער 1942, ליקװידירט דעם לאשיצער קלײנעם געטא"
+            },
+            {
+              "recordId": "event_candidate_092ca3a73f80db5c3b7ff51a",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Deportation of Losice Jews to Treblinka",
+              "summary": "Five hundred of five thousand Jews from Losice arrived at Treblinka alive.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 306,
+              "printedPage": "300",
+              "passageId": "passage_263f4ebd7c301438face02d3",
+              "quote": "מבין חמשת האלפים מיהודי לושיץ הגיעו לטרבלינקה כשהם בחײם חמש מאות איש בלבד."
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-survival-resistance",
+      "theme": "HIDING_ESCAPE_RESISTANCE",
+      "title": "How did people resist, escape, and survive?",
+      "description": "This path follows warnings, hiding, escapes, aid, and armed or military service. It shows that survival was shaped by individual initiative, family decisions, solidarity, and extraordinary danger rather than by a single pattern.",
+      "question": "What forms did resistance and survival take?",
+      "steps": [
+        {
+          "title": "Warnings and flight",
+          "summary": "Some Łosice Jews responded to German decrees by hiding or fleeing, as in the account of Moshe Eisenberg warning people to conceal themselves. Families also fled after invasion and bombing, moving toward villages, neighboring towns, or the Soviet Union.",
+          "recordIds": [
+            "event_candidate_eb1db4e9396c6c1c40fc38f0",
+            "event_candidate_a8d059b78f393b4b63a0b80c",
+            "event_candidate_e9511df5a4eef204e455643e"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_eb1db4e9396c6c1c40fc38f0",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Warning and flight",
+              "summary": "Moshe Eisenberg warned Jews of decrees and actions and urged them to hide or flee.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 267,
+              "printedPage": "261",
+              "passageId": "passage_43f34cef249b293932203f11",
+              "quote": "געהײסן אין דער צײט באוזאלטן זיך, אנטלויפן. אײנער אזא איז געװען משה אײזענבערג"
+            },
+            {
+              "recordId": "event_candidate_a8d059b78f393b4b63a0b80c",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Flight after bombing of Losice",
+              "summary": "The narrator’s family fled to Swiniarowe after the first bombing of Losice.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 337,
+              "printedPage": "331",
+              "passageId": "passage_a923d2a4a7569f95ec67b522",
+              "quote": "נאך דער ערשטער באמבארדירונג פון לאשיץ, איז מײן פאמיליע אנטלאפן אין דארף שװיניאראװע"
+            },
+            {
+              "recordId": "event_candidate_e9511df5a4eef204e455643e",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Flight to Siemiatycze",
+              "summary": "The narrator fled Łosice on foot and took the family across to Siemiatycze as Soviet forces withdrew.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 347,
+              "printedPage": "341",
+              "passageId": "passage_59d093856179a49793ca4388",
+              "quote": "בין איך אװעק צופום פון לאשיץ קײן םעמיאטיטש"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Hiding and escape",
+          "summary": "Oscar Pinkus and his family lived in a hiding place near Łosice during the occupation. Other survivors escaped transports or searches using false papers, shelter from families, and help from individuals who provided clothing, food, or warnings.",
+          "recordIds": [
+            "mention_562d8c1b446026d4a83f6f52",
+            "event_candidate_7b3f0130ac2af15c95e3d32e",
+            "event_candidate_d12c426d202c37910a162c90",
+            "mention_8ac0f1300cce369a00780eb4"
+          ],
+          "records": [
+            {
+              "recordId": "mention_562d8c1b446026d4a83f6f52",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Hiding place near Losice",
+              "summary": "Unspecified hiding place near Losice where Oscar Pinkus and his family lived during the Nazi occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 297,
+              "printedPage": "291",
+              "passageId": "passage_c11ce1c73b5562e0fc5c0cab",
+              "quote": "אין א באהעלטעניש לעבן לאשיץ"
+            },
+            {
+              "recordId": "event_candidate_7b3f0130ac2af15c95e3d32e",
+              "kind": "event",
+              "type": "ESCAPE",
+              "title": "Escape from transport",
+              "summary": "The narrator escaped from among the Jews in Siedlce using false papers and traveled back to Losice.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 320,
+              "printedPage": "314",
+              "passageId": "passage_ac78ac8d12f2d2e3d2e36985",
+              "quote": "דא איז מיר געלונגען צו אנטלויפן פון צװישן די ײדן"
+            },
+            {
+              "recordId": "event_candidate_d12c426d202c37910a162c90",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Narrator sought shelter with the Gerland family",
+              "summary": "The narrator left the suspected informer and spent the night sheltered by the Gerland family.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 322,
+              "printedPage": "316",
+              "passageId": "passage_43545cef48779b9961508af6",
+              "quote": "איך בין אװעק צו דער פאמיליע גערלאנד"
+            },
+            {
+              "recordId": "mention_8ac0f1300cce369a00780eb4",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Unnamed woman who helped the narrator",
+              "summary": "She gave the narrator clothes and food and escorted her to the German labor office in Mord.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 328,
+              "printedPage": "322",
+              "passageId": "passage_4e06acdc39a5a5b588fd9578",
+              "quote": "די פרוי האט מיר געגעבן פויערישע קלײדער"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Aid under persecution",
+          "summary": "The accounts name Polish and Jewish people who warned, sheltered, or assisted those in danger, but they also record reprisals: a farmer and his entire family were sent to a concentration camp for hiding Jews. These testimonies show both the possibilities and the lethal risks of helping others.",
+          "recordIds": [
+            "mention_dd5f385a7b043c10be68524f",
+            "event_candidate_1e915df0eab?",
+            "event_candidate_1e915df0eab?"
+          ],
+          "records": [
+            {
+              "recordId": "mention_dd5f385a7b043c10be68524f",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Unnamed Polish informant",
+              "summary": "A Pole informed Hershl that the Germans were coming to arrest him.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 339,
+              "printedPage": "333",
+              "passageId": "passage_67dd7b9a289aafbc44d81e82",
+              "quote": "האט אים א פאליאק װעגן דעם געמאלדן"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Military service and liberation",
+          "summary": "Survivors later joined armies and Jewish military formations, including the British Army, the Polish Anders Army, and the Jewish Brigade. The book also records liberation by Soviet forces in April 1945 and in Warsaw, marking survival without erasing the losses that preceded it.",
+          "recordIds": [
+            "event_candidate_a0cb097a0ac6087d88c28aa1",
+            "event_candidate_088e414c23b807eef7b5b98c",
+            "event_candidate_af1186fd3f079e3fb6d240f7",
+            "event_candidate_ce9da47ff81aa29aa5066d53"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_a0cb097a0ac6087d88c28aa1",
+              "kind": "event",
+              "type": "MILITARY_SERVICE",
+              "title": "Voluntary British Army service",
+              "summary": "The narrator volunteered for the British Army at the end of 1941.",
+              "dateStart": "1941",
+              "dateEnd": "1941",
+              "scanIndex": 361,
+              "printedPage": "355",
+              "passageId": "passage_a9ecb5ca7d8287692a5c0357",
+              "quote": "אין סוף 1941 האב איך זיך פרײװיליק אנגאזשירט אין דער ענגלישער ארמײ"
+            },
+            {
+              "recordId": "event_candidate_088e414c23b807eef7b5b98c",
+              "kind": "event",
+              "type": "MILITARY_SERVICE",
+              "title": "Service in the Polish Anders Army",
+              "summary": "Shlomo volunteered for service in the Polish Anders Army.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 206,
+              "printedPage": "200",
+              "passageId": "passage_095b4acec17f8d676236339d",
+              "quote": "פרײװיליק ארײנגעטראטן אין די רײען פון דער פוילישער אנדערם־ארמײ"
+            },
+            {
+              "recordId": "event_candidate_af1186fd3f079e3fb6d240f7",
+              "kind": "event",
+              "type": "MILITARY_SERVICE",
+              "title": "Simcha Kaminer volunteers for the Jewish Brigade",
+              "summary": "In 1945, Simcha Kaminer volunteered for the Jewish Brigade of the English Army.",
+              "dateStart": "1945",
+              "dateEnd": "",
+              "scanIndex": 441,
+              "printedPage": "435",
+              "passageId": "passage_f034ff30968bd96b9d02c0b9",
+              "quote": "אין 1945 זיך אנגאזשירט פרײװיליק אין דער ײדישער בריגאדע"
+            },
+            {
+              "recordId": "event_candidate_ce9da47ff81aa29aa5066d53",
+              "kind": "event",
+              "type": "LIBERATION",
+              "title": "Liberation by Soviet Army",
+              "summary": "The narrator and fellow prisoners were liberated by the Soviet Army on April 27, 1945.",
+              "dateStart": "1945-04-27",
+              "dateEnd": "1945-04-27",
+              "scanIndex": 360,
+              "printedPage": "354",
+              "passageId": "passage_fed604d13bb6908c742d0a2f",
+              "quote": "מיר זענען באפרײט געװארן דורך דער םאװיעטישער ארמײ"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path-afterlife-memory",
+      "theme": "SURVIVAL_AFTERLIFE",
+      "title": "What happened to Łosice Jews after the war, and how was the community remembered?",
+      "description": "This path traces survivors’ movements, rebuilding, and the creation of the memorial book. Readers will understand memory as an active postwar project carried by individuals, families, committees, and former residents across several countries.",
+      "question": "How did survivors rebuild lives and preserve Łosice?",
+      "steps": [
+        {
+          "title": "Survivors dispersed and rebuilt",
+          "summary": "After the war, former Łosice residents reached Israel and other countries, while survivors pursued work, education, literature, family life, and public service. The book follows people who joined the Jewish Brigade, wrote poetry, taught, worked in communal institutions, and raised families after catastrophe.",
+          "recordIds": [
+            "event_candidate_57061c82a2c4c86728fd149d",
+            "event_candidate_65ce3a662eba886e1af6da67",
+            "mention_22fc2d9ab85ce2fff1e13f11",
+            "mention_e95975091d1974e86308dfdc"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_57061c82a2c4c86728fd149d",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "First Losice survivors arrive in Israel",
+              "summary": "The first survivors of Losice arrived in Israel in 1948.",
+              "dateStart": "1948",
+              "dateEnd": "",
+              "scanIndex": 13,
+              "printedPage": "9",
+              "passageId": "passage_9e3def3c1161c6bb8e8b7502",
+              "quote": "אין יאר 1948, װען עם זענען אנגעקומען קײן ישראל די ערשטע לעבנגעבליבענע פון לאשיץ"
+            },
+            {
+              "recordId": "event_candidate_65ce3a662eba886e1af6da67",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "First poem publication",
+              "summary": "His first poem appeared in the Moscow newspaper Eynikayt in 1945.",
+              "dateStart": "1945",
+              "dateEnd": "",
+              "scanIndex": 244,
+              "printedPage": "238",
+              "passageId": "passage_ddca819445f0433de2aa0db5",
+              "quote": "אין יאר 1945 איז אין דער מאםקװער ״אײניקײט״ אפגעדרוקט געװארן זײן ערשט ליד"
+            },
+            {
+              "recordId": "mention_22fc2d9ab85ce2fff1e13f11",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Simcha Kaminer",
+              "summary": "Worked at Sodom, volunteered for the Jewish Brigade, and served with the Haganah.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 436,
+              "printedPage": "430",
+              "passageId": "passage_dbf898551a0943ed468add8c",
+              "quote": "באפריל 1945 התנדב לבריגדה העברית"
+            },
+            {
+              "recordId": "mention_e95975091d1974e86308dfdc",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Ein Harod infant home",
+              "summary": "Dina was responsible for this institution for many years.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 450,
+              "printedPage": "444",
+              "passageId": "passage_f96863f5e915497678384500",
+              "quote": "אין בית־התינוקות פון קיבוץ"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Loss remained personal and communal",
+          "summary": "Postwar testimonies describe survivors who found no one from their families and others who carried memories through objects, names, and stories. Accounts of murdered relatives and destroyed families make clear that rebuilding did not end mourning.",
+          "recordIds": [
+            "mention_1486a8610ebb6b8716a3c705",
+            "mention_4821408c18bef9c381728aea",
+            "mention_83464e197875e73d5ff6b701"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1486a8610ebb6b8716a3c705",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Genia's family",
+              "summary": "Genia found no one from her family.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 324,
+              "printedPage": "318",
+              "passageId": "passage_49176a0641fe1d452a9465f2",
+              "quote": "נישט געפונען קײנעם פון איר פאמיליע"
+            },
+            {
+              "recordId": "mention_4821408c18bef9c381728aea",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Moshe's family",
+              "summary": "Family remembered as having been eradicated.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 429,
+              "printedPage": "423",
+              "passageId": "passage_d725c57a434724053e936f59",
+              "quote": "װײנט נאך פאמיליע, װאם איז אויםגעראטן ביזן םוף"
+            },
+            {
+              "recordId": "mention_83464e197875e73d5ff6b701",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Gold chain",
+              "summary": "The narrator kept her mother's gold chain through later hardships.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 334,
+              "printedPage": "328",
+              "passageId": "passage_b972da00d1e2140cf8240e7e",
+              "quote": "מײן מאמעם א גאלדן קײטל"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Returning to the birthplace",
+          "summary": "Former residents visited Łosice during a trip to Poland in the summer of 1959. The visit connected personal memory to the physical place from which the community had been driven.",
+          "recordIds": [
+            "event_candidate_ac4a8a59caf0868b492841a9"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_ac4a8a59caf0868b492841a9",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Visit to Losice",
+              "summary": "Former residents visited their birthplace during a trip to Poland in summer 1959.",
+              "dateStart": "1959",
+              "dateEnd": "1959",
+              "scanIndex": 430,
+              "printedPage": "424",
+              "passageId": "passage_69a85ddbcac0daf3f2918426",
+              "quote": "זומער 1959, אויף א רײזע אין פוילן, האבן מיר באשלאסן צו באזוכן אונדזער געבורט־שטעטל"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Making the memorial book",
+          "summary": "In April 1958, an editorial committee was established and began processing memorial-book material. The Losice Landsleit Committee in Israel undertook the project, turning survivors’ recollections, family histories, and communal records into a lasting public testimony.",
+          "recordIds": [
+            "event_candidate_de9de7f437426f9545e619a5",
+            "mention_5101ca34264867ab99935af2",
+            "mention_82dd20cd17a1f6c5dd3b7c46"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_de9de7f437426f9545e619a5",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Formation of the editorial committee",
+              "summary": "The editorial committee was established and began processing the memorial-book material.",
+              "dateStart": "1958-04",
+              "dateEnd": "",
+              "scanIndex": 12,
+              "printedPage": "8",
+              "passageId": "passage_3855b5bd3ae407d6b3122273",
+              "quote": "אז קבענו את ועדת המערכת ואז גם התחלנו בעיבוד החומר."
+            },
+            {
+              "recordId": "mention_5101ca34264867ab99935af2",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Chaim Itzel Goldstein",
+              "summary": "Member of the editorial committee involved in preparing the book.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 12,
+              "printedPage": "8",
+              "passageId": "passage_3855b5bd3ae407d6b3122273",
+              "quote": "חײם איצל גולדשטײן"
+            },
+            {
+              "recordId": "mention_82dd20cd17a1f6c5dd3b7c46",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Losice Landsleit Committee in Israel",
+              "summary": "Committee of Losice former residents in Israel that undertook the memorial book.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 13,
+              "printedPage": "9",
+              "passageId": "passage_9e3def3c1161c6bb8e8b7502",
+              "quote": "דער קאמיטעט פון די לאשיצער לאנדםלײט אין ישראל"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "1575",
+      "periodEnd": "1575",
+      "dateLabel": "1575",
+      "title": "Łosice’s privileges reaffirmed",
+      "summary": "The memorial book records Stephen Báthory’s reaffirmation of Łosice’s special privileges. This provides an early historical point for understanding the town’s long civic development.",
+      "recordIds": [
+        "event_candidate_7fde46570c46d6c95f37c150"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_7fde46570c46d6c95f37c150",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Renewal of Losice's privileges",
+          "summary": "Stephen Báthory reaffirmed Losice’s special privileges in 1575.",
+          "dateStart": "1575",
+          "dateEnd": "",
+          "scanIndex": 24,
+          "printedPage": "18",
+          "passageId": "passage_219f7dcbcde70212c9f2c1a4",
+          "quote": "בשנת 1575 אישר המלך םטיפן באטורי מחדש את תוקפן של הפרױוילגױת המױחדות של העײרה"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1857",
+      "periodEnd": "1857",
+      "dateLabel": "1857",
+      "title": "A Jewish synagogue listed among town buildings",
+      "summary": "A wooden Jewish synagogue appears in the book’s account of Łosice’s buildings in 1857. The reference places Jewish religious architecture within the town’s documented physical landscape.",
+      "recordIds": [
+        "mention_42a946be4396e4411a4d25d4"
+      ],
+      "records": [
+        {
+          "recordId": "mention_42a946be4396e4411a4d25d4",
+          "kind": "mention",
+          "type": "INSTITUTION",
+          "title": "Jewish synagogue in Losice",
+          "summary": "A wooden building of the Jewish synagogue is listed among buildings in 1857.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 26,
+          "printedPage": "20",
+          "passageId": "passage_6a331ca9f428c5fc26885792",
+          "quote": "בנין העץ של בית־הכנסת היהודי"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1915-08",
+      "periodEnd": "1915-08",
+      "dateLabel": "August 1915",
+      "title": "German occupation during the First World War",
+      "summary": "The German Army occupied Łosice in August 1915. The occupation affected the town’s political and family histories, including military service and migration.",
+      "recordIds": [
+        "event_candidate_03a740d421fc47100c5672b0"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_03a740d421fc47100c5672b0",
+          "kind": "event",
+          "type": "MILITARY_SERVICE",
+          "title": "German occupation of Losice",
+          "summary": "The German Army occupied Losice in August 1915.",
+          "dateStart": "1915-08",
+          "dateEnd": "",
+          "scanIndex": 49,
+          "printedPage": "43",
+          "passageId": "passage_900fd502b45e3835bee1400d",
+          "quote": "די דײטשע ארמײ האט אקופירט לאשיץ"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1920",
+      "periodEnd": "1920",
+      "dateLabel": "1920",
+      "title": "Red Army occupation and workers’ organization",
+      "summary": "The Red Army occupied Łosice during the Polish-Soviet War. Around the same period, the town’s first legal professional union for shoemakers’ and tailors’ workers was founded.",
+      "recordIds": [
+        "event_candidate_15ec6832355763279c830c4d",
+        "event_candidate_988e1952894045abee9007aa"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_15ec6832355763279c830c4d",
+          "kind": "event",
+          "type": "MILITARY_SERVICE",
+          "title": "Red Army occupation of Łosice",
+          "summary": "The Red Army occupied Łosice during the Polish-Soviet War in 1920.",
+          "dateStart": "1920",
+          "dateEnd": "",
+          "scanIndex": 51,
+          "printedPage": "45",
+          "passageId": "passage_7efc7bfb52589818b4b45781",
+          "quote": "די רויטע ארמײ האט אקופירט לאשיץ בעת דער פויליש־סאװיעטישער מלחמה אין 1920"
+        },
+        {
+          "recordId": "event_candidate_988e1952894045abee9007aa",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of the first legal professional workers’ union in Losice",
+          "summary": "The first legal professional union of shoemakers and tailors’ workers was founded in Losice around 1920.",
+          "dateStart": "1920",
+          "dateEnd": "",
+          "scanIndex": 66,
+          "printedPage": "60",
+          "passageId": "passage_47b6335c99bd4364a5eba44c",
+          "quote": "ארום יאר 1920 איז אין לאשיץ געגריגדעט געװארן דער ערשטער לעגאלער פראפעסיאנעלער פארײן"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1928-05-14",
+      "periodEnd": "1928-05-25",
+      "dateLabel": "May 1928",
+      "title": "Youth organizing in the Tarbut Club",
+      "summary": "A preparation meeting was held at the Tarbut Club on May 14, followed by a founding assembly called for May 25 that attracted sixty-four young people. These events document organized youth activity in interwar Łosice.",
+      "recordIds": [
+        "event_candidate_491c040b15d53e4e4bc6a506",
+        "event_candidate_2f0b655ec369854bb68c989d"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_491c040b15d53e4e4bc6a506",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Preparation meeting for founding assembly",
+          "summary": "A preparation meeting was held at the Tarbut Club on May 14, 1928.",
+          "dateStart": "1928-05-14",
+          "dateEnd": "1928-05-14",
+          "scanIndex": 106,
+          "printedPage": "100",
+          "passageId": "passage_d17ed80a01295750fb5928f4",
+          "quote": "דעם 14־טן מאי 1928 האבן מיר אפגעהאלטן אין ״תרבות״־לאקאל א צוגרײטונג־זיצונג"
+        },
+        {
+          "recordId": "event_candidate_2f0b655ec369854bb68c989d",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding assembly of the youth organization",
+          "summary": "The founding assembly was called for May 25, 1928; 64 young people attended.",
+          "dateStart": "1928-05-25",
+          "dateEnd": "1928-05-25",
+          "scanIndex": 106,
+          "printedPage": "100",
+          "passageId": "passage_d17ed80a01295750fb5928f4",
+          "quote": "באשלאםן צו רופן אויפן 25־טן פון זעלבן מאנאט די גרינדונג־פארזאמלונג"
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1935",
+      "periodEnd": "1935",
+      "dateLabel": "1935",
+      "title": "A charitable loan fund established",
+      "summary": "A Gemilut Hasadim loan fund was established in Łosice in 1935. The institution reflects organized communal responses to economic need before the war.",
+      "recordIds": [
+        "event_candidate_0c45022cc840359e5390d41b"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_0c45022cc840359e5390d41b",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Establishment of the Gemilut Hasadim Fund",
+          "summary": "A charitable loan fund was established in Losice in 1935.",
+          "dateStart": "1935",
+          "dateEnd": "1935",
+          "scanIndex": 117,
+          "printedPage": "111",
+          "passageId": "passage_fd30a78d3ac4034e76e57275",
+          "quote": "אין 1935 האט מען זיך גענומען פונדאםנײ אויפצושטעלן די קרעדיט־ אינסטיטוציעם. אין אנהויב האט מען אין לאשיץ געגרינדעט א גמילת־חסד־קאסע."
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1937",
+      "periodEnd": "1937",
+      "dateLabel": "Around 1937",
+      "title": "Antisemitic attack on Jewish homes",
+      "summary": "A testimony, dated approximately to 1937, recalls hooligans throwing stones into Jewish homes on a summer night. The account records antisemitic hostility before the German destruction of the community.",
+      "recordIds": [
+        "event_candidate_ac13d16e59997295ad6a7cf4"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_ac13d16e59997295ad6a7cf4",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Antisemitic stone-throwing attack on Jewish homes",
+          "summary": "Hooligans threw stones into Jewish homes on a summer night; the narrator thinks it was in 1937. No casualties or injuries were reported.",
+          "dateStart": "1937",
+          "dateEnd": "1937",
+          "scanIndex": 275,
+          "printedPage": "269",
+          "passageId": "passage_5ae1b368e63fccc20c4cb5db",
+          "quote": "האבן כוליגאנעס גענומען ארײנװארפן שטײנער אין די ײדישע הײזער"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1939-09-09",
+      "periodEnd": "1939-09-09",
+      "dateLabel": "September 9, 1939",
+      "title": "The Great Synagogue destroyed",
+      "summary": "The Great Synagogue was described as the first victim of German bombardment on September 9, 1939. Its destruction marked an early attack on a central communal institution.",
+      "recordIds": [
+        "event_candidate_9ce61a116203e819f256a1b2"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_9ce61a116203e819f256a1b2",
+          "kind": "event",
+          "type": "FIRE",
+          "title": "Destruction of the Great Synagogue in German bombardment",
+          "summary": "The synagogue was described as the first victim of German bombardment on September 9, 1939.",
+          "dateStart": "1939-09-09",
+          "dateEnd": "1939-09-09",
+          "scanIndex": 36,
+          "printedPage": "30",
+          "passageId": "passage_d28aeb05337ffcc933c9ced3",
+          "quote": "דער ערשטער קרבן פון דער דײטשער באמבארדירונג, שבת, דעם 9־טן םעמפטעמבער 1939"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1939-11-29",
+      "periodEnd": "1939-11-29",
+      "dateLabel": "November 29, 1939",
+      "title": "Seven Łosice Jews murdered",
+      "summary": "Seven Jews were taken from their beds, forced to dig graves, shot, and buried in woodland behind the town. The memorial-book account documents the progression from arrest to forced labor, murder, and concealment of the dead.",
+      "recordIds": [
+        "event_candidate_17a85dd2e9d79f480ce9430f"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_17a85dd2e9d79f480ce9430f",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Murder of seven Losice Jews",
+          "summary": "Seven Jews were taken from their beds, forced to dig graves, shot, and buried in woodland behind town.",
+          "dateStart": "1939-11-29",
+          "dateEnd": "1939-11-29",
+          "scanIndex": 261,
+          "printedPage": "255",
+          "passageId": "passage_42f7046dad3d72439af710c6",
+          "quote": "אלע זיבן זענען דערשאםן געװארן און באגראבן געװארן אויפן ארט"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "1942-05",
+      "periodEnd": "1942-05",
+      "dateLabel": "May 1942",
+      "title": "Jews from Sarnaki forced into the Łosice ghetto",
+      "summary": "Five hundred Jews from Sarnaki were brought into Łosice’s already crowded ghetto. The account shows how ghettoization concentrated and endangered Jewish populations before deportation.",
+      "recordIds": [
+        "event_candidate_e5addff804bad397ec1d8f27"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_e5addff804bad397ec1d8f27",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Jews brought from Sarnaki",
+          "summary": "Five hundred Jews from Sarnaki were brought into Losice's ghetto in May 1942.",
+          "dateStart": "1942-05",
+          "dateEnd": "",
+          "scanIndex": 27,
+          "printedPage": "21",
+          "passageId": "passage_9f1e9c5d3cef57ed5454ce4a",
+          "quote": "בחודש מאי 1942, שלושה חודשימ לפני חיםולו של ״הגיטו הגדול״ בלושיץ, דחקו לתוך הםמטאות הצפופות והגדושות שלו, עוד 500 יהודים מסארנאק"
+        }
+      ],
+      "position": 10
+    },
+    {
+      "periodStart": "1942-08-22",
+      "periodEnd": "1942-08-22",
+      "dateLabel": "August 22, 1942",
+      "title": "Expulsion, shootings, and deportation",
+      "summary": "The book associates August 22 with the expulsion of Łosice Jews, the shooting of Aryeh-Leib Lifshitz, and the murder of Gedaliah Levin at Treblinka. These accounts represent different stages and locations of the same destruction process.",
+      "recordIds": [
+        "event_candidate_f935bdde4b0506740cf91b10",
+        "event_candidate_374e2b2017ce49e6bef324fb",
+        "event_candidate_23232e30da8566bc46498977"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_f935bdde4b0506740cf91b10",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Murder of Aryeh-Leib Lifshitz",
+          "summary": "Aryeh-Leib Lifshitz was shot during the expulsion of Losice on August 22, 1942.",
+          "dateStart": "1942-08-22",
+          "dateEnd": "1942-08-22",
+          "scanIndex": 126,
+          "printedPage": "120",
+          "passageId": "passage_ac1499303731793aed261242",
+          "quote": "ער איז דערשאסן געװארן דורך די דײטשע מערדער בעת דער אויסזידלונג פון לאשיץ, דעם 22־טן אויגוםט 1942"
+        },
+        {
+          "recordId": "event_candidate_374e2b2017ce49e6bef324fb",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Murder of Gedaliah Levin",
+          "summary": "The passage says German perpetrators murdered Levin in Treblinka on August 22, 1942.",
+          "dateStart": "1942-08-22",
+          "dateEnd": "1942-08-22",
+          "scanIndex": 82,
+          "printedPage": "76",
+          "passageId": "passage_751adaef04202e130ba0d5f0",
+          "quote": "אומגעבראכט דורך די דײטשן אין טרעבליגקע, דעם 22־טן אויגוםט 1942"
+        },
+        {
+          "recordId": "event_candidate_23232e30da8566bc46498977",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Great evacuation of Losice",
+          "summary": "The passage dates the description of the emptied town to Saturday, August 22, 1942, immediately after the great evacuation; it does not establish the evacuation's exact date.",
+          "dateStart": "1942-08-22",
+          "dateEnd": "1942-08-22",
+          "scanIndex": 266,
+          "printedPage": "260",
+          "passageId": "passage_682374c990e02de9e5efd4d9",
+          "quote": "גלײך נאד דער גרױםער אויסזידלונג"
+        }
+      ],
+      "position": 11
+    },
+    {
+      "periodStart": "1942-09",
+      "periodEnd": "1942-09",
+      "dateLabel": "September 1942",
+      "title": "Yaaml murdered",
+      "summary": "The memorial book states that Yaaml was murdered by German perpetrators in September 1942. His family account also remembers that his wife gave birth to a son while he was away.",
+      "recordIds": [
+        "event_candidate_b9afac6d60b56a670abf56d3",
+        "event_candidate_7f2ca28650698e3d06ca9dfe"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_b9afac6d60b56a670abf56d3",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Murder of Yaaml",
+          "summary": "Yaaml was murdered by German perpetrators in September 1942.",
+          "dateStart": "1942-09",
+          "dateEnd": "",
+          "scanIndex": 219,
+          "printedPage": "213",
+          "passageId": "passage_59ff96cddeaeb26a42b7b4e7",
+          "quote": "ער איז דערמארדעט געװארן דורך די דײטשע באנדיטן אין א שײנעם םעפטעמבער־טאג פון 1942"
+        },
+        {
+          "recordId": "event_candidate_7f2ca28650698e3d06ca9dfe",
+          "kind": "event",
+          "type": "BIRTH",
+          "title": "Birth of Yaaml's son",
+          "summary": "Yaaml's wife gave birth to a son while he was away.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 219,
+          "printedPage": "213",
+          "passageId": "passage_59ff96cddeaeb26a42b7b4e7",
+          "quote": "זײן פרוי געבוירן א זון"
+        }
+      ],
+      "position": 12
+    },
+    {
+      "periodStart": "1942-11",
+      "periodEnd": "1942-11-24",
+      "dateLabel": "November 1942",
+      "title": "The small ghetto liquidated",
+      "summary": "The small Łosice ghetto was liquidated in November 1942, and its residents were taken toward Niemajki and Siedlce in freight cars. The account dates one such deportation to November 24.",
+      "recordIds": [
+        "event_candidate_174cbe6b6561ffeac8801f56",
+        "event_candidate_3053d5b656af79151795d3ea"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_174cbe6b6561ffeac8801f56",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Liquidation of the Losice ghetto",
+          "summary": "The Losice ghetto was liquidated in November 1942, and its Jews were brought to a brickworks.",
+          "dateStart": "1942-11",
+          "dateEnd": "",
+          "scanIndex": 289,
+          "printedPage": "283",
+          "passageId": "passage_4e4c5f924a7f0be1a94c6006",
+          "quote": "אין נאװעמבער 1942, ליקװידירט דעם לאשיצער קלײנעם געטא"
+        },
+        {
+          "recordId": "event_candidate_3053d5b656af79151795d3ea",
+          "kind": "event",
+          "type": "DEPORTATION",
+          "title": "Deportation from the small ghetto",
+          "summary": "Residents of the small ghetto were taken to Niemajki and then in freight cars to Siedlce. Pradl Raznboim had escaped and did not return with the group.",
+          "dateStart": "1942-11-24",
+          "dateEnd": "",
+          "scanIndex": 326,
+          "printedPage": "320",
+          "passageId": "passage_3c8b8bf6f3d7e4011de22a80",
+          "quote": "דעם 24־טן נאװעמבער 1942 האט מען אונדז, אלע אײנװוינער פון קלײנעם געטא, אװעקגעפירט"
+        }
+      ],
+      "position": 13
+    },
+    {
+      "periodStart": "1945-04-27",
+      "periodEnd": "1945-04-27",
+      "dateLabel": "April 27, 1945",
+      "title": "Liberation by the Soviet Army",
+      "summary": "The narrator and fellow prisoners were liberated by the Soviet Army on April 27, 1945. Liberation opened the possibility of survival and return, but the memorial accounts continued to record profound loss.",
+      "recordIds": [
+        "event_candidate_ce9da47ff81aa29aa5066d53"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_ce9da47ff81aa29aa5066d53",
+          "kind": "event",
+          "type": "LIBERATION",
+          "title": "Liberation by Soviet Army",
+          "summary": "The narrator and fellow prisoners were liberated by the Soviet Army on April 27, 1945.",
+          "dateStart": "1945-04-27",
+          "dateEnd": "1945-04-27",
+          "scanIndex": 360,
+          "printedPage": "354",
+          "passageId": "passage_fed604d13bb6908c742d0a2f",
+          "quote": "מיר זענען באפרײט געװארן דורך דער םאװיעטישער ארמײ"
+        }
+      ],
+      "position": 14
+    },
+    {
+      "periodStart": "1948",
+      "periodEnd": "1948",
+      "dateLabel": "1948",
+      "title": "First Łosice survivors arrive in Israel",
+      "summary": "The first survivors of Łosice arrived in Israel in 1948. Their arrival formed part of the postwar movement through which former residents rebuilt communal and family lives elsewhere.",
+      "recordIds": [
+        "event_candidate_57061c82a2c4c86728fd149d"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_57061c82a2c4c86728fd149d",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "First Losice survivors arrive in Israel",
+          "summary": "The first survivors of Losice arrived in Israel in 1948.",
+          "dateStart": "1948",
+          "dateEnd": "",
+          "scanIndex": 13,
+          "printedPage": "9",
+          "passageId": "passage_9e3def3c1161c6bb8e8b7502",
+          "quote": "אין יאר 1948, װען עם זענען אנגעקומען קײן ישראל די ערשטע לעבנגעבליבענע פון לאשיץ"
+        }
+      ],
+      "position": 15
+    },
+    {
+      "periodStart": "1958-04",
+      "periodEnd": "1958-04",
+      "dateLabel": "April 1958",
+      "title": "Editorial committee begins the memorial project",
+      "summary": "An editorial committee was established in April 1958 and began processing material for the memorial book. The project made preservation of Łosice’s history an organized responsibility of former residents.",
+      "recordIds": [
+        "event_candidate_de9de7f437426f9545e619a5"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_de9de7f437426f9545e619a5",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Formation of the editorial committee",
+          "summary": "The editorial committee was established and began processing the memorial-book material.",
+          "dateStart": "1958-04",
+          "dateEnd": "",
+          "scanIndex": 12,
+          "printedPage": "8",
+          "passageId": "passage_3855b5bd3ae407d6b3122273",
+          "quote": "אז קבענו את ועדת המערכת ואז גם התחלנו בעיבוד החומר."
+        }
+      ],
+      "position": 16
+    },
+    {
+      "periodStart": "1959",
+      "periodEnd": "1959",
+      "dateLabel": "Summer 1959",
+      "title": "Former residents visit Łosice",
+      "summary": "Former residents visited their birthplace during a trip to Poland in the summer of 1959. The journey connected postwar remembrance with the town itself.",
+      "recordIds": [
+        "event_candidate_ac4a8a59caf0868b492841a9"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_ac4a8a59caf0868b492841a9",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Visit to Losice",
+          "summary": "Former residents visited their birthplace during a trip to Poland in summer 1959.",
+          "dateStart": "1959",
+          "dateEnd": "1959",
+          "scanIndex": 430,
+          "printedPage": "424",
+          "passageId": "passage_69a85ddbcac0daf3f2918426",
+          "quote": "זומער 1959, אויף א רײזע אין פוילן, האבן מיר באשלאסן צו באזוכן אונדזער געבורט־שטעטל"
+        }
+      ],
+      "position": 17
+    }
+  ]
+}

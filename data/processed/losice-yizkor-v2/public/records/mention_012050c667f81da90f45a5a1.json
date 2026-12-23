@@ -1,0 +1,181 @@
+{
+ "id": "mention_012050c667f81da90f45a5a1",
+ "type": "Organization",
+ "title": "German Army",
+ "summary": "The narrator says the German Army occupied Losice in August 1915.",
+ "originalName": "דײטשע ארמײ",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 49,
+ "printedPage": "43",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "Military",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_900fd502b45e3835bee1400d",
+   "pageId": "page_nybc313864_0049",
+   "scanIndex": 49,
+   "leafNumber": 48,
+   "printedPage": "43",
+   "passageCharStart": 548,
+   "passageCharEnd": 561,
+   "normalizedPassageCharStart": 548,
+   "normalizedPassageCharEnd": 561,
+   "pageCharStart": 1268,
+   "pageCharEnd": 1281,
+   "quote": "די דײטשע ארמײ",
+   "normalizedQuote": "די דײטשע ארמײ",
+   "modelQuote": "די דײטשע ארמײ",
+   "bbox": {
+    "left": 824,
+    "top": 1778,
+    "right": 1139,
+    "bottom": 1809
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n48/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "bec6749c91cabb9c1d40c163cf9853e104c4d3a5e911547c11c83368f67487fb",
+   "normalizedPassageChecksum": "71a3fcd8df6a6e1b7c296bc8cf41bddfb906f5644eaf1e03096c12fd01b14a62",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  },
+  {
+   "passageId": "passage_61a0b54607de552c9c33e961",
+   "pageId": "page_nybc313864_0253",
+   "scanIndex": 253,
+   "leafNumber": 252,
+   "printedPage": "247",
+   "passageCharStart": 317,
+   "passageCharEnd": 353,
+   "normalizedPassageCharStart": 317,
+   "normalizedPassageCharEnd": 353,
+   "pageCharStart": 317,
+   "pageCharEnd": 353,
+   "quote": "שנעלן פארויסמארש פון דער\nדײטשער ארמײ",
+   "normalizedQuote": "שנעלן פארויסמארש פון דער\nדײטשער ארמײ",
+   "modelQuote": "שנעלן פארויסמארש פון דער\nדײטשער ארמײ",
+   "bbox": {
+    "left": 1290,
+    "top": 967,
+    "right": 1874,
+    "bottom": 1056
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n252/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "e0c1bda30a683ffe0905682cd4107796e649d4bdbdb1deba48042e8c4ae751f5",
+   "normalizedPassageChecksum": "9b4d7f5f32a6ed9d29fb50b56bd8a3cc0dcf6903a5cd4def29d57409295bad19",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_03a740d421fc47100c5672b0",
+   "type": "Military Service",
+   "title": "German occupation of Losice",
+   "summary": "The German Army occupied Losice in August 1915.",
+   "dateStart": "1915-08",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The allowed event types do not include military occupation; this event type is not an exact fit.",
+   "evidence": {
+    "passageId": "passage_900fd502b45e3835bee1400d",
+    "pageId": "page_nybc313864_0049",
+    "scanIndex": 49,
+    "leafNumber": 48,
+    "printedPage": "43",
+    "passageCharStart": 548,
+    "passageCharEnd": 579,
+    "normalizedPassageCharStart": 548,
+    "normalizedPassageCharEnd": 579,
+    "pageCharStart": 1268,
+    "pageCharEnd": 1299,
+    "quote": "די דײטשע ארמײ האט אקופירט\nלאשיץ",
+    "normalizedQuote": "די דײטשע ארמײ האט אקופירט\nלאשיץ",
+    "modelQuote": "די דײטשע ארמײ האט אקופירט לאשיץ",
+    "bbox": {
+     "left": 605,
+     "top": 1778,
+     "right": 1874,
+     "bottom": 1866
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n48/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "bec6749c91cabb9c1d40c163cf9853e104c4d3a5e911547c11c83368f67487fb",
+    "normalizedPassageChecksum": "71a3fcd8df6a6e1b7c296bc8cf41bddfb906f5644eaf1e03096c12fd01b14a62",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_03a740d421fc47100c5672b0",
+   "type": "Event",
+   "title": "German occupation of Losice",
+   "relation": "Participated In",
+   "role": "Participant"
+  },
+  {
+   "id": "mention_1fe318b09a2390ac3f0ebedc",
+   "type": "Person",
+   "title": "Unnamed narrator",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_9e0c58c04987e0d8ebb6a208",
+   "type": "Place",
+   "title": "Parczew",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_2eb346c542dc942d0e31b72f",
+   "type": "Event",
+   "title": "First World War",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_1c20fb8142ed29807a24141f",
+   "type": "Community",
+   "title": "Łosice Jewish community",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_73aa3eee571901df9be98242",
+   "type": "Organization",
+   "title": "Polish military",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ba48c39c0ae6e0fbecd048ab",
+   "type": "Place",
+   "title": "Warsaw",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_2c85eee84485b9f0c49a54ca",
+   "recordTitle": "Łosice During Wars and Revolutions",
+   "recordType": "Article",
+   "relation": "In the article"
+  },
+  {
+   "recordId": "article_losice_a0fa74cb7c8a46ab6222330f",
+   "recordTitle": "At Night in the Evacuated Town",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

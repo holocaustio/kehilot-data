@@ -1,0 +1,121 @@
+{
+ "id": "mention_f1e896b8a8afcd35221acee3",
+ "type": "Person",
+ "title": "Unnamed Polish man",
+ "summary": "Middle-aged Polish man who warned the narrator about traveling to Losice.",
+ "originalName": "מיטליאריקער פאליאק",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 366,
+ "printedPage": "360",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "unnamed Polish man",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_5e12d2889e5bb905e51fc483",
+   "pageId": "page_nybc313864_0366",
+   "scanIndex": 366,
+   "leafNumber": 365,
+   "printedPage": "360",
+   "passageCharStart": 238,
+   "passageCharEnd": 258,
+   "normalizedPassageCharStart": 238,
+   "normalizedPassageCharEnd": 258,
+   "pageCharStart": 1195,
+   "pageCharEnd": 1215,
+   "quote": "א מיטליאריקער פאליאק",
+   "normalizedQuote": "א מיטליאריקער פאליאק",
+   "modelQuote": "א מיטליאריקער פאליאק",
+   "bbox": {
+    "left": 720,
+    "top": 1676,
+    "right": 1135,
+    "bottom": 1720
+   },
+   "scanUrl": "https://archive.org/details/nybc313864/page/n365/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+   "passageChecksum": "f151513b32de9aa47e57806a2c0f56c994d317f7dcebda882dc3decece765548",
+   "normalizedPassageChecksum": "ce74d41152438e576eadd43cb1825be1f6e6e80151b0293366cd057dac065eb0",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_6e3f992f9ee1f0bf0e510275",
+   "type": "Travel",
+   "title": "Narrator travels toward Losice",
+   "summary": "The narrator left Siedlce and traveled toward Losice by truck.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The passage describes travel, but the event enum has no travel type other than migration; classification as migration is uncertain.",
+   "evidence": {
+    "passageId": "passage_5e12d2889e5bb905e51fc483",
+    "pageId": "page_nybc313864_0366",
+    "scanIndex": 366,
+    "leafNumber": 365,
+    "printedPage": "360",
+    "passageCharStart": 706,
+    "passageCharEnd": 768,
+    "normalizedPassageCharStart": 706,
+    "normalizedPassageCharEnd": 768,
+    "pageCharStart": 1663,
+    "pageCharEnd": 1725,
+    "quote": "אויפגעזוכט דעם לאםט־אויטא, באצאלט די רײזע־קאסטן און אײנגעשטיגן",
+    "normalizedQuote": "אויפגעזוכט דעם לאםט־אויטא, באצאלט די רײזע־קאסטן און אײנגעשטיגן",
+    "modelQuote": "אויפגעזוכט דעם לאםט־אויטא, באצאלט די רײזע־קאסטן און אײנגעשטיגן",
+    "bbox": {
+     "left": 694,
+     "top": 2166,
+     "right": 1871,
+     "bottom": 2210
+    },
+    "scanUrl": "https://archive.org/details/nybc313864/page/n365/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313864/nybc313864.pdf",
+    "passageChecksum": "f151513b32de9aa47e57806a2c0f56c994d317f7dcebda882dc3decece765548",
+    "normalizedPassageChecksum": "ce74d41152438e576eadd43cb1825be1f6e6e80151b0293366cd057dac065eb0",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_6e3f992f9ee1f0bf0e510275",
+   "type": "Event",
+   "title": "Narrator travels toward Losice",
+   "relation": "Participated In",
+   "role": "Witness"
+  },
+  {
+   "id": "mention_32a604e59b073436718fb646",
+   "type": "Place",
+   "title": "Siedlce",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_45d4c317b6e5433adba14877",
+   "type": "Place",
+   "title": "Pienkna Street",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ffd0094c77886dad29c9547e",
+   "type": "Place",
+   "title": "Losice",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_losice_a852ee500359fddf7b07b0c0",
+   "recordTitle": "A Visit to Łosice Soon After Hitler's Defeat",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}
