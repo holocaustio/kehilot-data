@@ -1,0 +1,131 @@
+{
+ "id": "mention_8079c7ad744f27183dd3564e",
+ "type": "Place",
+ "title": "Amsterdam",
+ "summary": "The city where a Dutch-language starch-industry brochure was printed.",
+ "originalName": "אַמסטערדאַם",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 456,
+ "printedPage": "250",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "city",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_c28dde957141b115a69a69a5",
+   "pageId": "page_nybc314100_0456",
+   "scanIndex": 456,
+   "leafNumber": 455,
+   "printedPage": "250",
+   "passageCharStart": 745,
+   "passageCharEnd": 768,
+   "normalizedPassageCharStart": 745,
+   "normalizedPassageCharEnd": 768,
+   "pageCharStart": 745,
+   "pageCharEnd": 768,
+   "quote": "געדרוקט אין אַמסטערדאַם",
+   "normalizedQuote": "געדרוקט אין אַמסטערדאַם",
+   "modelQuote": "געדרוקט אין אַמסטערדאַם",
+   "bbox": {
+    "left": 1791,
+    "top": 1963,
+    "right": 2621,
+    "bottom": 2024
+   },
+   "scanUrl": "https://archive.org/details/nybc314100/page/n455/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+   "passageChecksum": "01dc16c9182d8cbe7f44e690ed2b68d7ba5e91a4b863d8cb7aaac707f4f07b99",
+   "normalizedPassageChecksum": "2dc6bc6ecb0588732a308695760642dd5964ffd2c5cce1be3312f88a00b46edc",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_2f76f310b01c62c669c33a08",
+   "predicate": "Published In",
+   "subjectTitle": "Dutch brochure on the starch industry",
+   "objectTitle": "Amsterdam",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_c28dde957141b115a69a69a5",
+    "pageId": "page_nybc314100_0456",
+    "scanIndex": 456,
+    "leafNumber": 455,
+    "printedPage": "250",
+    "passageCharStart": 734,
+    "passageCharEnd": 768,
+    "normalizedPassageCharStart": 734,
+    "normalizedPassageCharEnd": 768,
+    "pageCharStart": 734,
+    "pageCharEnd": 768,
+    "quote": "אַ\nבראָשור געדרוקט אין אַמסטערדאַם",
+    "normalizedQuote": "אַ\nבראָשור געדרוקט אין אַמסטערדאַם",
+    "modelQuote": "אַ בראָשור געדרוקט אין אַמסטערדאַם",
+    "bbox": {
+     "left": 543,
+     "top": 1838,
+     "right": 2913,
+     "bottom": 2026
+    },
+    "scanUrl": "https://archive.org/details/nybc314100/page/n455/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+    "passageChecksum": "01dc16c9182d8cbe7f44e690ed2b68d7ba5e91a4b863d8cb7aaac707f4f07b99",
+    "normalizedPassageChecksum": "2dc6bc6ecb0588732a308695760642dd5964ffd2c5cce1be3312f88a00b46edc",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [],
+ "connections": [
+  {
+   "id": "mention_702fd7e6f56097cbbb4f9e20",
+   "type": "Document",
+   "title": "Dutch brochure on the starch industry",
+   "relation": "Published In"
+  },
+  {
+   "id": "mention_d15d3b2e801604d4727a5121",
+   "type": "Person",
+   "title": "Benjamin Bialskis",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_f34f3bd223666a580e02c313",
+   "type": "Place",
+   "title": "Helsinki",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_3e98d82a2205725f3b8f6df9",
+   "type": "Place",
+   "title": "Turku",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ba59ef1f3c553b211831c91f",
+   "type": "Place",
+   "title": "Tampere",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_702fd7e6f56097cbbb4f9e20",
+   "type": "Document",
+   "title": "Dutch brochure on the starch industry",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_1e15d208e58864c2aa701172",
+   "recordTitle": "Rabbi Kopel Isser Volkovisky",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

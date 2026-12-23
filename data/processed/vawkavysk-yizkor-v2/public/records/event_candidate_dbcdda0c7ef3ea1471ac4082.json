@@ -1,0 +1,78 @@
+{
+ "id": "event_candidate_dbcdda0c7ef3ea1471ac4082",
+ "type": "Event",
+ "title": "Explosion on Eliezer Ben-Yehuda Street",
+ "summary": "A large explosion killed Chaim Mardetski's wife and two children in Jerusalem.",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 342,
+ "printedPage": "236",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "event",
+ "subtype": "Fire",
+ "uncertaintyNote": "The allowed event types have no explosion category; FIRE is only a closest available enum and is not semantically accurate.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_ab132ab6da1cfb52212e2696",
+   "pageId": "page_nybc314100_0342",
+   "scanIndex": 342,
+   "leafNumber": 341,
+   "printedPage": "236",
+   "passageCharStart": 244,
+   "passageCharEnd": 306,
+   "normalizedPassageCharStart": 244,
+   "normalizedPassageCharEnd": 306,
+   "pageCharStart": 1331,
+   "pageCharEnd": 1393,
+   "quote": "אין\nדעם גרויסען אויפרייס אויף אליעזר בן-יהודה גאַס אין ירושלים",
+   "normalizedQuote": "אין\nדעם גרויסען אויפרייס אויף אליעזר בן-יהודה גאַס אין ירושלים",
+   "modelQuote": "אין דעם גרויסען אויפרייס אויף אליעזר בן-יהודה גאַס אין ירושלים",
+   "bbox": {
+    "left": 575,
+    "top": 3088,
+    "right": 2936,
+    "bottom": 3266
+   },
+   "scanUrl": "https://archive.org/details/nybc314100/page/n341/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+   "passageChecksum": "1896eb025f75d39bc349528dbec96e30eb5d76c88d537f4ac2357a733d11102f",
+   "normalizedPassageChecksum": "9dbfb02be487a418ad3c1e14cdae0c9dc89f66b17ce339fa416b0b69776d7cfc",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_3839cac0756afc8bfe93c656",
+   "type": "Place",
+   "title": "Eliezer Ben-Yehuda Street",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_9a6da80ee3b231de6d895f3f",
+   "type": "Person",
+   "title": "Unnamed wife of Chaim Mardetski",
+   "relation": "Participant",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_bad9c1e8946b48680579212d",
+   "type": "Person",
+   "title": "Two unnamed children of Chaim Mardetski",
+   "relation": "Participant",
+   "role": "Victim"
+  }
+ ],
+ "claims": [],
+ "events": [],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_51c826798dd6765ba770a835",
+   "recordTitle": "The Markus Family",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

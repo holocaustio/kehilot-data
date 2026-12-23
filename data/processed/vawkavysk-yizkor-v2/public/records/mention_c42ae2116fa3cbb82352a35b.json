@@ -1,0 +1,217 @@
+{
+ "id": "mention_c42ae2116fa3cbb82352a35b",
+ "type": "Place",
+ "title": "Vielon",
+ "summary": "Place where Gediminas was reportedly murdered.",
+ "originalName": "װיעלאָן",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 42,
+ "printedPage": "36",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "city",
+ "uncertaintyNote": "The OCR spelling may represent a place-name variant.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_5cc913a9b2e4dc7261d2ca24",
+   "pageId": "page_nybc314100_0042",
+   "scanIndex": 42,
+   "leafNumber": 41,
+   "printedPage": "36",
+   "passageCharStart": 546,
+   "passageCharEnd": 557,
+   "normalizedPassageCharStart": 546,
+   "normalizedPassageCharEnd": 557,
+   "pageCharStart": 546,
+   "pageCharEnd": 557,
+   "quote": "ביי װיעלאָן",
+   "normalizedQuote": "ביי װיעלאָן",
+   "modelQuote": "ביי װיעלאָן",
+   "bbox": {
+    "left": 1432,
+    "top": 1547,
+    "right": 1758,
+    "bottom": 1620
+   },
+   "scanUrl": "https://archive.org/details/nybc314100/page/n41/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+   "passageChecksum": "7705035312344d8d294aa0cc232bc4d44685831aabc7aaa63a578afdd0392648",
+   "normalizedPassageChecksum": "4b14a9a23cf95eb555fc7713104b784bc0af1dcbe5e7c44d0f83119061d2289f",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_5169d4fa5b7a21b360b53267",
+   "predicate": "Murdered At",
+   "subjectTitle": "Gediminas",
+   "objectTitle": "Vielon",
+   "confidence": "MEDIUM",
+   "evidence": {
+    "passageId": "passage_5cc913a9b2e4dc7261d2ca24",
+    "pageId": "page_nybc314100_0042",
+    "scanIndex": 42,
+    "leafNumber": 41,
+    "printedPage": "36",
+    "passageCharStart": 522,
+    "passageCharEnd": 557,
+    "normalizedPassageCharStart": 522,
+    "normalizedPassageCharEnd": 557,
+    "pageCharStart": 522,
+    "pageCharEnd": 557,
+    "quote": "דערמאָרדונג פון געדימין ביי װיעלאָן",
+    "normalizedQuote": "דערמאָרדונג פון געדימין ביי װיעלאָן",
+    "modelQuote": "דערמאָרדונג פון געדימין ביי װיעלאָן",
+    "bbox": {
+     "left": 1432,
+     "top": 1547,
+     "right": 2530,
+     "bottom": 1622
+    },
+    "scanUrl": "https://archive.org/details/nybc314100/page/n41/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+    "passageChecksum": "7705035312344d8d294aa0cc232bc4d44685831aabc7aaa63a578afdd0392648",
+    "normalizedPassageChecksum": "4b14a9a23cf95eb555fc7713104b784bc0af1dcbe5e7c44d0f83119061d2289f",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_f9c4d3b80b51d303769bcefd",
+   "type": "Murder",
+   "title": "Murder of Gediminas",
+   "summary": "The account says Gediminas was murdered near Vielon.",
+   "confidence": "MEDIUM",
+   "evidence": {
+    "passageId": "passage_5cc913a9b2e4dc7261d2ca24",
+    "pageId": "page_nybc314100_0042",
+    "scanIndex": 42,
+    "leafNumber": 41,
+    "printedPage": "36",
+    "passageCharStart": 522,
+    "passageCharEnd": 557,
+    "normalizedPassageCharStart": 522,
+    "normalizedPassageCharEnd": 557,
+    "pageCharStart": 522,
+    "pageCharEnd": 557,
+    "quote": "דערמאָרדונג פון געדימין ביי װיעלאָן",
+    "normalizedQuote": "דערמאָרדונג פון געדימין ביי װיעלאָן",
+    "modelQuote": "דערמאָרדונג פון געדימין ביי װיעלאָן",
+    "bbox": {
+     "left": 1432,
+     "top": 1547,
+     "right": 2530,
+     "bottom": 1622
+    },
+    "scanUrl": "https://archive.org/details/nybc314100/page/n41/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+    "passageChecksum": "7705035312344d8d294aa0cc232bc4d44685831aabc7aaa63a578afdd0392648",
+    "normalizedPassageChecksum": "4b14a9a23cf95eb555fc7713104b784bc0af1dcbe5e7c44d0f83119061d2289f",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_706d8b0d87e300f9199c99e8",
+   "type": "Person",
+   "title": "Gediminas",
+   "relation": "Murdered At"
+  },
+  {
+   "id": "event_candidate_f9c4d3b80b51d303769bcefd",
+   "type": "Event",
+   "title": "Murder of Gediminas",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_4b6dafec2aa850f124d9e56b",
+   "type": "Place",
+   "title": "Vawkavysk",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_e8fd95e3876d77c883cdf4d2",
+   "type": "Person",
+   "title": "Mendog",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_7ce293d89f72e0a87b4b2b9c",
+   "type": "Person",
+   "title": "Vasil",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_5d8f89e879749488707a4eb2",
+   "type": "Person",
+   "title": "Koriat",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_5f5f3bd5fbaa2701b0f03f7d",
+   "type": "Person",
+   "title": "Yevni",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_293388b2d5d23e346bae9304",
+   "type": "Person",
+   "title": "Alexander",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_36e2671b075ec63d076e10ca",
+   "type": "Person",
+   "title": "Olgert",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_5da255da3edb967e37acbec8",
+   "type": "Person",
+   "title": "Jagello",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_68397423e4fe7549877fb494",
+   "type": "Person",
+   "title": "Vitold",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_f0c73e7b099d0c88f6384cdb",
+   "type": "Place",
+   "title": "Novogrudek",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_1147609103f447c0fab17fb5",
+   "type": "Place",
+   "title": "Troki region",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_10ece9bcebc43076d5e6d1d7",
+   "type": "Place",
+   "title": "Palace in Volkovysk",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_f4040a361b92dc94d1afc80d",
+   "recordTitle": "The History of Vawkavysk",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

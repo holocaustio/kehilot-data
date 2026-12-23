@@ -1,0 +1,115 @@
+{
+ "id": "mention_fa99b3bf12465d6a7594ba9f",
+ "type": "Place",
+ "title": "Botvinsky’s Cinema Theater",
+ "summary": "The theater where the Folk School’s first concert was held.",
+ "originalName": "באָטווינסקי'ס קינאָ-טעאַטער",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 112,
+ "printedPage": "106",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "cinema theater",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_93f57de56653794a3231e3df",
+   "pageId": "page_nybc314100_0112",
+   "scanIndex": 112,
+   "leafNumber": 111,
+   "printedPage": "106",
+   "passageCharStart": 329,
+   "passageCharEnd": 360,
+   "normalizedPassageCharStart": 329,
+   "normalizedPassageCharEnd": 360,
+   "pageCharStart": 329,
+   "pageCharEnd": 360,
+   "quote": "אין באָטווינסקי'ס קינאָ-טעאַטער",
+   "normalizedQuote": "אין באָטווינסקי'ס קינאָ-טעאַטער",
+   "modelQuote": "אין באָטווינסקי'ס קינאָ-טעאַטער",
+   "bbox": {
+    "left": 556,
+    "top": 1130,
+    "right": 1545,
+    "bottom": 1199
+   },
+   "scanUrl": "https://archive.org/details/nybc314100/page/n111/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+   "passageChecksum": "face129073e4d4e9196a30f048d150ceaa8fdaa723732cf2c318585927cdfa76",
+   "normalizedPassageChecksum": "e8ec296304cd8728e6f9ec6f070dff2c2c7f4ae636caca7332e756ccb5dc330e",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_c83d7dab65272153e52de848",
+   "type": "Organization Founding",
+   "title": "Folk School first concert",
+   "summary": "The Folk School held its first concert at Botvinsky’s Cinema Theater.",
+   "dateStart": "1920-07",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The event is a concert, which has no matching event type; omitted event type is preferable, but this record uses an invalid nearest type.",
+   "evidence": {
+    "passageId": "passage_93f57de56653794a3231e3df",
+    "pageId": "page_nybc314100_0112",
+    "scanIndex": 112,
+    "leafNumber": 111,
+    "printedPage": "106",
+    "passageCharStart": 248,
+    "passageCharEnd": 360,
+    "normalizedPassageCharStart": 248,
+    "normalizedPassageCharEnd": 360,
+    "pageCharStart": 248,
+    "pageCharEnd": 360,
+    "quote": "דער ערשטער קאָנצערט װאָס די שולע האָט גע-\nגעבען שבת אָװענט דעם ג2טען יולי, 1920, אין באָטווינסקי'ס קינאָ-טעאַטער",
+    "normalizedQuote": "דער ערשטער קאָנצערט װאָס די שולע האָט גע-\nגעבען שבת אָװענט דעם ג2טען יולי, 1920, אין באָטווינסקי'ס קינאָ-טעאַטער",
+    "modelQuote": "דער ערשטער קאָנצערט װאָס די שולע האָט גע-געבען שבת אָװענט דעם ג2טען יולי, 1920, אין באָטווינסקי'ס קינאָ-טעאַטער",
+    "bbox": {
+     "left": 556,
+     "top": 1005,
+     "right": 2855,
+     "bottom": 1205
+    },
+    "scanUrl": "https://archive.org/details/nybc314100/page/n111/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+    "passageChecksum": "face129073e4d4e9196a30f048d150ceaa8fdaa723732cf2c318585927cdfa76",
+    "normalizedPassageChecksum": "e8ec296304cd8728e6f9ec6f070dff2c2c7f4ae636caca7332e756ccb5dc330e",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_c83d7dab65272153e52de848",
+   "type": "Event",
+   "title": "Folk School first concert",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_d7c23697f40ba4e2688dc78d",
+   "type": "Institution",
+   "title": "Folk School",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_03258fd717e8c60e31418764",
+   "type": "Person",
+   "title": "Lantsevitsky",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_cf7ced7115542588c084b6e8",
+   "recordTitle": "Jewish Education in Vawkavysk",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

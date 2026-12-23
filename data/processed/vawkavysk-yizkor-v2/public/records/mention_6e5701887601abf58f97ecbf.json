@@ -1,0 +1,114 @@
+{
+ "id": "mention_6e5701887601abf58f97ecbf",
+ "type": "Place",
+ "title": "Old Tel Aviv Cemetery",
+ "summary": "Jacob Rabinovich was buried in this cemetery.",
+ "originalName": "אַלטען תל-אביב'ער בית-\nעולם",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 305,
+ "printedPage": "299",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "cemetery",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_0365c8732a8cbf0214a18298",
+   "pageId": "page_nybc314100_0305",
+   "scanIndex": 305,
+   "leafNumber": 304,
+   "printedPage": "299",
+   "passageCharStart": 104,
+   "passageCharEnd": 131,
+   "normalizedPassageCharStart": 104,
+   "normalizedPassageCharEnd": 131,
+   "pageCharStart": 935,
+   "pageCharEnd": 962,
+   "quote": "אַלטען תל-אביב'ער בית-\nעולם",
+   "normalizedQuote": "אַלטען תל-אביב'ער בית-\nעולם",
+   "modelQuote": "אַלטען תל-אביב'ער בית-\nעולם",
+   "bbox": {
+    "left": 607,
+    "top": 2311,
+    "right": 2956,
+    "bottom": 2496
+   },
+   "scanUrl": "https://archive.org/details/nybc314100/page/n304/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+   "passageChecksum": "9121b1bbf102baadf961823c90e30b7b1c7daf51e9c6ed618dfa5faeb4d5f52e",
+   "normalizedPassageChecksum": "77dc125a254899b93a8d4bfde26cd7bda5c28ae414de4f5613c704c0a42c5f45",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_0913b440be465c246e1b58b3",
+   "type": "Burial",
+   "title": "Burial of Jacob Rabinovich",
+   "summary": "Jacob Rabinovich was buried in the old Tel Aviv cemetery.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "No burial event type is provided; not represented as an event.",
+   "evidence": {
+    "passageId": "passage_0365c8732a8cbf0214a18298",
+    "pageId": "page_nybc314100_0305",
+    "scanIndex": 305,
+    "leafNumber": 304,
+    "printedPage": "299",
+    "passageCharStart": 73,
+    "passageCharEnd": 131,
+    "normalizedPassageCharStart": 73,
+    "normalizedPassageCharEnd": 131,
+    "pageCharStart": 904,
+    "pageCharEnd": 962,
+    "quote": "מען האָט אים מקבר געװען אויפ'ן אַלטען תל-אביב'ער בית-\nעולם",
+    "normalizedQuote": "מען האָט אים מקבר געװען אויפ'ן אַלטען תל-אביב'ער בית-\nעולם",
+    "modelQuote": "מען האָט אים מקבר געװען אויפ'ן אַלטען תל-אביב'ער בית-\nעולם",
+    "bbox": {
+     "left": 607,
+     "top": 2311,
+     "right": 2956,
+     "bottom": 2496
+    },
+    "scanUrl": "https://archive.org/details/nybc314100/page/n304/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+    "passageChecksum": "9121b1bbf102baadf961823c90e30b7b1c7daf51e9c6ed618dfa5faeb4d5f52e",
+    "normalizedPassageChecksum": "77dc125a254899b93a8d4bfde26cd7bda5c28ae414de4f5613c704c0a42c5f45",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_0913b440be465c246e1b58b3",
+   "type": "Event",
+   "title": "Burial of Jacob Rabinovich",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_594dc736775ce103c4fb532a",
+   "type": "Person",
+   "title": "Jacob Rabinovich",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_0c8a409e4732b15aecd1b6bc",
+   "type": "Community",
+   "title": "Vawkavysk Landsleit in Israel",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2e01266ca6adb7f7ad9dcd82",
+   "recordTitle": "Jacob Rabinovitch",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

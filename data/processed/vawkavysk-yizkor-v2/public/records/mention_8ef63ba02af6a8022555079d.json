@@ -1,0 +1,120 @@
+{
+ "id": "mention_8ef63ba02af6a8022555079d",
+ "type": "Organization",
+ "title": "Petersburg Senate",
+ "summary": "The Senate that periodically issues a journal on legal problems.",
+ "originalName": "דער פּעטערבורגער סענאַט",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 443,
+ "printedPage": "237",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "senate",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_3e49132e8769c24af74d34cc",
+   "pageId": "page_nybc314100_0443",
+   "scanIndex": 443,
+   "leafNumber": 442,
+   "printedPage": "237",
+   "passageCharStart": 228,
+   "passageCharEnd": 251,
+   "normalizedPassageCharStart": 228,
+   "normalizedPassageCharEnd": 251,
+   "pageCharStart": 228,
+   "pageCharEnd": 251,
+   "quote": "דער פּעטערבורגער סענאַט",
+   "normalizedQuote": "דער פּעטערבורגער סענאַט",
+   "modelQuote": "דער פּעטערבורגער סענאַט",
+   "bbox": {
+    "left": 1972,
+    "top": 1262,
+    "right": 2801,
+    "bottom": 1322
+   },
+   "scanUrl": "https://archive.org/details/nybc314100/page/n442/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+   "passageChecksum": "9ae0812ee2ab4d23bdb9d0b323ac0f1ae6154d8c1dfa17b95da890717919357e",
+   "normalizedPassageChecksum": "bc491114ee61a2932845d1698de1f5217ed021dbdd3e9b47b8557ba7350cbfc4",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_2851ca57eb8f859deea8ef71",
+   "predicate": "Issues",
+   "subjectTitle": "Petersburg Senate",
+   "objectTitle": "Senate Printing House",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "The passage states that the Senate issues a journal; it does not establish publication at the printing house.",
+   "evidence": {
+    "passageId": "passage_3e49132e8769c24af74d34cc",
+    "pageId": "page_nybc314100_0443",
+    "scanIndex": 443,
+    "leafNumber": 442,
+    "printedPage": "237",
+    "passageCharStart": 228,
+    "passageCharEnd": 301,
+    "normalizedPassageCharStart": 228,
+    "normalizedPassageCharEnd": 301,
+    "pageCharStart": 228,
+    "pageCharEnd": 301,
+    "quote": "דער פּעטערבורגער סענאַט גיט ארויס פון צייט-צו-צייט אַ ספּעציעלען\nזשורנאַל",
+    "normalizedQuote": "דער פּעטערבורגער סענאַט גיט ארויס פון צייט-צו-צייט אַ ספּעציעלען\nזשורנאַל",
+    "modelQuote": "דער פּעטערבורגער סענאַט גיט ארויס פון צייט-צו-צייט אַ ספּעציעלען זשורנאַל",
+    "bbox": {
+     "left": 571,
+     "top": 1239,
+     "right": 2948,
+     "bottom": 1440
+    },
+    "scanUrl": "https://archive.org/details/nybc314100/page/n442/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314100/nybc314100.pdf",
+    "passageChecksum": "9ae0812ee2ab4d23bdb9d0b323ac0f1ae6154d8c1dfa17b95da890717919357e",
+    "normalizedPassageChecksum": "bc491114ee61a2932845d1698de1f5217ed021dbdd3e9b47b8557ba7350cbfc4",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [],
+ "connections": [
+  {
+   "id": "mention_3cdb1f1ab61ade34ddf52752",
+   "type": "Institution",
+   "title": "Senate Printing House",
+   "relation": "Issues"
+  },
+  {
+   "id": "mention_ed9f3ca329f305bff1da750d",
+   "type": "Person",
+   "title": "Doctor Einhorn",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_efa8aafc97a43c64def5907c",
+   "type": "Place",
+   "title": "Volkovisk",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_3cdb1f1ab61ade34ddf52752",
+   "type": "Institution",
+   "title": "Senate Printing House",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_7f5d84ea647ff1a3c13a98b5",
+   "recordTitle": "In Those Days",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}
