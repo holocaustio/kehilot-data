@@ -1,0 +1,48 @@
+# Tells www.yadkehilot.com that something changed here, so it updates its copy (pages, lists, search).
+# The site then compares itself with this repository and takes only what changed.
+#
+# No password is needed: GitHub signs this run's identity, and the site accepts only this
+# repository's main branch. If a run failed, "Run workflow" catches up on everything missed.
+name: Update the site
+
+on:
+  push:
+    branches: [claude/restore-lost-edits]
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+
+# One at a time. Of several waiting, the newest is enough: it brings everything.
+concurrency:
+  group: update-site
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SITE: https://kehilot-reader-test.alontest.workers.dev
+    steps:
+      - name: Ask the site to update
+        run: |
+          waiting=""
+          for attempt in $(seq 1 9); do
+            [ "$attempt" = 1 ] || sleep 20
+            token=$(curl -sS --max-time 20 -H "authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$SITE" | jq -r '.value // empty') || token=""
+            code=$(curl -sS --max-time 120 -o answer.json -w '%{http_code}' -X POST -H "authorization: Bearer $token" "$SITE/api/v1/content/sync") || code="no answer"
+            echo "Attempt $attempt: $code $(head -c 600 answer.json 2>/dev/null)"
+            [ "$code" = 200 ] || continue
+            # GitHub can take a moment to show the site a commit this new.
+            [ "$attempt" = 1 ] && [ "$(jq -r .head answer.json)" != "$GITHUB_SHA" ] && continue
+            waiting=$(jq -r '[.waiting[]? | .community] | join(",")' answer.json)
+            [ -z "$waiting" ] && { echo "The site is up to date."; exit 0; }
+            # The publish script loads a whole book itself: give it time to finish.
+          done
+          if [ -n "$waiting" ]; then
+            echo "::error::These books are too big a change for this update and still show their previous version: $waiting. In the kehilot repository run: node scripts/load-content.mjs --community=$waiting (then scripts/index-search.mjs for each)"
+          else
+            echo "::error::The site did not update. It still shows the previous version. Try Run workflow again."
+          fi
+          exit 1
