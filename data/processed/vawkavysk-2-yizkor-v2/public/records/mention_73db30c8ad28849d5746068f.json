@@ -1,0 +1,117 @@
+{
+ "id": "mention_73db30c8ad28849d5746068f",
+ "type": "Place",
+ "title": "Camp with bunkers",
+ "summary": "A camp established in 1941 with underground bunkers for Soviet prisoners of war.",
+ "originalName": "קעמפ",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 204,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "camp",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_8502b820bcf6cf0757891e7f",
+   "pageId": "page_nybc314298_0204",
+   "scanIndex": 204,
+   "leafNumber": 203,
+   "printedPage": null,
+   "passageCharStart": 66,
+   "passageCharEnd": 124,
+   "normalizedPassageCharStart": 66,
+   "normalizedPassageCharEnd": 124,
+   "pageCharStart": 693,
+   "pageCharEnd": 751,
+   "quote": "אין דעם קעמפ׳ װאס איז נאך אויפגעשטעלט געװארען אין יאר 1941",
+   "normalizedQuote": "אין דעם קעמפ׳ װאס איז נאך אויפגעשטעלט געװארען אין יאר 1941",
+   "modelQuote": "אין דעם קעמפ׳ װאס איז נאך אויפגעשטעלט געװארען אין יאר 1941",
+   "bbox": {
+    "left": 629,
+    "top": 2091,
+    "right": 2713,
+    "bottom": 2173
+   },
+   "scanUrl": "https://archive.org/details/nybc314298/page/n203/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+   "passageChecksum": "64520d7aa8b71f5643d5669986c57920075727b3cd1dd64507fa3ec9d54bad11",
+   "normalizedPassageChecksum": "07fa3c95abb5f3a7ba4a0b1aea650da16d426040ede780e41fbc60c95df5d601",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_0d6282cf7d2aeebeeff44ba9",
+   "predicate": "Lived At",
+   "subjectTitle": "Soviet prisoners of war",
+   "objectTitle": "Camp with bunkers",
+   "confidence": "HIGH",
+   "qualifiers": {
+    "approximateCount": 30000,
+    "year": 1941
+   },
+   "evidence": {
+    "passageId": "passage_8502b820bcf6cf0757891e7f",
+    "pageId": "page_nybc314298_0204",
+    "scanIndex": 204,
+    "leafNumber": 203,
+    "printedPage": null,
+    "passageCharStart": 311,
+    "passageCharEnd": 353,
+    "normalizedPassageCharStart": 311,
+    "normalizedPassageCharEnd": 353,
+    "pageCharStart": 938,
+    "pageCharEnd": 980,
+    "quote": "ארום דרײםיג\nטויזענד רוסישע קריגם־געפאנגענע",
+    "normalizedQuote": "ארום דרײםיג\nטויזענד רוסישע קריגם־געפאנגענע",
+    "modelQuote": "ארום דרײםיג טויזענד רוסישע קריגם־געפאנגענע",
+    "bbox": {
+     "left": 607,
+     "top": 2461,
+     "right": 2975,
+     "bottom": 2653
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n203/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "64520d7aa8b71f5643d5669986c57920075727b3cd1dd64507fa3ec9d54bad11",
+    "normalizedPassageChecksum": "07fa3c95abb5f3a7ba4a0b1aea650da16d426040ede780e41fbc60c95df5d601",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [],
+ "connections": [
+  {
+   "id": "mention_b37a2a6b44ba0307adf5ff18",
+   "type": "Person",
+   "title": "Soviet prisoners of war",
+   "relation": "Lived At"
+  },
+  {
+   "id": "mention_db1ad6168fda311415ccd0d6",
+   "type": "Place",
+   "title": "Volkovysk camp",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_b37a2a6b44ba0307adf5ff18",
+   "type": "Person",
+   "title": "Soviet prisoners of war",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2_7b85dd2b932e98a44df3019f",
+   "recordTitle": "The Bunker Camp",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

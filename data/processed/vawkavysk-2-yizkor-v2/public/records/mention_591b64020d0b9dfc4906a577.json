@@ -1,0 +1,204 @@
+{
+ "id": "mention_591b64020d0b9dfc4906a577",
+ "type": "Institution",
+ "title": "Camp clinic",
+ "summary": "A clinic arranged in a bunker for the sick.",
+ "originalName": "קליניק",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 210,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "clinic",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_2e7dbca97527f56ab1ff7347",
+   "pageId": "page_nybc314298_0210",
+   "scanIndex": 210,
+   "leafNumber": 209,
+   "printedPage": null,
+   "passageCharStart": 520,
+   "passageCharEnd": 549,
+   "normalizedPassageCharStart": 520,
+   "normalizedPassageCharEnd": 549,
+   "pageCharStart": 1215,
+   "pageCharEnd": 1244,
+   "quote": "מען האט איינגעארדענט א\nקליניק",
+   "normalizedQuote": "מען האט איינגעארדענט א\nקליניק",
+   "modelQuote": "מען האט איינגעארדענט א\nקליניק",
+   "bbox": {
+    "left": 563,
+    "top": 2847,
+    "right": 2927,
+    "bottom": 3047
+   },
+   "scanUrl": "https://archive.org/details/nybc314298/page/n209/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+   "passageChecksum": "53260fc2e2160e4beab4f5a9d39467615a8c683110422e456c26fb2c8d00029e",
+   "normalizedPassageChecksum": "0069f39e18164e797e3f5f19896f28fe9203077161434ad4603018319a460a69",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_61c56ecbbeb31cba7fc89fd9",
+   "predicate": "Led By",
+   "subjectTitle": "Dr. Haran",
+   "objectTitle": "Camp clinic",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_2e7dbca97527f56ab1ff7347",
+    "pageId": "page_nybc314298_0210",
+    "scanIndex": 210,
+    "leafNumber": 209,
+    "printedPage": null,
+    "passageCharStart": 603,
+    "passageCharEnd": 646,
+    "normalizedPassageCharStart": 603,
+    "normalizedPassageCharEnd": 646,
+    "pageCharStart": 1298,
+    "pageCharEnd": 1341,
+    "quote": "דר. הארן איז געװען דער הויפט פון דער קליניק",
+    "normalizedQuote": "דר. הארן איז געװען דער הויפט פון דער קליניק",
+    "modelQuote": "דר. הארן איז געװען דער הויפט פון דער קליניק",
+    "bbox": {
+     "left": 1439,
+     "top": 3081,
+     "right": 2925,
+     "bottom": 3163
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n209/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "53260fc2e2160e4beab4f5a9d39467615a8c683110422e456c26fb2c8d00029e",
+    "normalizedPassageChecksum": "0069f39e18164e797e3f5f19896f28fe9203077161434ad4603018319a460a69",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  },
+  {
+   "id": "claim_candidate_65bc4f0041ab5a40ac6d38bd",
+   "predicate": "Located In",
+   "subjectTitle": "Camp clinic",
+   "objectTitle": "Camp",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The passage locates the clinic and hospital in a bunker; it does not explicitly locate the bunker in the camp.",
+   "evidence": {
+    "passageId": "passage_2e7dbca97527f56ab1ff7347",
+    "pageId": "page_nybc314298_0210",
+    "scanIndex": 210,
+    "leafNumber": 209,
+    "printedPage": null,
+    "passageCharStart": 541,
+    "passageCharEnd": 582,
+    "normalizedPassageCharStart": 541,
+    "normalizedPassageCharEnd": 582,
+    "pageCharStart": 1236,
+    "pageCharEnd": 1277,
+    "quote": "א\nקליניק און א קלײנעם שפיטאל אין א בוגקער",
+    "normalizedQuote": "א\nקליניק און א קלײנעם שפיטאל אין א בוגקער",
+    "modelQuote": "א קליניק און א קלײנעם שפיטאל אין א בוגקער",
+    "bbox": {
+     "left": 563,
+     "top": 2847,
+     "right": 2927,
+     "bottom": 3047
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n209/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "53260fc2e2160e4beab4f5a9d39467615a8c683110422e456c26fb2c8d00029e",
+    "normalizedPassageChecksum": "0069f39e18164e797e3f5f19896f28fe9203077161434ad4603018319a460a69",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [],
+ "connections": [
+  {
+   "id": "mention_063e47de79422db3bb6e2e32",
+   "type": "Person",
+   "title": "Dr. Haran",
+   "relation": "Led By"
+  },
+  {
+   "id": "mention_1bc921c1ec89b9ff923c0ffb",
+   "type": "Place",
+   "title": "Camp",
+   "relation": "Located In"
+  },
+  {
+   "id": "mention_95040e10c09b72be4f5619a5",
+   "type": "Person",
+   "title": "Dr. Isaac Goldberg",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_f665dd9ecc08d8034c5b1196",
+   "type": "Person",
+   "title": "Dr. Shulman",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_a8e86dfc142d73bf196316c5",
+   "type": "Person",
+   "title": "Dr. Isaac Reznik",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_218592ab7ba4e674f38547e2",
+   "type": "Person",
+   "title": "Dr. Leizer Epstein",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_cca4c2a911d37e159a890762",
+   "type": "Person",
+   "title": "Dr. Wallach",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_94369d59ef46bb902c411d90",
+   "type": "Person",
+   "title": "Dr. N. Kaplinsky",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_063e47de79422db3bb6e2e32",
+   "type": "Person",
+   "title": "Dr. Haran",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_8a4b9f0782de4aa0fc66cfe6",
+   "type": "Institution",
+   "title": "Small camp hospital",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_1bc921c1ec89b9ff923c0ffb",
+   "type": "Place",
+   "title": "Camp",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_f019fb1a15440f009e91b705",
+   "type": "Person",
+   "title": "Doctors from Vawkavysk",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2_7b85dd2b932e98a44df3019f",
+   "recordTitle": "The Bunker Camp",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

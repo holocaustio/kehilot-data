@@ -1,0 +1,109 @@
+{
+ "id": "mention_759e851bdb8bfa180e4d415a",
+ "type": "Place",
+ "title": "Porzeva ghetto",
+ "summary": "The ghetto where approximately 50 people remained.",
+ "originalName": "פארזעװער געטא",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 125,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "ghetto",
+ "uncertaintyNote": "The place-name transliteration is uncertain.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_a0efae61c1347311e7241f9b",
+   "pageId": "page_nybc314298_0125",
+   "scanIndex": 125,
+   "leafNumber": 124,
+   "printedPage": null,
+   "passageCharStart": 0,
+   "passageCharEnd": 17,
+   "normalizedPassageCharStart": 0,
+   "normalizedPassageCharEnd": 17,
+   "pageCharStart": 1694,
+   "pageCharEnd": 1711,
+   "quote": "אין פארזעװער געטא",
+   "normalizedQuote": "אין פארזעװער געטא",
+   "modelQuote": "אין פארזעװער געטא",
+   "bbox": {
+    "left": 2193,
+    "top": 4379,
+    "right": 2823,
+    "bottom": 4447
+   },
+   "scanUrl": "https://archive.org/details/nybc314298/page/n124/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+   "passageChecksum": "060f10464a371017cc1a7c84d37db2021532a2c5cb213af80fc4881414a1ee05",
+   "normalizedPassageChecksum": "e3fdd87017a0c6ee511baf84d3a0236343cd4fdb5ae94d7698cdfb2e20784439",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_f847c7ee3ba7223b33fa9e44",
+   "type": "Deportation",
+   "title": "Removal of people remaining in the ghetto",
+   "summary": "About 30 people were taken to Volkovysk; the others were taken to Navidvorer Forest and shot.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_a0efae61c1347311e7241f9b",
+    "pageId": "page_nybc314298_0125",
+    "scanIndex": 125,
+    "leafNumber": 124,
+    "printedPage": null,
+    "passageCharStart": 148,
+    "passageCharEnd": 227,
+    "normalizedPassageCharStart": 148,
+    "normalizedPassageCharEnd": 227,
+    "pageCharStart": 1842,
+    "pageCharEnd": 1921,
+    "quote": "די איבעריגע האבען די דײטשען אװעקגעפירט\nאין נאװידװארער װאלד און זײ דארט דערשאסען",
+    "normalizedQuote": "די איבעריגע האבען די דײטשען אװעקגעפירט\nאין נאװידװארער װאלד און זײ דארט דערשאסען",
+    "modelQuote": "די איבעריגע האבען די דײטשען אװעקגעפירט\nאין נאװידװארער װאלד און זײ דארט דערשאסען",
+    "bbox": {
+     "left": 623,
+     "top": 4597,
+     "right": 2971,
+     "bottom": 4799
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n124/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "060f10464a371017cc1a7c84d37db2021532a2c5cb213af80fc4881414a1ee05",
+    "normalizedPassageChecksum": "e3fdd87017a0c6ee511baf84d3a0236343cd4fdb5ae94d7698cdfb2e20784439",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_f847c7ee3ba7223b33fa9e44",
+   "type": "Event",
+   "title": "Removal of people remaining in the ghetto",
+   "relation": "Participated In",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_027787bfbb8cb7834beff14f",
+   "type": "Place",
+   "title": "Navidvorer Forest",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2_58e414360446f8f1bcdcc301",
+   "recordTitle": "The Events in Porozovo",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

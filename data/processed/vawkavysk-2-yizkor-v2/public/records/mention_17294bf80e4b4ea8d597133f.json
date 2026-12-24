@@ -1,0 +1,218 @@
+{
+ "id": "mention_17294bf80e4b4ea8d597133f",
+ "type": "Organization",
+ "title": "Soviet forces",
+ "summary": "Arrived in Wolkovisk after the pogrom began.",
+ "originalName": "Soviet forces",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 439,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "military force",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_fa18b525b17c78b7cc5b3014",
+   "pageId": "page_nybc314298_0439",
+   "scanIndex": 439,
+   "leafNumber": 438,
+   "printedPage": null,
+   "passageCharStart": 1997,
+   "passageCharEnd": 2018,
+   "normalizedPassageCharStart": 1997,
+   "normalizedPassageCharEnd": 2018,
+   "pageCharStart": 1997,
+   "pageCharEnd": 2018,
+   "quote": "Soviet forces arrived",
+   "normalizedQuote": "Soviet forces arrived",
+   "modelQuote": "Soviet forces arrived",
+   "bbox": {
+    "left": 1806,
+    "top": 4024,
+    "right": 2564,
+    "bottom": 4100
+   },
+   "scanUrl": "https://archive.org/details/nybc314298/page/n438/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+   "passageChecksum": "a38c516f49f37f7de25cf55d1d30508dcc294942f39b5285182a92e303459925",
+   "normalizedPassageChecksum": "893c71b8be634f55477a9928bfaef7a79a083e875c7edbab91f1a1bd03ec1836",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_0383b0745c940f118f85b148",
+   "predicate": "Located In",
+   "subjectTitle": "Soviet forces",
+   "objectTitle": "Wolkovisk",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_fa18b525b17c78b7cc5b3014",
+    "pageId": "page_nybc314298_0439",
+    "scanIndex": 439,
+    "leafNumber": 438,
+    "printedPage": null,
+    "passageCharStart": 1997,
+    "passageCharEnd": 2018,
+    "normalizedPassageCharStart": 1997,
+    "normalizedPassageCharEnd": 2018,
+    "pageCharStart": 1997,
+    "pageCharEnd": 2018,
+    "quote": "Soviet forces arrived",
+    "normalizedQuote": "Soviet forces arrived",
+    "modelQuote": "Soviet forces arrived",
+    "bbox": {
+     "left": 1806,
+     "top": 4024,
+     "right": 2564,
+     "bottom": 4100
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n438/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "a38c516f49f37f7de25cf55d1d30508dcc294942f39b5285182a92e303459925",
+    "normalizedPassageChecksum": "893c71b8be634f55477a9928bfaef7a79a083e875c7edbab91f1a1bd03ec1836",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_1d88a1141415bb024dff6863",
+   "type": "Military Arrival",
+   "title": "Arrival of Soviet forces in Wolkovisk",
+   "summary": "Soviet forces arrived in Wolkovisk the next morning, after the pogrom began.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The event describes military forces arriving, not a migration.",
+   "evidence": {
+    "passageId": "passage_fa18b525b17c78b7cc5b3014",
+    "pageId": "page_nybc314298_0439",
+    "scanIndex": 439,
+    "leafNumber": 438,
+    "printedPage": null,
+    "passageCharStart": 1988,
+    "passageCharEnd": 2018,
+    "normalizedPassageCharStart": 1988,
+    "normalizedPassageCharEnd": 2018,
+    "pageCharStart": 1988,
+    "pageCharEnd": 2018,
+    "quote": "when the Soviet forces arrived",
+    "normalizedQuote": "when the Soviet forces arrived",
+    "modelQuote": "when the Soviet forces arrived",
+    "bbox": {
+     "left": 1438,
+     "top": 4024,
+     "right": 2564,
+     "bottom": 4100
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n438/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "a38c516f49f37f7de25cf55d1d30508dcc294942f39b5285182a92e303459925",
+    "normalizedPassageChecksum": "893c71b8be634f55477a9928bfaef7a79a083e875c7edbab91f1a1bd03ec1836",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_f5b2acf045d1344c56e54007",
+   "type": "Place",
+   "title": "Wolkovisk",
+   "relation": "Located In"
+  },
+  {
+   "id": "event_candidate_1d88a1141415bb024dff6863",
+   "type": "Event",
+   "title": "Arrival of Soviet forces in Wolkovisk",
+   "relation": "Participated In",
+   "role": "Participant"
+  },
+  {
+   "id": "mention_f5b2acf045d1344c56e54007",
+   "type": "Place",
+   "title": "Wolkovisk",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_c39226814ef272aebc140b53",
+   "type": "Institution",
+   "title": "Health Bureau",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_d9691df1c7c3aeccfba2a1d0",
+   "type": "Person",
+   "title": "Rosa Einhorn Pshenitski",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_dec36124affe2685450cd192",
+   "type": "Person",
+   "title": "Dora",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_62d58257bf2c90282f4b1bd0",
+   "type": "Organization",
+   "title": "Polish army",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_21bfdf4678d871989cff212c",
+   "type": "Organization",
+   "title": "Local police",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_1561ebaac061677a12970ffc",
+   "type": "Person",
+   "title": "Alexander Makov",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_5eb2d984b804aea7388e1062",
+   "type": "Person",
+   "title": "Satchevski",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_79a2a61c289a98e1cd397417",
+   "type": "Person",
+   "title": "Yosef Galatski",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_6f694eab1d409c2ee53c8773",
+   "type": "Person",
+   "title": "Itche the dancer",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_99293a2e91374f52f8fb6ba2",
+   "type": "Person",
+   "title": "M. Chantov",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_cdc71362d818ffd09d2a1bdd",
+   "type": "Organization",
+   "title": "Firemen",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2_8e524da4eff53b92ffc019b2",
+   "recordTitle": "Life in Vawkavysk, 1939 (English Account)",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "mention_b849267f8e1b21def5fdf108",
+ "type": "Person",
+ "title": "Shlomo Chaim Heshel",
+ "summary": "His cellars sheltered the Jewish residents during the week before the Germans entered.",
+ "originalName": "שלמה חײם העשעלם",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 116,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "individual",
+ "uncertaintyNote": "The surname’s transliteration is uncertain.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_b7d47eff27dbee86d54adaaf",
+   "pageId": "page_nybc314298_0116",
+   "scanIndex": 116,
+   "leafNumber": 115,
+   "printedPage": null,
+   "passageCharStart": 224,
+   "passageCharEnd": 243,
+   "normalizedPassageCharStart": 224,
+   "normalizedPassageCharEnd": 243,
+   "pageCharStart": 730,
+   "pageCharEnd": 749,
+   "quote": "פון שלמה חײם העשעלם",
+   "normalizedQuote": "פון שלמה חײם העשעלם",
+   "modelQuote": "פון שלמה חײם העשעלם",
+   "bbox": {
+    "left": 653,
+    "top": 2897,
+    "right": 1443,
+    "bottom": 2965
+   },
+   "scanUrl": "https://archive.org/details/nybc314298/page/n115/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+   "passageChecksum": "cddd8a8f329973049504b3722009ac76dd359ca800f42d0577b278560c272b66",
+   "normalizedPassageChecksum": "b715b7dbc4f5cc8c233922e9e31a31ce4273c5a54203ddebb9b9d9d8b7f6c0cf",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_b0d209c59e2d580283cc30e0",
+   "type": "Migration",
+   "title": "Jewish residents shelter in cellars",
+   "summary": "Jewish residents hid in cellars for the week before German forces entered.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "Sheltering does not directly fit an allowed event type; omitted.",
+   "evidence": {
+    "passageId": "passage_b7d47eff27dbee86d54adaaf",
+    "pageId": "page_nybc314298_0116",
+    "scanIndex": 116,
+    "leafNumber": 115,
+    "printedPage": null,
+    "passageCharStart": 121,
+    "passageCharEnd": 243,
+    "normalizedPassageCharStart": 121,
+    "normalizedPassageCharEnd": 243,
+    "pageCharStart": 627,
+    "pageCharEnd": 749,
+    "quote": "די גאנצע װאך, פאר׳ן ארײנמארשירען פון די דײטשען, האבען זיך אלע\nװאלפער אידען אויסבאהאלטען אין די קעלערען פון שלמה חײם העשעלם",
+    "normalizedQuote": "די גאנצע װאך, פאר׳ן ארײנמארשירען פון די דײטשען, האבען זיך אלע\nװאלפער אידען אויסבאהאלטען אין די קעלערען פון שלמה חײם העשעלם",
+    "modelQuote": "די גאנצע װאך, פאר׳ן ארײנמארשירען פון די דײטשען, האבען זיך אלע װאלפער אידען אויסבאהאלטען אין די קעלערען פון שלמה חײם העשעלם",
+    "bbox": {
+     "left": 653,
+     "top": 2771,
+     "right": 3009,
+     "bottom": 2969
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n115/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "cddd8a8f329973049504b3722009ac76dd359ca800f42d0577b278560c272b66",
+    "normalizedPassageChecksum": "b715b7dbc4f5cc8c233922e9e31a31ce4273c5a54203ddebb9b9d9d8b7f6c0cf",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_b0d209c59e2d580283cc30e0",
+   "type": "Event",
+   "title": "Jewish residents shelter in cellars",
+   "relation": "Participated In",
+   "role": "Witness"
+  },
+  {
+   "id": "mention_b9dfb1dcc577a2413ae0c588",
+   "type": "Place",
+   "title": "Vawk",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ef43ecbf122f789e42237942",
+   "type": "Organization",
+   "title": "Germans",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_63d35d1a49e15026c1490c0c",
+   "type": "Institution",
+   "title": "Judenrat",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ff9a5d0a1e97bb8cea7094ed",
+   "type": "Person",
+   "title": "Fayshe Rubinson (Grunes)",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_38fbec24f1641041f0e44921",
+   "type": "Organization",
+   "title": "Nazis",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2_c4939f98c317161e2281beee",
+   "recordTitle": "The Events in Volpa",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

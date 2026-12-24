@@ -1,0 +1,188 @@
+{
+ "id": "mention_2bad92dfb16023287b00ce71",
+ "type": "Person",
+ "title": "Dora's father",
+ "summary": "Dora's father, ill with typhus, was shot by the Nazis.",
+ "originalName": "Dora's father",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 401,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "uncertaintyNote": "The passage gives no name.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_578dc5147b4d263cedb0d3e1",
+   "pageId": "page_nybc314298_0401",
+   "scanIndex": 401,
+   "leafNumber": 400,
+   "printedPage": null,
+   "passageCharStart": 2092,
+   "passageCharEnd": 2119,
+   "normalizedPassageCharStart": 2092,
+   "normalizedPassageCharEnd": 2119,
+   "pageCharStart": 2092,
+   "pageCharEnd": 2119,
+   "quote": "Her father, ill with typhus",
+   "normalizedQuote": "Her father, ill with typhus",
+   "modelQuote": "Her father, ill with typhus",
+   "bbox": {
+    "left": 1226,
+    "top": 4102,
+    "right": 2216,
+    "bottom": 4194
+   },
+   "scanUrl": "https://archive.org/details/nybc314298/page/n400/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+   "passageChecksum": "3168a7fd4546a21ad9fcaaba8bcd7eee63ca8e049960083dbd40e037a7a65197",
+   "normalizedPassageChecksum": "a9ba7b2b968b38f5abb891f5e5977c3cc31deeaf31e341f28dd00f1c2751831a",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_19ce1c72d2378c2ebe0dc030",
+   "predicate": "Murdered By",
+   "subjectTitle": "Dora's father",
+   "objectTitle": "Wolkovisk",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "Wolkovisk is not explicitly stated as the place where he was shot.",
+   "evidence": {
+    "passageId": "passage_578dc5147b4d263cedb0d3e1",
+    "pageId": "page_nybc314298_0401",
+    "scanIndex": 401,
+    "leafNumber": 400,
+    "printedPage": null,
+    "passageCharStart": 2164,
+    "passageCharEnd": 2190,
+    "normalizedPassageCharStart": 2164,
+    "normalizedPassageCharEnd": 2190,
+    "pageCharStart": 2164,
+    "pageCharEnd": 2190,
+    "quote": "had been shot by the Nazis",
+    "normalizedQuote": "had been shot by the Nazis",
+    "modelQuote": "had been shot by the Nazis",
+    "bbox": {
+     "left": 1550,
+     "top": 4202,
+     "right": 2592,
+     "bottom": 4292
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n400/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "3168a7fd4546a21ad9fcaaba8bcd7eee63ca8e049960083dbd40e037a7a65197",
+    "normalizedPassageChecksum": "a9ba7b2b968b38f5abb891f5e5977c3cc31deeaf31e341f28dd00f1c2751831a",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_b4e94b0a8e23b9a8988b3f04",
+   "type": "Murder",
+   "title": "Dora's father was shot",
+   "summary": "Dora's father, ill with typhus, was shot by the Nazis.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_578dc5147b4d263cedb0d3e1",
+    "pageId": "page_nybc314298_0401",
+    "scanIndex": 401,
+    "leafNumber": 400,
+    "printedPage": null,
+    "passageCharStart": 2092,
+    "passageCharEnd": 2191,
+    "normalizedPassageCharStart": 2092,
+    "normalizedPassageCharEnd": 2191,
+    "pageCharStart": 2092,
+    "pageCharEnd": 2191,
+    "quote": "Her father, ill with typhus and unable to leave\nwith the last transport had been shot by the Nazis.",
+    "normalizedQuote": "Her father, ill with typhus and unable to leave\nwith the last transport had been shot by the Nazis.",
+    "modelQuote": "Her father, ill with typhus and unable to leave\nwith the last transport had been shot by the Nazis.",
+    "bbox": {
+     "left": 688,
+     "top": 4102,
+     "right": 2974,
+     "bottom": 4292
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n400/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "3168a7fd4546a21ad9fcaaba8bcd7eee63ca8e049960083dbd40e037a7a65197",
+    "normalizedPassageChecksum": "a9ba7b2b968b38f5abb891f5e5977c3cc31deeaf31e341f28dd00f1c2751831a",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_0326e370789a9f57f294736f",
+   "type": "Community",
+   "title": "Jewish Community of Wolkovisk",
+   "relation": "Murdered By"
+  },
+  {
+   "id": "event_candidate_b4e94b0a8e23b9a8988b3f04",
+   "type": "Event",
+   "title": "Dora's father was shot",
+   "relation": "Participated In",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_0326e370789a9f57f294736f",
+   "type": "Community",
+   "title": "Jewish Community of Wolkovisk",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_4a1438204e67eedfc9731fc9",
+   "type": "Organization",
+   "title": "Gestapo",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_9d792e3c0082a868c7f34866",
+   "type": "Person",
+   "title": "Sheine Lifshitz",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_0897c0cbde1c9501cfcc1b53",
+   "type": "Person",
+   "title": "Dora",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_28d8b679b534b9bf0dd40022",
+   "type": "Person",
+   "title": "Dr. Rosa Einhorn Pshenitski",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_39d3aeeedfbae97e0a176fb2",
+   "type": "Person",
+   "title": "Stevka",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_931604fe9f08b7cbd4317771",
+   "type": "Place",
+   "title": "Auschwitz",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2_9c6085be05ab9978709bab7a",
+   "recordTitle": "At Auschwitz (English Account)",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

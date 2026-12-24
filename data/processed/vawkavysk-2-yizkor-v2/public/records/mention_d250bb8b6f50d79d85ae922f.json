@@ -1,0 +1,176 @@
+{
+ "id": "mention_d250bb8b6f50d79d85ae922f",
+ "type": "Person",
+ "title": "Chaperin",
+ "summary": "Narrator who was injured at work and hospitalized in January 1944.",
+ "originalName": "טשאפערין",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 273,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "narrator",
+ "uncertaintyNote": "The excerpt names Chaperin in a phrase about the incident; exact identity and name form are unclear.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_ab6399befc921525536fc428",
+   "pageId": "page_nybc314298_0273",
+   "scanIndex": 273,
+   "leafNumber": 272,
+   "printedPage": null,
+   "passageCharStart": 0,
+   "passageCharEnd": 32,
+   "normalizedPassageCharStart": 0,
+   "normalizedPassageCharEnd": 32,
+   "pageCharStart": 1109,
+   "pageCharEnd": 1141,
+   "quote": "מיט טשאפערין האט אין יאנואר 1944",
+   "normalizedQuote": "מיט טשאפערין האט אין יאנואר 1944",
+   "modelQuote": "מיט טשאפערין האט אין יאנואר 1944",
+   "bbox": {
+    "left": 1611,
+    "top": 3025,
+    "right": 2791,
+    "bottom": 3085
+   },
+   "scanUrl": "https://archive.org/details/nybc314298/page/n272/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+   "passageChecksum": "b663da10347c9d69fc8e62b78cf2247baeb15fe36dadb9d9be7fd3e464922048",
+   "normalizedPassageChecksum": "43e8aa18a345b374f223ade6a3bec037f6612a13fd4bcb288d9d3540ee93d9af",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_406cde80fb073e5e0c4e91d5",
+   "predicate": "Imprisoned At",
+   "subjectTitle": "Chaperin",
+   "objectTitle": "Camp",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "The camp is unnamed.",
+   "evidence": {
+    "passageId": "passage_ab6399befc921525536fc428",
+    "pageId": "page_nybc314298_0273",
+    "scanIndex": 273,
+    "leafNumber": 272,
+    "printedPage": null,
+    "passageCharStart": 58,
+    "passageCharEnd": 78,
+    "normalizedPassageCharStart": 58,
+    "normalizedPassageCharEnd": 78,
+    "pageCharStart": 1167,
+    "pageCharEnd": 1187,
+    "quote": "אין\nדעם שוידער־לאגער",
+    "normalizedQuote": "אין\nדעם שוידער־לאגער",
+    "modelQuote": "אין דעם שוידער־לאגער",
+    "bbox": {
+     "left": 631,
+     "top": 3023,
+     "right": 2937,
+     "bottom": 3201
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n272/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "b663da10347c9d69fc8e62b78cf2247baeb15fe36dadb9d9be7fd3e464922048",
+    "normalizedPassageChecksum": "43e8aa18a345b374f223ade6a3bec037f6612a13fd4bcb288d9d3540ee93d9af",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  },
+  {
+   "id": "claim_candidate_3c2527fa2df9866816784e60",
+   "predicate": "Lived At",
+   "subjectTitle": "Chaperin",
+   "objectTitle": "Hospital",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_ab6399befc921525536fc428",
+    "pageId": "page_nybc314298_0273",
+    "scanIndex": 273,
+    "leafNumber": 272,
+    "printedPage": null,
+    "passageCharStart": 541,
+    "passageCharEnd": 588,
+    "normalizedPassageCharStart": 541,
+    "normalizedPassageCharEnd": 588,
+    "pageCharStart": 1650,
+    "pageCharEnd": 1697,
+    "quote": "ער איז\nארײנגעלײגט געװארען אין א כירורגישען בלאק",
+    "normalizedQuote": "ער איז\nארײנגעלײגט געװארען אין א כירורגישען בלאק",
+    "modelQuote": "ער איז ארײנגעלײגט געװארען אין א כירורגישען בלאק",
+    "bbox": {
+     "left": 625,
+     "top": 3995,
+     "right": 2935,
+     "bottom": 4189
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n272/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "b663da10347c9d69fc8e62b78cf2247baeb15fe36dadb9d9be7fd3e464922048",
+    "normalizedPassageChecksum": "43e8aa18a345b374f223ade6a3bec037f6612a13fd4bcb288d9d3540ee93d9af",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [],
+ "connections": [
+  {
+   "id": "mention_1bc921c1ec89b9ff923c0ffb",
+   "type": "Place",
+   "title": "Camp",
+   "relation": "Imprisoned At"
+  },
+  {
+   "id": "mention_57dfa2f428ddd62c56845910",
+   "type": "Institution",
+   "title": "Hospital",
+   "relation": "Lived At"
+  },
+  {
+   "id": "event_candidate_15f0d176d82fa2c0d10c7194",
+   "type": "Event",
+   "title": "Workplace injury and hospitalization",
+   "relation": "Participated In",
+   "role": "Subject"
+  },
+  {
+   "id": "mention_1bc921c1ec89b9ff923c0ffb",
+   "type": "Place",
+   "title": "Camp",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_57dfa2f428ddd62c56845910",
+   "type": "Institution",
+   "title": "Hospital",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_20f36c13c7e76fe24009f31e",
+   "type": "Person",
+   "title": "Dr. Marek Kaplan",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_6ee18ff0e4e03ff8197aa5b1",
+   "type": "Institution",
+   "title": "Hospital department",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2_66b4d3bc312fb0c20140fbaf",
+   "recordTitle": "The Women's Camp in Auschwitz",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

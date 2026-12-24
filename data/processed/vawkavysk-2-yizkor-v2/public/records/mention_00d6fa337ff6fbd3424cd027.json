@@ -1,0 +1,177 @@
+{
+ "id": "mention_00d6fa337ff6fbd3424cd027",
+ "type": "Person",
+ "title": "Dr. Matskevitch",
+ "summary": "One of the people sent to Siberia.",
+ "originalName": "דר. מאצקעוױטש",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 157,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "doctor",
+ "uncertaintyNote": "Name transliteration is uncertain.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_68a4eeda9a533b4bbe0c43c4",
+   "pageId": "page_nybc314298_0157",
+   "scanIndex": 157,
+   "leafNumber": 156,
+   "printedPage": null,
+   "passageCharStart": 664,
+   "passageCharEnd": 677,
+   "normalizedPassageCharStart": 664,
+   "normalizedPassageCharEnd": 677,
+   "pageCharStart": 1880,
+   "pageCharEnd": 1893,
+   "quote": "דר. מאצקעוױטש",
+   "normalizedQuote": "דר. מאצקעוױטש",
+   "modelQuote": "דר. מאצקעוױטש",
+   "bbox": {
+    "left": 1775,
+    "top": 4501,
+    "right": 2311,
+    "bottom": 4559
+   },
+   "scanUrl": "https://archive.org/details/nybc314298/page/n156/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+   "passageChecksum": "97cffa6faecf3539f91796b1f0a22c2dc95ca32a7aef24536c77c4b5ad0f7fc7",
+   "normalizedPassageChecksum": "e600f64899910d16cc5852ded500b956d5ed110bf10d243e07152de6a25db793",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_f1f7d54708393e714d73ec2b",
+   "predicate": "Deported To",
+   "subjectTitle": "Dr. Matskevitch",
+   "objectTitle": "Siberia",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "Included among those sent to Siberia, though the passage describes deportation collectively.",
+   "evidence": {
+    "passageId": "passage_68a4eeda9a533b4bbe0c43c4",
+    "pageId": "page_nybc314298_0157",
+    "scanIndex": 157,
+    "leafNumber": 156,
+    "printedPage": null,
+    "passageCharStart": 664,
+    "passageCharEnd": 677,
+    "normalizedPassageCharStart": 664,
+    "normalizedPassageCharEnd": 677,
+    "pageCharStart": 1880,
+    "pageCharEnd": 1893,
+    "quote": "דר. מאצקעוױטש",
+    "normalizedQuote": "דר. מאצקעוױטש",
+    "modelQuote": "דר. מאצקעוױטש",
+    "bbox": {
+     "left": 1775,
+     "top": 4501,
+     "right": 2311,
+     "bottom": 4559
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n156/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "97cffa6faecf3539f91796b1f0a22c2dc95ca32a7aef24536c77c4b5ad0f7fc7",
+    "normalizedPassageChecksum": "e600f64899910d16cc5852ded500b956d5ed110bf10d243e07152de6a25db793",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_0db44dd89028ed4b4fec096c",
+   "type": "Deportation",
+   "title": "People sent to Siberia",
+   "summary": "The passage reports that refugees and other people, including named Vawkavysk residents, were sent to Siberia.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_68a4eeda9a533b4bbe0c43c4",
+    "pageId": "page_nybc314298_0157",
+    "scanIndex": 157,
+    "leafNumber": 156,
+    "printedPage": null,
+    "passageCharStart": 504,
+    "passageCharEnd": 536,
+    "normalizedPassageCharStart": 504,
+    "normalizedPassageCharEnd": 536,
+    "pageCharStart": 1720,
+    "pageCharEnd": 1752,
+    "quote": "די רוסען האבען\nפארשיקט קײן סיביר",
+    "normalizedQuote": "די רוסען האבען\nפארשיקט קײן סיביר",
+    "modelQuote": "די רוסען האבען פארשיקט קײן סיביר",
+    "bbox": {
+     "left": 623,
+     "top": 4139,
+     "right": 2955,
+     "bottom": 4331
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n156/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "97cffa6faecf3539f91796b1f0a22c2dc95ca32a7aef24536c77c4b5ad0f7fc7",
+    "normalizedPassageChecksum": "e600f64899910d16cc5852ded500b956d5ed110bf10d243e07152de6a25db793",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_3f509d8c4e7097078ec1b756",
+   "type": "Place",
+   "title": "Siberia",
+   "relation": "Deported To"
+  },
+  {
+   "id": "event_candidate_0db44dd89028ed4b4fec096c",
+   "type": "Event",
+   "title": "People sent to Siberia",
+   "relation": "Participated In",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_1775e31b489a73f4ba79f897",
+   "type": "Person",
+   "title": "Dr. Goldberg",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_1105863c579a68dd08cb442b",
+   "type": "Place",
+   "title": "Broad Street",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_3f509d8c4e7097078ec1b756",
+   "type": "Place",
+   "title": "Siberia",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_2770d6846a5a9d63929ffcae",
+   "type": "Person",
+   "title": "Samuel Kaplan",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_01c15451516c29809b580ff0",
+   "type": "Community",
+   "title": "Vawkavysk Jewish community",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2_f855c09abb2f35b99a321879",
+   "recordTitle": "Outbreak of the German-Soviet War",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

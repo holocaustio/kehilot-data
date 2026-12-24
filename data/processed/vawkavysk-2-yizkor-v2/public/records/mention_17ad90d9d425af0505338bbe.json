@@ -1,0 +1,143 @@
+{
+ "id": "mention_17ad90d9d425af0505338bbe",
+ "type": "Place",
+ "title": "Swisłocz railway station",
+ "summary": "Station where deportees were placed in railway wagons.",
+ "originalName": "סטאנציע סװיסלאטש",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 105,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "railway station",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_528c3f1d1c77d3aac5cf9535",
+   "pageId": "page_nybc314298_0105",
+   "scanIndex": 105,
+   "leafNumber": 104,
+   "printedPage": null,
+   "passageCharStart": 110,
+   "passageCharEnd": 126,
+   "normalizedPassageCharStart": 110,
+   "normalizedPassageCharEnd": 126,
+   "pageCharStart": 110,
+   "pageCharEnd": 126,
+   "quote": "סטאנציע סװיסלאטש",
+   "normalizedQuote": "סטאנציע סװיסלאטש",
+   "modelQuote": "סטאנציע סװיסלאטש",
+   "bbox": {
+    "left": 1143,
+    "top": 719,
+    "right": 1785,
+    "bottom": 793
+   },
+   "scanUrl": "https://archive.org/details/nybc314298/page/n104/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+   "passageChecksum": "7e50e4dea6973bd08ec39931911a17822ea9d5801653a8482a6d9c3ec9464cd4",
+   "normalizedPassageChecksum": "3f47c283f8b9902ad3bab38f054af8fd9dd7a2abb2c4db8f063666998309fcb1",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_0ccfbfc3ea332fcfcd28b0aa",
+   "type": "Deportation",
+   "title": "Deportation of Jews by train from Swisłocz",
+   "summary": "Jews were placed in crowded wagons and a train departed toward Volkovysk; others were taken to Vishnik Forest.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_528c3f1d1c77d3aac5cf9535",
+    "pageId": "page_nybc314298_0105",
+    "scanIndex": 105,
+    "leafNumber": 104,
+    "printedPage": null,
+    "passageCharStart": 513,
+    "passageCharEnd": 563,
+    "normalizedPassageCharStart": 513,
+    "normalizedPassageCharEnd": 563,
+    "pageCharStart": 513,
+    "pageCharEnd": 563,
+    "quote": "די באן איז אפגעפארען\nאין דער ריכטונג פון װאלקאװיסק",
+    "normalizedQuote": "די באן איז אפגעפארען\nאין דער ריכטונג פון װאלקאװיסק",
+    "modelQuote": "די באן איז אפגעפארען אין דער ריכטונג פון װאלקאװיסק",
+    "bbox": {
+     "left": 591,
+     "top": 1429,
+     "right": 2939,
+     "bottom": 1601
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n104/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "7e50e4dea6973bd08ec39931911a17822ea9d5801653a8482a6d9c3ec9464cd4",
+    "normalizedPassageChecksum": "3f47c283f8b9902ad3bab38f054af8fd9dd7a2abb2c4db8f063666998309fcb1",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_0ccfbfc3ea332fcfcd28b0aa",
+   "type": "Event",
+   "title": "Deportation of Jews by train from Swisłocz",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_ff708b3cca99892cfd664a92",
+   "type": "Place",
+   "title": "Swisłocz",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_bb6bbfa8dc1d7fda4adad1f6",
+   "type": "Place",
+   "title": "Brisker Street",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_f140e84fb51ccbe419f48729",
+   "type": "Place",
+   "title": "Volkovysk",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_f128638717e243579f6eb074",
+   "type": "Place",
+   "title": "Vishnik Forest",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_3cd6fa6d6e8de606d99f0d27",
+   "type": "Place",
+   "title": "Rudavker Street",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_039159b932323d29fbcfbeb9",
+   "type": "Place",
+   "title": "Hoypisher Street",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_db5a259454c925341fb07686",
+   "type": "Person",
+   "title": "Rabbi Chaim Yaakov Mishkinsky",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2_54fe3215edaf97c9746cfca0",
+   "recordTitle": "The Destruction of Svislach",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

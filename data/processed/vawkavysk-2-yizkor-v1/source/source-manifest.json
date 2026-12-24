@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-24T08:02:07.827Z",
+  "community": {
+    "id": "community_vawkavysk_2",
+    "displayName": "vawkavysk-2",
+    "canonicalName": "vawkavysk-2",
+    "country": "Belarus"
+  },
+  "book": {
+    "id": "book_nybc314298",
+    "communityId": "community_vawkavysk_2",
+    "internetArchiveId": "nybc314298",
+    "title": "Ṿolḳoṿisḳer yizker-bukh",
+    "alternateTitle": null,
+    "authors": [],
+    "publication": "Nyu-Yorḳ : [O. fg.]",
+    "language": "yi",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc314298",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "5e5d64c9c0d92d68a6de326acf2d073bfd31b40ff8de23470ec7033ba8e6db41",
+      "djvuXml": "fc1b126067c32d765e336427fe40bfb859433f01e9f3f384f9844dfe45257b8c",
+      "scandataXml": "75a61c81166ec5fed1fe4ecd612b0c82edc47e2f946e8580e9f0adb3ed11912c",
+      "pdf": "0e648977a944e253ada68149eab5d7ab1ecc5978dcbf0a6aa4afdc9d7b248c15"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 488,
+    "pagesWithText": 480,
+    "passages": 985,
+    "words": 155563,
+    "normalizationEdits": 151284,
+    "joinedFragments": 138781,
+    "softLineBreaks": 12503
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

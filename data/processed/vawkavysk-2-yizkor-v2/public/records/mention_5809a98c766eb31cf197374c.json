@@ -1,0 +1,164 @@
+{
+ "id": "mention_5809a98c766eb31cf197374c",
+ "type": "Person",
+ "title": "Izik Navik",
+ "summary": "Named among Jews shot that day.",
+ "originalName": "אײזיק נאװיק",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 122,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "individual",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_423e1f78befa93da7e3a15a8",
+   "pageId": "page_nybc314298_0122",
+   "scanIndex": 122,
+   "leafNumber": 121,
+   "printedPage": null,
+   "passageCharStart": 292,
+   "passageCharEnd": 303,
+   "normalizedPassageCharStart": 292,
+   "normalizedPassageCharEnd": 303,
+   "pageCharStart": 1183,
+   "pageCharEnd": 1194,
+   "quote": "אײזיק נאװיק",
+   "normalizedQuote": "אײזיק נאװיק",
+   "modelQuote": "אײזיק נאװיק",
+   "bbox": {
+    "left": 1059,
+    "top": 2757,
+    "right": 1493,
+    "bottom": 2813
+   },
+   "scanUrl": "https://archive.org/details/nybc314298/page/n121/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+   "passageChecksum": "6a8738df3ccb716d57266b03c3b047d4cd113df816dd9eb39dfb58f53181bd8f",
+   "normalizedPassageChecksum": "98070d6a69b4c7c3fd9c82f0dcb9378eb3954788c31d25ae132ff760460dfd76",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_6f9e71e79837a6825133b30b",
+   "predicate": "Murdered At",
+   "subjectTitle": "Izik Navik",
+   "objectTitle": "Parzeve",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "The text says many Jews were shot but does not explicitly state the location of every named person.",
+   "evidence": {
+    "passageId": "passage_423e1f78befa93da7e3a15a8",
+    "pageId": "page_nybc314298_0122",
+    "scanIndex": 122,
+    "leafNumber": 121,
+    "printedPage": null,
+    "passageCharStart": 186,
+    "passageCharEnd": 195,
+    "normalizedPassageCharStart": 186,
+    "normalizedPassageCharEnd": 195,
+    "pageCharStart": 1077,
+    "pageCharEnd": 1086,
+    "quote": "פיל אידען",
+    "normalizedQuote": "פיל אידען",
+    "modelQuote": "פיל אידען",
+    "bbox": {
+     "left": 2651,
+     "top": 2625,
+     "right": 2973,
+     "bottom": 2701
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n121/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "6a8738df3ccb716d57266b03c3b047d4cd113df816dd9eb39dfb58f53181bd8f",
+    "normalizedPassageChecksum": "98070d6a69b4c7c3fd9c82f0dcb9378eb3954788c31d25ae132ff760460dfd76",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_79887749eb04389f5b201a39",
+   "type": "Murder",
+   "title": "Shooting of Jews in Parzeve",
+   "summary": "Many Jews, including members of a named family and named individuals, were shot that day.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_423e1f78befa93da7e3a15a8",
+    "pageId": "page_nybc314298_0122",
+    "scanIndex": 122,
+    "leafNumber": 121,
+    "printedPage": null,
+    "passageCharStart": 140,
+    "passageCharEnd": 195,
+    "normalizedPassageCharStart": 140,
+    "normalizedPassageCharEnd": 195,
+    "pageCharStart": 1031,
+    "pageCharEnd": 1086,
+    "quote": "יענעם טאג זײנען אהן א פארװאם דערשאסען געװארען\nפיל אידען",
+    "normalizedQuote": "יענעם טאג זײנען אהן א פארװאם דערשאסען געװארען\nפיל אידען",
+    "modelQuote": "יענעם טאג זײנען אהן א פארװאם דערשאסען געװארען פיל אידען",
+    "bbox": {
+     "left": 619,
+     "top": 2515,
+     "right": 2973,
+     "bottom": 2701
+    },
+    "scanUrl": "https://archive.org/details/nybc314298/page/n121/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc314298/nybc314298.pdf",
+    "passageChecksum": "6a8738df3ccb716d57266b03c3b047d4cd113df816dd9eb39dfb58f53181bd8f",
+    "normalizedPassageChecksum": "98070d6a69b4c7c3fd9c82f0dcb9378eb3954788c31d25ae132ff760460dfd76",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_8b011708d1aef76549e2ff14",
+   "type": "Place",
+   "title": "Parzeve",
+   "relation": "Murdered At"
+  },
+  {
+   "id": "event_candidate_79887749eb04389f5b201a39",
+   "type": "Event",
+   "title": "Shooting of Jews in Parzeve",
+   "relation": "Participated In",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_8b011708d1aef76549e2ff14",
+   "type": "Place",
+   "title": "Parzeve",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_037511458b3fe16595f965c2",
+   "type": "Place",
+   "title": "the priest's house",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ea15454417c449c94412b439",
+   "type": "Organization",
+   "title": "German Army",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_vawkavysk_2_58e414360446f8f1bcdcc301",
+   "recordTitle": "The Events in Porozovo",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}
