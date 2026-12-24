@@ -3,11 +3,11 @@
 #
 # No password is needed: GitHub signs this run's identity, and the site accepts only this
 # repository's main branch. If a run failed, "Run workflow" catches up on everything missed.
-name: Update the site (rehearsal)
+name: Update the site
 
 on:
   push:
-    branches: [claude/restore-lost-edits]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      SITE: https://kehilot-reader-test.alontest.workers.dev
+      SITE: https://www.yadkehilot.com
     steps:
       - name: Ask the site to update
         run: |
