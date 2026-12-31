@@ -1,0 +1,1730 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-31T09:59:44.354Z",
+  "community": {
+    "id": "community_hrodna",
+    "displayName": "hrodna",
+    "canonicalName": "hrodna",
+    "country": "Belarus"
+  },
+  "book": {
+    "id": "book_nybc313779",
+    "title": "Grodnah = Grodne"
+  },
+  "source": {
+    "selectedVersion": "hrodna-yizkor-v2",
+    "graphPath": "data/processed/hrodna-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "6f7e16a2c321be0cefb35526ae79dbc38869cfb4c09f4bfbecdf833cb97522bc",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Jewish Hrodna through its memorial book",
+    "summary": "Jewish Hrodna was a long-established community whose history included religious learning, communal institutions, schools, political movements, factories, commerce, and family life. The memorial book traces an arc from medieval rights and nineteenth-century communal development through German occupation, ghettoization, deportation, murder, resistance, and survival. It also shows how survivors and Jews living abroad preserved the community’s history through testimony, photographs, archives, and the Yizkor book itself. Exploring these paths will help readers understand both the richness of Hrodna before the Holocaust and the ways its people confronted destruction and remembered what was lost."
+  },
+  "paths": [
+    {
+      "id": "path_origins_institutions",
+      "theme": "COMMUNITY_LIFE",
+      "title": "How did Jewish Hrodna become an established community?",
+      "description": "This path follows Hrodna from its medieval Jewish charter through communal leadership, religious scholarship, and institutions of mutual aid. By the end, readers will understand that the community’s later life rested on centuries of organization, learning, and collective responsibility.",
+      "question": "What foundations sustained Jewish life in Hrodna over the centuries?",
+      "steps": [
+        {
+          "title": "Legal recognition and continuity",
+          "summary": "The memorial book records a special charter for Hrodna’s Jews in 1389 and a confirmation of Jewish rights in 1578. These accounts present communal life as developing within changing political authorities while retaining recognized forms of Jewish organization.",
+          "recordIds": [
+            "event_candidate_17dae6b267147b2683c29f3c",
+            "event_candidate_b7216360a4703b1f475e3834"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_17dae6b267147b2683c29f3c",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Granting of Grodna Jewish charter",
+              "summary": "The Lithuanian grand duke granted Grodna’s Jews a special charter on June 18, 1389, at Lutsk.",
+              "dateStart": "1389-06-18",
+              "dateEnd": "1389-06-18",
+              "scanIndex": 18,
+              "printedPage": null,
+              "passageId": "passage_f0e0e1cc3cbff58d0db34efb",
+              "quote": "כתב־הקיו ם המיוח ד ליהוד י גרודנ ה נית ן לה ם ב־ 18 ביונ י 1389 בלויצ ק (לוצק)"
+            },
+            {
+              "recordId": "event_candidate_b7216360a4703b1f475e3834",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Confirmation of Jewish rights",
+              "summary": "Stephen Báthory confirmed Jewish rights in 1578.",
+              "dateStart": "1578",
+              "dateEnd": "",
+              "scanIndex": 21,
+              "printedPage": null,
+              "passageId": "passage_378a577a66adf4036bb1ed63",
+              "quote": "איש ר ב־ 1578 א ת זכויותיהם"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Religious leadership and learning",
+          "summary": "The book names rabbis and communal leaders who served Hrodna across the seventeenth and eighteenth centuries, including concurrent rabbinic service in 1634–1636 and Mordechai Epstein’s communal leadership from 1700 to 1733. It also records religious works associated with Hrodna scholars, showing the community as a center of study as well as administration.",
+          "recordIds": [
+            "event_candidate_6b096a5d4b59136ff1e382cc",
+            "event_candidate_7365fbe463c076b55560a9bd",
+            "mention_116af084ba2d4915dcaee0ac",
+            "mention_6e78188e812337aabd94a0dd"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_6b096a5d4b59136ff1e382cc",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Rabbis serve concurrently in Grodno",
+              "summary": "Yitzhak-Isaac Katz and Yehoshua HaShil Harif served in Grodno concurrently.",
+              "dateStart": "1634",
+              "dateEnd": "1636",
+              "scanIndex": 30,
+              "printedPage": null,
+              "passageId": "passage_507b9ba78701d812d55ac718",
+              "quote": "שניה ם בע ת ובעונ ה אח ת"
+            },
+            {
+              "recordId": "event_candidate_7365fbe463c076b55560a9bd",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Mordechai Epstein serves as communal leader",
+              "summary": "Mordechai son of Joshua Halevi Epstein served as Grodno's communal leader during 1700–1733.",
+              "dateStart": "1700",
+              "dateEnd": "1733",
+              "scanIndex": 32,
+              "printedPage": null,
+              "passageId": "passage_c2c89e67ad635b51c3a24f02",
+              "quote": "בשני ם ת״ ם—תצ״ג , 1700 — 1733"
+            },
+            {
+              "recordId": "mention_116af084ba2d4915dcaee0ac",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Kav ve-Naki",
+              "summary": "Commentary on the Mishnah published in 1792.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 44,
+              "printedPage": null,
+              "passageId": "passage_a44cefdb81e1f16af4486605",
+              "quote": "ע ם פירו ש \"ק ב ונקי \" (תקנ״ב )"
+            },
+            {
+              "recordId": "mention_6e78188e812337aabd94a0dd",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Yesod VeShoresh HaAvodah",
+              "summary": "Work associated with Alexander Ziskind, who was known as its author.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 40,
+              "printedPage": null,
+              "passageId": "passage_a84ca3ef6878a53d4466b6bf",
+              "quote": "בע ל \"יסו ד ושור ש העבודה\""
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Institutions of education and mutual aid",
+          "summary": "The Talmud Torah was established in 1844, followed by the Kollel Horadna in 1851, a study house for cart drivers in 1852, and a mutual-aid fund in 1864. Together, these records show religious education, occupational fellowship, and charitable support functioning as connected parts of communal life.",
+          "recordIds": [
+            "event_candidate_2c60864f339d9d18f175a215",
+            "event_candidate_f4d6f77f95998db0d253d5e9",
+            "event_candidate_db322971eea7a0a6333530a5",
+            "event_candidate_6bd7afa90aeb6f70f488a65a"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_2c60864f339d9d18f175a215",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Talmud Torah established",
+              "summary": "The Talmud Torah was established in Grodna in 1844.",
+              "dateStart": "1844",
+              "dateEnd": "",
+              "scanIndex": 63,
+              "printedPage": null,
+              "passageId": "passage_453792754a6e5c7d39743a49",
+              "quote": "תלמוד ־ התורה ״ (ב־ 1844 )"
+            },
+            {
+              "recordId": "event_candidate_f4d6f77f95998db0d253d5e9",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Kollel Horadna",
+              "summary": "Kollel Horadna was founded after the shared kollel began to disintegrate.",
+              "dateStart": "1851",
+              "dateEnd": "1851",
+              "scanIndex": 66,
+              "printedPage": null,
+              "passageId": "passage_5ec59014d7ea1c506692d9d3",
+              "quote": "כול ל הוראדנ א נוס ד בשנ ת 1851"
+            },
+            {
+              "recordId": "event_candidate_db322971eea7a0a6333530a5",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of the Cart Drivers’ Study House",
+              "summary": "The study house was founded in 1852.",
+              "dateStart": "1852",
+              "dateEnd": "1852",
+              "scanIndex": 178,
+              "printedPage": null,
+              "passageId": "passage_fca1c107bc1783bed1027adf",
+              "quote": "״מקר א בעל י עגלות ״ נוס ד בשנ ת 1852"
+            },
+            {
+              "recordId": "event_candidate_6bd7afa90aeb6f70f488a65a",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Gemilut Hasadim fund established",
+              "summary": "The mutual aid fund was established in 1864.",
+              "dateStart": "1864",
+              "dateEnd": "",
+              "scanIndex": 63,
+              "printedPage": null,
+              "passageId": "passage_453792754a6e5c7d39743a49",
+              "quote": "קופ ת ״גמילות־חסדים ״ ( 1864 )"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The synagogue as a communal center",
+          "summary": "The Great Synagogue hosted prayer, distinctive customs, choirs, study-house activity, and public gatherings. Its later use as a concentration site during deportations gives the building a tragic double meaning in the book: it was both a center of communal belonging and a place connected to persecution.",
+          "recordIds": [
+            "mention_60d35f3b88df454af4de1bc4",
+            "mention_6d1b7357d4aada9f21bd08cf",
+            "mention_236f0d97b39f4b53b5dab0ee",
+            "mention_0b4f867e4305f2f16bf33f15"
+          ],
+          "records": [
+            {
+              "recordId": "mention_60d35f3b88df454af4de1bc4",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue of Grodno",
+              "summary": "A synagogue where distinctive prayer customs were observed and communal gatherings took place.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 174,
+              "printedPage": null,
+              "passageId": "passage_7075c0f02fdd686e24df277c",
+              "quote": "בבית־הבנס ת הגדו ל"
+            },
+            {
+              "recordId": "mention_6d1b7357d4aada9f21bd08cf",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "Synagogue whose choir was conducted by Berezovsky.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 227,
+              "printedPage": null,
+              "passageId": "passage_bec763a3bbdd3c93f5ed6585",
+              "quote": "בבית־הכנס ת הגדול"
+            },
+            {
+              "recordId": "mention_236f0d97b39f4b53b5dab0ee",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "Venue of a public assembly organized by the Bund.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 71,
+              "printedPage": null,
+              "passageId": "passage_0b3d43b9f312af1faa7e2331",
+              "quote": "בית־הכנס ת הגדו ל"
+            },
+            {
+              "recordId": "mention_0b4f867e4305f2f16bf33f15",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue of Grodno",
+              "summary": "A synagogue used for communal gatherings and later as a concentration place for Grodno Jews.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 175,
+              "printedPage": null,
+              "passageId": "passage_134a49ea34650be8b7cb6fd9",
+              "quote": "בבית־הכנס ת הגדו ל"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_many_spheres",
+      "theme": "EDUCATION_CULTURE",
+      "title": "What did everyday Jewish life in Hrodna look like?",
+      "description": "This path explores schools, Hebrew culture, political movements, work, and family enterprise. It shows a community that was internally diverse and actively engaged with modern education, labor organization, Zionism, and public culture.",
+      "question": "How did Hrodna’s Jews build lives beyond the synagogue?",
+      "steps": [
+        {
+          "title": "Modern Jewish education",
+          "summary": "A school founded by the maskilim opened in 1862, while government schools for Jewish boys and girls also operated in the city. Later, Tarbut maintained schools with classrooms, workshops, laboratories, libraries, kindergartens, and teacher training, demonstrating the breadth of educational aspirations recorded in the book.",
+          "recordIds": [
+            "event_candidate_8d79c3ce031f24475d268e79",
+            "event_candidate_25ebcde966847b0330427631",
+            "event_candidate_d6042a946f06b81b08782ded",
+            "mention_7326ff614b085d4d329fa6b2"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_8d79c3ce031f24475d268e79",
+              "kind": "event",
+              "type": "SCHOOL_ATTENDANCE",
+              "title": "Maskilim-founded school established",
+              "summary": "The first school initiated and funded by the maskilim was established in the city.",
+              "dateStart": "1862",
+              "dateEnd": "",
+              "scanIndex": 56,
+              "printedPage": null,
+              "passageId": "passage_7e7e814f3ebafcb900977889",
+              "quote": "בי״ ס ראשו ן ביזמת ם ובאמצעיה ם ש ל המשכילי ם הוק ם בעי ר בשנ ת 1862"
+            },
+            {
+              "recordId": "event_candidate_25ebcde966847b0330427631",
+              "kind": "event",
+              "type": "SCHOOL_ATTENDANCE",
+              "title": "Government schools for Jewish boys opened",
+              "summary": "Government schools for Jewish boys opened in Grodno.",
+              "dateStart": "1849",
+              "dateEnd": "",
+              "scanIndex": 56,
+              "printedPage": null,
+              "passageId": "passage_7e7e814f3ebafcb900977889",
+              "quote": "לנערים , וב־ 1852 — לנערות"
+            },
+            {
+              "recordId": "event_candidate_d6042a946f06b81b08782ded",
+              "kind": "event",
+              "type": "SCHOOL_ATTENDANCE",
+              "title": "Government schools for Jewish girls opened",
+              "summary": "Government schools for Jewish girls opened in Grodno.",
+              "dateStart": "1852",
+              "dateEnd": "",
+              "scanIndex": 56,
+              "printedPage": null,
+              "passageId": "passage_7e7e814f3ebafcb900977889",
+              "quote": "וב־ 1852 — לנערות"
+            },
+            {
+              "recordId": "mention_7326ff614b085d4d329fa6b2",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Tarbut",
+              "summary": "Educational organization whose schools in Grodno had equipped classrooms, workshops, laboratories, and a library.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 221,
+              "printedPage": null,
+              "passageId": "passage_126fbaec0c9918d93025a316",
+              "quote": "בתי־הספ ר ש ל ״תרבות ״"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Culture and Hebrew public life",
+          "summary": "The book recalls Hebrew teacher training, writers’ memorial days, theatrical performances such as Shulamis, and local newspapers including Unser Vort and Grodner Shtime. These activities show that education and culture were organized publicly, not confined to private family life or religious institutions.",
+          "recordIds": [
+            "mention_8fbfc894d316a2975a4d3ebd",
+            "mention_345e1d536966a9f5fad3cb50",
+            "mention_29bd8ead7e9d60fa2a4e8a7e",
+            "mention_2dfe45effb9bfc5a3a5ceb0e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_8fbfc894d316a2975a4d3ebd",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "First Hebrew Teacher-Training Group in Grodno",
+              "summary": "Caption identifies a teacher-training group and several people in the image.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 97,
+              "printedPage": null,
+              "passageId": "passage_4e249420e54cb384a1b797ea",
+              "quote": "קבוצ ה ראשונ ה להכשר ת מורי ם עבריים , בגרודנ ה"
+            },
+            {
+              "recordId": "mention_345e1d536966a9f5fad3cb50",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Writers' Memorial Days",
+              "summary": "School club held memorial days for writers.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 212,
+              "printedPage": null,
+              "passageId": "passage_86899e93338182f99af37f25",
+              "quote": "ימי־זכרו ן לסופרים"
+            },
+            {
+              "recordId": "mention_29bd8ead7e9d60fa2a4e8a7e",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Shulamis",
+              "summary": "A melodrama presented in Grodno in 1877 and again by Esther Rachel Kaminski’s troupe in 1897.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 233,
+              "printedPage": null,
+              "passageId": "passage_ce17c0d787c963a775faecb2",
+              "quote": "א ת המלודראמ ה של ו \"שולמית\""
+            },
+            {
+              "recordId": "mention_2dfe45effb9bfc5a3a5ceb0e",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Unser Vort",
+              "summary": "Weekly newspaper launched in Grodno in June 1933 at the party’s initiative.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 194,
+              "printedPage": null,
+              "passageId": "passage_d969f873f8d0d59f8e94cd32",
+              "quote": "השבועו ן \" א ו נ ז ע ר ו ו א ר ט \""
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Political variety and collective action",
+          "summary": "Hrodna’s Jews participated in movements including the Bund, Poalei Zion, Communists, and Zionist organizations. The Poalei Zion national conference met in Hrodna in October 1906, while the Bund founded the Morgenstern workers’ sports club in 1928, illustrating the range of political and social identities within the community.",
+          "recordIds": [
+            "mention_52b2f579197805f47d77ff19",
+            "mention_c22dcd477ff32b1f3023a3c6",
+            "mention_0ce5e02b0d20a31fb8f803c2",
+            "mention_7a99d1c35be7bd7f583d9ca9"
+          ],
+          "records": [
+            {
+              "recordId": "mention_52b2f579197805f47d77ff19",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "The Bund",
+              "summary": "A political organization mentioned alongside Communists and Poalei Zion-Tzeirei Zion.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 160,
+              "printedPage": null,
+              "passageId": "passage_2e19ebd81e55848e7595a6aa",
+              "quote": "לצ ד ה״בונד \""
+            },
+            {
+              "recordId": "mention_c22dcd477ff32b1f3023a3c6",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Poalei Zion national conference",
+              "summary": "National conference held in Grodno in October 1906.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 92,
+              "printedPage": null,
+              "passageId": "passage_a11add2e79797dbfba8eebe1",
+              "quote": "הוועיד ה הארצי ת ש ל ״פועלי־ציון״ , באוקטוב ר 1906"
+            },
+            {
+              "recordId": "mention_0ce5e02b0d20a31fb8f803c2",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Bund",
+              "summary": "Founded the Morgenstern workers' sports club in Grodno in 1928.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 209,
+              "printedPage": null,
+              "passageId": "passage_a22afc6f81325fa2a434671d",
+              "quote": "ב־ 1928 ייס ד ה״בונד \""
+            },
+            {
+              "recordId": "mention_7a99d1c35be7bd7f583d9ca9",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Grodno",
+              "summary": "Jewish community in which Zionist youth organizations formed and operated.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 205,
+              "printedPage": null,
+              "passageId": "passage_37bbbb2194e807e9b2ebe060",
+              "quote": "בקר ב יהוד י גרודנה"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Work, industry, and family enterprise",
+          "summary": "The records describe Jewish participation in wholesale trade, factories, sawmills, plywood production, tobacco work, and bicycle manufacturing. The Shershevsky tobacco factory employed hundreds and later about two thousand workers, while strikes show that Jewish workers also acted collectively in the workplace.",
+          "recordIds": [
+            "mention_672368939d549d06cfa76abc",
+            "mention_8717951d1f53465f24116ee2",
+            "mention_0ed34f40ba79cdc23c393cff",
+            "mention_409a2dac560a5cf195a6f5e4"
+          ],
+          "records": [
+            {
+              "recordId": "mention_672368939d549d06cfa76abc",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Family wholesale trade in sugar, flour, and salt",
+              "summary": "The father and two uncles developed wholesale trade in sugar, flour, and salt.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 256,
+              "printedPage": null,
+              "passageId": "passage_1950558e44f3e4027b5a7110",
+              "quote": "מסח ר בסוכר , בקמ ח ובמל ח בסיטונות"
+            },
+            {
+              "recordId": "mention_8717951d1f53465f24116ee2",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Shershevski and Partners Tobacco Factory",
+              "summary": "Tobacco factory that employed hundreds of adults and children and later about two thousand workers.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 74,
+              "printedPage": null,
+              "passageId": "passage_f8d03a05a5de3059fdbdb862",
+              "quote": "בשנ ת 1885 כב ר עבד ו בבית־החרוש ת ש ל שרשבסק י 700"
+            },
+            {
+              "recordId": "mention_0ed34f40ba79cdc23c393cff",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Grodno Plywood Factory",
+              "summary": "Plywood factory founded in 1929, employing 729 workers.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 150,
+              "printedPage": null,
+              "passageId": "passage_298af4c53e9300b91bfa11e9",
+              "quote": "בית־החרוש ת ללבידים , שנוס ד ב־ 1929"
+            },
+            {
+              "recordId": "mention_409a2dac560a5cf195a6f5e4",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Neiman bicycle factory",
+              "summary": "Factory where several named people worked.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 312,
+              "printedPage": null,
+              "passageId": "passage_4ee42e5abd2e9624d124da87",
+              "quote": "בית־החרוש ת לאופניי ם \"נימאן\""
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_politics_and_belonging",
+      "theme": "POLITICS",
+      "title": "How did Hrodna’s Jews negotiate power, rights, and belonging?",
+      "description": "This path examines the tension between Jewish civic participation, communal self-government, political organizing, and external restrictions. It helps readers see Hrodna’s Jews as political actors responding to changing states, municipal authorities, and competing visions of the future.",
+      "question": "How did Jewish residents claim a public place in Hrodna?",
+      "steps": [
+        {
+          "title": "Limits imposed by authorities",
+          "summary": "The book records repeated pressures from authorities: Jews were removed from municipal participation in 1804, rural Jewish settlement in the governorate was targeted for expulsion in 1827, and the community petitioned over military conscription in 1828. These episodes show how government policy shaped everyday Jewish security and mobility.",
+          "recordIds": [
+            "event_candidate_6e8a0fa4bdc9117b5097cfec",
+            "event_candidate_325e46bbe99be04ab0f8c0e6",
+            "event_candidate_6cf8029f22a9f877c90ccefa"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_6e8a0fa4bdc9117b5097cfec",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Jewish exclusion from municipal participation",
+              "summary": "Jewish residents were removed from participation in Grodna municipal government.",
+              "dateStart": "1804",
+              "dateEnd": "1804",
+              "scanIndex": 45,
+              "printedPage": null,
+              "passageId": "passage_f13fac7fb73aa79204f62032",
+              "quote": "על ה ביד ם לסל ק א ת היהודי ם מהשתתפו ת בעירי ה"
+            },
+            {
+              "recordId": "event_candidate_325e46bbe99be04ab0f8c0e6",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Order to expel Jews from rural settlements in Grodno Governorate",
+              "summary": "An 1827 order sought to expel Jews from rural settlements in the governorate; implementation was partial.",
+              "dateStart": "1827",
+              "dateEnd": "1827",
+              "scanIndex": 46,
+              "printedPage": null,
+              "passageId": "passage_f01720dda7996fa8fc5eb333",
+              "quote": "בשנ ת 1827 נית ן צ ו לגר ש א ת היהודי ם מ ן הישובי ם הכפריי ם שבפל ך גרודנ ה"
+            },
+            {
+              "recordId": "event_candidate_6cf8029f22a9f877c90ccefa",
+              "kind": "event",
+              "type": "MILITARY_SERVICE",
+              "title": "Petition concerning conscription for 1828",
+              "summary": "The community petitioned to provide conscripts under its own decisions instead of preparing detailed registers.",
+              "dateStart": "1828",
+              "dateEnd": "",
+              "scanIndex": 47,
+              "printedPage": null,
+              "passageId": "passage_88fc6e681a95fb24014dd499",
+              "quote": "לש ם גיו ס טירוני ם לצב א לשנ ת 1828"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Community representation and political organization",
+          "summary": "Later records describe Jewish participation in political and social struggles between the world wars, including community council representation by the Bund and the presence of Zionist, socialist, and other movements. The community council therefore appears not as a single voice but as a contested public arena.",
+          "recordIds": [
+            "mention_13b6450cf17f1dfdd01411e2",
+            "mention_6d7755121421cb94d9479795",
+            "mention_7af3077b1eab1cc5dd5ff571"
+          ],
+          "records": [
+            {
+              "recordId": "mention_13b6450cf17f1dfdd01411e2",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Grodno",
+              "summary": "Jewish residents participated in political and social struggles between the world wars.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 146,
+              "printedPage": null,
+              "passageId": "passage_7dffe32bbaa63fa36a2ba9fe",
+              "quote": "יהוד י גרודנה"
+            },
+            {
+              "recordId": "mention_6d7755121421cb94d9479795",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Bund",
+              "summary": "A political group represented in the community council.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 167,
+              "printedPage": null,
+              "passageId": "passage_7adac6c00a27e1a1e688810a",
+              "quote": "ה״בונד ״"
+            },
+            {
+              "recordId": "mention_7af3077b1eab1cc5dd5ff571",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Grodno Jewish community",
+              "summary": "Jewish community whose political and Zionist activity is described.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 125,
+              "printedPage": null,
+              "passageId": "passage_7a8ffc48771a4f90ff1a6cb2",
+              "quote": "יהוד י גרודנה"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Youth movements and future-making",
+          "summary": "In 1925, two youth associations united to form Dror, and a 1925 photograph records members of pioneering youth movements with Leib Yaffe. These sources show young people organizing around collective identities and imagined futures rather than simply inheriting older communal structures.",
+          "recordIds": [
+            "mention_161d34163a79c4560e175855",
+            "mention_7a5bc75367b32546d802f76a"
+          ],
+          "records": [
+            {
+              "recordId": "mention_161d34163a79c4560e175855",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Formation of Dror",
+              "summary": "Two youth associations united to form one movement in 1925.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 193,
+              "printedPage": null,
+              "passageId": "passage_3b6b2033ea4daff7488f9812",
+              "quote": "בשנ ת 1925 מתאחדו ת ג ם אגודות־הנוע ר"
+            },
+            {
+              "recordId": "mention_7a5bc75367b32546d802f76a",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Pioneering youth movement members with Leib Yaffe",
+              "summary": "Photograph caption lists pioneering youth movement members with Leib Yaffe, dated 1925.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 202,
+              "printedPage": null,
+              "passageId": "passage_9b75149ef61687b606e5bb05",
+              "quote": "חברי ם לתנועות־נוע ר חלוציו ת"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Public Jewish life under pressure",
+          "summary": "The Bund’s local newspaper was frequently confiscated, while the movement also opened a club in 1927 and organized public activity in the Great Synagogue. The contrast between organizing and censorship reveals both the vitality of Jewish political life and the pressures it faced before the Holocaust.",
+          "recordIds": [
+            "mention_bfa3b5c1bb60c9904dac8b70",
+            "event_candidate_3f4080b6f0fb74bafbf72b8a",
+            "mention_236f0d97b39f4b53b5dab0ee"
+          ],
+          "records": [
+            {
+              "recordId": "mention_bfa3b5c1bb60c9904dac8b70",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "Grodno Voice",
+              "summary": "Weekly newspaper of the Grodno Bund, frequently confiscated.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 343,
+              "printedPage": null,
+              "passageId": "passage_dd5224378e1e42d043bcff49",
+              "quote": "\"גראדנע ר שטימע \""
+            },
+            {
+              "recordId": "mention_236f0d97b39f4b53b5dab0ee",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "Venue of a public assembly organized by the Bund.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 71,
+              "printedPage": null,
+              "passageId": "passage_0b3d43b9f312af1faa7e2331",
+              "quote": "בית־הכנס ת הגדו ל"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_occupation_destruction",
+      "theme": "OCCUPATION_GHETTO",
+      "title": "What happened to Hrodna’s community under German occupation?",
+      "description": "This path follows the transformation of ordinary communal life into identification, ghettoization, forced labor, roundup, deportation, and destruction. The memorial-book accounts make that process concrete through documents, workplaces, family experiences, and the Great Synagogue.",
+      "question": "How did occupation dismantle Jewish life in Hrodna?",
+      "steps": [
+        {
+          "title": "Identification and confinement",
+          "summary": "The book describes Hrodna’s Jews facing ghettoization and occupational identification requirements, including the Handwerkerkarte required of Jewish craftspeople and workers. These measures turned work, movement, and residence into mechanisms of control.",
+          "recordIds": [
+            "mention_9a60c29d3865139285723337",
+            "mention_3072acca58aa53b6fbad26a9",
+            "mention_32edcc5cb3b446d33f521461"
+          ],
+          "records": [
+            {
+              "recordId": "mention_3072acca58aa53b6fbad26a9",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Handwerkerkarte",
+              "summary": "A document required of Jewish craftspeople and workers.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 349,
+              "printedPage": null,
+              "passageId": "passage_6bed3926f634a46fdb2c9047",
+              "quote": "\"האנט ־ ווערקער־קארטע\""
+            },
+            {
+              "recordId": "mention_32edcc5cb3b446d33f521461",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Grodno",
+              "summary": "Jewish residents of Grodno described during the German occupation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 109,
+              "printedPage": null,
+              "passageId": "passage_062a6f8cc54e84783d2d4d6d",
+              "quote": "מיהוד י גרודנה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Forced labor and the roundup",
+          "summary": "Workers from the starch plant and felt-boot factory were taken to the Great Synagogue during an action, while another account recalls Jews being hurried there during a roundup. The records show how workplaces and a familiar communal building became linked to persecution.",
+          "recordIds": [
+            "mention_4f37165f474b7fc876c7a565",
+            "mention_a635e0be6b7f65c34cdc15e5",
+            "mention_4d46769110114cea192c5527"
+          ],
+          "records": [
+            {
+              "recordId": "mention_4f37165f474b7fc876c7a565",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Starch manufacturing plant",
+              "summary": "Plant whose workers were taken to the synagogue during the described action.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 299,
+              "printedPage": null,
+              "passageId": "passage_8fedc06e830aece40caebb75",
+              "quote": "במפע ל לייצו ר עמיל ן"
+            },
+            {
+              "recordId": "mention_a635e0be6b7f65c34cdc15e5",
+              "kind": "mention",
+              "type": "BUSINESS",
+              "title": "Felt-boot factory",
+              "summary": "Factory whose workers were among those taken to the synagogue.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 299,
+              "printedPage": null,
+              "passageId": "passage_8fedc06e830aece40caebb75",
+              "quote": "בית־החרוש ת למגפי־לבד"
+            },
+            {
+              "recordId": "mention_4d46769110114cea192c5527",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "Synagogue to which Jews were hurried during the action.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 299,
+              "printedPage": null,
+              "passageId": "passage_c59cd107faac4baa1bcb5873",
+              "quote": "א ל בית־הכנס ת הגדול"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Deportation and destruction",
+          "summary": "The memorial book recounts Jews being removed from Hrodna for deportation, with the Great Synagogue used as a collection point. It presents the destruction of the Jewish community through accounts of deportees, ghetto actions, and death trains, while preserving the testimony as a source account rather than an independent reconstruction.",
+          "recordIds": [
+            "mention_c64439d02ca88a1ec2921c0f",
+            "mention_5567b9d1af69b145b58ca3b2",
+            "mention_41f84fbbcf46820cd938a235",
+            "mention_fba4dd1925baab858c88594e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_c64439d02ca88a1ec2921c0f",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Grodno",
+              "summary": "Community whose residents were deported and whose destruction is recounted.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 294,
+              "printedPage": null,
+              "passageId": "passage_8877c38e608f71d1f9c86274",
+              "quote": "יהוד י גרודנ ה הוצא ו ממנ ה לגירו ש"
+            },
+            {
+              "recordId": "mention_5567b9d1af69b145b58ca3b2",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Great Synagogue",
+              "summary": "Used as a collection site for deportations in the account.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 312,
+              "printedPage": null,
+              "passageId": "passage_436bfb3ec02632ce6ead5bd5",
+              "quote": "לבית־הכנס ת הגדול"
+            },
+            {
+              "recordId": "mention_41f84fbbcf46820cd938a235",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Death trains",
+              "summary": "Trains from which some people escaped.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 309,
+              "printedPage": null,
+              "passageId": "passage_3954717db7e2c568c66f4b05",
+              "quote": "מרכבות־המוו ת"
+            },
+            {
+              "recordId": "mention_fba4dd1925baab858c88594e",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Grodno Jewish community",
+              "summary": "Jewish community referred to in the account of the ghetto action.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 299,
+              "printedPage": null,
+              "passageId": "passage_c59cd107faac4baa1bcb5873",
+              "quote": "הקודמו ת בגרודנ ה"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Families caught in the catastrophe",
+          "summary": "The account of Mottel Solnitsky says that his family remained with him and later fell into German hands. This family-level testimony matters because it shows persecution not only as a sequence of policies and actions, but as an experience that overtook households together.",
+          "recordIds": [
+            "mention_0412504125bca1edf33fe5f5"
+          ],
+          "records": [
+            {
+              "recordId": "mention_0412504125bca1edf33fe5f5",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Mottel Solnitsky's family",
+              "summary": "Mottel's family stayed with him and later fell into German hands.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 296,
+              "printedPage": null,
+              "passageId": "passage_69a17f562ced6f4e5e8929ab",
+              "quote": "משפחת ו"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_resistance_survival",
+      "theme": "HIDING_ESCAPE_RESISTANCE",
+      "title": "How did Hrodna’s Jews resist and survive?",
+      "description": "This path gathers accounts of underground activity, partisan fighting, escape, and survival. It does not turn survival into a simple story of triumph; instead, it shows the varied and dangerous choices recorded in the memorial book.",
+      "question": "Where can we see resistance and survival in the book’s accounts?",
+      "steps": [
+        {
+          "title": "Underground organization in the ghetto",
+          "summary": "The book discusses an underground organization connected with the Grodno ghetto and records efforts to preserve the Judenrat archive with Torah scrolls in the synagogue. Concealing documents alongside sacred objects suggests an attempt to protect both communal memory and evidence under conditions of terror.",
+          "recordIds": [
+            "mention_06e67acad9c78de6f7dfd5ec",
+            "mention_fde8b239fd3542ee854aaed5"
+          ],
+          "records": [
+            {
+              "recordId": "mention_06e67acad9c78de6f7dfd5ec",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Grodno",
+              "summary": "City where the ghetto and underground organization are discussed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 283,
+              "printedPage": null,
+              "passageId": "passage_b2a6a0f03312e3832ae8256b",
+              "quote": "לגט ו גרודנה"
+            },
+            {
+              "recordId": "mention_fde8b239fd3542ee854aaed5",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Judenrat Archive",
+              "summary": "Judenrat archive concealed with Torah scrolls in the synagogue.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 279,
+              "printedPage": null,
+              "passageId": "passage_1f651b8ff476c3537e936ccc",
+              "quote": "יח ד ע ם הארכיו ן ש ל היודנרא ט"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Joining the partisans",
+          "summary": "Jewish youths from Grodno’s ghetto joined a partisan group, and the Kuberowski brothers are remembered among those who fought a partisan guerrilla campaign. These accounts place armed resistance within the history of Hrodna’s Jewish youth and surviving families.",
+          "recordIds": [
+            "mention_4e16c3692c6af9c5edc46d1f",
+            "mention_bd59a73166e0b33c1c4b2879"
+          ],
+          "records": [
+            {
+              "recordId": "mention_4e16c3692c6af9c5edc46d1f",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Grodno",
+              "summary": "City whose ghetto youth joined the partisan group.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 296,
+              "printedPage": null,
+              "passageId": "passage_e9d6a63706de6e5ee9efadc4",
+              "quote": "גט ו גרודנה"
+            },
+            {
+              "recordId": "mention_bd59a73166e0b33c1c4b2879",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Kuberowski brothers",
+              "summary": "Brothers identified among the town's remnants who fought a partisan guerrilla campaign.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 283,
+              "printedPage": null,
+              "passageId": "passage_1dc95ab83a222d6c8e85ea43",
+              "quote": "בייחו ד האחי ם קוברובסקי"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Escape during the Treblinka revolt",
+          "summary": "Sonia’s testimony describes assisting organizers of the Treblinka revolt and escaping during the uprising. Her account shows survival emerging through participation, risk, and movement during a revolt inside the killing center.",
+          "recordIds": [
+            "mention_301d7cccf4320dcb235d4b11",
+            "mention_f9359b86db438639f8e3b409"
+          ],
+          "records": [
+            {
+              "recordId": "mention_301d7cccf4320dcb235d4b11",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Treblinka revolt",
+              "summary": "Sonia describes assisting revolt organizers and escaping during the revolt.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 289,
+              "printedPage": null,
+              "passageId": "passage_986c8d46458497df63765cbc",
+              "quote": "פר ץ המר ד במחנ ה טרבלינקה"
+            },
+            {
+              "recordId": "mention_f9359b86db438639f8e3b409",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Treblinka — Death Camp",
+              "summary": "Underground booklet describing the extermination camp’s realities.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 307,
+              "printedPage": null,
+              "passageId": "passage_f506f07889859dde1799ea56",
+              "quote": "\"טרבלינק ה — מחנה ־ המוות\""
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "The uncertain paths of survival",
+          "summary": "The book also preserves accounts of people who escaped from death trains and of survivors identified as originating from Grodno. These records remind readers that survival could depend on specific moments of escape and that each survivor’s account represents a fragment of a community largely destroyed.",
+          "recordIds": [
+            "mention_41f84fbbcf46820cd938a235",
+            "mention_57ec5c6bf6078f967cd53466"
+          ],
+          "records": [
+            {
+              "recordId": "mention_41f84fbbcf46820cd938a235",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Death trains",
+              "summary": "Trains from which some people escaped.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 309,
+              "printedPage": null,
+              "passageId": "passage_3954717db7e2c568c66f4b05",
+              "quote": "מרכבות־המוו ת"
+            },
+            {
+              "recordId": "mention_57ec5c6bf6078f967cd53466",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Grodno",
+              "summary": "Jewish community of origin for the survivors described.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 314,
+              "printedPage": null,
+              "passageId": "passage_258d9b225b82c5a311aa3189",
+              "quote": "יוצא י גרודנ ה"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_memory_afterlife",
+      "theme": "MEMORY",
+      "title": "How was Jewish Hrodna remembered after the destruction?",
+      "description": "This path explores the memorial book as a work created by survivors and Jews living abroad, alongside preserved archives, photographs, and later statements. Readers will understand memory as an active communal responsibility: recovering names, institutions, stories, and evidence after the community’s destruction.",
+      "question": "How did survivors and descendants preserve Hrodna’s memory?",
+      "steps": [
+        {
+          "title": "The memorial book as a collective project",
+          "summary": "The records identify Sefer Grodne as a memorial book produced with contributions from Grodno residents abroad, after prolonged negotiations and contributions. Its existence shows survivors and dispersed community members working together to create a shared record.",
+          "recordIds": [
+            "mention_2cd713f7cb08c025efe103ec",
+            "mention_a4eb93d1e10c6026189176b4"
+          ],
+          "records": [
+            {
+              "recordId": "mention_2cd713f7cb08c025efe103ec",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Sefer Grodne",
+              "summary": "Memorial book produced with contributions from Grodno residents abroad.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 327,
+              "printedPage": null,
+              "passageId": "passage_d8a3af043ce26c834b0a337e",
+              "quote": "\"ספ ר גרודנה\""
+            },
+            {
+              "recordId": "mention_a4eb93d1e10c6026189176b4",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Grodno Yizkor book",
+              "summary": "Memorial book whose publication involved prolonged negotiations and contributions.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 327,
+              "printedPage": null,
+              "passageId": "passage_af5153f8da76fc45f5fea844",
+              "quote": "פאר ן בוך"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Preserving documents and material traces",
+          "summary": "The book refers to a concealed Judenrat archive, the Horadna Register, and a parchment register listing deceased members and their dates of death. Such materials preserve administrative, genealogical, and communal details that could otherwise have disappeared with the destruction.",
+          "recordIds": [
+            "mention_fde8b239fd3542ee854aaed5",
+            "mention_c3a8ceaefdf7eb572266cd4b",
+            "mention_533ff7006d2b7b8abf9af859"
+          ],
+          "records": [
+            {
+              "recordId": "mention_fde8b239fd3542ee854aaed5",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Judenrat Archive",
+              "summary": "Judenrat archive concealed with Torah scrolls in the synagogue.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 279,
+              "printedPage": null,
+              "passageId": "passage_1f651b8ff476c3537e936ccc",
+              "quote": "יח ד ע ם הארכיו ן ש ל היודנרא ט"
+            },
+            {
+              "recordId": "mention_c3a8ceaefdf7eb572266cd4b",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Horadna Register",
+              "summary": "Manuscript register described as a significant source for Jewish history.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 29,
+              "printedPage": null,
+              "passageId": "passage_3bc8ec6b86187563cad5e047",
+              "quote": "\"כתב־י ד הוראדנא \""
+            },
+            {
+              "recordId": "mention_533ff7006d2b7b8abf9af859",
+              "kind": "mention",
+              "type": "DOCUMENT",
+              "title": "Parchment Register of Deceased Members",
+              "summary": "A parchment register listing deceased members and their dates of death.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 177,
+              "printedPage": null,
+              "passageId": "passage_b0e6fddab7629d04f4228f42",
+              "quote": "ה״קלף ״ — פנק ס ש ל קלף"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Photographs and remembered institutions",
+          "summary": "Photographs identify teacher trainees, tobacco-factory workers, youth movements, Betar members, and Zionist officials in Hrodna. These images return individuals and collective activities to the history, countering an account of the community that begins only with persecution.",
+          "recordIds": [
+            "mention_8fbfc894d316a2975a4d3ebd",
+            "mention_299e329800580003601e8ba5",
+            "mention_7a5bc75367b32546d802f76a",
+            "mention_fcd9c7207d842a73ed6c9f94"
+          ],
+          "records": [
+            {
+              "recordId": "mention_8fbfc894d316a2975a4d3ebd",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "First Hebrew Teacher-Training Group in Grodno",
+              "summary": "Caption identifies a teacher-training group and several people in the image.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 97,
+              "printedPage": null,
+              "passageId": "passage_4e249420e54cb384a1b797ea",
+              "quote": "קבוצ ה ראשונ ה להכשר ת מורי ם עבריים , בגרודנ ה"
+            },
+            {
+              "recordId": "mention_299e329800580003601e8ba5",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Workers at the Shereshevsky Tobacco Factory",
+              "summary": "Caption identifies workers at a tobacco factory and gives the year 1923.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 160,
+              "printedPage": null,
+              "passageId": "passage_a09f71c90c3095f789b89005",
+              "quote": "ארבעטע ר פו ן שערעשעווסק י טאבאק־פאברי ק"
+            },
+            {
+              "recordId": "mention_7a5bc75367b32546d802f76a",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Pioneering youth movement members with Leib Yaffe",
+              "summary": "Photograph caption lists pioneering youth movement members with Leib Yaffe, dated 1925.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 202,
+              "printedPage": null,
+              "passageId": "passage_9b75149ef61687b606e5bb05",
+              "quote": "חברי ם לתנועות־נוע ר חלוציו ת"
+            },
+            {
+              "recordId": "mention_fcd9c7207d842a73ed6c9f94",
+              "kind": "mention",
+              "type": "PHOTOGRAPH",
+              "title": "Betar members in Grodno, 1932",
+              "summary": "Photograph caption identifying Betar members in Grodno in 1932.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 342,
+              "printedPage": null,
+              "passageId": "passage_7a9a38b2b904ff033a742c64",
+              "quote": "בית״ ר אי ן גראדנ עאי ן יא ר 1932"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "A continuing obligation to remember",
+          "summary": "A 1972 statement and the memorial book’s accounts of survivors show remembrance continuing long after the Holocaust. Reading these sources means attending both to what they preserve and to their character as survivor and memorial testimony.",
+          "recordIds": [
+            "mention_45b5c9838fc9b58f6bdf1945",
+            "mention_2385a95c7ef28220ff99885f"
+          ],
+          "records": [
+            {
+              "recordId": "mention_45b5c9838fc9b58f6bdf1945",
+              "kind": "mention",
+              "type": "EVENT",
+              "title": "Statement dated June 1972",
+              "summary": "Statement dated in Tel Aviv, Tammuz 5732, June 1972.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 11,
+              "printedPage": null,
+              "passageId": "passage_fd7ecc1e887b39da411f7ab5",
+              "quote": "יונ י 1972"
+            },
+            {
+              "recordId": "mention_2385a95c7ef28220ff99885f",
+              "kind": "mention",
+              "type": "WORK",
+              "title": "Grodno Book",
+              "summary": "Book commemorating the Grodno community.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 11,
+              "printedPage": null,
+              "passageId": "passage_55cdadb9e6ebc40948d58705",
+              "quote": "ספ ר גרודנה"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "1389",
+      "periodEnd": "1389",
+      "dateLabel": "18 June 1389",
+      "title": "A special charter for Hrodna’s Jews",
+      "summary": "The memorial book records a special charter granted to Hrodna’s Jews by the Lithuanian grand duke. This marks an early documented foundation for Jewish communal rights in the city.",
+      "recordIds": [
+        "event_candidate_17dae6b267147b2683c29f3c"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_17dae6b267147b2683c29f3c",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Granting of Grodna Jewish charter",
+          "summary": "The Lithuanian grand duke granted Grodna’s Jews a special charter on June 18, 1389, at Lutsk.",
+          "dateStart": "1389-06-18",
+          "dateEnd": "1389-06-18",
+          "scanIndex": 18,
+          "printedPage": null,
+          "passageId": "passage_f0e0e1cc3cbff58d0db34efb",
+          "quote": "כתב־הקיו ם המיוח ד ליהוד י גרודנ ה נית ן לה ם ב־ 18 ביונ י 1389 בלויצ ק (לוצק)"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1578",
+      "periodEnd": "1578",
+      "dateLabel": "1578",
+      "title": "Jewish rights confirmed",
+      "summary": "Stephen Báthory is recorded as confirming Jewish rights in Hrodna. The account places the community within changing political structures while emphasizing the continuation of recognized rights.",
+      "recordIds": [
+        "event_candidate_b7216360a4703b1f475e3834"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_b7216360a4703b1f475e3834",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Confirmation of Jewish rights",
+          "summary": "Stephen Báthory confirmed Jewish rights in 1578.",
+          "dateStart": "1578",
+          "dateEnd": "",
+          "scanIndex": 21,
+          "printedPage": null,
+          "passageId": "passage_378a577a66adf4036bb1ed63",
+          "quote": "איש ר ב־ 1578 א ת זכויותיהם"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1844",
+      "periodEnd": "1864",
+      "dateLabel": "1844–1864: education and mutual aid expand",
+      "title": "Communal institutions take shape",
+      "summary": "The Talmud Torah was established in 1844, Kollel Horadna in 1851, and a Gemilut Hasadim mutual-aid fund in 1864. These institutions connected religious learning, fellowship, and practical support.",
+      "recordIds": [
+        "event_candidate_2c60864f339d9d18f175a215",
+        "event_candidate_f4d6f77f95998db0d253d5e9",
+        "event_candidate_6bd7afa90aeb6f70f488a65a"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_2c60864f339d9d18f175a215",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Talmud Torah established",
+          "summary": "The Talmud Torah was established in Grodna in 1844.",
+          "dateStart": "1844",
+          "dateEnd": "",
+          "scanIndex": 63,
+          "printedPage": null,
+          "passageId": "passage_453792754a6e5c7d39743a49",
+          "quote": "תלמוד ־ התורה ״ (ב־ 1844 )"
+        },
+        {
+          "recordId": "event_candidate_f4d6f77f95998db0d253d5e9",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of Kollel Horadna",
+          "summary": "Kollel Horadna was founded after the shared kollel began to disintegrate.",
+          "dateStart": "1851",
+          "dateEnd": "1851",
+          "scanIndex": 66,
+          "printedPage": null,
+          "passageId": "passage_5ec59014d7ea1c506692d9d3",
+          "quote": "כול ל הוראדנ א נוס ד בשנ ת 1851"
+        },
+        {
+          "recordId": "event_candidate_6bd7afa90aeb6f70f488a65a",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Gemilut Hasadim fund established",
+          "summary": "The mutual aid fund was established in 1864.",
+          "dateStart": "1864",
+          "dateEnd": "",
+          "scanIndex": 63,
+          "printedPage": null,
+          "passageId": "passage_453792754a6e5c7d39743a49",
+          "quote": "קופ ת ״גמילות־חסדים ״ ( 1864 )"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1862",
+      "periodEnd": "1863",
+      "dateLabel": "1862–1863",
+      "title": "Schools, railways, industry, and fires",
+      "summary": "A maskilim-founded school opened in 1862, the railway through Hrodna was completed that year, and fires affected surrounding and Jewish-quarter neighborhoods in 1862–1863. The records show both modernization and vulnerability within the city’s changing material life.",
+      "recordIds": [
+        "event_candidate_8d79c3ce031f24475d268e79",
+        "event_candidate_b36d9ae4a5ccd56e7cb9d773",
+        "event_candidate_7ca0492f8f1dbc548ae36fc8",
+        "event_candidate_d3adb7e9b73ecc0b356ff8be"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_8d79c3ce031f24475d268e79",
+          "kind": "event",
+          "type": "SCHOOL_ATTENDANCE",
+          "title": "Maskilim-founded school established",
+          "summary": "The first school initiated and funded by the maskilim was established in the city.",
+          "dateStart": "1862",
+          "dateEnd": "",
+          "scanIndex": 56,
+          "printedPage": null,
+          "passageId": "passage_7e7e814f3ebafcb900977889",
+          "quote": "בי״ ס ראשו ן ביזמת ם ובאמצעיה ם ש ל המשכילי ם הוק ם בעי ר בשנ ת 1862"
+        },
+        {
+          "recordId": "event_candidate_b36d9ae4a5ccd56e7cb9d773",
+          "kind": "event",
+          "type": "BUSINESS_OPENING",
+          "title": "Railway completed through Grodna",
+          "summary": "Factories were established following completion of the Warsaw–Petersburg railway through Grodna.",
+          "dateStart": "1862",
+          "dateEnd": "",
+          "scanIndex": 50,
+          "printedPage": null,
+          "passageId": "passage_3057e829dcb2ba487c4c1f99",
+          "quote": "לאח ר שנסללה , ב־ 1862 , מסילת־הברז ל בק ו וארש ה — פטרבורג , דר ך גרודנה"
+        },
+        {
+          "recordId": "event_candidate_7ca0492f8f1dbc548ae36fc8",
+          "kind": "event",
+          "type": "FIRE",
+          "title": "Fire in a Grodna suburb across the Neman",
+          "summary": "A fire destroyed eight houses and twelve grain silos in the suburb.",
+          "dateStart": "1862",
+          "dateEnd": "1862",
+          "scanIndex": 49,
+          "printedPage": null,
+          "passageId": "passage_4bedb4c29867a341f973f455",
+          "quote": "ב־ 1862 פרצ ה שריפ ה בפרב ר שמעב ר לנימא ן"
+        },
+        {
+          "recordId": "event_candidate_d3adb7e9b73ecc0b356ff8be",
+          "kind": "event",
+          "type": "FIRE",
+          "title": "Fire in the Troitza Jewish quarter",
+          "summary": "A fire burned 26 houses in the Jewish quarter at the center of the city.",
+          "dateStart": "1863",
+          "dateEnd": "1863",
+          "scanIndex": 49,
+          "printedPage": null,
+          "passageId": "passage_4bedb4c29867a341f973f455",
+          "quote": "וב ו בזמ ן השתולל ה דליק ה ג ם ברוב ע היהוד י שבטבו ר העי ר \"טרויצה \" ונשרפ ו 26 בתים"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1906",
+      "periodEnd": "1906",
+      "dateLabel": "October 1906",
+      "title": "Poalei Zion national conference in Hrodna",
+      "summary": "A national Poalei Zion conference was held in Hrodna. Its inclusion in the memorial-book record reflects the city’s role in wider Jewish political activity.",
+      "recordIds": [
+        "mention_c22dcd477ff32b1f3023a3c6"
+      ],
+      "records": [
+        {
+          "recordId": "mention_c22dcd477ff32b1f3023a3c6",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Poalei Zion national conference",
+          "summary": "National conference held in Grodno in October 1906.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 92,
+          "printedPage": null,
+          "passageId": "passage_a11add2e79797dbfba8eebe1",
+          "quote": "הוועיד ה הארצי ת ש ל ״פועלי־ציון״ , באוקטוב ר 1906"
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1925",
+      "periodEnd": "1933",
+      "dateLabel": "1925–1933: youth and political organizing",
+      "title": "A lively interwar public sphere",
+      "summary": "Youth associations united to form Dror in 1925, the Bund founded Morgenstern in 1928, and Unser Vort began appearing in 1933. These records document organized political, cultural, and youth life before the Holocaust.",
+      "recordIds": [
+        "mention_161d34163a79c4560e175855",
+        "mention_0ce5e02b0d20a31fb8f803c2",
+        "mention_2dfe45effb9bfc5a3a5ceb0e"
+      ],
+      "records": [
+        {
+          "recordId": "mention_161d34163a79c4560e175855",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Formation of Dror",
+          "summary": "Two youth associations united to form one movement in 1925.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 193,
+          "printedPage": null,
+          "passageId": "passage_3b6b2033ea4daff7488f9812",
+          "quote": "בשנ ת 1925 מתאחדו ת ג ם אגודות־הנוע ר"
+        },
+        {
+          "recordId": "mention_0ce5e02b0d20a31fb8f803c2",
+          "kind": "mention",
+          "type": "ORGANIZATION",
+          "title": "Bund",
+          "summary": "Founded the Morgenstern workers' sports club in Grodno in 1928.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 209,
+          "printedPage": null,
+          "passageId": "passage_a22afc6f81325fa2a434671d",
+          "quote": "ב־ 1928 ייס ד ה״בונד \""
+        },
+        {
+          "recordId": "mention_2dfe45effb9bfc5a3a5ceb0e",
+          "kind": "mention",
+          "type": "PUBLICATION",
+          "title": "Unser Vort",
+          "summary": "Weekly newspaper launched in Grodno in June 1933 at the party’s initiative.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 194,
+          "printedPage": null,
+          "passageId": "passage_d969f873f8d0d59f8e94cd32",
+          "quote": "השבועו ן \" א ו נ ז ע ר ו ו א ר ט \""
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "",
+      "periodEnd": "",
+      "dateLabel": "German occupation period",
+      "title": "Identification and ghettoization",
+      "summary": "The book describes Hrodna’s Jews facing ghettoization, occupational identification requirements, and documents such as the Handwerkerkarte. The community’s ordinary social and economic life was brought under coercive control.",
+      "recordIds": [
+        "mention_9a60c29d3865139285723337",
+        "mention_3072acca58aa53b6fbad26a9",
+        "mention_32edcc5cb3b446d33f521461"
+      ],
+      "records": [
+        {
+          "recordId": "mention_3072acca58aa53b6fbad26a9",
+          "kind": "mention",
+          "type": "DOCUMENT",
+          "title": "Handwerkerkarte",
+          "summary": "A document required of Jewish craftspeople and workers.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 349,
+          "printedPage": null,
+          "passageId": "passage_6bed3926f634a46fdb2c9047",
+          "quote": "\"האנט ־ ווערקער־קארטע\""
+        },
+        {
+          "recordId": "mention_32edcc5cb3b446d33f521461",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Jewish community of Grodno",
+          "summary": "Jewish residents of Grodno described during the German occupation.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 109,
+          "printedPage": null,
+          "passageId": "passage_062a6f8cc54e84783d2d4d6d",
+          "quote": "מיהוד י גרודנה"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "",
+      "periodEnd": "",
+      "dateLabel": "Holocaust period",
+      "title": "Roundups, deportations, and destruction",
+      "summary": "Memorial-book accounts describe Jews being taken to the Great Synagogue, deported from Hrodna, and transported in death trains. The book presents these events as part of the destruction of the Jewish community.",
+      "recordIds": [
+        "mention_4d46769110114cea192c5527",
+        "mention_c64439d02ca88a1ec2921c0f",
+        "mention_41f84fbbcf46820cd938a235"
+      ],
+      "records": [
+        {
+          "recordId": "mention_4d46769110114cea192c5527",
+          "kind": "mention",
+          "type": "INSTITUTION",
+          "title": "Great Synagogue",
+          "summary": "Synagogue to which Jews were hurried during the action.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 299,
+          "printedPage": null,
+          "passageId": "passage_c59cd107faac4baa1bcb5873",
+          "quote": "א ל בית־הכנס ת הגדול"
+        },
+        {
+          "recordId": "mention_c64439d02ca88a1ec2921c0f",
+          "kind": "mention",
+          "type": "COMMUNITY",
+          "title": "Jewish community of Grodno",
+          "summary": "Community whose residents were deported and whose destruction is recounted.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 294,
+          "printedPage": null,
+          "passageId": "passage_8877c38e608f71d1f9c86274",
+          "quote": "יהוד י גרודנ ה הוצא ו ממנ ה לגירו ש"
+        },
+        {
+          "recordId": "mention_41f84fbbcf46820cd938a235",
+          "kind": "mention",
+          "type": "OBJECT",
+          "title": "Death trains",
+          "summary": "Trains from which some people escaped.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 309,
+          "printedPage": null,
+          "passageId": "passage_3954717db7e2c568c66f4b05",
+          "quote": "מרכבות־המוו ת"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "",
+      "periodEnd": "",
+      "dateLabel": "Holocaust period",
+      "title": "Resistance and escape",
+      "summary": "The records describe Grodno youth joining partisans, the Kuberowski brothers fighting a guerrilla campaign, and Sonia escaping during the Treblinka revolt. These accounts preserve forms of resistance and survival amid mass murder.",
+      "recordIds": [
+        "mention_4e16c3692c6af9c5edc46d1f",
+        "mention_bd59a73166e0b33c1c4b2879",
+        "mention_301d7cccf4320dcb235d4b11"
+      ],
+      "records": [
+        {
+          "recordId": "mention_4e16c3692c6af9c5edc46d1f",
+          "kind": "mention",
+          "type": "PLACE",
+          "title": "Grodno",
+          "summary": "City whose ghetto youth joined the partisan group.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 296,
+          "printedPage": null,
+          "passageId": "passage_e9d6a63706de6e5ee9efadc4",
+          "quote": "גט ו גרודנה"
+        },
+        {
+          "recordId": "mention_bd59a73166e0b33c1c4b2879",
+          "kind": "mention",
+          "type": "FAMILY",
+          "title": "Kuberowski brothers",
+          "summary": "Brothers identified among the town's remnants who fought a partisan guerrilla campaign.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 283,
+          "printedPage": null,
+          "passageId": "passage_1dc95ab83a222d6c8e85ea43",
+          "quote": "בייחו ד האחי ם קוברובסקי"
+        },
+        {
+          "recordId": "mention_301d7cccf4320dcb235d4b11",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Treblinka revolt",
+          "summary": "Sonia describes assisting revolt organizers and escaping during the revolt.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 289,
+          "printedPage": null,
+          "passageId": "passage_986c8d46458497df63765cbc",
+          "quote": "פר ץ המר ד במחנ ה טרבלינקה"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "",
+      "periodEnd": "",
+      "dateLabel": "Postwar decades",
+      "title": "Memory carried by survivors and the diaspora",
+      "summary": "Sefer Grodne was produced through contributions from Grodno residents abroad, while archives, registers, photographs, and later statements preserved communal memory. The memorial book itself became part of the community’s afterlife.",
+      "recordIds": [
+        "mention_2cd713f7cb08c025efe103ec",
+        "mention_fde8b239fd3542ee854aaed5",
+        "mention_45b5c9838fc9b58f6bdf1945"
+      ],
+      "records": [
+        {
+          "recordId": "mention_2cd713f7cb08c025efe103ec",
+          "kind": "mention",
+          "type": "WORK",
+          "title": "Sefer Grodne",
+          "summary": "Memorial book produced with contributions from Grodno residents abroad.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 327,
+          "printedPage": null,
+          "passageId": "passage_d8a3af043ce26c834b0a337e",
+          "quote": "\"ספ ר גרודנה\""
+        },
+        {
+          "recordId": "mention_fde8b239fd3542ee854aaed5",
+          "kind": "mention",
+          "type": "OBJECT",
+          "title": "Judenrat Archive",
+          "summary": "Judenrat archive concealed with Torah scrolls in the synagogue.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 279,
+          "printedPage": null,
+          "passageId": "passage_1f651b8ff476c3537e936ccc",
+          "quote": "יח ד ע ם הארכיו ן ש ל היודנרא ט"
+        },
+        {
+          "recordId": "mention_45b5c9838fc9b58f6bdf1945",
+          "kind": "mention",
+          "type": "EVENT",
+          "title": "Statement dated June 1972",
+          "summary": "Statement dated in Tel Aviv, Tammuz 5732, June 1972.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 11,
+          "printedPage": null,
+          "passageId": "passage_fd7ecc1e887b39da411f7ab5",
+          "quote": "יונ י 1972"
+        }
+      ],
+      "position": 10
+    }
+  ]
+}

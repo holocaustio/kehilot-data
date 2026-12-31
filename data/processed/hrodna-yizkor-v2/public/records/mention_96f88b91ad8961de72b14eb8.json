@@ -1,0 +1,126 @@
+{
+ "id": "mention_96f88b91ad8961de72b14eb8",
+ "type": "Place",
+ "title": "Freight station",
+ "summary": "The destination of a transport of ghetto residents.",
+ "originalName": "לאסט־וואקזאל",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 354,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "railway station",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_78dc17fdd42cef3449c3495c",
+   "pageId": "page_nybc313779_0354",
+   "scanIndex": 354,
+   "leafNumber": 353,
+   "printedPage": null,
+   "passageCharStart": 815,
+   "passageCharEnd": 827,
+   "normalizedPassageCharStart": 815,
+   "normalizedPassageCharEnd": 827,
+   "pageCharStart": 4773,
+   "pageCharEnd": 4785,
+   "quote": "לאסט־וואקזאל",
+   "normalizedQuote": "לאסט־וואקזאל",
+   "modelQuote": "לאסט־וואקזאל",
+   "bbox": {
+    "left": 1308,
+    "top": 5483,
+    "right": 1788,
+    "bottom": 5575
+   },
+   "scanUrl": "https://archive.org/details/nybc313779/page/n353/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313779/nybc313779.pdf",
+   "passageChecksum": "4da924f850d2826f5da2d0659c1daf84f7f046fed08d4faf640a549fd8bc95cd",
+   "normalizedPassageChecksum": "6fed1ec4cc3016114df3c0525becec6cf9dc274786528f0ad1c04d78fbdf4fc8",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_afbb83a2d4b18d0da1889ecb",
+   "type": "Deportation",
+   "title": "Transport from the Paholanka section",
+   "summary": "About 1,600 people were driven to the freight station and put into railway cars.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The passage describes transport to a freight station; its ultimate destination is not included here.",
+   "evidence": {
+    "passageId": "passage_78dc17fdd42cef3449c3495c",
+    "pageId": "page_nybc313779_0354",
+    "scanIndex": 354,
+    "leafNumber": 353,
+    "printedPage": null,
+    "passageCharStart": 693,
+    "passageCharEnd": 827,
+    "normalizedPassageCharStart": 693,
+    "normalizedPassageCharEnd": 827,
+    "pageCharStart": 4651,
+    "pageCharEnd": 4785,
+    "quote": "1.600 נפשו ת איינשליסלע ך אלטע־ליי ט או ן עופהלעך , פ ץ\nפאהולאנקע־טיי ל פו ן געט א געטריב ן געוואר ן א ץ א\nשלאקסרע ץ צו ם לאסט־וואקזאל",
+    "normalizedQuote": "1.600 נפשו ת איינשליסלע ך אלטע־ליי ט או ן עופהלעך , פ ץ\nפאהולאנקע־טיי ל פו ן געט א געטריב ן געוואר ן א ץ א\nשלאקסרע ץ צו ם לאסט־וואקזאל",
+    "modelQuote": "1.600 נפשות איינשליסלעך אלטע־לייט און עופהלעך, פץ\nפאהולאנקע־טייל פון געטא געטריבן געווארן אץ א\nשלאקסרעץ צום לאסט־וואקזאל",
+    "bbox": {
+     "left": 552,
+     "top": 5243,
+     "right": 2360,
+     "bottom": 5581
+    },
+    "scanUrl": "https://archive.org/details/nybc313779/page/n353/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313779/nybc313779.pdf",
+    "passageChecksum": "4da924f850d2826f5da2d0659c1daf84f7f046fed08d4faf640a549fd8bc95cd",
+    "normalizedPassageChecksum": "6fed1ec4cc3016114df3c0525becec6cf9dc274786528f0ad1c04d78fbdf4fc8",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_afbb83a2d4b18d0da1889ecb",
+   "type": "Event",
+   "title": "Transport from the Paholanka section",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_2d67ec02b756feebf73675dd",
+   "type": "Place",
+   "title": "Ghetto 1",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_cfec1cf3af8c90806e1d416d",
+   "type": "Place",
+   "title": "Slobodka",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_53c1302fc2acd6fae7902bed",
+   "type": "Place",
+   "title": "Schoolyard Ghetto",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_af638c8d5657eb9b5967118f",
+   "type": "Place",
+   "title": "Paholanka section",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_hrodna_9940dc101047a50adafa3210",
+   "recordTitle": "The Destruction of the Grodno Community (September 1939 to 12 March 1943)",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

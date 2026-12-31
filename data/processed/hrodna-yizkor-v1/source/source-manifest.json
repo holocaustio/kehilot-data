@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "kehilot-yizkor-source-v2",
+  "pipelineVersion": "yizkor-pipeline-v2",
+  "ingestedAt": "2026-12-31T09:09:21.308Z",
+  "community": {
+    "id": "community_hrodna",
+    "displayName": "hrodna",
+    "canonicalName": "hrodna",
+    "country": "Belarus"
+  },
+  "book": {
+    "id": "book_nybc313779",
+    "communityId": "community_hrodna",
+    "internetArchiveId": "nybc313779",
+    "title": "Grodnah = Grodne",
+    "alternateTitle": null,
+    "authors": [
+      "Rabin, Dov",
+      "Irgun yotsʼe Grodnah be-Yiśraʼel"
+    ],
+    "publication": "Yerushalayim : Ḥevrat Entsiḳlopedyah shel galuyot",
+    "language": "he",
+    "pageProgression": "rl",
+    "sourceUrl": "https://archive.org/details/nybc313779",
+    "pdfUrl": "https://archive.org/download/nybc313779/nybc313779.pdf",
+    "rightsStatus": "REVIEW_REQUIRED",
+    "attribution": "internet-archive",
+    "checksums": {
+      "metadata": "897fcd23133a75f83530d4e44291590f8ac2f27f7b6cc650aafae7113f674450",
+      "djvuXml": "86a59ea7e8a828c7988b5e4543efbeb86a67ce69616b63e4d5210b9d9265af75",
+      "scandataXml": "ba6cb3ba8d346670cbcee6df1ff1b0b066d1e2b747fa424d9b39623ee36c241d",
+      "pdf": "c648d7ecef59cd5d039d727023877f092e82cf4e5115bbb0acab14ddea147635"
+    }
+  },
+  "chapters": [],
+  "counts": {
+    "pages": 384,
+    "pagesWithText": 375,
+    "passages": 1401,
+    "words": 422270,
+    "normalizationEdits": 414505,
+    "joinedFragments": 393086,
+    "softLineBreaks": 21419
+  },
+  "normalizationPolicy": {
+    "version": "ocr-layout-normalizer-v1",
+    "canonicalField": "text",
+    "derivedField": "normalizedText",
+    "reversible": true,
+    "changesCharacters": false,
+    "rules": [
+      "concatenate-djvu-word-runs",
+      "replace-soft-line-breaks"
+    ]
+  },
+  "passagePolicy": {
+    "pageBound": true,
+    "targetEstimatedTokens": 1100,
+    "maxEstimatedTokens": 1500,
+    "tokenEstimate": "hebrew_letters*1.15 + latin_letters/4 + digits/3 + punctuation/2"
+  }
+}

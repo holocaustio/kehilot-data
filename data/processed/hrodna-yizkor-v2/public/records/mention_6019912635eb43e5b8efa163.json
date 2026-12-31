@@ -1,0 +1,128 @@
+{
+ "id": "mention_6019912635eb43e5b8efa163",
+ "type": "Person",
+ "title": "Grodgai",
+ "summary": "A prisoner who was found near the electrified camp fence after attempting to end his life.",
+ "originalName": "גרודגאי",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 313,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "individual",
+ "uncertaintyNote": "The OCR-rendered personal name may be corrupted.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_6ac5b2b72650a62b8b3a53c7",
+   "pageId": "page_nybc313779_0313",
+   "scanIndex": 313,
+   "leafNumber": 312,
+   "printedPage": null,
+   "passageCharStart": 357,
+   "passageCharEnd": 364,
+   "normalizedPassageCharStart": 357,
+   "normalizedPassageCharEnd": 364,
+   "pageCharStart": 357,
+   "pageCharEnd": 364,
+   "quote": "גרודגאי",
+   "normalizedQuote": "גרודגאי",
+   "modelQuote": "גרודגאי",
+   "bbox": {
+    "left": 4179,
+    "top": 1173,
+    "right": 4389,
+    "bottom": 1217
+   },
+   "scanUrl": "https://archive.org/details/nybc313779/page/n312/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313779/nybc313779.pdf",
+   "passageChecksum": "660833587935969af9faa043312313f307051d77a17126af31320f7f0110b6a7",
+   "normalizedPassageChecksum": "d738e1eff7e8aecf717aa87d159f06c5946eb725d70c55e9643747ce01c740cb",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_7dc964b68c6d9ef3adcaa1ea",
+   "type": "Arrest",
+   "title": "Grodgai shot near the electrified fence",
+   "summary": "A German guard fired at Grodgai near the electrified fence, wounding but not killing him; camp overseers later killed him.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The described shooting and subsequent killing do not fit the available event types.",
+   "evidence": {
+    "passageId": "passage_6ac5b2b72650a62b8b3a53c7",
+    "pageId": "page_nybc313779_0313",
+    "scanIndex": 313,
+    "leafNumber": 312,
+    "printedPage": null,
+    "passageCharStart": 506,
+    "passageCharEnd": 585,
+    "normalizedPassageCharStart": 506,
+    "normalizedPassageCharEnd": 585,
+    "pageCharStart": 506,
+    "pageCharEnd": 585,
+    "quote": "קידמ ו החיי ל הגרמנ י שע ל מגדל־המצפ ה\n\nבצרו ר כדורי ם והפילו , א ך ל א המיתו .",
+    "normalizedQuote": "קידמ ו החיי ל הגרמנ י שע ל מגדל־המצפ ה\n\nבצרו ר כדורי ם והפילו , א ך ל א המיתו .",
+    "modelQuote": "קידמו החייל הגרמני שעל מגדל־המצפה\n\nבצרור כדורים והפילו, אך לא המיתו.",
+    "bbox": {
+     "left": 2585,
+     "top": 1341,
+     "right": 4387,
+     "bottom": 1492
+    },
+    "scanUrl": "https://archive.org/details/nybc313779/page/n312/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313779/nybc313779.pdf",
+    "passageChecksum": "660833587935969af9faa043312313f307051d77a17126af31320f7f0110b6a7",
+    "normalizedPassageChecksum": "d738e1eff7e8aecf717aa87d159f06c5946eb725d70c55e9643747ce01c740cb",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_7dc964b68c6d9ef3adcaa1ea",
+   "type": "Event",
+   "title": "Grodgai shot near the electrified fence",
+   "relation": "Participated In",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_06f23ce04ef011ba9175f1b9",
+   "type": "Person",
+   "title": "Moshe Nots",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_af2e6708e17b5eab7ada93e3",
+   "type": "Place",
+   "title": "Camp",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_a5b009ae9844ac16b0b3db54",
+   "type": "Place",
+   "title": "Crematorium",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_7b65f7e508fa5b55bc256d31",
+   "type": "Family",
+   "title": "Halfman twin brothers",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_hrodna_1244026d42fb28816897a2ef",
+   "recordTitle": "Grodno Jews in Auschwitz: A Path of Suffering and Annihilation",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

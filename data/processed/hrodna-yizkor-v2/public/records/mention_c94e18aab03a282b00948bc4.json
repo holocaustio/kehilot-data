@@ -1,0 +1,117 @@
+{
+ "id": "mention_c94e18aab03a282b00948bc4",
+ "type": "Publication",
+ "title": "Gradner Shtime",
+ "summary": "Newspaper cited as reporting the plywood-factory strike's outcome.",
+ "originalName": "\"גראדנער שטימע\"",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 159,
+ "printedPage": null,
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "newspaper",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_41be5bec617745c75d01e9f3",
+   "pageId": "page_nybc313779_0159",
+   "scanIndex": 159,
+   "leafNumber": 158,
+   "printedPage": null,
+   "passageCharStart": 981,
+   "passageCharEnd": 998,
+   "normalizedPassageCharStart": 981,
+   "normalizedPassageCharEnd": 998,
+   "pageCharStart": 2319,
+   "pageCharEnd": 2336,
+   "quote": "\"גראדנע ר שטימע \"",
+   "normalizedQuote": "\"גראדנע ר שטימע \"",
+   "modelQuote": "\"גראדנער שטימע\"",
+   "bbox": {
+    "left": 2603,
+    "top": 5887,
+    "right": 3209,
+    "bottom": 5949
+   },
+   "scanUrl": "https://archive.org/details/nybc313779/page/n158/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc313779/nybc313779.pdf",
+   "passageChecksum": "c0d94870dc791040ce015e5d6e43efaec6a49f3a71d2d1ef0647c9168be7adb8",
+   "normalizedPassageChecksum": "6a457df6986f676623b19525da49a703aa090b1c95ccd3aefdcbae9cd449f9e2",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_7bfd335fae626259544f4e92",
+   "type": "Employment",
+   "title": "Plywood factory strike",
+   "summary": "Workers struck over announced layoffs and unsafe working conditions; the account reports a successful outcome.",
+   "dateStart": "1930-02-01",
+   "dateEnd": "1930-02-28",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "The final sentence is truncated in the OCR; the reported duration appears corrupted.",
+   "evidence": {
+    "passageId": "passage_41be5bec617745c75d01e9f3",
+    "pageId": "page_nybc313779_0159",
+    "scanIndex": 159,
+    "leafNumber": 158,
+    "printedPage": null,
+    "passageCharStart": 438,
+    "passageCharEnd": 487,
+    "normalizedPassageCharStart": 438,
+    "normalizedPassageCharEnd": 487,
+    "pageCharStart": 1776,
+    "pageCharEnd": 1825,
+    "quote": "בפברוא ר 1930 מתנהל ת שבית ה בבית־החרוש ת ללבידים",
+    "normalizedQuote": "בפברוא ר 1930 מתנהל ת שבית ה בבית־החרוש ת ללבידים",
+    "modelQuote": "בפברואר 1930 מתנהלת שביתה בבית־החרושת ללבידים",
+    "bbox": {
+     "left": 2613,
+     "top": 4761,
+     "right": 4293,
+     "bottom": 4831
+    },
+    "scanUrl": "https://archive.org/details/nybc313779/page/n158/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc313779/nybc313779.pdf",
+    "passageChecksum": "c0d94870dc791040ce015e5d6e43efaec6a49f3a71d2d1ef0647c9168be7adb8",
+    "normalizedPassageChecksum": "6a457df6986f676623b19525da49a703aa090b1c95ccd3aefdcbae9cd449f9e2",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_7bfd335fae626259544f4e92",
+   "type": "Event",
+   "title": "Plywood factory strike",
+   "relation": "Participated In",
+   "role": "Witness"
+  },
+  {
+   "id": "mention_c947e8feb709ef0acb83ab6a",
+   "type": "Business",
+   "title": "Lapin Brothers' lithography",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_bab7960b1e331efbe53e17b0",
+   "type": "Business",
+   "title": "Plywood factory",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_hrodna_685c4876e0c386affef2b276",
+   "recordTitle": "The Workers’ Vocational and Economic Activity",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}
