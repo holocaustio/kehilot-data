@@ -1,0 +1,148 @@
+{
+ "id": "mention_608ad22b40ad4f08e4af7db0",
+ "type": "Place",
+ "title": "Metal workshop",
+ "summary": "Workshop divided into four rooms, including a barred window facing a garden.",
+ "originalName": "מסגריה",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 183,
+ "printedPage": "179",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "workshop",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_4274616453ed3a91db0a8e63",
+   "pageId": "page_nybc301869_0183",
+   "scanIndex": 183,
+   "leafNumber": 182,
+   "printedPage": "179",
+   "passageCharStart": 0,
+   "passageCharEnd": 23,
+   "normalizedPassageCharStart": 0,
+   "normalizedPassageCharEnd": 23,
+   "pageCharStart": 2056,
+   "pageCharEnd": 2079,
+   "quote": "המסגריה חולקה ל-4 חדרים",
+   "normalizedQuote": "המסגריה חולקה ל-4 חדרים",
+   "modelQuote": "המסגריה חולקה ל-4 חדרים",
+   "bbox": {
+    "left": 1356,
+    "top": 976,
+    "right": 2299,
+    "bottom": 1056
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n182/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "3ce4e65077d08097499c4e547d61784eda2998d360bed225bb1f53fc72e7a6d3",
+   "normalizedPassageChecksum": "d5038bf257c1daeeffe591470bd0c135177feda67b1462306290aece46971615",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  },
+  {
+   "passageId": "passage_d692df2cf2597f265abaf20c",
+   "pageId": "page_nybc301869_0185",
+   "scanIndex": 185,
+   "leafNumber": 184,
+   "printedPage": "181",
+   "passageCharStart": 143,
+   "passageCharEnd": 174,
+   "normalizedPassageCharStart": 143,
+   "normalizedPassageCharEnd": 174,
+   "pageCharStart": 143,
+   "pageCharEnd": 174,
+   "quote": "במסגריה הספיקו כבר אחדים להתחבא",
+   "normalizedQuote": "במסגריה הספיקו כבר אחדים להתחבא",
+   "modelQuote": "במסגריה הספיקו כבר אחדים להתחבא",
+   "bbox": {
+    "left": 2833,
+    "top": 1279,
+    "right": 4101,
+    "bottom": 1356
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n184/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "fd0e47621568fab6633b37ada8add0ab967b184a846fda3830eb63a35d9e0c2e",
+   "normalizedPassageChecksum": "7821751f82bfe826cfbe682789deefa3a23e4c910f6d1e2d33ca7a29de209694",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_c7333b9fcdfc5c21080e5ff7",
+   "predicate": "Worked At",
+   "subjectTitle": "Schneider",
+   "objectTitle": "Metal workshop",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_d692df2cf2597f265abaf20c",
+    "pageId": "page_nybc301869_0185",
+    "scanIndex": 185,
+    "leafNumber": 184,
+    "printedPage": "181",
+    "passageCharStart": 264,
+    "passageCharEnd": 288,
+    "normalizedPassageCharStart": 264,
+    "normalizedPassageCharEnd": 288,
+    "pageCharStart": 264,
+    "pageCharEnd": 288,
+    "quote": "בריגאדיר\nהמסגריה, שניידר",
+    "normalizedQuote": "בריגאדיר\nהמסגריה, שניידר",
+    "modelQuote": "בריגאדיר המסגריה, שניידר",
+    "bbox": {
+     "left": 2522,
+     "top": 1515,
+     "right": 4216,
+     "bottom": 1669
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n184/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "fd0e47621568fab6633b37ada8add0ab967b184a846fda3830eb63a35d9e0c2e",
+    "normalizedPassageChecksum": "7821751f82bfe826cfbe682789deefa3a23e4c910f6d1e2d33ca7a29de209694",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [],
+ "connections": [
+  {
+   "id": "mention_212c745a6837b91e43f57b1b",
+   "type": "Place",
+   "title": "Guardhouse",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_45c2ebe5064653a9edff7f6f",
+   "type": "Place",
+   "title": "Garden",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_7c7d68c9c16d293b35fea09f",
+   "type": "Person",
+   "title": "Schneider",
+   "relation": "Worked At"
+  },
+  {
+   "id": "mention_7c7d68c9c16d293b35fea09f",
+   "type": "Person",
+   "title": "Schneider",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_9da71009f8766163a540ec3b",
+   "recordTitle": "When the Holocaust Came (Vilna Diary)",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

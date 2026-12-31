@@ -1,0 +1,128 @@
+{
+ "id": "mention_eea94232a6db0985869891e5",
+ "type": "Place",
+ "title": "Trokers Street",
+ "summary": "Street where a bus passenger reportedly jumped from the bus and was shot.",
+ "originalName": "טרוקר",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 195,
+ "printedPage": "191",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "Street",
+ "uncertaintyNote": "The OCR gives only the street name, without a clear full form.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_a168cdd8ebed6fd1b6827be6",
+   "pageId": "page_nybc301869_0195",
+   "scanIndex": 195,
+   "leafNumber": 194,
+   "printedPage": "191",
+   "passageCharStart": 256,
+   "passageCharEnd": 271,
+   "normalizedPassageCharStart": 256,
+   "normalizedPassageCharEnd": 271,
+   "pageCharStart": 1397,
+   "pageCharEnd": 1412,
+   "quote": "קפץ ברחוב טרוקר",
+   "normalizedQuote": "קפץ ברחוב טרוקר",
+   "modelQuote": "קפץ ברחוב טרוקר",
+   "bbox": {
+    "left": 2703,
+    "top": 4120,
+    "right": 3352,
+    "bottom": 4183
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n194/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "5925dc46002cb636ab03b4389b3a3193dfd94b624cc092f0c2c601425d68da55",
+   "normalizedPassageChecksum": "75e85c4e45960a53f27dcb90e359dd1d211d8311bd2a710cc43043a1aaeff1a4",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_8001e1e54c9f1d207e5ac60e",
+   "type": "Murder",
+   "title": "Bus passenger shot",
+   "summary": "An unnamed bus passenger jumped off on Trokers Street while traveling to Ponary and was shot there.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The passenger is unnamed.",
+   "evidence": {
+    "passageId": "passage_a168cdd8ebed6fd1b6827be6",
+    "pageId": "page_nybc301869_0195",
+    "scanIndex": 195,
+    "leafNumber": 194,
+    "printedPage": "191",
+    "passageCharStart": 256,
+    "passageCharEnd": 310,
+    "normalizedPassageCharStart": 256,
+    "normalizedPassageCharEnd": 310,
+    "pageCharStart": 1397,
+    "pageCharEnd": 1451,
+    "quote": "קפץ ברחוב טרוקר מה-\nאוטובוס, בנסעם לפונארי ונורה במקום",
+    "normalizedQuote": "קפץ ברחוב טרוקר מה-\nאוטובוס, בנסעם לפונארי ונורה במקום",
+    "modelQuote": "קפץ ברחוב טרוקר מה-\nאוטובוס, בנסעם לפונארי ונורה במקום",
+    "bbox": {
+     "left": 2541,
+     "top": 4120,
+     "right": 4233,
+     "bottom": 4290
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n194/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "5925dc46002cb636ab03b4389b3a3193dfd94b624cc092f0c2c601425d68da55",
+    "normalizedPassageChecksum": "75e85c4e45960a53f27dcb90e359dd1d211d8311bd2a710cc43043a1aaeff1a4",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_8001e1e54c9f1d207e5ac60e",
+   "type": "Event",
+   "title": "Bus passenger shot",
+   "relation": "Occurred At",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_58a801d08dfa46f7119b1d7d",
+   "type": "Person",
+   "title": "Matzkin",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_166a0cf41051d77672413c23",
+   "type": "Person",
+   "title": "Matzkin's mother-in-law",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_f87f8a1130610b9879ea5768",
+   "type": "Person",
+   "title": "Baruch",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_dc77c13f595e1c386da2c710",
+   "type": "Place",
+   "title": "Ponary",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_9da71009f8766163a540ec3b",
+   "recordTitle": "When the Holocaust Came (Vilna Diary)",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

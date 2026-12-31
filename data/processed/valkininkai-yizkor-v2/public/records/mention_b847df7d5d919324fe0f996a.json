@@ -1,0 +1,169 @@
+{
+ "id": "mention_b847df7d5d919324fe0f996a",
+ "type": "Person",
+ "title": "Unnamed Jewish barber",
+ "summary": "A Jewish man from the camp who worked as a barber and was shot by Kittel.",
+ "originalName": "בחור יהודי מהמחנה",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 173,
+ "printedPage": "169",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "barber",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_414a7d2c080994896c40dd20",
+   "pageId": "page_nybc301869_0173",
+   "scanIndex": 173,
+   "leafNumber": 172,
+   "printedPage": "169",
+   "passageCharStart": 258,
+   "passageCharEnd": 275,
+   "normalizedPassageCharStart": 258,
+   "normalizedPassageCharEnd": 275,
+   "pageCharStart": 3008,
+   "pageCharEnd": 3025,
+   "quote": "בחור\nיהודי מהמחנה",
+   "normalizedQuote": "בחור\nיהודי מהמחנה",
+   "modelQuote": "בחור\nיהודי מהמחנה",
+   "bbox": {
+    "left": 718,
+    "top": 3476,
+    "right": 2409,
+    "bottom": 3633
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n172/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "7a2ee7c5b4eababede92552a429b4a27bc5c41e2ecc20635010c52655cadece1",
+   "normalizedPassageChecksum": "a889c2c0238d17b037f92c1a38a88b0468b4dcc98c3f16fc9e65da1589f9eba3",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_647f832a1edd5526672f2990",
+   "predicate": "Shot",
+   "subjectTitle": "Kittel",
+   "objectTitle": "Unnamed Jewish barber",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_414a7d2c080994896c40dd20",
+    "pageId": "page_nybc301869_0173",
+    "scanIndex": 173,
+    "leafNumber": 172,
+    "printedPage": "169",
+    "passageCharStart": 357,
+    "passageCharEnd": 388,
+    "normalizedPassageCharStart": 357,
+    "normalizedPassageCharEnd": 388,
+    "pageCharStart": 3107,
+    "pageCharEnd": 3138,
+    "quote": "קיטל כהרף עין את אקדוחו וירה בו",
+    "normalizedQuote": "קיטל כהרף עין את אקדוחו וירה בו",
+    "modelQuote": "קיטל כהרף עין את אקדוחו וירה בו",
+    "bbox": {
+     "left": 1194,
+     "top": 3779,
+     "right": 2415,
+     "bottom": 3859
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n172/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "7a2ee7c5b4eababede92552a429b4a27bc5c41e2ecc20635010c52655cadece1",
+    "normalizedPassageChecksum": "a889c2c0238d17b037f92c1a38a88b0468b4dcc98c3f16fc9e65da1589f9eba3",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_b968f20219b5f9d935426108",
+   "type": "Murder",
+   "title": "Kittel shoots the Jewish barber",
+   "summary": "Kittel shot a Jewish barber from the camp while receiving a shave.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_414a7d2c080994896c40dd20",
+    "pageId": "page_nybc301869_0173",
+    "scanIndex": 173,
+    "leafNumber": 172,
+    "printedPage": "169",
+    "passageCharStart": 357,
+    "passageCharEnd": 388,
+    "normalizedPassageCharStart": 357,
+    "normalizedPassageCharEnd": 388,
+    "pageCharStart": 3107,
+    "pageCharEnd": 3138,
+    "quote": "קיטל כהרף עין את אקדוחו וירה בו",
+    "normalizedQuote": "קיטל כהרף עין את אקדוחו וירה בו",
+    "modelQuote": "קיטל כהרף עין את אקדוחו וירה בו",
+    "bbox": {
+     "left": 1194,
+     "top": 3779,
+     "right": 2415,
+     "bottom": 3859
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n172/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "7a2ee7c5b4eababede92552a429b4a27bc5c41e2ecc20635010c52655cadece1",
+    "normalizedPassageChecksum": "a889c2c0238d17b037f92c1a38a88b0468b4dcc98c3f16fc9e65da1589f9eba3",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_f13f9773edc15a00b447149d",
+   "type": "Person",
+   "title": "Kittel",
+   "relation": "Shot"
+  },
+  {
+   "id": "event_candidate_b968f20219b5f9d935426108",
+   "type": "Event",
+   "title": "Kittel shoots the Jewish barber",
+   "relation": "Participated In",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_f13f9773edc15a00b447149d",
+   "type": "Person",
+   "title": "Kittel",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_fae5b4fb5033c7f355312097",
+   "type": "Place",
+   "title": "Bazdani",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_7f03fb5c8ca642c2f7ce6041",
+   "type": "Place",
+   "title": "Vilna",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_1e03923ac923f681d2fae423",
+   "type": "Place",
+   "title": "Ghetto",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_9da71009f8766163a540ec3b",
+   "recordTitle": "When the Holocaust Came (Vilna Diary)",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

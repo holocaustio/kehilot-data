@@ -1,0 +1,168 @@
+{
+ "id": "mention_2226c56d1d0d20e211af74b6",
+ "type": "Place",
+ "title": "Coal mines in Leningrad region",
+ "summary": "Mines where the group was transferred to work for about six months.",
+ "originalName": "מכרות הפחם\nשבמחוז לנינגראד",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 150,
+ "printedPage": "146",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "mines",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_c336a51bdabc70be917cd1ef",
+   "pageId": "page_nybc301869_0150",
+   "scanIndex": 150,
+   "leafNumber": 149,
+   "printedPage": "146",
+   "passageCharStart": 726,
+   "passageCharEnd": 753,
+   "normalizedPassageCharStart": 726,
+   "normalizedPassageCharEnd": 753,
+   "pageCharStart": 726,
+   "pageCharEnd": 753,
+   "quote": "במכרות הפחם\nשבמחוז לנינגראד",
+   "normalizedQuote": "במכרות הפחם\nשבמחוז לנינגראד",
+   "modelQuote": "במכרות הפחם\nשבמחוז לנינגראד",
+   "bbox": {
+    "left": 2522,
+    "top": 2472,
+    "right": 4216,
+    "bottom": 2635
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n149/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "df3029c1ac9d0e6192ceacc1b6f37817614f64506866c79897eef0165780f46e",
+   "normalizedPassageChecksum": "2647abe20ad1214dff31085b91f64b65b44120b423f2d315111d99ca96ebacd5",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_d6c5bc1abb5b8f3d038834c8",
+   "predicate": "Located In",
+   "subjectTitle": "Coal mines in Leningrad region",
+   "objectTitle": "Leningrad region",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_c336a51bdabc70be917cd1ef",
+    "pageId": "page_nybc301869_0150",
+    "scanIndex": 150,
+    "leafNumber": 149,
+    "printedPage": "146",
+    "passageCharStart": 726,
+    "passageCharEnd": 753,
+    "normalizedPassageCharStart": 726,
+    "normalizedPassageCharEnd": 753,
+    "pageCharStart": 726,
+    "pageCharEnd": 753,
+    "quote": "במכרות הפחם\nשבמחוז לנינגראד",
+    "normalizedQuote": "במכרות הפחם\nשבמחוז לנינגראד",
+    "modelQuote": "במכרות הפחם\nשבמחוז לנינגראד",
+    "bbox": {
+     "left": 2522,
+     "top": 2472,
+     "right": 4216,
+     "bottom": 2635
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n149/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "df3029c1ac9d0e6192ceacc1b6f37817614f64506866c79897eef0165780f46e",
+    "normalizedPassageChecksum": "2647abe20ad1214dff31085b91f64b65b44120b423f2d315111d99ca96ebacd5",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_4f8470855b0ee1305ba90498",
+   "type": "Employment",
+   "title": "Work in coal mines",
+   "summary": "The group was transferred to coal mines in Leningrad region and worked there for about six months.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_c336a51bdabc70be917cd1ef",
+    "pageId": "page_nybc301869_0150",
+    "scanIndex": 150,
+    "leafNumber": 149,
+    "printedPage": "146",
+    "passageCharStart": 711,
+    "passageCharEnd": 737,
+    "normalizedPassageCharStart": 711,
+    "normalizedPassageCharEnd": 737,
+    "pageCharStart": 711,
+    "pageCharEnd": 737,
+    "quote": "העבירוגו לעבוד במכרות הפחם",
+    "normalizedQuote": "העבירוגו לעבוד במכרות הפחם",
+    "modelQuote": "העבירוגו לעבוד במכרות הפחם",
+    "bbox": {
+     "left": 2522,
+     "top": 2459,
+     "right": 3501,
+     "bottom": 2533
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n149/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "df3029c1ac9d0e6192ceacc1b6f37817614f64506866c79897eef0165780f46e",
+    "normalizedPassageChecksum": "2647abe20ad1214dff31085b91f64b65b44120b423f2d315111d99ca96ebacd5",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_e2fb4607d09e445b543009d3",
+   "type": "Place",
+   "title": "Leningrad region",
+   "relation": "Located In"
+  },
+  {
+   "id": "event_candidate_4f8470855b0ee1305ba90498",
+   "type": "Event",
+   "title": "Work in coal mines",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_56cc32c3a28e2c7c2fc86683",
+   "type": "Place",
+   "title": "Organz",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_15d26ca45538442d21d40259",
+   "type": "Person",
+   "title": "Uzbek villagers",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_8cc9b96b97bcce11f9d5cc49",
+   "type": "Place",
+   "title": "Kolkhozes",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_e2fb4607d09e445b543009d3",
+   "type": "Place",
+   "title": "Leningrad region",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_9a4355d7fa8fd00cc09c616b",
+   "recordTitle": "From the Threshold of Destruction to the Land of Rebirth",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

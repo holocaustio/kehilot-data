@@ -1,0 +1,202 @@
+{
+ "id": "mention_9b22097372f6db3f7bc12fe7",
+ "type": "Organization",
+ "title": "Council of the Four Lands",
+ "summary": "Council whose meeting is recorded as held in the town.",
+ "originalName": "ועד 4 הארצות",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 211,
+ "printedPage": "207",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "Council of the Four Lands",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_a6bade7a071f0a47d492645a",
+   "pageId": "page_nybc301869_0211",
+   "scanIndex": 211,
+   "leafNumber": 210,
+   "printedPage": "207",
+   "passageCharStart": 88,
+   "passageCharEnd": 102,
+   "normalizedPassageCharStart": 88,
+   "normalizedPassageCharEnd": 102,
+   "pageCharStart": 88,
+   "pageCharEnd": 102,
+   "quote": "(ועד 4 הארצות)",
+   "normalizedQuote": "(ועד 4 הארצות)",
+   "modelQuote": "(ועד 4 הארצות)",
+   "bbox": {
+    "left": 3713,
+    "top": 985,
+    "right": 4216,
+    "bottom": 1056
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n210/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "bfb67d82cf2e861672a37c16a170842516b3926b1e2823d018c57c712b9ebe8a",
+   "normalizedPassageChecksum": "59a9f67d894df58c7b8701aa5414d4ff293afab9432d2c76723e745238c54ccb",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_4ac3bf8275ab2d66804e0d0b",
+   "predicate": "Held Meeting In",
+   "subjectTitle": "Council of the Four Lands",
+   "objectTitle": "The town",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_a6bade7a071f0a47d492645a",
+    "pageId": "page_nybc301869_0211",
+    "scanIndex": 211,
+    "leafNumber": 210,
+    "printedPage": "207",
+    "passageCharStart": 103,
+    "passageCharEnd": 109,
+    "normalizedPassageCharStart": 103,
+    "normalizedPassageCharEnd": 109,
+    "pageCharStart": 103,
+    "pageCharEnd": 109,
+    "quote": "בעיירה",
+    "normalizedQuote": "בעיירה",
+    "modelQuote": "בעיירה",
+    "bbox": {
+     "left": 3440,
+     "top": 990,
+     "right": 3663,
+     "bottom": 1051
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n210/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "bfb67d82cf2e861672a37c16a170842516b3926b1e2823d018c57c712b9ebe8a",
+    "normalizedPassageChecksum": "59a9f67d894df58c7b8701aa5414d4ff293afab9432d2c76723e745238c54ccb",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_48509f1c6d9d7e49c6b619a5",
+   "type": "Meeting",
+   "title": "Meeting of the Council of the Four Lands",
+   "summary": "A meeting of the Council of the Four Lands was held in the town in 1695.",
+   "dateStart": "1695",
+   "dateEnd": "1695",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "Meeting does not fit an available event type; included only as a candidate.",
+   "evidence": {
+    "passageId": "passage_a6bade7a071f0a47d492645a",
+    "pageId": "page_nybc301869_0211",
+    "scanIndex": 211,
+    "leafNumber": 210,
+    "printedPage": "207",
+    "passageCharStart": 63,
+    "passageCharEnd": 87,
+    "normalizedPassageCharStart": 63,
+    "normalizedPassageCharEnd": 87,
+    "pageCharStart": 63,
+    "pageCharEnd": 87,
+    "quote": "התקיימה ישיבת ועד המדינה",
+    "normalizedQuote": "התקיימה ישיבת ועד המדינה",
+    "modelQuote": "התקיימה ישיבת ועד המדינה",
+    "bbox": {
+     "left": 2522,
+     "top": 883,
+     "right": 3490,
+     "bottom": 946
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n210/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "bfb67d82cf2e861672a37c16a170842516b3926b1e2823d018c57c712b9ebe8a",
+    "normalizedPassageChecksum": "59a9f67d894df58c7b8701aa5414d4ff293afab9432d2c76723e745238c54ccb",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_6df156b4cced51b48e68c839",
+   "type": "Place",
+   "title": "The town",
+   "relation": "Held Meeting In"
+  },
+  {
+   "id": "event_candidate_48509f1c6d9d7e49c6b619a5",
+   "type": "Event",
+   "title": "Meeting of the Council of the Four Lands",
+   "relation": "Participated In",
+   "role": "Participant"
+  },
+  {
+   "id": "mention_ea3d0408ed62d6ddbc812e1f",
+   "type": "Person",
+   "title": "Alexander Mikhailovich",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_b3002fc3cf470d7987f376a9",
+   "type": "Family",
+   "title": "Sapieha-Wiśniowiecki families",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_6df156b4cced51b48e68c839",
+   "type": "Place",
+   "title": "The town",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_a1de9d535de05457ced83774",
+   "type": "Institution",
+   "title": "Olkenik Synagogue",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_68a7b8d95c9ec792a3445f4c",
+   "type": "Community",
+   "title": "Panishishok Jewish settlement",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_b20166a79406d31accb17339",
+   "type": "Place",
+   "title": "Vilna-Warsaw railway",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_97e9c0472ce6b5a038188035",
+   "type": "Community",
+   "title": "Selo (Dekshania) Jewish settlement",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_f4c0530e1353eff3d0b36b15",
+   "type": "Community",
+   "title": "Leiponi Jewish settlement",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_3955b188896919abcd93d23c",
+   "type": "Organization",
+   "title": "Workers' Society",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_3e594159de2d13e3c120255f",
+   "recordTitle": "Dates in the Life of the Town",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

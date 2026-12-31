@@ -1,0 +1,170 @@
+{
+ "id": "mention_bb3f3f203fe556009907f01a",
+ "type": "Person",
+ "title": "Feinberg",
+ "summary": "A fifty-year-old Jewish man, described as the first to die in the camp.",
+ "originalName": "פיינברג",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 181,
+ "printedPage": "177",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "deceased person",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_ff682244653f4bc0ca496e24",
+   "pageId": "page_nybc301869_0181",
+   "scanIndex": 181,
+   "leafNumber": 180,
+   "printedPage": "177",
+   "passageCharStart": 343,
+   "passageCharEnd": 384,
+   "normalizedPassageCharStart": 343,
+   "normalizedPassageCharEnd": 384,
+   "pageCharStart": 1303,
+   "pageCharEnd": 1344,
+   "quote": "היהודי הראשון, פיינברג מקובנה, בן החמישים",
+   "normalizedQuote": "היהודי הראשון, פיינברג מקובנה, בן החמישים",
+   "modelQuote": "היהודי הראשון, פיינברג מקובנה, בן החמישים",
+   "bbox": {
+    "left": 2772,
+    "top": 4551,
+    "right": 4246,
+    "bottom": 4615
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n180/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "28514100f0eac18add4bca554a9b0f14c4391941cadb35c0282bcbdfca19ab2f",
+   "normalizedPassageChecksum": "57378c73d6e55677a5b7f9dc66a60656639263b04e875a41097e20e4b787c9f9",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_5236ec25e72fe48b7c14b686",
+   "predicate": "From",
+   "subjectTitle": "Feinberg",
+   "objectTitle": "Kovno",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "The wording associates Feinberg with Kovno but does not explicitly state birthplace.",
+   "evidence": {
+    "passageId": "passage_ff682244653f4bc0ca496e24",
+    "pageId": "page_nybc301869_0181",
+    "scanIndex": 181,
+    "leafNumber": 180,
+    "printedPage": "177",
+    "passageCharStart": 358,
+    "passageCharEnd": 372,
+    "normalizedPassageCharStart": 358,
+    "normalizedPassageCharEnd": 372,
+    "pageCharStart": 1318,
+    "pageCharEnd": 1332,
+    "quote": "פיינברג מקובנה",
+    "normalizedQuote": "פיינברג מקובנה",
+    "modelQuote": "פיינברג מקובנה",
+    "bbox": {
+     "left": 3215,
+     "top": 4551,
+     "right": 3721,
+     "bottom": 4615
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n180/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "28514100f0eac18add4bca554a9b0f14c4391941cadb35c0282bcbdfca19ab2f",
+    "normalizedPassageChecksum": "57378c73d6e55677a5b7f9dc66a60656639263b04e875a41097e20e4b787c9f9",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_27abe772240d68d23155a561",
+   "type": "Death",
+   "title": "Death of Feinberg",
+   "summary": "Feinberg, a fifty-year-old Jewish man from Kovno, died of heart disease and was buried in the courtyard.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_ff682244653f4bc0ca496e24",
+    "pageId": "page_nybc301869_0181",
+    "scanIndex": 181,
+    "leafNumber": 180,
+    "printedPage": "177",
+    "passageCharStart": 358,
+    "passageCharEnd": 394,
+    "normalizedPassageCharStart": 358,
+    "normalizedPassageCharEnd": 394,
+    "pageCharStart": 1318,
+    "pageCharEnd": 1354,
+    "quote": "פיינברג מקובנה, בן החמישים, משבץ\nהלב",
+    "normalizedQuote": "פיינברג מקובנה, בן החמישים, משבץ\nהלב",
+    "modelQuote": "פיינברג מקובנה, בן החמישים, משבץ הלב",
+    "bbox": {
+     "left": 2549,
+     "top": 4551,
+     "right": 4249,
+     "bottom": 4711
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n180/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "28514100f0eac18add4bca554a9b0f14c4391941cadb35c0282bcbdfca19ab2f",
+    "normalizedPassageChecksum": "57378c73d6e55677a5b7f9dc66a60656639263b04e875a41097e20e4b787c9f9",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_a4c0b9714a092f4b68ad7a51",
+   "type": "Place",
+   "title": "Kovno",
+   "relation": "From"
+  },
+  {
+   "id": "event_candidate_27abe772240d68d23155a561",
+   "type": "Event",
+   "title": "Death of Feinberg",
+   "relation": "Participated In",
+   "role": "Subject"
+  },
+  {
+   "id": "mention_a4c0b9714a092f4b68ad7a51",
+   "type": "Place",
+   "title": "Kovno",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_ab80eece0fbe8cfe503c3343",
+   "type": "Person",
+   "title": "Sternshus",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_c669b284024b46806883eca8",
+   "type": "Place",
+   "title": "Kozlovo Ruda camp",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_c84702d787b2032a1eca716a",
+   "type": "Organization",
+   "title": "Gestapo",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_9da71009f8766163a540ec3b",
+   "recordTitle": "When the Holocaust Came (Vilna Diary)",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

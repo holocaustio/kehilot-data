@@ -1,0 +1,159 @@
+{
+ "id": "mention_117f2f34989efd1ce92ce298",
+ "type": "Person",
+ "title": "Unnamed narrator",
+ "summary": "A survivor describing efforts to help his brother endure forced labor.",
+ "originalName": "אני החזקתי מעמד",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 146,
+ "printedPage": "142",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "unnamed narrator",
+ "uncertaintyNote": "The narrator is unnamed in these passages.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_37e68ec5530dd6d291c759be",
+   "pageId": "page_nybc301869_0146",
+   "scanIndex": 146,
+   "leafNumber": 145,
+   "printedPage": "142",
+   "passageCharStart": 371,
+   "passageCharEnd": 400,
+   "normalizedPassageCharStart": 371,
+   "normalizedPassageCharEnd": 400,
+   "pageCharStart": 371,
+   "pageCharEnd": 400,
+   "quote": "אני החזקתי מעמד יפה בכל הצרות",
+   "normalizedQuote": "אני החזקתי מעמד יפה בכל הצרות",
+   "modelQuote": "אני החזקתי מעמד יפה בכל הצרות",
+   "bbox": {
+    "left": 2967,
+    "top": 1609,
+    "right": 4112,
+    "bottom": 1688
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n145/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "fae62e96c0ab9ac8c680f3eb8f20eb139b8a16e6bfa1a17569d8bb0382f136d8",
+   "normalizedPassageChecksum": "c1bf27eb3a11acd6a8451a02ecaadc43d078561ca62920aa6e6a79a120c7ed89",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_88520eadd554c7fb600c3dd6",
+   "predicate": "Sibling Of",
+   "subjectTitle": "Eli",
+   "objectTitle": "Unnamed narrator",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_37e68ec5530dd6d291c759be",
+    "pageId": "page_nybc301869_0146",
+    "scanIndex": 146,
+    "leafNumber": 145,
+    "printedPage": "142",
+    "passageCharStart": 452,
+    "passageCharEnd": 459,
+    "normalizedPassageCharStart": 452,
+    "normalizedPassageCharEnd": 459,
+    "pageCharStart": 452,
+    "pageCharEnd": 459,
+    "quote": "אחי אלי",
+    "normalizedQuote": "אחי אלי",
+    "modelQuote": "אחי אלי",
+    "bbox": {
+     "left": 2530,
+     "top": 1713,
+     "right": 2786,
+     "bottom": 1782
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n145/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "fae62e96c0ab9ac8c680f3eb8f20eb139b8a16e6bfa1a17569d8bb0382f136d8",
+    "normalizedPassageChecksum": "c1bf27eb3a11acd6a8451a02ecaadc43d078561ca62920aa6e6a79a120c7ed89",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_20ed4c93069d265281b08e3d",
+   "type": "Imprisonment",
+   "title": "Return to camp after labor",
+   "summary": "After being left in the snow, the people were returned to camp by supervisors.",
+   "confidence": "MEDIUM",
+   "uncertaintyNote": "The narrative does not explicitly identify who was returned; the narrator speaks in the plural.",
+   "evidence": {
+    "passageId": "passage_37e68ec5530dd6d291c759be",
+    "pageId": "page_nybc301869_0146",
+    "scanIndex": 146,
+    "leafNumber": 145,
+    "printedPage": "142",
+    "passageCharStart": 246,
+    "passageCharEnd": 284,
+    "normalizedPassageCharStart": 246,
+    "normalizedPassageCharEnd": 284,
+    "pageCharStart": 246,
+    "pageCharEnd": 284,
+    "quote": "בעשר\nבלילה באו המפקחים והחזירונו למחנה",
+    "normalizedQuote": "בעשר\nבלילה באו המפקחים והחזירונו למחנה",
+    "modelQuote": "בעשר בלילה באו המפקחים והחזירונו למחנה",
+    "bbox": {
+     "left": 2527,
+     "top": 1188,
+     "right": 4216,
+     "bottom": 1364
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n145/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "fae62e96c0ab9ac8c680f3eb8f20eb139b8a16e6bfa1a17569d8bb0382f136d8",
+    "normalizedPassageChecksum": "c1bf27eb3a11acd6a8451a02ecaadc43d078561ca62920aa6e6a79a120c7ed89",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_e7eeab21c2832a96ef02834d",
+   "type": "Person",
+   "title": "Eli",
+   "relation": "Sibling Of"
+  },
+  {
+   "id": "event_candidate_20ed4c93069d265281b08e3d",
+   "type": "Event",
+   "title": "Return to camp after labor",
+   "relation": "Participated In",
+   "role": "Participant"
+  },
+  {
+   "id": "mention_e7eeab21c2832a96ef02834d",
+   "type": "Person",
+   "title": "Eli",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_37b4362279c0c80e65abe591",
+   "type": "Place",
+   "title": "Labor camp",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_9a4355d7fa8fd00cc09c616b",
+   "recordTitle": "From the Threshold of Destruction to the Land of Rebirth",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

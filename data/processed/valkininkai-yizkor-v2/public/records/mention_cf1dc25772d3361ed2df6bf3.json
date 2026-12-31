@@ -1,0 +1,115 @@
+{
+ "id": "mention_cf1dc25772d3361ed2df6bf3",
+ "type": "Person",
+ "title": "Rabin",
+ "summary": "A blacksmith found among those detained after an attempted escape.",
+ "originalName": "ראבין",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 186,
+ "printedPage": "182",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "individual",
+ "uncertaintyNote": "The source gives no first name.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_ac77a8ba6f57abed6266a664",
+   "pageId": "page_nybc301869_0186",
+   "scanIndex": 186,
+   "leafNumber": 185,
+   "printedPage": "182",
+   "passageCharStart": 975,
+   "passageCharEnd": 985,
+   "normalizedPassageCharStart": 975,
+   "normalizedPassageCharEnd": 985,
+   "pageCharStart": 3002,
+   "pageCharEnd": 3012,
+   "quote": "הנפח ראבין",
+   "normalizedQuote": "הנפח ראבין",
+   "modelQuote": "הנפח ראבין",
+   "bbox": {
+    "left": 2057,
+    "top": 3264,
+    "right": 2418,
+    "bottom": 3325
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n185/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "3e617b7227fbbf23413b8450edfdc2e5e29907275735639fd1dc8bcda5da63f3",
+   "normalizedPassageChecksum": "24834ec3365208f10554ca47b32a3429277baaf32e056a37005841e758af3ccc",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_6bf78e44056dac6d6c0ab061",
+   "type": "Imprisonment",
+   "title": "Detention after attempted escape",
+   "summary": "Several people were seized after gunfire while attempting to escape through the smithy toward the garden, then taken to Block B’s dungeon.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_ac77a8ba6f57abed6266a664",
+    "pageId": "page_nybc301869_0186",
+    "scanIndex": 186,
+    "leafNumber": 185,
+    "printedPage": "182",
+    "passageCharStart": 879,
+    "passageCharEnd": 916,
+    "normalizedPassageCharStart": 879,
+    "normalizedPassageCharEnd": 916,
+    "pageCharStart": 2906,
+    "pageCharEnd": 2943,
+    "quote": "נחטפו אחרי יריות אחדות והועברו לצינוק",
+    "normalizedQuote": "נחטפו אחרי יריות אחדות והועברו לצינוק",
+    "modelQuote": "נחטפו אחרי יריות אחדות והועברו לצינוק",
+    "bbox": {
+     "left": 1073,
+     "top": 3039,
+     "right": 2417,
+     "bottom": 3111
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n185/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "3e617b7227fbbf23413b8450edfdc2e5e29907275735639fd1dc8bcda5da63f3",
+    "normalizedPassageChecksum": "24834ec3365208f10554ca47b32a3429277baaf32e056a37005841e758af3ccc",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_6bf78e44056dac6d6c0ab061",
+   "type": "Event",
+   "title": "Detention after attempted escape",
+   "relation": "Participated In",
+   "role": "Victim"
+  },
+  {
+   "id": "mention_562ca29547f440584a80d144",
+   "type": "Person",
+   "title": "Lialke Gurvitz",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_a255077e4881beaaae191884",
+   "type": "Place",
+   "title": "Block B dungeon",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_9da71009f8766163a540ec3b",
+   "recordTitle": "When the Holocaust Came (Vilna Diary)",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

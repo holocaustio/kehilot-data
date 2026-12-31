@@ -1,0 +1,120 @@
+{
+ "id": "mention_efd71c5d7c5a42aa24fb5817",
+ "type": "Place",
+ "title": "Underground members’ cave",
+ "summary": "Cave where underground members and their families hid.",
+ "originalName": "מערה",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 196,
+ "printedPage": "192",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "cave",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_741cf180846cb5f21308da4a",
+   "pageId": "page_nybc301869_0196",
+   "scanIndex": 196,
+   "leafNumber": 195,
+   "printedPage": "192",
+   "passageCharStart": 3,
+   "passageCharEnd": 32,
+   "normalizedPassageCharStart": 3,
+   "normalizedPassageCharEnd": 32,
+   "pageCharStart": 3529,
+   "pageCharEnd": 3558,
+   "quote": "חברי המחתרת הסתתרו במערה שלהם",
+   "normalizedQuote": "חברי המחתרת הסתתרו במערה שלהם",
+   "modelQuote": "חברי המחתרת הסתתרו במערה שלהם",
+   "bbox": {
+    "left": 1015,
+    "top": 4637,
+    "right": 2200,
+    "bottom": 4708
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n195/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "e3d035b9ce084dcee5e69f0638fd8f14f06c6a7c65c67a166a38fdc7a358482e",
+   "normalizedPassageChecksum": "4bc6e9c9daf97efb424a57f652356386a8ecf39609f4701d81c5491aa78cfb81",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_8e2b717c23f7a2d04e0cf52e",
+   "type": "Murder",
+   "title": "Killing of people at the cave",
+   "summary": "German forces removed and killed five people near the cave entrance; others suffocated inside.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "The passage states about 35 people were inside, but does not specify individual identities.",
+   "evidence": {
+    "passageId": "passage_741cf180846cb5f21308da4a",
+    "pageId": "page_nybc301869_0196",
+    "scanIndex": 196,
+    "leafNumber": 195,
+    "printedPage": "192",
+    "passageCharStart": 374,
+    "passageCharEnd": 444,
+    "normalizedPassageCharStart": 374,
+    "normalizedPassageCharEnd": 444,
+    "pageCharStart": 3900,
+    "pageCharEnd": 3970,
+    "quote": "רק חמשה אנשים מהראשונים ליד\nהכניסה הספיקו הגרמנים להוציא ולהמיתם במקום",
+    "normalizedQuote": "רק חמשה אנשים מהראשונים ליד\nהכניסה הספיקו הגרמנים להוציא ולהמיתם במקום",
+    "modelQuote": "רק חמשה אנשים מהראשונים ליד\nהכניסה הספיקו הגרמנים להוציא ולהמיתם במקום",
+    "bbox": {
+     "left": 723,
+     "top": 5492,
+     "right": 2420,
+     "bottom": 5681
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n195/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "e3d035b9ce084dcee5e69f0638fd8f14f06c6a7c65c67a166a38fdc7a358482e",
+    "normalizedPassageChecksum": "4bc6e9c9daf97efb424a57f652356386a8ecf39609f4701d81c5491aa78cfb81",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_8e2b717c23f7a2d04e0cf52e",
+   "type": "Event",
+   "title": "Killing of people at the cave",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_c84702d787b2032a1eca716a",
+   "type": "Organization",
+   "title": "Gestapo",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_48b1d1e314e9c708086b55e6",
+   "type": "Organization",
+   "title": "Underground resistance",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_a4c0b9714a092f4b68ad7a51",
+   "type": "Place",
+   "title": "Kovno",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_9da71009f8766163a540ec3b",
+   "recordTitle": "When the Holocaust Came (Vilna Diary)",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "mention_cec064a0976b3a628cc75e90",
+ "type": "Place",
+ "title": "Mass grave in Eišiškės",
+ "summary": "Mass grave where the woman and her husband died, as described in the passage.",
+ "originalName": "קבר האחים הגדול",
+ "confidence": "HIGH",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 108,
+ "printedPage": "104",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "mass grave",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_fb29ba930ede778e66fa5637",
+   "pageId": "page_nybc301869_0108",
+   "scanIndex": 108,
+   "leafNumber": 107,
+   "printedPage": "104",
+   "passageCharStart": 981,
+   "passageCharEnd": 997,
+   "normalizedPassageCharStart": 981,
+   "normalizedPassageCharEnd": 997,
+   "pageCharStart": 2093,
+   "pageCharEnd": 2109,
+   "quote": "בקבר האחים הגדול",
+   "normalizedQuote": "בקבר האחים הגדול",
+   "modelQuote": "בקבר האחים הגדול",
+   "bbox": {
+    "left": 1056,
+    "top": 1411,
+    "right": 1681,
+    "bottom": 1490
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n107/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "dab447c5e6546e94e1c57d2473e4ed1dcfc3fa60752eb446db89c38896a48edc",
+   "normalizedPassageChecksum": "784f2d8232c5137b7f04b207fa37eb60ca830cf3e7be490aea4d968073754a6e",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_ea3304430aec58a786d3c95a",
+   "type": "Murder",
+   "title": "Death of Rachel and her husband",
+   "summary": "Rachel and her husband were killed in the large mass grave after returning to her place of origin.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_fb29ba930ede778e66fa5637",
+    "pageId": "page_nybc301869_0108",
+    "scanIndex": 108,
+    "leafNumber": 107,
+    "printedPage": "104",
+    "passageCharStart": 960,
+    "passageCharEnd": 997,
+    "normalizedPassageCharStart": 960,
+    "normalizedPassageCharEnd": 997,
+    "pageCharStart": 2072,
+    "pageCharEnd": 2109,
+    "quote": "שם\nמצאה מותה עם בעלה בקבר האחים הגדול",
+    "normalizedQuote": "שם\nמצאה מותה עם בעלה בקבר האחים הגדול",
+    "modelQuote": "שם מצאה מותה עם בעלה בקבר האחים הגדול",
+    "bbox": {
+     "left": 721,
+     "top": 1320,
+     "right": 2407,
+     "bottom": 1490
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n107/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "dab447c5e6546e94e1c57d2473e4ed1dcfc3fa60752eb446db89c38896a48edc",
+    "normalizedPassageChecksum": "784f2d8232c5137b7f04b207fa37eb60ca830cf3e7be490aea4d968073754a6e",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_ea3304430aec58a786d3c95a",
+   "type": "Event",
+   "title": "Death of Rachel and her husband",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_ecc95650574ceea7e697d883",
+   "type": "Person",
+   "title": "Tzippora Zubisky",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_c3d2c23ceecdba5edbc8677a",
+   "type": "Person",
+   "title": "Rachel",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_73241ccc4b6b5527837f37bc",
+   "type": "Person",
+   "title": "Husband of Rachel",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_b032286afc07210a2c212c1e",
+   "type": "Person",
+   "title": "Tzvi",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_d2ede4a809235841f9a82017",
+   "type": "Person",
+   "title": "Sarah",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_1228d193033bd9cef47b183d",
+   "type": "Person",
+   "title": "Shushka",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_bcc1ec18fc073809ecf9157b",
+   "type": "Place",
+   "title": "Eišiškės",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_f6d85a47732035ad8518bca4",
+   "recordTitle": "A Mother in the Town",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

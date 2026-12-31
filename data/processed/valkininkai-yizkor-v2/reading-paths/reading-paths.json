@@ -1,0 +1,1699 @@
+{
+  "schemaVersion": "kehilot-yizkor-reading-paths-v1",
+  "pipelineVersion": "kehilot-yizkor-reading-paths-v1",
+  "promptVersion": "kehilot-yizkor-reading-paths-prompt-v1",
+  "generatedAt": "2026-12-31T22:56:39.812Z",
+  "community": {
+    "id": "community_valkininkai",
+    "displayName": "valkininkai",
+    "canonicalName": "valkininkai",
+    "country": "Lithuania"
+  },
+  "book": {
+    "id": "book_nybc301869",
+    "title": "Ha-ayara be-lehavot ; sefer zikaron le-kehilat Olkenik pelekh Vilna [Olkeniki in flames ; a memorial book]"
+  },
+  "source": {
+    "selectedVersion": "valkininkai-yizkor-v2",
+    "graphPath": "data/processed/valkininkai-yizkor-v2/adjudication/resolved-graph.json",
+    "graphSha256": "ad3df4d10517afb0202a0a6d35a053e56070cb9cf05a26cd565da365fba8f1ca",
+    "candidateCount": 360
+  },
+  "model": {
+    "name": "gpt-5.6-luna",
+    "serviceTier": "flex",
+    "reasoningEffort": "medium"
+  },
+  "overview": {
+    "title": "Reading Olkeniki in Flames: A Memorial Book",
+    "summary": "Valkininkai—called Olkenik or Olkeniki in the memorial book—was a Jewish community with communal leadership, religious institutions, schools, youth movements, families, trades, and connections to nearby colonies. The book follows this community from its earlier settlement history and interwar renewal through war, occupation, deportation, murder, flight, hiding, forced labor, and the small number of survivors who returned or rebuilt their lives elsewhere. Its testimonies also preserve the voices, names, buildings, customs, and family memories that survived the destruction. Exploring these paths will help readers understand both how Jewish Valkininkai lived and how its destruction was remembered. [mention_d1ed66d28c3c19802f3b9381] [event_candidate_170132891b7c8b674113728e] [event_candidate_79055ba6db4023accd823c62] [event_candidate_ab234f3a1aa6d29e94a2ebb3] [event_candidate_2e309a9169c773299e521b79]"
+  },
+  "paths": [
+    {
+      "id": "path_community",
+      "theme": "COMMUNITY_LIFE",
+      "title": "What kind of Jewish community was Valkininkai?",
+      "description": "This path introduces the community’s historical setting, leadership, institutions, neighborhoods, and economic life. By the end, readers will see Valkininkai as a structured and connected society rather than only as a place later destroyed.",
+      "question": "How was Jewish life organized before the Holocaust?",
+      "steps": [
+        {
+          "title": "A community with deep roots and local connections",
+          "summary": "The memorial book places Olkenik within a long Jewish history, including ties to the Grodno community and a cemetery with gravestones dating to 1590. It also describes three Jewish agricultural colonies established near the town in 1848–1850, showing that Jewish life extended beyond the town center. [mention_deb18d7273e63261ba391981] [mention_473f47c6b958daa9b0036561] [event_candidate_170132891b7c8b674113728e]",
+          "recordIds": [
+            "mention_deb18d7273e63261ba391981",
+            "mention_473f47c6b958daa9b0036561",
+            "event_candidate_170132891b7c8b674113728e"
+          ],
+          "records": [
+            {
+              "recordId": "mention_deb18d7273e63261ba391981",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Grodno Jewish community",
+              "summary": "The town is said to have belonged to this community until 1695.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 18,
+              "printedPage": "14",
+              "passageId": "passage_1700617656ee59043d4fd321",
+              "quote": "השתייכה העיירה אולקניק לקהילת גרודנה"
+            },
+            {
+              "recordId": "mention_473f47c6b958daa9b0036561",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Olkenik cemetery",
+              "summary": "Large cemetery below the town, with tombstones dating to 1590.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 219,
+              "printedPage": "215",
+              "passageId": "passage_2684531dc63ec1a0ce08e0c8",
+              "quote": "אויף איר גרויסן ביתיעולם, װאָס געפינט זיך אונטערן שטעטל"
+            },
+            {
+              "recordId": "event_candidate_170132891b7c8b674113728e",
+              "kind": "event",
+              "type": "SETTLEMENT_FOUNDING",
+              "title": "Establishment of Jewish agricultural colonies",
+              "summary": "Three Jewish landowner colonies were established by the Russian government near Olkenik in 1848–1850.",
+              "dateStart": "1848",
+              "dateEnd": "1850",
+              "scanIndex": 219,
+              "printedPage": "215",
+              "passageId": "passage_2684531dc63ec1a0ce08e0c8",
+              "quote": "אין 50--1848 זיינען געגרינדעט געווארן דורך דער רוסישער רעגירונג"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Communal leadership and institutions",
+          "summary": "In 1921 the community elected its first committee; the book also describes a rabbi, eight trustees, and a house of study under communal supervision. The synagogue was built through community funding, with reported participation by the Polish estate owner Granovsky, revealing both internal organization and local relationships. [event_candidate_54e583693265474b6dee7621] [mention_d1ed66d28c3c19802f3b9381] [mention_651061cc2fb8021bfcd06f6c] [mention_7ceb7514e9d09dac42e46106] [mention_afcef4428023456e9da74b90]",
+          "recordIds": [
+            "event_candidate_54e583693265474b6dee7621",
+            "mention_d1ed66d28c3c19802f3b9381",
+            "mention_651061cc2fb8021bfcd06f6c",
+            "mention_7ceb7514e9d09dac42e46106"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_54e583693265474b6dee7621",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Election of the first community committee",
+              "summary": "The first community committee was elected on January 28, 1921.",
+              "dateStart": "1921-01-28",
+              "dateEnd": "",
+              "scanIndex": 221,
+              "printedPage": "217",
+              "passageId": "passage_7ee4fba0fe1d03108b1e69e2",
+              "quote": "דער ערשטער ועד הקהל איז אויסגעקליבען געווארן דעם 28-טן יאנואר 1921"
+            },
+            {
+              "recordId": "mention_d1ed66d28c3c19802f3b9381",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Olkenik",
+              "summary": "A Jewish community with eight trustees and a rabbi, including several outlying colonies.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 221,
+              "printedPage": "217",
+              "passageId": "passage_7ee4fba0fe1d03108b1e69e2",
+              "quote": "אויך א יידישע קהילה"
+            },
+            {
+              "recordId": "mention_7ceb7514e9d09dac42e46106",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Olkenik",
+              "summary": "The Jewish community held an assembly and funded construction of the synagogue.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 73,
+              "printedPage": "69",
+              "passageId": "passage_860c4fdebd708bce99cc4a34",
+              "quote": "נבנה בית הכנסת על חשבון הקהל היהודי"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Work, trade, and family life",
+          "summary": "The testimonies remember Jewish families involved in transport, manufacturing, baking, butchery, and other trades; a Jewish family from Vishintse controlled local turpentine-related production. They also preserve household histories, marriages, migrations, and family branches, showing how economic and kinship networks shaped everyday life. [mention_d2a2c4a68dc3387c314fd07b] [mention_368de8d1922e470bec1421a1] [mention_c0854a83a6ec6765da99c5e5] [mention_87f29da91d7713c253d8ef81] [mention_3ddb0ba6b494639caff47e35]",
+          "recordIds": [
+            "mention_d2a2c4a68dc3387c314fd07b",
+            "mention_368de8d1922e470bec1421a1",
+            "mention_c0854a83a6ec6765da99c5e5",
+            "mention_87f29da91d7713c253d8ef81"
+          ],
+          "records": [
+            {
+              "recordId": "mention_d2a2c4a68dc3387c314fd07b",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Cardboard Carriers’ Organization",
+              "summary": "Organization that the narrator’s father joined.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 120,
+              "printedPage": "116",
+              "passageId": "passage_5d904c91c15b82c09f802b72",
+              "quote": "להירשם לארגון מובילי הקרטון"
+            },
+            {
+              "recordId": "mention_368de8d1922e470bec1421a1",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Factory in Soltsa",
+              "summary": "Factory where a few residents worked.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 120,
+              "printedPage": "116",
+              "passageId": "passage_1e7688edf834c337c0272c78",
+              "quote": "בבית החרושת בסולצה"
+            },
+            {
+              "recordId": "mention_c0854a83a6ec6765da99c5e5",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Gedalia the Butcher",
+              "summary": "The town butcher, who sometimes appeared at Fayve’s study room.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 58,
+              "printedPage": "54",
+              "passageId": "passage_3604ab51ebd71cc5af9a671a",
+              "quote": "ר' גדליה הקצב"
+            },
+            {
+              "recordId": "mention_87f29da91d7713c253d8ef81",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Jewish family originating from Vishintse",
+              "summary": "A Jewish family from Vishintse controlled local turpentine and related production.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 53,
+              "printedPage": "49",
+              "passageId": "passage_54936dd30f1d13d4fe51fc54",
+              "quote": "בידי משפחה יהודית בעיירה"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "A town of several dozen Jewish families",
+          "summary": "One account describes several dozen Jewish families living in Olkenik and nearby areas. This scale helps explain the close personal world reflected throughout the memorial book, where neighbors, relatives, teachers, rabbis, and tradespeople recur across different testimonies. [mention_45164d989fde5b87bbf84902] [mention_b788f0b258c23cd93fbdd2a7]",
+          "recordIds": [
+            "mention_45164d989fde5b87bbf84902",
+            "mention_b788f0b258c23cd93fbdd2a7"
+          ],
+          "records": [
+            {
+              "recordId": "mention_45164d989fde5b87bbf84902",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Jewish community of Olkenik",
+              "summary": "Jewish residents of Olkenik, including several dozen families.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 135,
+              "printedPage": "131",
+              "passageId": "passage_766abcaf060dbb8f12381741",
+              "quote": "חיו בה כמה עשרות משפחות יהודיות"
+            },
+            {
+              "recordId": "mention_b788f0b258c23cd93fbdd2a7",
+              "kind": "mention",
+              "type": "COMMUNITY",
+              "title": "Olkenik",
+              "summary": "Residents are described praying and being held at Yurzhika granaries.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 130,
+              "printedPage": "126",
+              "passageId": "passage_369e4b22c972201e5062f09d",
+              "quote": "תושבי אולקניק והסביבה"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_education",
+      "theme": "EDUCATION_CULTURE",
+      "title": "How did education, religion, and culture shape young people?",
+      "description": "This path follows the institutions and practices that formed communal identity: religious study, Hebrew education, modern schooling, youth movements, and cultural life. It shows why the book remembers Valkininkai through teachers, schools, prayers, songs, crafts, and youth organizations as well as through persecution.",
+      "question": "What did the community teach, practice, and value?",
+      "steps": [
+        {
+          "title": "Religious learning and daily practice",
+          "summary": "The community maintained a synagogue and a house of study, where gas lighting was installed and religious teaching continued. The book also recalls a rabbi teaching a daily Talmud page and Abraham Ožranski praying the Rosh Hashanah service, linking institutions to lived religious practice. [mention_7fa03e02e8228e27f1f6e167] [event_candidate_2f0caadd80f1270003af39b4] [mention_f0406e8d03bfd2840f01191d] [mention_73dc419bc9a8d984e5ee7818] [event_candidate_7ad7cb6a4bbaa583bb94d997]",
+          "recordIds": [
+            "mention_7fa03e02e8228e27f1f6e167",
+            "event_candidate_2f0caadd80f1270003af39b4",
+            "mention_f0406e8d03bfd2840f01191d",
+            "mention_73dc419bc9a8d984e5ee7818"
+          ],
+          "records": [
+            {
+              "recordId": "mention_7fa03e02e8228e27f1f6e167",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Synagogue",
+              "summary": "Community synagogue next to the open central square.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 67,
+              "printedPage": "63",
+              "passageId": "passage_3078812210cbb39a0a210ecd",
+              "quote": "בין כיפות בית הכנסת לבין גג בית המדרש"
+            },
+            {
+              "recordId": "event_candidate_2f0caadd80f1270003af39b4",
+              "kind": "event",
+              "type": "BUSINESS_OPENING",
+              "title": "Installation of gas lighting at the house of study",
+              "summary": "A mechanic installed gas pipes and unusual lamps in the community house of study.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 60,
+              "printedPage": "56",
+              "passageId": "passage_829fe603ea71ca1795bd68c5",
+              "quote": "התקין וחיבר לקורות ולתקרה בבית המדרש צנורות דקיקים"
+            },
+            {
+              "recordId": "mention_f0406e8d03bfd2840f01191d",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Beit Midrash",
+              "summary": "The community house of study where gas lighting was installed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 60,
+              "printedPage": "56",
+              "passageId": "passage_829fe603ea71ca1795bd68c5",
+              "quote": "בבית המדרש צנורות דקיקים"
+            },
+            {
+              "recordId": "mention_73dc419bc9a8d984e5ee7818",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Town Rabbi",
+              "summary": "The town rabbi who taught a daily Talmud page to the society.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 103,
+              "printedPage": "99",
+              "passageId": "passage_b4fd64abdc2bb613eb984d00",
+              "quote": "שהרב דמתא היה ,מגיד\" לפניהם"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Hebrew and modern schools",
+          "summary": "A Hebrew school called Ha-Tehiya was founded before 1913 with Rabbi Yosef among its founders, while a Tarbut school was founded in 1917 and a Yavne school in 1927. These accounts show educational life developing through both religiously grounded Hebrew schooling and organized modern Jewish educational movements. [mention_3021497bf59c47622ef0dea5] [event_candidate_1c40220cf3584b88a9bdf8b3] [event_candidate_03879c9f1844ffebf71e7d13] [event_candidate_c17022934e76d774427d8f74]",
+          "recordIds": [
+            "mention_3021497bf59c47622ef0dea5",
+            "event_candidate_1c40220cf3584b88a9bdf8b3",
+            "event_candidate_03879c9f1844ffebf71e7d13",
+            "event_candidate_c17022934e76d774427d8f74"
+          ],
+          "records": [
+            {
+              "recordId": "mention_3021497bf59c47622ef0dea5",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Ha-Tehiya Hebrew School",
+              "summary": "A Hebrew school also called the reformed cheder; Rabbi Yosef helped found it.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 104,
+              "printedPage": "100",
+              "passageId": "passage_ac319750a8d56f44963dc027",
+              "quote": "בית הספר העברי ,התחיה\""
+            },
+            {
+              "recordId": "event_candidate_1c40220cf3584b88a9bdf8b3",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Ha-Tehiya Hebrew School",
+              "summary": "Rabbi Yosef was among the founders of the Hebrew school before 1913.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 104,
+              "printedPage": "100",
+              "passageId": "passage_ac319750a8d56f44963dc027",
+              "quote": "שרבי יוסף היה בין מיסדיו"
+            },
+            {
+              "recordId": "event_candidate_03879c9f1844ffebf71e7d13",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Founding of Tarbut School",
+              "summary": "The Tarbut school was founded in the town in 1917.",
+              "dateStart": "1917",
+              "dateEnd": "1917",
+              "scanIndex": 124,
+              "printedPage": "120",
+              "passageId": "passage_9da1c1f2e32a0bd92188b567",
+              "quote": "בשנת 1917 נוסד בעיירה בית הספר ,תרבות"
+            },
+            {
+              "recordId": "event_candidate_c17022934e76d774427d8f74",
+              "kind": "event",
+              "type": "ORGANIZATION_FOUNDING",
+              "title": "Yavne School established",
+              "summary": "The passage reports that the Yavne School was established in 1927.",
+              "dateStart": "1927",
+              "dateEnd": "1927",
+              "scanIndex": 212,
+              "printedPage": "208",
+              "passageId": "passage_a4190d1348b9f87eecab6b20",
+              "quote": "תרפ\"ז--1927: נוסד בית-הספר ,יבנה\""
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Youth movements and outward horizons",
+          "summary": "HeHalutz HaTzair organized young people, including youths guided by Hashka Pinon, while some students traveled to Vilna for further education. Rabbi Yosef’s children received permission to settle at Tel Adashim, and his family planned agricultural settlement in the Land of Israel, connecting Valkininkai to wider Jewish educational and pioneering currents. [mention_3373b020152c1befb8edb1f5] [mention_e31df334f8a175991a2fc98b] [mention_2c2ded84d7adfe261beedec6] [event_candidate_f558f8c8d71ae8692ce9eff9] [event_candidate_dd999aeaf9b4728607f9b110]",
+          "recordIds": [
+            "mention_3373b020152c1befb8edb1f5",
+            "mention_e31df334f8a175991a2fc98b",
+            "mention_2c2ded84d7adfe261beedec6",
+            "event_candidate_f558f8c8d71ae8692ce9eff9"
+          ],
+          "records": [
+            {
+              "recordId": "mention_3373b020152c1befb8edb1f5",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Hechalutz Hatzair",
+              "summary": "Youth movement mentioned among the community's members.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 117,
+              "printedPage": "113",
+              "passageId": "passage_6b8192d53951c66ed033d7e1",
+              "quote": "חברי תנועת הנוער שלנו ,החלוץ- הצעיר\""
+            },
+            {
+              "recordId": "mention_e31df334f8a175991a2fc98b",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Hashka Pinon",
+              "summary": "A young man who had guided the youths in HeHalutz HaTza'ir; he lost a finger and was later captured.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 116,
+              "printedPage": "112",
+              "passageId": "passage_a30353505b5cf2041e978a16",
+              "quote": "הנה הולך לו השקה פינון"
+            },
+            {
+              "recordId": "mention_2c2ded84d7adfe261beedec6",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Vilna",
+              "summary": "City where the narrator studied and where his sister and friends went to study.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 120,
+              "printedPage": "116",
+              "passageId": "passage_5d904c91c15b82c09f802b72",
+              "quote": "חדר בבית הסטודנטים המפואר בוילנה"
+            },
+            {
+              "recordId": "event_candidate_f558f8c8d71ae8692ce9eff9",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Permission for Haim and Tzipora to settle at Tel Adashim",
+              "summary": "Rabbi Yosef's children received permission to settle at Tel Adashim.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 104,
+              "printedPage": "100",
+              "passageId": "passage_ac319750a8d56f44963dc027",
+              "quote": "הילדים של ר' יוסף, חיים וצפורה. קיבלו אישור להתישב בתל-עדשים"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Culture in ordinary places",
+          "summary": "The memorial book remembers humorists, storytellers, libraries, vocational studies, and cultural activity alongside formal institutions. These recollections matter because they restore the community’s creativity and social life, not only its religious or tragic history. [mention_d200a0dd3117386d6e6e1306] [mention_da0ae3f326ed7493542603be] [mention_e34079479d6d767550b53380]",
+          "recordIds": [
+            "mention_d200a0dd3117386d6e6e1306",
+            "mention_da0ae3f326ed7493542603be",
+            "mention_e34079479d6d767550b53380"
+          ],
+          "records": [
+            {
+              "recordId": "mention_d200a0dd3117386d6e6e1306",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Beyneish the Baker",
+              "summary": "Remembered among Olkenik residents known for humor and storytelling.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 110,
+              "printedPage": "106",
+              "passageId": "passage_9d02295c9e14891db16ea18f",
+              "quote": "בייניש האופה"
+            },
+            {
+              "recordId": "mention_da0ae3f326ed7493542603be",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Shayinke Butrimovitz",
+              "summary": "Participant in a library board meeting under the Soviet regime.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 120,
+              "printedPage": "116",
+              "passageId": "passage_bada880ac962377c84c8ce36",
+              "quote": "שיינקע בוטרימוביץ"
+            },
+            {
+              "recordId": "mention_e34079479d6d767550b53380",
+              "kind": "mention",
+              "type": "INSTITUTION",
+              "title": "Vocational schools",
+              "summary": "Schools attended by the narrator’s sister and other young people.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 120,
+              "printedPage": "116",
+              "passageId": "passage_5d904c91c15b82c09f802b72",
+              "quote": "לבתי- ספר מקצועיים"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "path_destruction",
+      "theme": "DEPORTATION_MURDER",
+      "title": "How did occupation destroy Valkininkai and its neighbors?",
+      "description": "This path traces the movement from wartime disruption and the burning of the town to expulsions, roundups, mass shootings, and deportations. It emphasizes the memorial book’s testimony about perpetrators, victims, places, and the destruction of families and institutions.",
+      "question": "How did persecution become systematic destruction?",
+      "steps": [
+        {
+          "title": "War and the burning of the town",
+          "summary": "The book records repeated fires in the town and describes a major fire on June 25, 1941, which burned most Jewish houses and damaged or destroyed the old synagogue and house of study. The destruction of these buildings marked an assault on both homes and the institutions that embodied communal life. [event_candidate_d46fde55d50265b8d9109cec] [event_candidate_79055ba6db4023accd823c62] [event_candidate_f07f3b2c27f5b775a945e6bc]",
+          "recordIds": [
+            "event_candidate_d46fde55d50265b8d9109cec",
+            "event_candidate_79055ba6db4023accd823c62",
+            "event_candidate_f07f3b2c27f5b775a945e6bc"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_d46fde55d50265b8d9109cec",
+              "kind": "event",
+              "type": "FIRE",
+              "title": "Recurring fires in the town",
+              "summary": "Fires recurred each summer and sometimes in winter.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 64,
+              "printedPage": "60",
+              "passageId": "passage_5c16896077eccfdf28592434",
+              "quote": "השרפה בעיירה היתה תופעה חוזרת ונשנית כל קיץ, ולפעמים גם בחורף"
+            },
+            {
+              "recordId": "event_candidate_79055ba6db4023accd823c62",
+              "kind": "event",
+              "type": "FIRE",
+              "title": "Fire in Olkenik",
+              "summary": "A fire spread through the town, burning most Jewish houses and damaging the old synagogue and house of study.",
+              "dateStart": "1941-06-25",
+              "dateEnd": "1941-06-25",
+              "scanIndex": 127,
+              "printedPage": "123",
+              "passageId": "passage_757113abd041410e6bb66b24",
+              "quote": "ביתו של גדליהו קופלמאן נדלק הראשון מההתפוצצות הזאת."
+            },
+            {
+              "recordId": "event_candidate_f07f3b2c27f5b775a945e6bc",
+              "kind": "event",
+              "type": "FIRE",
+              "title": "Synagogue destroyed in a fire",
+              "summary": "The synagogue was erased in a fire on June 25, 1941.",
+              "dateStart": "1941-06-25",
+              "dateEnd": "1941-06-25",
+              "scanIndex": 231,
+              "printedPage": "227",
+              "passageId": "passage_5444faa7e9534f98ec11890a",
+              "quote": "די שול איז אָפּגעמעקט געווארן אין דער לעצטער שרפה דעם 25.6.1941"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Expulsion and confinement",
+          "summary": "A Lithuanian farmer’s account says that all Jews were driven from their homes and confined in the military stables of Olkenik. The memorial book presents this not as a voluntary movement but as forced removal carried out against the town’s Jewish residents. [event_candidate_7865dc180c737b3541f7f831] [mention_d0785c312b8af0c8ebf70768] [mention_f261374d379c5a8e79378960]",
+          "recordIds": [
+            "event_candidate_7865dc180c737b3541f7f831",
+            "mention_d0785c312b8af0c8ebf70768",
+            "mention_f261374d379c5a8e79378960"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_7865dc180c737b3541f7f831",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Expulsion of Olkenik's Jews",
+              "summary": "A farmer reports that all Jews were driven from their homes and confined in military stables.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 247,
+              "printedPage": "243",
+              "passageId": "passage_bba66c962902b70fe2aa78dc",
+              "quote": "מען האט ארויסגעטריבן אלע אידן פון די הייזער"
+            },
+            {
+              "recordId": "mention_d0785c312b8af0c8ebf70768",
+              "kind": "mention",
+              "type": "PLACE",
+              "title": "Olkenik military stables",
+              "summary": "Stables where the Jews of Olkenik were reportedly confined.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 247,
+              "printedPage": "243",
+              "passageId": "passage_bba66c962902b70fe2aa78dc",
+              "quote": "אלקעניקער קא- שארן"
+            },
+            {
+              "recordId": "mention_f261374d379c5a8e79378960",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Lithuanian farmer",
+              "summary": "Unnamed farmer who reported on the expulsion of Jews.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 247,
+              "printedPage": "243",
+              "passageId": "passage_bba66c962902b70fe2aa78dc",
+              "quote": "א ליט- ווינער פון א דארף"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Mass killing in the surrounding area",
+          "summary": "In early August 1941, Germans gathered people in Aishishok and killings continued for several days; another account says Jews from Dekshnie, Layfun, Aishishok, and Olkenik were murdered. The testimony connects Valkininkai’s fate to the destruction of neighboring Jewish communities. [event_candidate_635b2cf24875b9b6c2ecab00] [event_candidate_ab234f3a1aa6d29e94a2ebb3]",
+          "recordIds": [
+            "event_candidate_635b2cf24875b9b6c2ecab00",
+            "event_candidate_ab234f3a1aa6d29e94a2ebb3"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_635b2cf24875b9b6c2ecab00",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Gathering and killings in Aishishok",
+              "summary": "The Germans gathered people in Aishishok; killings continued for several days, and victims were buried nearby.",
+              "dateStart": "1941-08-01",
+              "dateEnd": "1941-08-31",
+              "scanIndex": 152,
+              "printedPage": "148",
+              "passageId": "passage_769242943110a4e18dd05a5e",
+              "quote": "בתחילת אוגוסט 1941 אספו הגרמנים את כולם באיישישוק. ימים אחדים נמשכה ההריגה"
+            },
+            {
+              "recordId": "event_candidate_ab234f3a1aa6d29e94a2ebb3",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Murder of Jews from neighboring communities",
+              "summary": "The messenger reported that Jews from Dekshnie, Layfun, Aishishok, and Olkenik had been murdered.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 262,
+              "printedPage": "258",
+              "passageId": "passage_b77352b43865d7a1cb5eff20",
+              "quote": "האָט גע'הרגט אלע יידן פון דעקשניע, לייפון, איישישק און אלקעניק"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Deportation toward Ponary",
+          "summary": "The book reports that many young people who reunited with their families were taken to Ponary rather than Kovno, and that Lithuanian police transported prisoners there in buses. A separate account describes about 1,200 H.K.P. camp inmates led toward the Kovno–Ponary route, showing the lethal consequences attached to these transports. [event_candidate_fad19f51da6bc7136dd01c28] [event_candidate_016469ed6baf9f0b6f428558] [event_candidate_2a7fdb5292e4fcefd35c5d49]",
+          "recordIds": [
+            "event_candidate_fad19f51da6bc7136dd01c28",
+            "event_candidate_016469ed6baf9f0b6f428558",
+            "event_candidate_2a7fdb5292e4fcefd35c5d49"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_fad19f51da6bc7136dd01c28",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Transport to Ponary",
+              "summary": "Many young people who chose to reunite with family were taken to Ponary instead of Kovno.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 173,
+              "printedPage": "169",
+              "passageId": "passage_cac124a47660526dd15e4c62",
+              "quote": "רבים הצעירים, ביחוד מאלה שהתאחדו למשפחות, נסעו, אולם לא לקובנה הובלו, כי אם לפונארי."
+            },
+            {
+              "recordId": "event_candidate_016469ed6baf9f0b6f428558",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "Roundup and transport to Ponary",
+              "summary": "Lithuanian police seized people in the camp and transported them to Ponary.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 179,
+              "printedPage": "175",
+              "passageId": "passage_67fe24bb82a7880b0680acf6",
+              "quote": "אספו אותם לשני אוטומובילים והעבירו אותם לפונארי"
+            },
+            {
+              "recordId": "event_candidate_2a7fdb5292e4fcefd35c5d49",
+              "kind": "event",
+              "type": "DEPORTATION",
+              "title": "H.K.P. camp prisoners taken toward Kovno and Ponary",
+              "summary": "About 1,200 H.K.P. camp inmates were led by way toward Kovno—Ponary; the passage then reports separate outcomes for groups of them.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 197,
+              "printedPage": "193",
+              "passageId": "passage_16453d95ddfd3bccae4993c9",
+              "quote": "מאלף ומאתים אנשי המחנה ה.ק.פ. הוליכו ב;דרך לקובנה\" -- פונאר"
+            }
+          ],
+          "position": 4
+        },
+        {
+          "title": "Families and children among the victims",
+          "summary": "The testimonies name women, children, parents, spouses, and entire family groups among those killed or led to pits. One survivor reports that his wife and child were killed, while another account says his wife and two children were seen being led to a pit in Voronova. [event_candidate_94ed6544934fd5e082f28c80] [event_candidate_1177bbb76e3bac32a8309dc1] [mention_7d93bd1c6ec5e379130616c9]",
+          "recordIds": [
+            "event_candidate_94ed6544934fd5e082f28c80",
+            "event_candidate_1177bbb76e3bac32a8309dc1",
+            "mention_7d93bd1c6ec5e379130616c9"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_94ed6544934fd5e082f28c80",
+              "kind": "event",
+              "type": "MURDER",
+              "title": "Killing of narrator's wife and child",
+              "summary": "Narrator reports that his wife and child were killed.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 261,
+              "printedPage": "257",
+              "passageId": "passage_be420099e3186a20d33f716a",
+              "quote": "מען האָט געהאַרגעט מיין פרוי און מיין קינד"
+            },
+            {
+              "recordId": "event_candidate_1177bbb76e3bac32a8309dc1",
+              "kind": "event",
+              "type": "LED_TO_PIT",
+              "title": "Wife and children led to a pit in Voronova",
+              "summary": "Shimshon Dach reported seeing the narrator's wife and two children led to a pit in Voronova.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 152,
+              "printedPage": "148",
+              "passageId": "passage_769242943110a4e18dd05a5e",
+              "quote": "במו עיניו ראה כיצד הובילו את אשתי ושני ילדי לבור"
+            },
+            {
+              "recordId": "mention_7d93bd1c6ec5e379130616c9",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Narrator's family",
+              "summary": "The narrator's family, described as numbering several hundred; only Alka and Yosef survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 152,
+              "printedPage": "148",
+              "passageId": "passage_769242943110a4e18dd05a5e",
+              "quote": "מכל משפחתי שמנתה כמה מאות נפשות"
+            }
+          ],
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "path_survival",
+      "theme": "HIDING_ESCAPE_RESISTANCE",
+      "title": "How did people resist, hide, and survive?",
+      "description": "This path follows the choices people made under impossible conditions: escaping from pits and ghettos, hiding, seeking help, joining partisans, enduring forced labor, and preserving religious practice. Readers will understand survival as a series of dangerous acts of agency, mutual aid, and chance rather than a simple outcome.",
+      "question": "What did people do to resist destruction and remain alive?",
+      "steps": [
+        {
+          "title": "Escape from immediate killing",
+          "summary": "One narrator describes being taken to a pit with others and escaping after the shooting began, while Dov Lifshitz and Hanishka are remembered among those who fled through courtyards and alleys. These accounts show that escape could occur in the middle of a killing operation, but never without extreme danger. [event_candidate_aa2beed11b87077f508dfed7] [mention_3c5a189b01086891b628f405] [mention_5a4b417160d9eb167c16055f]",
+          "recordIds": [
+            "event_candidate_aa2beed11b87077f508dfed7",
+            "mention_3c5a189b01086891b628f405",
+            "mention_5a4b417160d9eb167c16055f"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_aa2beed11b87077f508dfed7",
+              "kind": "event",
+              "type": "AKTION_OR_RAID",
+              "title": "Shooting at the pits",
+              "summary": "The fourth group was taken to a pit, ordered to undress, and shot at; the narrator escaped wounded.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 158,
+              "printedPage": "154",
+              "passageId": "passage_ddbad0444268ee3cd95b4397",
+              "quote": "הובאנו לבור וציוו עלינו להתפשט. היה זה לעת ערב. התחילו לירות בנו."
+            },
+            {
+              "recordId": "mention_3c5a189b01086891b628f405",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Dov Lifshitz",
+              "summary": "Escaped with others through courtyards and alleys beyond the town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 131,
+              "printedPage": "127",
+              "passageId": "passage_1328593fb1e6cf58dee8e0b2",
+              "quote": "בין הבורחים היו דב ליפשיץ וחנישקה מדקשניה"
+            },
+            {
+              "recordId": "mention_5a4b417160d9eb167c16055f",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Hanishka",
+              "summary": "Escaped with others through courtyards and alleys beyond the town.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 131,
+              "printedPage": "127",
+              "passageId": "passage_1328593fb1e6cf58dee8e0b2",
+              "quote": "בין הבורחים היו דב ליפשיץ וחנישקה מדקשניה"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Hiding and seeking help",
+          "summary": "David Rivak emerged from hiding to meet his nieces near a village, while other testimonies describe Jewish people hidden in a farmer’s home during a search by Polish fascists. The accounts also record women seeking food from farmers, who refused to sell to them, revealing both dependence on local surroundings and the risks of exposure. [event_candidate_2cc9d218f57bb0c514c7af9d] [mention_1e093c4ab9a3d5cfa990c71d] [mention_7534ddc8278a6da2241d84cd]",
+          "recordIds": [
+            "event_candidate_2cc9d218f57bb0c514c7af9d",
+            "mention_1e093c4ab9a3d5cfa990c71d",
+            "mention_7534ddc8278a6da2241d84cd"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_2cc9d218f57bb0c514c7af9d",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "David Rivak emerges from hiding",
+              "summary": "David Rivak left his hiding place to meet his nieces at a hut near the village.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 206,
+              "printedPage": "202",
+              "passageId": "passage_0b08528788f64aa7b20b7afa",
+              "quote": "הוא יצא ממחבואו -- הדוד ר' דוד ריבאק"
+            },
+            {
+              "recordId": "mention_1e093c4ab9a3d5cfa990c71d",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Polish fascists",
+              "summary": "Came to search the farmer's homestead while Jewish people were hidden there.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 258,
+              "printedPage": "254",
+              "passageId": "passage_48d591f4ef8f8ffd1e622064",
+              "quote": "פוילישע פאשיסטן"
+            },
+            {
+              "recordId": "mention_7534ddc8278a6da2241d84cd",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Farmers in the village",
+              "summary": "The women visited farmers’ doors seeking food, but they would not sell to them.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 205,
+              "printedPage": "201",
+              "passageId": "passage_cbd1ffd2e72df97968076b3d",
+              "quote": "אבל אין הגויים מוכנים למכור להן"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Resistance and partisan connection",
+          "summary": "A group planned to leave a ghetto at midnight to join partisans, and the book reports that Yankele Gamburg was in the forest among them. Another testimony remembers Berl marrying while with the partisans, showing that resistance settings also became places where survivors formed relationships and continued life. [event_candidate_3f8db1eddea5ebdd57bfce10] [mention_d94d28f7a9e30bef6149a273] [event_candidate_ac725922d6023117295dfc51]",
+          "recordIds": [
+            "event_candidate_3f8db1eddea5ebdd57bfce10",
+            "mention_d94d28f7a9e30bef6149a273",
+            "event_candidate_ac725922d6023117295dfc51"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_3f8db1eddea5ebdd57bfce10",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Planned departure from the ghetto toward the partisans",
+              "summary": "The narrator and a group planned to leave the ghetto at midnight to join the partisans.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 257,
+              "printedPage": "253",
+              "passageId": "passage_5923feffbfc19ac49283c349",
+              "quote": "פונקט 12 א זייגער ביינאכט, גייען מיר ארויס פון געטאָ"
+            },
+            {
+              "recordId": "mention_d94d28f7a9e30bef6149a273",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "Partisans",
+              "summary": "Yankele Gamburg is reported to be in the forest among the partisans.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 256,
+              "printedPage": "252",
+              "passageId": "passage_87de647484fd968862f54e71",
+              "quote": "געפינט זיך אין וואלד צװישן די פארטיזאנער"
+            },
+            {
+              "recordId": "event_candidate_ac725922d6023117295dfc51",
+              "kind": "event",
+              "type": "MARRIAGE",
+              "title": "Berl's marriage",
+              "summary": "Berl married while he was with the partisans.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 258,
+              "printedPage": "254",
+              "passageId": "passage_7661d7e132805e251e9382f8",
+              "quote": "ביי די פארטיזאנער האָט בערל חתונה געהאט"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "Forced labor and survival under coercion",
+          "summary": "The memorial book describes Jewish workers laboring fourteen consecutive hours clearing trees in severe cold, and German military units requesting workers for road construction and metal recovery. These testimonies show that forced labor was both physical exploitation and a condition through which some prisoners temporarily remained alive. [event_candidate_cb38eb41f4d33c92af971250] [mention_d0b4f675ad1224713fdde265] [mention_a46292970a09a27a4dba16bf]",
+          "recordIds": [
+            "event_candidate_cb38eb41f4d33c92af971250",
+            "mention_d0b4f675ad1224713fdde265",
+            "mention_a46292970a09a27a4dba16bf"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_cb38eb41f4d33c92af971250",
+              "kind": "event",
+              "type": "EMPLOYMENT",
+              "title": "Forced labor in extreme cold",
+              "summary": "The narrator and his brother worked fourteen consecutive hours clearing trees in severe cold.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 145,
+              "printedPage": "141",
+              "passageId": "passage_67f8764bf24b562a255502a4",
+              "quote": "עבדנו ארבע עשרה שעות רצופות במאמץ על-אנושי"
+            },
+            {
+              "recordId": "mention_d0b4f675ad1224713fdde265",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "German military unit",
+              "summary": "Unit employing Monish Fain for road construction in Radun.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 202,
+              "printedPage": "198",
+              "passageId": "passage_39864eb4e334046b457ad881",
+              "quote": "הוא עבד אצל יחידה צבאית גרמנית"
+            },
+            {
+              "recordId": "mention_a46292970a09a27a4dba16bf",
+              "kind": "mention",
+              "type": "ORGANIZATION",
+              "title": "German military",
+              "summary": "Military units requested workers and transported recovered metal for reprocessing in Germany.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 166,
+              "printedPage": "162",
+              "passageId": "passage_4eee72ddbf16472565f06cf8",
+              "quote": "היחידות הצבאיות התחילו לבקש עובדים"
+            }
+          ],
+          "position": 4
+        },
+        {
+          "title": "Liberation and uncertain survival",
+          "summary": "The book recalls Soviet troops arriving and being greeted with news of liberation, while another testimony describes release from prison after Soviet officers heard an explanation of the case. Yet liberation did not restore what had been lost: the narrator later returned to Olkenik and saw its destruction. [event_candidate_4daf0eb227875fa18e275c8d] [event_candidate_16db6c879775099216610d2b] [event_candidate_7be790992cb7b46ca2cd2fc7]",
+          "recordIds": [
+            "event_candidate_4daf0eb227875fa18e275c8d",
+            "event_candidate_16db6c879775099216610d2b",
+            "event_candidate_7be790992cb7b46ca2cd2fc7"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_4daf0eb227875fa18e275c8d",
+              "kind": "event",
+              "type": "LIBERATION",
+              "title": "Soviet arrival and reported liberation",
+              "summary": "Soviet troops arrive in the town; residents describe them as having liberated the community.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 117,
+              "printedPage": "113",
+              "passageId": "passage_c528d58babf3ed7a64a2d148",
+              "quote": "בפיהם בשורת השיחרור. הם שחררו אותנו"
+            },
+            {
+              "recordId": "event_candidate_16db6c879775099216610d2b",
+              "kind": "event",
+              "type": "LIBERATION",
+              "title": "Release from prison",
+              "summary": "Soviet officers released Abraham Tiken after Tzemach Katz explained his case.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 160,
+              "printedPage": "156",
+              "passageId": "passage_e471bed7112f1fe0b5d6edb5",
+              "quote": "הם שחררו אותי מבית הסוהר"
+            },
+            {
+              "recordId": "event_candidate_7be790992cb7b46ca2cd2fc7",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Narrator returns to Olkenik",
+              "summary": "About a year later, the narrator came to Olkenik and saw its destruction.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 200,
+              "printedPage": "196",
+              "passageId": "passage_16c90bfafa1661eaa6d26792",
+              "quote": "כעבור, שנה, בערך, לבוא לאול- קניק ולראות במו עיני את חורבנה"
+            }
+          ],
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "path_memory",
+      "theme": "MEMORY",
+      "title": "How does the memorial book remember a destroyed town?",
+      "description": "This path examines the book as a work of remembrance: it preserves names, objects, family histories, survivor testimony, and the return to a ruined hometown. By the end, readers will understand memory as a way of restoring specificity and dignity to a community that the perpetrators sought to erase.",
+      "question": "What remains when a community has been destroyed?",
+      "steps": [
+        {
+          "title": "Buildings and objects as witnesses",
+          "summary": "The book records the synagogue’s Renaissance and Baroque Torah ark, carved bimah, brass column, reflector, and glass candlesticks. These details turn communal architecture and ritual objects into witnesses to a Jewish life that no longer continued in the town. [mention_1be8c19a6608bcd1f9499629] [mention_3a02c4b52d032fa01ed6642e] [mention_cdde32ec6f076da7fe23b921] [mention_83ce9dd89f1ec3020e91e74c] [mention_3051095498e1e3dae91015a3]",
+          "recordIds": [
+            "mention_1be8c19a6608bcd1f9499629",
+            "mention_3a02c4b52d032fa01ed6642e",
+            "mention_cdde32ec6f076da7fe23b921",
+            "mention_83ce9dd89f1ec3020e91e74c"
+          ],
+          "records": [
+            {
+              "recordId": "mention_1be8c19a6608bcd1f9499629",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Torah ark",
+              "summary": "The Torah ark is described as Renaissance style mixed with Baroque motifs.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 230,
+              "printedPage": "226",
+              "passageId": "passage_7a8703179624a4a34f306cf8",
+              "quote": "דער ארון קודש אָבער איז פון רענעסאנס סטיל"
+            },
+            {
+              "recordId": "mention_3a02c4b52d032fa01ed6642e",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Bimah",
+              "summary": "The bimah is described as carved in a different style from the Torah ark.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 230,
+              "printedPage": "226",
+              "passageId": "passage_7a8703179624a4a34f306cf8",
+              "quote": "די שניצונגען פון בימה זיינען אינגאנצן פון א אנדער סטיל"
+            },
+            {
+              "recordId": "mention_cdde32ec6f076da7fe23b921",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Brass column",
+              "summary": "A brass column was given to the town in 1932 with great ceremony.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 230,
+              "printedPage": "226",
+              "passageId": "passage_7a8703179624a4a34f306cf8",
+              "quote": "האט די שטעטל אאריינגעגעבן\" מיט גרויס פאראד א שיינעם מעשענעם עמוד"
+            },
+            {
+              "recordId": "mention_83ce9dd89f1ec3020e91e74c",
+              "kind": "mention",
+              "type": "OBJECT",
+              "title": "Old brass reflector",
+              "summary": "A large old brass reflector hangs on the wall to the left of the Torah ark.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 230,
+              "printedPage": "226",
+              "passageId": "passage_ac26d24dc6873dc27a55a5f9",
+              "quote": "היינגט א גרויסער מעשענער בלעך -- אן אלטער רעפּלעקטאָר"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Names, families, and testimony",
+          "summary": "Survivors and descendants preserved names such as Meirke Fein, Betty Golomb, the Hamburg brothers, and many family members connected to Valkininkai. The book’s first-person accounts also preserve the experiences of those who escaped, hid, endured camps, or lost spouses, children, and parents. [mention_3d7fbd18a46894f4e46d1d40] [mention_344d581b3ee9fddfc56f2c68] [mention_99406105aa856d58dbb6dacc] [mention_7d93bd1c6ec5e379130616c9]",
+          "recordIds": [
+            "mention_3d7fbd18a46894f4e46d1d40",
+            "mention_344d581b3ee9fddfc56f2c68",
+            "mention_99406105aa856d58dbb6dacc",
+            "mention_7d93bd1c6ec5e379130616c9"
+          ],
+          "records": [
+            {
+              "recordId": "mention_3d7fbd18a46894f4e46d1d40",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Meirke Fein",
+              "summary": "A man from the narrator's hometown encountered in the Lida Ghetto.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 256,
+              "printedPage": "252",
+              "passageId": "passage_b577c398ceb2342fc78c324e",
+              "quote": "מאיר'קע פיין פון אונזער שטעטל"
+            },
+            {
+              "recordId": "mention_344d581b3ee9fddfc56f2c68",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Betty Golomb",
+              "summary": "Named among the victims together with Baruch.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 197,
+              "printedPage": "193",
+              "passageId": "passage_16453d95ddfd3bccae4993c9",
+              "quote": "בטי גולומב"
+            },
+            {
+              "recordId": "mention_99406105aa856d58dbb6dacc",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Hamburg brothers",
+              "summary": "The two brothers identified as Komsomols and sought for interrogation.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 204,
+              "printedPage": "200",
+              "passageId": "passage_f09d359a0758fc3eb5d8183d",
+              "quote": "את שני הקומסומולים האחים האמ- בורג"
+            },
+            {
+              "recordId": "mention_7d93bd1c6ec5e379130616c9",
+              "kind": "mention",
+              "type": "FAMILY",
+              "title": "Narrator's family",
+              "summary": "The narrator's family, described as numbering several hundred; only Alka and Yosef survived.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 152,
+              "printedPage": "148",
+              "passageId": "passage_769242943110a4e18dd05a5e",
+              "quote": "מכל משפחתי שמנתה כמה מאות נפשות"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Return to the hometown",
+          "summary": "After the war, the grandparents and their daughter Rebecca returned to Olkenik, and another narrator returned about a year later to see the town’s destruction with his own eyes. These returns show memory rooted not only in stories but also in the physical encounter with a changed landscape. [event_candidate_2e309a9169c773299e521b79] [event_candidate_7be790992cb7b46ca2cd2fc7]",
+          "recordIds": [
+            "event_candidate_2e309a9169c773299e521b79",
+            "event_candidate_7be790992cb7b46ca2cd2fc7"
+          ],
+          "records": [
+            {
+              "recordId": "event_candidate_2e309a9169c773299e521b79",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Grandparents and daughter return to Olkenik",
+              "summary": "After the war, the grandparents returned to Olkenik with their daughter Rebecca.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 101,
+              "printedPage": "97",
+              "passageId": "passage_7f6f5d5319f31d181bcee228",
+              "quote": "חזרו הסבא והסבתא עם בתם הד\"ר רבקה דבורצן-מוגילבסקי, למכורתם -- לעיירה אולקניק"
+            },
+            {
+              "recordId": "event_candidate_7be790992cb7b46ca2cd2fc7",
+              "kind": "event",
+              "type": "MIGRATION",
+              "title": "Narrator returns to Olkenik",
+              "summary": "About a year later, the narrator came to Olkenik and saw its destruction.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 200,
+              "printedPage": "196",
+              "passageId": "passage_16c90bfafa1661eaa6d26792",
+              "quote": "כעבור, שנה, בערך, לבוא לאול- קניק ולראות במו עיני את חורבנה"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "title": "A memorial book assembled from many voices",
+          "summary": "The volume includes accounts identified as having appeared in American newspapers and remembers people through Hebrew, Yiddish, and family narratives. Its many forms of testimony make the book not a single perspective but a communal effort to gather fragments of Valkininkai’s past and survival. [mention_d31f73df54d15d57647affb1] [mention_f6f02a1ddda5ed2e4745be46] [mention_6eb30cf4d4135c3e9cb93907]",
+          "recordIds": [
+            "mention_d31f73df54d15d57647affb1",
+            "mention_f6f02a1ddda5ed2e4745be46",
+            "mention_6eb30cf4d4135c3e9cb93907"
+          ],
+          "records": [
+            {
+              "recordId": "mention_d31f73df54d15d57647affb1",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "An American newspaper",
+              "summary": "The account is identified as having appeared in an American newspaper.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 260,
+              "printedPage": "256",
+              "passageId": "passage_80378b9935d9cdc5937f4043",
+              "quote": "אין אַ אַמעריקאַנער צייטונג"
+            },
+            {
+              "recordId": "mention_f6f02a1ddda5ed2e4745be46",
+              "kind": "mention",
+              "type": "PUBLICATION",
+              "title": "American newspaper",
+              "summary": "The account is said to have appeared in an American newspaper.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 262,
+              "printedPage": "258",
+              "passageId": "passage_4915441a4d91a3c843f78add",
+              "quote": "אין א אמעריקאנער צייטונג"
+            },
+            {
+              "recordId": "mention_6eb30cf4d4135c3e9cb93907",
+              "kind": "mention",
+              "type": "PERSON",
+              "title": "Libka Katz",
+              "summary": "Correspondent who wrote to the narrator during the war.",
+              "dateStart": "",
+              "dateEnd": "",
+              "scanIndex": 200,
+              "printedPage": "196",
+              "passageId": "passage_16c90bfafa1661eaa6d26792",
+              "quote": "ליב- קה כץ"
+            }
+          ],
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "periodStart": "1848",
+      "periodEnd": "1850",
+      "dateLabel": "1848–1850",
+      "title": "Jewish agricultural colonies established near Olkenik",
+      "summary": "The memorial book says that the Russian government established three Jewish landowner colonies near Olkenik. Their presence shows the wider Jewish settlement network connected with the town. [event_candidate_170132891b7c8b674113728e]",
+      "recordIds": [
+        "event_candidate_170132891b7c8b674113728e"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_170132891b7c8b674113728e",
+          "kind": "event",
+          "type": "SETTLEMENT_FOUNDING",
+          "title": "Establishment of Jewish agricultural colonies",
+          "summary": "Three Jewish landowner colonies were established by the Russian government near Olkenik in 1848–1850.",
+          "dateStart": "1848",
+          "dateEnd": "1850",
+          "scanIndex": 219,
+          "printedPage": "215",
+          "passageId": "passage_2684531dc63ec1a0ce08e0c8",
+          "quote": "אין 50--1848 זיינען געגרינדעט געווארן דורך דער רוסישער רעגירונג"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "periodStart": "1873",
+      "periodEnd": "1874",
+      "dateLabel": "1873–1874",
+      "title": "Jacob Levin becomes rabbi",
+      "summary": "The book records Jacob Levin’s appointment as rabbi of the town in 1873 or 1874, reflecting the central place of rabbinic leadership in communal life. [event_candidate_35a37b95e749733cc7cb70ac] [event_candidate_aaecfc3a8014223dba5481c9]",
+      "recordIds": [
+        "event_candidate_35a37b95e749733cc7cb70ac",
+        "event_candidate_aaecfc3a8014223dba5481c9"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_35a37b95e749733cc7cb70ac",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Appointment of Rabbi Jacob Levin",
+          "summary": "Jacob Levin was appointed rabbi of the town in 1873.",
+          "dateStart": "1873",
+          "dateEnd": "1873",
+          "scanIndex": 211,
+          "printedPage": "207",
+          "passageId": "passage_6b5ab32ad9bdb19ace4f21ef",
+          "quote": "נתמנה לרב העיירה"
+        },
+        {
+          "recordId": "event_candidate_aaecfc3a8014223dba5481c9",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Jacob Levin appointed rabbi of Olkenik",
+          "summary": "Jacob Levin was appointed rabbi of Olkenik in 1874.",
+          "dateStart": "1874",
+          "dateEnd": "1874",
+          "scanIndex": 92,
+          "printedPage": "88",
+          "passageId": "passage_868b061b669013ed62ff79d3",
+          "quote": "בשנת תרל\"ד נתמנה לרב באולקניק"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "periodStart": "1911",
+      "periodEnd": "1911",
+      "dateLabel": "1911",
+      "title": "A family leaves for the Land of Israel",
+      "summary": "The book records Zeev Braz’s eight-member family immigrating to the Land of Israel. This is one example of the migration routes that linked Valkininkai families to Jewish settlement beyond Europe. [event_candidate_ffcfdcf66abc8745608779ba]",
+      "recordIds": [
+        "event_candidate_ffcfdcf66abc8745608779ba"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_ffcfdcf66abc8745608779ba",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Zeev Braz's family immigrates to the Land of Israel",
+          "summary": "A family of eight is recorded as immigrating to the Land of Israel in 1911.",
+          "dateStart": "1911",
+          "dateEnd": "1911",
+          "scanIndex": 211,
+          "printedPage": "207",
+          "passageId": "passage_6b5ab32ad9bdb19ace4f21ef",
+          "quote": "משפחת זאב בראז, 8 נפשות, עולה לארץ"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "periodStart": "1914",
+      "periodEnd": "1918",
+      "dateLabel": "1914–1918",
+      "title": "World War I reshapes families and the town",
+      "summary": "Young people enlisted, families moved, and Warman’s wartime journey took him through Germany and Vilna as a soldier and prisoner of war. The Bernstein factory and flour mill were destroyed by retreating Russian forces in 1915. [event_candidate_74ad1599fbbfb96301aa4639] [event_candidate_9bf460b4f76929c63d31ce0d] [event_candidate_65d1195a96760b8a52db5a29]",
+      "recordIds": [
+        "event_candidate_74ad1599fbbfb96301aa4639",
+        "event_candidate_9bf460b4f76929c63d31ce0d",
+        "event_candidate_65d1195a96760b8a52db5a29"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_74ad1599fbbfb96301aa4639",
+          "kind": "event",
+          "type": "MILITARY_SERVICE",
+          "title": "First World War begins",
+          "summary": "The First World War began in 1914, and young people enlisted in the army.",
+          "dateStart": "1914",
+          "dateEnd": "1914",
+          "scanIndex": 211,
+          "printedPage": "207",
+          "passageId": "passage_6b5ab32ad9bdb19ace4f21ef",
+          "quote": "פורצת מלחמת העולם הראשונה; צעירים מתגייסים לצבא"
+        },
+        {
+          "recordId": "event_candidate_9bf460b4f76929c63d31ce0d",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Warman's journey during World War I",
+          "summary": "Warman traveled from his birthplace via Germany to Vilna as a soldier and prisoner of war.",
+          "dateStart": "1914",
+          "dateEnd": "1918",
+          "scanIndex": 123,
+          "printedPage": "119",
+          "passageId": "passage_29ecb6c8efad7089b7c64ef4",
+          "quote": "כחייל וכשבוי לגרמניה ומשם לוילנה"
+        },
+        {
+          "recordId": "event_candidate_65d1195a96760b8a52db5a29",
+          "kind": "event",
+          "type": "DESTRUCTION_OR_EXPLOSION",
+          "title": "Destruction of the Bernstein factory and flour mill",
+          "summary": "Retreating Russian forces blew up the Bernstein factory and flour mill in 1915.",
+          "dateStart": "1915",
+          "dateEnd": "1915",
+          "scanIndex": 211,
+          "printedPage": "207",
+          "passageId": "passage_6b5ab32ad9bdb19ace4f21ef",
+          "quote": "הרוסים הנסוגים מפוצצים את בית החרושת וטחנת הקמח של ה. ברנשטיין"
+        }
+      ],
+      "position": 4
+    },
+    {
+      "periodStart": "1917",
+      "periodEnd": "1927",
+      "dateLabel": "1917–1927",
+      "title": "Jewish educational institutions expand",
+      "summary": "The Tarbut school was founded in 1917, followed by the Yavne School in 1927. These institutions demonstrate the community’s investment in organized Jewish education after World War I. [event_candidate_03879c9f1844ffebf71e7d13] [event_candidate_c17022934e76d774427d8f74]",
+      "recordIds": [
+        "event_candidate_03879c9f1844ffebf71e7d13",
+        "event_candidate_c17022934e76d774427d8f74"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_03879c9f1844ffebf71e7d13",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Founding of Tarbut School",
+          "summary": "The Tarbut school was founded in the town in 1917.",
+          "dateStart": "1917",
+          "dateEnd": "1917",
+          "scanIndex": 124,
+          "printedPage": "120",
+          "passageId": "passage_9da1c1f2e32a0bd92188b567",
+          "quote": "בשנת 1917 נוסד בעיירה בית הספר ,תרבות"
+        },
+        {
+          "recordId": "event_candidate_c17022934e76d774427d8f74",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Yavne School established",
+          "summary": "The passage reports that the Yavne School was established in 1927.",
+          "dateStart": "1927",
+          "dateEnd": "1927",
+          "scanIndex": 212,
+          "printedPage": "208",
+          "passageId": "passage_a4190d1348b9f87eecab6b20",
+          "quote": "תרפ\"ז--1927: נוסד בית-הספר ,יבנה\""
+        }
+      ],
+      "position": 5
+    },
+    {
+      "periodStart": "1921-01-28",
+      "periodEnd": "1928-11-01",
+      "dateLabel": "1921–1928",
+      "title": "Community governance is formalized",
+      "summary": "The first community committee was elected on January 28, 1921, and community elections were held again on November 1, 1928. These records show communal self-government in the interwar period. [event_candidate_54e583693265474b6dee7621] [event_candidate_647c33688ffa24f5f1ae766f]",
+      "recordIds": [
+        "event_candidate_54e583693265474b6dee7621",
+        "event_candidate_647c33688ffa24f5f1ae766f"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_54e583693265474b6dee7621",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Election of the first community committee",
+          "summary": "The first community committee was elected on January 28, 1921.",
+          "dateStart": "1921-01-28",
+          "dateEnd": "",
+          "scanIndex": 221,
+          "printedPage": "217",
+          "passageId": "passage_7ee4fba0fe1d03108b1e69e2",
+          "quote": "דער ערשטער ועד הקהל איז אויסגעקליבען געווארן דעם 28-טן יאנואר 1921"
+        },
+        {
+          "recordId": "event_candidate_647c33688ffa24f5f1ae766f",
+          "kind": "event",
+          "type": "ORGANIZATION_FOUNDING",
+          "title": "Community elections",
+          "summary": "Elections for the community took place on November 1, 1928.",
+          "dateStart": "1928-11-01",
+          "dateEnd": "",
+          "scanIndex": 221,
+          "printedPage": "217",
+          "passageId": "passage_7ee4fba0fe1d03108b1e69e2",
+          "quote": "די וואלן זיינען פארגעקומען דעם 1-טן נאוועמבער 1928"
+        }
+      ],
+      "position": 6
+    },
+    {
+      "periodStart": "1941-06-25",
+      "periodEnd": "1941-06-25",
+      "dateLabel": "June 25, 1941",
+      "title": "Fire destroys much of Jewish Olkenik",
+      "summary": "A fire spread through the town, burned most Jewish houses, and erased the synagogue. The memorial book treats this destruction as a decisive rupture in the town’s Jewish landscape. [event_candidate_79055ba6db4023accd823c62] [event_candidate_f07f3b2c27f5b775a945e6bc]",
+      "recordIds": [
+        "event_candidate_79055ba6db4023accd823c62",
+        "event_candidate_f07f3b2c27f5b775a945e6bc"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_79055ba6db4023accd823c62",
+          "kind": "event",
+          "type": "FIRE",
+          "title": "Fire in Olkenik",
+          "summary": "A fire spread through the town, burning most Jewish houses and damaging the old synagogue and house of study.",
+          "dateStart": "1941-06-25",
+          "dateEnd": "1941-06-25",
+          "scanIndex": 127,
+          "printedPage": "123",
+          "passageId": "passage_757113abd041410e6bb66b24",
+          "quote": "ביתו של גדליהו קופלמאן נדלק הראשון מההתפוצצות הזאת."
+        },
+        {
+          "recordId": "event_candidate_f07f3b2c27f5b775a945e6bc",
+          "kind": "event",
+          "type": "FIRE",
+          "title": "Synagogue destroyed in a fire",
+          "summary": "The synagogue was erased in a fire on June 25, 1941.",
+          "dateStart": "1941-06-25",
+          "dateEnd": "1941-06-25",
+          "scanIndex": 231,
+          "printedPage": "227",
+          "passageId": "passage_5444faa7e9534f98ec11890a",
+          "quote": "די שול איז אָפּגעמעקט געווארן אין דער לעצטער שרפה דעם 25.6.1941"
+        }
+      ],
+      "position": 7
+    },
+    {
+      "periodStart": "1941-08-01",
+      "periodEnd": "1941-08-31",
+      "dateLabel": "Early August 1941",
+      "title": "Gathering and killings in Aishishok",
+      "summary": "The Germans gathered people in Aishishok, and the killings continued for several days. The book places this event within the destruction of Valkininkai and neighboring Jewish communities. [event_candidate_635b2cf24875b9b6c2ecab00] [event_candidate_ab234f3a1aa6d29e94a2ebb3]",
+      "recordIds": [
+        "event_candidate_635b2cf24875b9b6c2ecab00",
+        "event_candidate_ab234f3a1aa6d29e94a2ebb3"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_635b2cf24875b9b6c2ecab00",
+          "kind": "event",
+          "type": "AKTION_OR_RAID",
+          "title": "Gathering and killings in Aishishok",
+          "summary": "The Germans gathered people in Aishishok; killings continued for several days, and victims were buried nearby.",
+          "dateStart": "1941-08-01",
+          "dateEnd": "1941-08-31",
+          "scanIndex": 152,
+          "printedPage": "148",
+          "passageId": "passage_769242943110a4e18dd05a5e",
+          "quote": "בתחילת אוגוסט 1941 אספו הגרמנים את כולם באיישישוק. ימים אחדים נמשכה ההריגה"
+        },
+        {
+          "recordId": "event_candidate_ab234f3a1aa6d29e94a2ebb3",
+          "kind": "event",
+          "type": "MURDER",
+          "title": "Murder of Jews from neighboring communities",
+          "summary": "The messenger reported that Jews from Dekshnie, Layfun, Aishishok, and Olkenik had been murdered.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 262,
+          "printedPage": "258",
+          "passageId": "passage_b77352b43865d7a1cb5eff20",
+          "quote": "האָט גע'הרגט אלע יידן פון דעקשניע, לייפון, איישישק און אלקעניק"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "periodStart": "1941",
+      "periodEnd": "1944",
+      "dateLabel": "1941–1944",
+      "title": "Ghettos, camps, forced labor, and flight",
+      "summary": "The testimonies describe confinement, forced labor, hiding, escapes, and plans to join partisans. They also record transports to Ponary and the killing of prisoners and families. [event_candidate_cb38eb41f4d33c92af971250] [event_candidate_3f8db1eddea5ebdd57bfce10] [event_candidate_016469ed6baf9f0b6f428558]",
+      "recordIds": [
+        "event_candidate_cb38eb41f4d33c92af971250",
+        "event_candidate_3f8db1eddea5ebdd57bfce10",
+        "event_candidate_016469ed6baf9f0b6f428558"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_cb38eb41f4d33c92af971250",
+          "kind": "event",
+          "type": "EMPLOYMENT",
+          "title": "Forced labor in extreme cold",
+          "summary": "The narrator and his brother worked fourteen consecutive hours clearing trees in severe cold.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 145,
+          "printedPage": "141",
+          "passageId": "passage_67f8764bf24b562a255502a4",
+          "quote": "עבדנו ארבע עשרה שעות רצופות במאמץ על-אנושי"
+        },
+        {
+          "recordId": "event_candidate_3f8db1eddea5ebdd57bfce10",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Planned departure from the ghetto toward the partisans",
+          "summary": "The narrator and a group planned to leave the ghetto at midnight to join the partisans.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 257,
+          "printedPage": "253",
+          "passageId": "passage_5923feffbfc19ac49283c349",
+          "quote": "פונקט 12 א זייגער ביינאכט, גייען מיר ארויס פון געטאָ"
+        },
+        {
+          "recordId": "event_candidate_016469ed6baf9f0b6f428558",
+          "kind": "event",
+          "type": "DEPORTATION",
+          "title": "Roundup and transport to Ponary",
+          "summary": "Lithuanian police seized people in the camp and transported them to Ponary.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 179,
+          "printedPage": "175",
+          "passageId": "passage_67fe24bb82a7880b0680acf6",
+          "quote": "אספו אותם לשני אוטומובילים והעבירו אותם לפונארי"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "periodStart": "1944",
+      "periodEnd": "1944",
+      "dateLabel": "1944",
+      "title": "Children taken from the camps",
+      "summary": "The book records a children’s action at the Kailis camp in Vilna and the removal of Jewish children from the H.K.P. and Kailis camps, including Yokheved. These accounts document the persecution of children as part of the camp system’s destruction. [event_candidate_c88a4718384478dc9e11a794] [event_candidate_301b5ab74c1f7b17bfef1b94]",
+      "recordIds": [
+        "event_candidate_c88a4718384478dc9e11a794",
+        "event_candidate_301b5ab74c1f7b17bfef1b94"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_c88a4718384478dc9e11a794",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Announced transfer of Subotsh camp population to Kovno",
+          "summary": "Major Plega announced that Jewish workers and their families would be transferred to Kovno as camp authority changed.",
+          "dateStart": "1944-07-01",
+          "dateEnd": "",
+          "scanIndex": 184,
+          "printedPage": "180",
+          "passageId": "passage_85680d785b4c9a8c46558265",
+          "quote": "החל מהיום עובר מחנה העבודה ה.ק.פ. מרשות יחידת ה.ק.פ. לרשות ס.ס."
+        },
+        {
+          "recordId": "event_candidate_301b5ab74c1f7b17bfef1b94",
+          "kind": "event",
+          "type": "DEPORTATION",
+          "title": "Jewish children taken from the camps",
+          "summary": "Jewish children, including Yokheved, were taken from the H.K.P. and Keilis camps.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 180,
+          "printedPage": "176",
+          "passageId": "passage_b5565648b005e4a7615fe41f",
+          "quote": "בו נלקחו ילדי ישראל ממחנות ה.ק.פ. וקייליס וביניהם יוכבד'ל שלנו"
+        }
+      ],
+      "position": 10
+    },
+    {
+      "periodStart": "1944",
+      "periodEnd": "1945",
+      "dateLabel": "End of the war and aftermath",
+      "title": "Liberation, return, and remembrance",
+      "summary": "The book recalls Soviet arrival and liberation, followed by survivors’ returns to Olkenik and encounters with its destruction. The memorial volume itself gathers these testimonies so that the community’s names, institutions, families, and losses remain present. [event_candidate_4daf0eb227875fa18e275c8d] [event_candidate_2e309a9169c773299e521b79] [event_candidate_7be790992cb7b46ca2cd2fc7]",
+      "recordIds": [
+        "event_candidate_4daf0eb227875fa18e275c8d",
+        "event_candidate_2e309a9169c773299e521b79",
+        "event_candidate_7be790992cb7b46ca2cd2fc7"
+      ],
+      "records": [
+        {
+          "recordId": "event_candidate_4daf0eb227875fa18e275c8d",
+          "kind": "event",
+          "type": "LIBERATION",
+          "title": "Soviet arrival and reported liberation",
+          "summary": "Soviet troops arrive in the town; residents describe them as having liberated the community.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 117,
+          "printedPage": "113",
+          "passageId": "passage_c528d58babf3ed7a64a2d148",
+          "quote": "בפיהם בשורת השיחרור. הם שחררו אותנו"
+        },
+        {
+          "recordId": "event_candidate_2e309a9169c773299e521b79",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Grandparents and daughter return to Olkenik",
+          "summary": "After the war, the grandparents returned to Olkenik with their daughter Rebecca.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 101,
+          "printedPage": "97",
+          "passageId": "passage_7f6f5d5319f31d181bcee228",
+          "quote": "חזרו הסבא והסבתא עם בתם הד\"ר רבקה דבורצן-מוגילבסקי, למכורתם -- לעיירה אולקניק"
+        },
+        {
+          "recordId": "event_candidate_7be790992cb7b46ca2cd2fc7",
+          "kind": "event",
+          "type": "MIGRATION",
+          "title": "Narrator returns to Olkenik",
+          "summary": "About a year later, the narrator came to Olkenik and saw its destruction.",
+          "dateStart": "",
+          "dateEnd": "",
+          "scanIndex": 200,
+          "printedPage": "196",
+          "passageId": "passage_16c90bfafa1661eaa6d26792",
+          "quote": "כעבור, שנה, בערך, לבוא לאול- קניק ולראות במו עיני את חורבנה"
+        }
+      ],
+      "position": 11
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "event_candidate_016469ed6baf9f0b6f428558",
+ "type": "Event",
+ "title": "Roundup and transport to Ponary",
+ "summary": "Lithuanian police seized people in the camp and transported them to Ponary.",
+ "confidence": "HIGH",
+ "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+ "scanIndex": 179,
+ "printedPage": "175",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "event",
+ "subtype": "Deportation",
+ "uncertaintyNote": "The transported people are not individually identified.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_67fe24bb82a7880b0680acf6",
+   "pageId": "page_nybc301869_0179",
+   "scanIndex": 179,
+   "leafNumber": 178,
+   "printedPage": "175",
+   "passageCharStart": 380,
+   "passageCharEnd": 427,
+   "normalizedPassageCharStart": 380,
+   "normalizedPassageCharEnd": 427,
+   "pageCharStart": 380,
+   "pageCharEnd": 427,
+   "quote": "אספו אותם לשני אוטומובילים והעבירו\nאותם לפונארי",
+   "normalizedQuote": "אספו אותם לשני אוטומובילים והעבירו\nאותם לפונארי",
+   "modelQuote": "אספו אותם לשני אוטומובילים והעבירו אותם לפונארי",
+   "bbox": {
+    "left": 2519,
+    "top": 1623,
+    "right": 4213,
+    "bottom": 1796
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n178/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "468dd7bfbec6700d4e6dede20ec41ccafe2945000e90e29ef15396a2178ee954",
+   "normalizedPassageChecksum": "6f2adc201c752e89c444d32048eaac732a55404a01c5171af514f3dbfa162b9e",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+   "alignmentScore": 1
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_be4ac02f3e3a17b249f5e9f1",
+   "type": "Place",
+   "title": "Camp",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_2e6fdbde6864fa59b399d707",
+   "type": "Organization",
+   "title": "Lithuanian police",
+   "relation": "Participant",
+   "role": "Perpetrator"
+  },
+  {
+   "id": "mention_dc77c13f595e1c386da2c710",
+   "type": "Place",
+   "title": "Ponary",
+   "relation": "Participant",
+   "role": "Participant"
+  }
+ ],
+ "claims": [],
+ "events": [],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_9da71009f8766163a540ec3b",
+   "recordTitle": "When the Holocaust Came (Vilna Diary)",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

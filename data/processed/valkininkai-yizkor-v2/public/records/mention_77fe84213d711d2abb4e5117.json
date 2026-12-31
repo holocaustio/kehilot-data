@@ -1,0 +1,165 @@
+{
+ "id": "mention_77fe84213d711d2abb4e5117",
+ "type": "Person",
+ "title": "Unnamed narrator",
+ "summary": "A survivor recounting forced labor alongside his brother Eli.",
+ "originalName": "אחי אלי",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 145,
+ "printedPage": "141",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "unnamed narrator",
+ "uncertaintyNote": "The narrator is unnamed in these passages.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_67f8764bf24b562a255502a4",
+   "pageId": "page_nybc301869_0145",
+   "scanIndex": 145,
+   "leafNumber": 144,
+   "printedPage": "141",
+   "passageCharStart": 475,
+   "passageCharEnd": 504,
+   "normalizedPassageCharStart": 475,
+   "normalizedPassageCharEnd": 504,
+   "pageCharStart": 3672,
+   "pageCharEnd": 3701,
+   "quote": "אני, אחי ועוד צעיר אחד מוילנה",
+   "normalizedQuote": "אני, אחי ועוד צעיר אחד מוילנה",
+   "modelQuote": "אני, אחי ועוד צעיר אחד מוילנה",
+   "bbox": {
+    "left": 737,
+    "top": 4752,
+    "right": 1763,
+    "bottom": 4824
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n144/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "e450a06de14cacb9d216dceb3f0cf175bb473f5d9c8fc5c69b3decc35ee788f5",
+   "normalizedPassageChecksum": "40222743df932a9701e79613236ae559c8076556a94110ebabec0174e527acb2",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim_candidate_af7acaf9af95f3d79648bbd9",
+   "predicate": "Sibling Of",
+   "subjectTitle": "Eli",
+   "objectTitle": "Unnamed narrator",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_67f8764bf24b562a255502a4",
+    "pageId": "page_nybc301869_0145",
+    "scanIndex": 145,
+    "leafNumber": 144,
+    "printedPage": "141",
+    "passageCharStart": 277,
+    "passageCharEnd": 284,
+    "normalizedPassageCharStart": 277,
+    "normalizedPassageCharEnd": 284,
+    "pageCharStart": 3474,
+    "pageCharEnd": 3481,
+    "quote": "אחי אלי",
+    "normalizedQuote": "אחי אלי",
+    "modelQuote": "אחי אלי",
+    "bbox": {
+     "left": 2131,
+     "top": 4205,
+     "right": 2429,
+     "bottom": 4279
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n144/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "e450a06de14cacb9d216dceb3f0cf175bb473f5d9c8fc5c69b3decc35ee788f5",
+    "normalizedPassageChecksum": "40222743df932a9701e79613236ae559c8076556a94110ebabec0174e527acb2",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "EXACT_RAW_OCR",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "event_candidate_cb38eb41f4d33c92af971250",
+   "type": "Employment",
+   "title": "Forced labor in extreme cold",
+   "summary": "The narrator and his brother worked fourteen consecutive hours clearing trees in severe cold.",
+   "confidence": "HIGH",
+   "uncertaintyNote": "No date or location is specified.",
+   "evidence": {
+    "passageId": "passage_67f8764bf24b562a255502a4",
+    "pageId": "page_nybc301869_0145",
+    "scanIndex": 145,
+    "leafNumber": 144,
+    "printedPage": "141",
+    "passageCharStart": 717,
+    "passageCharEnd": 759,
+    "normalizedPassageCharStart": 717,
+    "normalizedPassageCharEnd": 759,
+    "pageCharStart": 3914,
+    "pageCharEnd": 3956,
+    "quote": "עבדנו ארבע עשרה\nשעות רצופות במאמץ על-אנושי",
+    "normalizedQuote": "עבדנו ארבע עשרה\nשעות רצופות במאמץ על-אנושי",
+    "modelQuote": "עבדנו ארבע עשרה שעות רצופות במאמץ על-אנושי",
+    "bbox": {
+     "left": 737,
+     "top": 5305,
+     "right": 2432,
+     "bottom": 5473
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n144/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "e450a06de14cacb9d216dceb3f0cf175bb473f5d9c8fc5c69b3decc35ee788f5",
+    "normalizedPassageChecksum": "40222743df932a9701e79613236ae559c8076556a94110ebabec0174e527acb2",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "mention_e7eeab21c2832a96ef02834d",
+   "type": "Person",
+   "title": "Eli",
+   "relation": "Sibling Of"
+  },
+  {
+   "id": "event_candidate_cb38eb41f4d33c92af971250",
+   "type": "Event",
+   "title": "Forced labor in extreme cold",
+   "relation": "Participated In",
+   "role": "Subject"
+  },
+  {
+   "id": "mention_e7eeab21c2832a96ef02834d",
+   "type": "Person",
+   "title": "Eli",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_7f03fb5c8ca642c2f7ce6041",
+   "type": "Place",
+   "title": "Vilna",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_37b4362279c0c80e65abe591",
+   "type": "Place",
+   "title": "Labor camp",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_9a4355d7fa8fd00cc09c616b",
+   "recordTitle": "From the Threshold of Destruction to the Land of Rebirth",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}

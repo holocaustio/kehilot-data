@@ -1,0 +1,120 @@
+{
+ "id": "mention_82a21bc5d2686f6c08559b4a",
+ "type": "Place",
+ "title": "Street in Olkenik",
+ "summary": "The bandit was killed in the middle of a street.",
+ "originalName": "גאס",
+ "confidence": "MEDIUM",
+ "validation": "EXACT_RAW_OCR",
+ "scanIndex": 245,
+ "printedPage": "241",
+ "reviewStatus": "SOURCE_LINKED_EXTRACTION",
+ "kind": "mention",
+ "subtype": "street",
+ "uncertaintyNote": "No specific street is named.",
+ "evidenceRefs": [
+  {
+   "passageId": "passage_89b93a2d0b4dcec4310d703f",
+   "pageId": "page_nybc301869_0245",
+   "scanIndex": 245,
+   "leafNumber": 244,
+   "printedPage": "241",
+   "passageCharStart": 334,
+   "passageCharEnd": 348,
+   "normalizedPassageCharStart": 334,
+   "normalizedPassageCharEnd": 348,
+   "pageCharStart": 1658,
+   "pageCharEnd": 1672,
+   "quote": "אויפן מיטן גאס",
+   "normalizedQuote": "אויפן מיטן גאס",
+   "modelQuote": "אויפן מיטן גאס",
+   "bbox": {
+    "left": 1867,
+    "top": 1625,
+    "right": 2395,
+    "bottom": 1686
+   },
+   "scanUrl": "https://archive.org/details/nybc301869/page/n244/mode/1up",
+   "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+   "passageChecksum": "839aa582635a44577b60eec4c38b9be01e449b31d5bba96cc3481044e0822d1c",
+   "normalizedPassageChecksum": "7a6b686a93d3bc3594a1dd2f7731ba94c116ad0846193a409a526bf886365888",
+   "normalizationVersion": "ocr-layout-normalizer-v1",
+   "validation": "EXACT_RAW_OCR",
+   "alignmentScore": 1
+  }
+ ],
+ "claims": [],
+ "events": [
+  {
+   "id": "event_candidate_2a9467d563a232f07c223c3f",
+   "type": "Murder",
+   "title": "Abraham Taikan kills a bandit",
+   "summary": "Abraham Taikan killed a bandit identified as having participated in murders of Jews.",
+   "confidence": "HIGH",
+   "evidence": {
+    "passageId": "passage_89b93a2d0b4dcec4310d703f",
+    "pageId": "page_nybc301869_0245",
+    "scanIndex": 245,
+    "leafNumber": 244,
+    "printedPage": "241",
+    "passageCharStart": 318,
+    "passageCharEnd": 348,
+    "normalizedPassageCharStart": 318,
+    "normalizedPassageCharEnd": 348,
+    "pageCharStart": 1642,
+    "pageCharEnd": 1672,
+    "quote": "האט אים דערטאסן\nאויפן מיטן גאס",
+    "normalizedQuote": "האט אים דערטאסן\nאויפן מיטן גאס",
+    "modelQuote": "האט אים דערטאסן אויפן מיטן גאס",
+    "bbox": {
+     "left": 699,
+     "top": 1521,
+     "right": 2395,
+     "bottom": 1686
+    },
+    "scanUrl": "https://archive.org/details/nybc301869/page/n244/mode/1up",
+    "pdfUrl": "https://archive.org/download/nybc301869/nybc301869.pdf",
+    "passageChecksum": "839aa582635a44577b60eec4c38b9be01e449b31d5bba96cc3481044e0822d1c",
+    "normalizedPassageChecksum": "7a6b686a93d3bc3594a1dd2f7731ba94c116ad0846193a409a526bf886365888",
+    "normalizationVersion": "ocr-layout-normalizer-v1",
+    "validation": "UNIQUE_OCR_WHITESPACE_ALIGNMENT",
+    "alignmentScore": 1
+   }
+  }
+ ],
+ "connections": [
+  {
+   "id": "event_candidate_2a9467d563a232f07c223c3f",
+   "type": "Event",
+   "title": "Abraham Taikan kills a bandit",
+   "relation": "Occurred At"
+  },
+  {
+   "id": "mention_ebf3f8fa2cf84d85198ace49",
+   "type": "Person",
+   "title": "Abraham Taikan",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_08ff03ea12bd98a4cab1ee2a",
+   "type": "Community",
+   "title": "Jews of Aishishker",
+   "relation": "Appears in same passage"
+  },
+  {
+   "id": "mention_72f18c1e68aa31e3cff1696e",
+   "type": "Community",
+   "title": "Jews of Olkenik",
+   "relation": "Appears in same passage"
+  }
+ ],
+ "publicationEligible": false,
+ "editorialConnections": [
+  {
+   "recordId": "article_valkininkai_5cd6d3bcea49dccbb3dfdcef",
+   "recordTitle": "A Day Here, a Night There",
+   "recordType": "Article",
+   "relation": "In the article"
+  }
+ ]
+}
